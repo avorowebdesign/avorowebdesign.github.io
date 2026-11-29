@@ -38,7 +38,7 @@ h3{font-size:17px;font-weight:600;letter-spacing:.01em}
 .kop-menu svg{width:22px;height:22px}
 .merk{display:flex;align-items:center;gap:10px;text-decoration:none}
 .teken{position:relative;display:block;width:44px;height:44px;overflow:hidden;flex:none}
-.teken img{position:absolute;width:184px;max-width:none;height:auto;left:-70px;top:-14px}
+.teken img{position:absolute;width:162px;max-width:none;height:auto;left:-59px;top:-18px}
 .woord{display:none;font-stretch:125%;font-weight:500;text-transform:uppercase;letter-spacing:.14em;font-size:15px;line-height:1;color:var(--goud-l)}
 .woord small{display:block;font-size:8.5px;letter-spacing:.42em;margin-top:5px;color:var(--grijs)}
 .kop-tel{justify-self:end;display:flex;align-items:center;gap:10px;text-decoration:none;font-size:14px;padding:10px 0}
@@ -120,6 +120,8 @@ h3{font-size:17px;font-weight:600;letter-spacing:.01em}
 
 /* ervaringen */
 .score{display:flex;align-items:baseline;gap:10px;color:var(--grijs);font-size:14px}
+.g-logo{width:22px;height:22px;align-self:center}
+.reviews .via{margin-left:10px;padding-left:10px;border-left:1px solid var(--lijn)}
 .score b{font-size:28px;font-weight:500;color:var(--ivoor)}
 .sterren{color:var(--goud);letter-spacing:2px}
 .reviews{display:grid;gap:0;border-top:1px solid var(--lijn)}
@@ -203,7 +205,7 @@ h3{font-size:17px;font-weight:600;letter-spacing:.01em}
  :root{--pad:56px}
  .kop .wrap{min-height:88px;grid-template-columns:auto 1fr auto;gap:48px}
  .kop-menu{display:none}
- .teken{width:52px;height:52px}.teken img{width:218px;left:-83px;top:-17px}.woord{display:block}
+ .teken{width:52px;height:52px}.teken img{width:191px;left:-69px;top:-22px}.woord{display:block}
  .kop-nav{display:flex;gap:34px;justify-content:center}
  .kop-nav a{text-decoration:none;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-stretch:115%;padding:8px 0;border-bottom:1px solid transparent}
  .kop-nav a:hover{border-bottom-color:var(--goud)}
@@ -244,3 +246,12 @@ h3{font-size:17px;font-weight:600;letter-spacing:.01em}
  .voet-kol{grid-template-columns:repeat(3,minmax(0,1fr));max-width:900px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.is-verkocht .auto-foto{position:relative}
+.is-verkocht img{filter:grayscale(.85) brightness(.8)}
+.is-verkocht .auto-prijs{color:var(--grijs);font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-stretch:115%}
+.chip-verkocht{border-style:dashed}
+.zoekopdracht{display:grid;gap:16px;margin-top:40px;padding-top:28px;border-top:1px solid var(--lijn)}
+.zoekopdracht p{color:#cfc8bd;max-width:46ch}
+.zoekopdracht .knop{justify-self:start}
+@media (min-width:1080px){.zoekopdracht{grid-template-columns:1fr auto;align-items:center}}

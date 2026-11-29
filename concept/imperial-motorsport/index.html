@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://media-cdn.vwe.nl">
 <link rel="preload" href="media/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="https://media-cdn.vwe.nl/Images/179668733.jpg">
-<link rel="stylesheet" href="stijl.css?v=4">
+<link rel="stylesheet" href="stijl.css?v=5">
 </head><body>
 <header class="kop"><div class="wrap">
 <button class="kop-menu" type="button" aria-expanded="false" aria-controls="menu"><span class="open"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h12"/></svg></span><span class="dicht"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></span><span>Menu</span></button>
@@ -28,8 +28,8 @@
 </section>
 
 <section class="sectie" id="voorraad"><div class="wrap">
-<div class="sectie-kop"><h2>Collectie</h2><p class="teller"><span id="aantal">8</span> auto's op voorraad</p></div>
-<div class="chips" role="group" aria-label="Filter op merk"><button type="button" class="chip" aria-pressed="true" data-m="">Alle</button><button type="button" class="chip" aria-pressed="false" data-m="Audi">Audi</button><button type="button" class="chip" aria-pressed="false" data-m="Mercedes-Benz">Mercedes-Benz</button><button type="button" class="chip" aria-pressed="false" data-m="Mini">Mini</button><button type="button" class="chip" aria-pressed="false" data-m="Volkswagen">Volkswagen</button></div>
+<div class="sectie-kop"><h2>Collectie</h2><p class="teller"><span id="aantal">8</span> <span id="soort">auto's te koop</span></p></div>
+<div class="chips" role="group" aria-label="Filter op merk"><button type="button" class="chip" aria-pressed="true" data-m="">Alle</button><button type="button" class="chip" aria-pressed="false" data-m="Audi">Audi</button><button type="button" class="chip" aria-pressed="false" data-m="BMW">BMW</button><button type="button" class="chip" aria-pressed="false" data-m="Mercedes-Benz">Mercedes-Benz</button><button type="button" class="chip" aria-pressed="false" data-m="Mini">Mini</button><button type="button" class="chip" aria-pressed="false" data-m="Volkswagen">Volkswagen</button><button type="button" class="chip chip-verkocht" aria-pressed="false" data-m="verkocht">Verkocht</button></div>
 <ul class="autos" id="autos"><li><a class="auto auto-groot" href="occasion-3725432.html" data-merk="Audi">
 <span class="auto-foto"><img src="https://media-cdn.vwe.nl/Images/179668733.jpg" alt="Audi RS6" loading="lazy" width="1920" height="1440"></span>
 <span class="auto-tekst"><span class="auto-merk">Audi</span><b>RS6</b>
@@ -62,7 +62,16 @@
 <span class="auto-foto"><img src="https://media-cdn.vwe.nl/Images/184887735.jpg" alt="Mercedes-Benz A 250 e" loading="lazy" width="1920" height="1440"></span>
 <span class="auto-tekst"><span class="auto-merk">Mercedes-Benz</span><b>A 250 e</b>
 <span class="auto-spec"><span>2022</span><span>52.455 km</span><span>Hybride</span></span>
-<span class="auto-prijs">€ 26.990,-</span></span></a></li></ul>
+<span class="auto-prijs">€ 26.990,-</span></span></a></li><li class="is-verkocht"><div class="auto" data-merk="Mercedes-Benz" data-verkocht="1">
+<span class="auto-foto"><img src="https://media-cdn.vwe.nl/Images/179862498.jpg" alt="Mercedes-Benz C 63 AMG, verkocht" loading="lazy" width="1920" height="1440"><span class="v-label">Verkocht</span></span>
+<span class="auto-tekst"><span class="auto-merk">Mercedes-Benz</span><b>C 63 AMG</b><span class="auto-spec"><span>2019</span></span><span class="auto-prijs v-prijs">Verkocht</span></span></div></li><li class="is-verkocht"><div class="auto" data-merk="BMW" data-verkocht="1">
+<span class="auto-foto"><img src="https://media-cdn.vwe.nl/Images/180653017.jpg" alt="BMW X5 45e xDrive M-Sport, verkocht" loading="lazy" width="1920" height="1440"><span class="v-label">Verkocht</span></span>
+<span class="auto-tekst"><span class="auto-merk">BMW</span><b>X5 45e xDrive M-Sport</b><span class="auto-spec"><span>2022</span></span><span class="auto-prijs v-prijs">Verkocht</span></span></div></li><li class="is-verkocht"><div class="auto" data-merk="Mercedes-Benz" data-verkocht="1">
+<span class="auto-foto"><img src="https://media-cdn.vwe.nl/Images/184044208.jpg" alt="Mercedes-Benz A 250 e AMG, verkocht" loading="lazy" width="1920" height="1440"><span class="v-label">Verkocht</span></span>
+<span class="auto-tekst"><span class="auto-merk">Mercedes-Benz</span><b>A 250 e AMG</b><span class="auto-spec"><span>2025</span></span><span class="auto-prijs v-prijs">Verkocht</span></span></div></li><li class="is-verkocht"><div class="auto" data-merk="Volkswagen" data-verkocht="1">
+<span class="auto-foto"><img src="https://media-cdn.vwe.nl/Images/178897408.jpg" alt="Volkswagen Polo GTI, verkocht" loading="lazy" width="1920" height="1440"><span class="v-label">Verkocht</span></span>
+<span class="auto-tekst"><span class="auto-merk">Volkswagen</span><b>Polo GTI</b><span class="auto-spec"><span>2019</span></span><span class="auto-prijs v-prijs">Verkocht</span></span></div></li></ul>
+<div class="zoekopdracht"><p>Staat uw auto er niet tussen? Geef een zoekopdracht door, dan zoeken wij hem voor u.</p><a class="knop knop-lijn" href="https://wa.me/31402405433"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>Zoekopdracht doorgeven</a></div>
 <p class="voorraad-noot">Voorbeeld met 8 auto's uit de huidige voorraad. Op de echte site komt de volledige voorraad automatisch uit VWE.</p>
 </div></section>
 
@@ -77,14 +86,8 @@
 </div></section>
 
 <section class="sectie" id="ervaringen"><div class="wrap">
-<div class="sectie-kop"><h2>Ervaringen</h2><p class="score"><b>5,0</b><span class="sterren" aria-label="5 van 5 sterren">★★★★★</span>Google-reviews</p></div>
-<ul class="reviews"><li><p>Onlangs een auto gekocht bij Imperial Motorsport en ik ben echt heel goed geholpen. Vanaf het eerste contact was alles duidelijk en netjes geregeld. Ze denken mee, communiceren transparant en de klantvriendelijke aanpak maakt het verschil. Ik kan Imperial Motorsport absoluut aanbevelen als je een kwalitatieve auto zoekt.</p><footer><b>Irfan M.</b>januari 2026</footer></li><li><p>Top geholpen bij Imperial Motorsport! Vriendelijk personeel, transparant verhaal en een auto die precies was zoals beschreven. Absoluut aan te raden.</p><footer><b>Khybar S.</b>december 2025</footer></li><li><p>Een auto gekocht bij Imperial Motorsport. Wat een nette en eerlijke autohandelaar. Zeker aan te raden!</p><footer><b>Hebun A.</b>februari 2026</footer></li></ul>
-</div></section>
-
-<section class="sectie sectie-verkocht"><div class="wrap">
-<div class="sectie-kop"><h2>Recent verkocht</h2><p class="teller">Ook op zoek naar zo'n auto? Wij zoeken mee.</p></div>
-<ul class="verkocht"><li><span class="v-foto"><img src="https://media-cdn.vwe.nl/Images/179862498.jpg" alt="Mercedes-Benz C 63 AMG" loading="lazy" width="1920" height="1440"><span class="v-label">Verkocht</span></span><span class="auto-merk">Mercedes-Benz</span><b>C 63 AMG</b><span class="v-jaar">2019</span></li><li><span class="v-foto"><img src="https://media-cdn.vwe.nl/Images/180653017.jpg" alt="BMW X5 45e xDrive M-Sport" loading="lazy" width="1920" height="1440"><span class="v-label">Verkocht</span></span><span class="auto-merk">BMW</span><b>X5 45e xDrive M-Sport</b><span class="v-jaar">2022</span></li><li><span class="v-foto"><img src="https://media-cdn.vwe.nl/Images/184044208.jpg" alt="Mercedes-Benz A 250 e AMG" loading="lazy" width="1920" height="1440"><span class="v-label">Verkocht</span></span><span class="auto-merk">Mercedes-Benz</span><b>A 250 e AMG</b><span class="v-jaar">2025</span></li><li><span class="v-foto"><img src="https://media-cdn.vwe.nl/Images/178897408.jpg" alt="Volkswagen Polo GTI" loading="lazy" width="1920" height="1440"><span class="v-label">Verkocht</span></span><span class="auto-merk">Volkswagen</span><b>Polo GTI</b><span class="v-jaar">2019</span></li></ul>
-<a class="knop knop-lijn" href="https://wa.me/31402405433"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>Zoekopdracht doorgeven</a>
+<div class="sectie-kop"><h2>Ervaringen</h2><p class="score"><svg class="g-logo" viewBox="0 0 48 48" aria-label="Google" role="img"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.6 5.4 2.6 13.3l7.9 6.1C12.4 13.7 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.4 5.7c4.3-4 6.9-9.9 6.9-17.1z"/><path fill="#FBBC05" d="M10.5 28.6c-.5-1.4-.8-3-.8-4.6s.3-3.2.8-4.6l-7.9-6.1C1 16.6 0 20.2 0 24s1 7.4 2.6 10.7l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.4-5.7c-2.1 1.4-4.8 2.3-8.5 2.3-6.3 0-11.6-4.2-13.5-9.9l-7.9 6.1C6.6 42.6 14.6 48 24 48z"/></svg><b>5,0</b><span class="sterren" aria-label="5 van 5 sterren">★★★★★</span>Google-reviews</p></div>
+<ul class="reviews"><li><p>Onlangs een auto gekocht bij Imperial Motorsport en ik ben echt heel goed geholpen. Vanaf het eerste contact was alles duidelijk en netjes geregeld. Ze denken mee, communiceren transparant en de klantvriendelijke aanpak maakt het verschil. Ik kan Imperial Motorsport absoluut aanbevelen als je een kwalitatieve auto zoekt.</p><footer><b>Irfan M.</b>januari 2026<span class="via">via Google</span></footer></li><li><p>Top geholpen bij Imperial Motorsport! Vriendelijk personeel, transparant verhaal en een auto die precies was zoals beschreven. Absoluut aan te raden.</p><footer><b>Khybar S.</b>december 2025<span class="via">via Google</span></footer></li><li><p>Een auto gekocht bij Imperial Motorsport. Wat een nette en eerlijke autohandelaar. Zeker aan te raden!</p><footer><b>Hebun A.</b>februari 2026<span class="via">via Google</span></footer></li></ul>
 </div></section>
 
 <section class="showroom" id="showroom">
@@ -98,7 +101,8 @@
 </section>
 <script>
 {const c=document.querySelectorAll('.chip'),l=[...document.querySelectorAll('#autos > li')],n=document.getElementById('aantal');
-c.forEach(b=>b.addEventListener('click',()=>{c.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));const m=b.dataset.m;let k=0;l.forEach(li=>{const ok=!m||li.firstElementChild.dataset.merk===m;li.hidden=!ok;if(ok)k++});n.textContent=k}))}
+const so=document.getElementById('soort');
+c.forEach(b=>b.addEventListener('click',()=>{c.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));const m=b.dataset.m;let k=0;l.forEach(li=>{const a=li.firstElementChild,v=!!a.dataset.verkocht;const ok=m==='verkocht'?v:(!m||a.dataset.merk===m);li.hidden=!ok;if(ok&&(m==='verkocht'||!v))k++});n.textContent=k;so.textContent=m==='verkocht'?"auto's verkocht":"auto's te koop"}))}
 </script>
 </main>
 <footer class="voet" id="contact"><div class="wrap">
