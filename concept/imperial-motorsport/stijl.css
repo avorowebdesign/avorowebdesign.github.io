@@ -41,8 +41,14 @@ h3{font-size:17px;font-weight:600;letter-spacing:.01em}
 .kop-tel svg{width:20px;height:20px;color:var(--goud)}
 .kop-tel span{display:none}
 .kop-nav{display:none}
-.menu-open .kop-nav{display:grid;position:fixed;inset:68px 0 0;background:var(--zwart);padding:24px var(--pad);align-content:start;border-top:1px solid var(--lijn)}
-.menu-open .kop-nav a{font-size:28px;font-stretch:125%;text-transform:uppercase;text-decoration:none;padding:16px 0;border-bottom:1px solid var(--lijn)}
+.menu-open{overflow:hidden}
+.menu-open .kop-nav{display:grid;position:absolute;left:0;right:0;top:100%;height:calc(100dvh - 68px - env(safe-area-inset-top));overflow-y:auto;background:var(--zwart);padding:16px var(--pad) 40px;align-content:start;border-top:1px solid var(--lijn);z-index:5}
+.menu-open .kop-nav::after{content:"Kanaaldijk-Zuid 5B, Eindhoven · Bezichtigen op afspraak";margin-top:28px;font-size:13px;color:var(--grijs)}
+.menu-open .belbalk{z-index:70}
+.menu-open .avoro-pill{opacity:0;pointer-events:none}
+.kop-menu .dicht{display:none}
+.menu-open .kop-menu .open{display:none}.menu-open .kop-menu .dicht{display:block}
+.menu-open .kop-nav a{font-size:26px;font-weight:500;font-stretch:125%;text-transform:uppercase;text-decoration:none;padding:16px 0;border-bottom:1px solid var(--lijn)}
 
 /* hero */
 .hero{position:relative;isolation:isolate;background:var(--zwart);display:grid}
