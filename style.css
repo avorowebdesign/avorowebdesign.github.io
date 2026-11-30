@@ -338,3 +338,5 @@ section{padding:55px 0}
 @media(min-width:769px) and (max-width:1024px){.dg.dg4{grid-template-columns:repeat(2,1fr)}}
 .dc a.dl,.dd a.dl{color:var(--c);font-size:.8rem;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--t)}
 .dv.dvt{padding:clamp(1.5rem,4vw,3rem);font-family:var(--df);font-weight:300;font-size:clamp(1.5rem,3vw,2.4rem);line-height:1.25;color:var(--c);text-align:left;align-items:center;justify-content:flex-start}
+
+.fwerk a{color:inherit;text-decoration:none}.fwerk a:hover{color:var(--t)}
