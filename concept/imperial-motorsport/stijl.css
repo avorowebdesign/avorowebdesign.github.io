@@ -229,7 +229,7 @@ h3{font-size:17px;font-weight:600;letter-spacing:.01em}
  .diensten{grid-template-columns:repeat(4,minmax(0,1fr));column-gap:32px;border-top:0}
  .diensten li{border-top:1px solid var(--zwart);border-bottom:0;padding-top:24px}
  .showroom{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:center}
- .showroom figure{aspect-ratio:auto;height:100%;min-height:640px}
+ .showroom figure{aspect-ratio:4/3;height:auto}
  .showroom-tekst{padding:80px var(--pad);max-width:none;margin:0}
  .occ{padding-top:120px}
  .occ-grid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:56px;align-items:start}
