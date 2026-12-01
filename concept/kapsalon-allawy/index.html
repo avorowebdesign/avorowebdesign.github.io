@@ -11,11 +11,11 @@
 <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700&family=Kaushan+Script&family=Inter:wght@500&family=Cormorant+Garamond:wght@600&display=swap" rel="stylesheet">
 <style>
 /* Hallmark · shape: Feature Stack (draw a82f90) · genre: editorial · theme: Ink (deal 1/3, seed neighbourhood-barbershop-busy-street-bee0·01a1ea0f·2026-12-01·r0) with the kept brand red as the signal · redesign: full
- * hero: Stage · nav: edge-aligned · footer: mast · imagery: the product (their shop sign, built) · signature: the red-on-black fascia of Kruisstraat 97 beside today's hours · ink: paper
+ * hero: Stage · nav: edge-aligned · footer: mast · imagery: photographs (Unsplash stand-ins, credited, replaced by the shop's own) · signature: a close fade, full height beside the head · ink: paper
  * axes: light/grotesk-sans/chromatic-red · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
-/* Hallmark · pre-emit critique: P4 H4 E3 S4 R4 V3 · weakest: E (no photographs given), the sign is built at full fidelity and the photo ask is in the handoff */
+/* Hallmark · pre-emit critique: P4 H4 E3 S4 R4 V3 · weakest: E (stand-in photographs, not the shop's own), credited in the footer and the photo ask is in the handoff */
 /* Hallmark · waive 22 · ink and greys at zero chroma · the theme prints in plain black */
-/* Hallmark · waive 85 · the close repeats today's hours and WhatsApp · the visit job closes on hours and the action */
+/* Hallmark · waive 85 · the close says Vandaag open tot and WhatsApp · a visit page closes on its hours and the action */
 /* Hallmark · waive 37 · Inter and Cormorant Garamond live only in the AVORO concept pill · the pill is removed at handover */
 
 /* tokens (Hallmark scaffold, Ink, brand accent kept) */
@@ -86,23 +86,31 @@ svg { display: block; }
 
 /* hero: Stage */
 .hero { padding-block: var(--space-3xl) var(--space-3xl); }
-.hero .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-3xl); align-items: center; min-height: calc(100svh - 72px - 2 * var(--space-3xl)); }
+.hero .container { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: var(--space-3xl); align-items: center; min-height: calc(100svh - 72px - 2 * var(--space-3xl)); }
 .hero .lead { margin-block: var(--space-lg) var(--space-xl); }
 .hero .acts { display: flex; flex-wrap: wrap; gap: var(--space-sm); }
-.proof { display: flex; align-items: center; gap: var(--space-xs); margin-top: var(--space-xl); color: var(--color-ink-2); }
+.proof { display: flex; align-items: center; gap: var(--space-xs); margin-top: var(--space-lg); color: var(--color-ink-2); }
 .stars { color: var(--color-star); letter-spacing: 0.06em; }
 
-.stage { display: grid; gap: var(--space-md); }
-.fascia { position: relative; background: linear-gradient(180deg, var(--color-board-2), var(--color-board) 60%); border-block: 8px solid var(--color-trim); border-radius: var(--space-2xs); padding: var(--space-xl) var(--space-xl) var(--space-lg); display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: var(--space-lg); }
-.fascia .mark { display: block; color: var(--color-sign); font-size: clamp(3rem, 6.4vw, 6.25rem); transform: rotate(-4deg); transform-origin: left bottom; }
-.fascia .services { display: block; margin-top: var(--space-md); padding-left: var(--space-xl); color: var(--color-on-board); font-weight: 600; font-size: clamp(0.875rem, 1.3vw, 1.25rem); }
-.fascia svg { width: clamp(48px, 6vw, 88px); height: auto; color: var(--color-on-board); }
-.today { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); border-top: var(--rule-hair) solid var(--color-ink); }
-.today > div { padding: var(--space-lg) 0 0; }
-.today > div + div { padding-left: var(--space-lg); border-left: var(--rule-hair) solid var(--color-rule); }
-.today small { display: block; font-size: var(--text-sm); color: var(--color-muted); margin-bottom: var(--space-xs); }
-.today .figure { font-variant-numeric: tabular-nums; font-size: var(--text-2xl); font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; white-space: nowrap; }
-.today .tag { margin-top: var(--space-sm); }
+
+/* photographs */
+.shot { margin: 0; border-radius: var(--radius-card); overflow: hidden; background: var(--color-paper-3); outline: var(--rule-hair) solid var(--color-rule); outline-offset: -1px; }
+.shot img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.shot--hero { height: min(78svh, 760px); }
+.shot--hero img { object-position: 50% 35%; }
+.shot--wide { aspect-ratio: 3 / 2; }
+.shot--tall { aspect-ratio: 4 / 5; }
+.facts { display: flex; gap: var(--space-xl); margin-top: var(--space-xl); padding-top: var(--space-lg); border-top: var(--rule-hair) solid var(--color-ink); }
+.facts small { display: block; color: var(--color-muted); font-size: var(--text-sm); }
+.facts b { font-size: var(--text-xl); letter-spacing: -0.02em; white-space: nowrap; }
+.room { padding-block: var(--section-gap); border-top: var(--rule-hair) solid var(--color-rule); }
+.room .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-3xl); align-items: end; }
+.room-side { display: grid; gap: var(--space-lg); }
+.room-side .shot { margin-top: var(--space-xl); }
+.credit { margin-top: var(--space-lg); color: var(--color-muted); font-size: var(--text-sm); }
+.credit a { color: inherit; }
+.nav .link { font-weight: 400; text-decoration: none; }
+.nav .link:hover { text-decoration: underline; }
 
 /* feature stack */
 .stack { padding-block: var(--section-gap); border-top: var(--rule-hair) solid var(--color-rule); }
@@ -137,7 +145,8 @@ svg { display: block; }
 .week { list-style: none; margin: var(--space-2xl) 0 0; padding: 0; border-top: var(--rule-hair) solid var(--color-ink); }
 .week li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-md); align-items: center; padding-block: var(--space-md); border-bottom: var(--rule-hair) solid var(--color-rule); font-size: var(--text-lg); }
 .week li.is-today { font-weight: 700; }
-.week li.is-today .day::after { content: "vandaag"; margin-left: var(--space-sm); font-size: var(--text-sm); font-weight: 600; color: var(--color-accent-soft-ink); background: var(--color-accent-soft); padding: var(--space-3xs) var(--space-xs); border-radius: var(--radius-pill); vertical-align: 2px; }
+.week li.is-today { border-bottom-color: var(--color-ink); }
+.week li.is-today .day::after { content: ", vandaag"; font-weight: 400; color: var(--color-muted); }
 .week .t { font-variant-numeric: tabular-nums; white-space: nowrap; }
 .week li.closed .t { color: var(--color-muted); }
 .note { margin-top: var(--space-md); color: var(--color-muted); font-size: var(--text-sm); }
@@ -165,7 +174,7 @@ svg { display: block; }
 @media (max-width: 60rem) {
   :root { --gutter: 24px; --section-gap-s: 80px; --section-gap: 96px; }
   .hero { padding-block: var(--space-xl) var(--space-2xl); }
-  .hero .container, .stack .container, .visit .container, .close .container { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); min-height: 0; }
+  .hero .container, .stack .container, .visit .container, .close .container, .room .container { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); min-height: 0; }
   .pane { position: static; }
   .chapter { min-height: 0; }
   .chapters { gap: var(--space-2xl); }
@@ -177,10 +186,8 @@ svg { display: block; }
   :root { --gutter: 16px; --section-gap-s: 56px; --section-gap: 72px; }
   .nav .container { min-height: 60px; gap: var(--space-sm); }
   .nav .wordmark { font-size: var(--text-xl); }
-  .fascia { padding: var(--space-lg) var(--space-md) var(--space-md); }
-  .fascia .services { padding-left: var(--space-sm); }
-  .today { grid-template-columns: minmax(0, 1fr); }
-  .today > div + div { padding-left: 0; border-left: 0; border-top: var(--rule-hair) solid var(--color-rule); margin-top: var(--space-lg); }
+  .shot--hero { height: 62svh; }
+  .facts { gap: var(--space-lg); }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 0.01ms !important; scroll-behavior: auto !important; } }
 
@@ -197,7 +204,8 @@ svg { display: block; }
 <header class="nav">
   <div class="container">
     <a class="wordmark mark" href="#top">Kapsalon Allawy</a>
-    <span class="tag hide-s" id="navstate">Kruisstraat 97</span>
+    <a class="link hide-s" href="#diensten">Prijzen</a>
+    <a class="link hide-s" href="#tijden">Openingstijden</a>
     <a class="btn btn--primary" href="https://wa.me/31687893981">Afspraak</a>
   </div>
 </header>
@@ -212,30 +220,13 @@ svg { display: block; }
           <a class="btn btn--primary" href="https://wa.me/31687893981">Plan via WhatsApp</a>
           <a class="btn" href="tel:+31687893981"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>06 87893981</a>
         </div>
+        <p class="facts"><span><small>Vandaag</small><b class="num" id="todayhours">10:00 tot 20:30</b></span><span><small>Adres</small><b>Kruisstraat 97</b></span></p>
         <p class="proof"><img class="g" src="google-g.png" alt="" width="18" height="18"><span><span class="stars" aria-hidden="true">★★★★★</span> 4,6 uit <a class="link" href="https://www.google.com/maps/search/Kapsalon+Allawy+Kruisstraat+97+Eindhoven" target="_blank" rel="noopener">96 Google-reviews</a></span></p>
       </div>
 
-      <div class="stage">
-        <div class="fascia" role="img" aria-label="Het gevelbord van Kapsalon Allawy: rode letters op zwart, met de diensten knippen, scheren, epileren en verven">
-          <div>
-            <span class="mark" aria-hidden="true">Kapsalon Allawy</span>
-            <span class="services" aria-hidden="true">knippen-scheren-epileren-verven</span>
-          </div>
-          <svg viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"><circle cx="26" cy="76" r="12"/><circle cx="50" cy="84" r="12"/><path d="M34 67 L86 14 M44 73 L70 22"/></g><path d="M86 14 L70 22 L60 42Z" fill="currentColor"/></svg>
-        </div>
-        <div class="today">
-          <div>
-            <small>Vandaag</small>
-            <span class="figure num" id="todayhours">10:00 tot 20:30</span>
-            <div><span class="tag tag--in" id="openstate">Nu open</span></div>
-          </div>
-          <div>
-            <small>Adres</small>
-            <span class="figure">Kruisstraat 97</span>
-            <div style="margin-top: var(--space-sm)"><a class="link" href="https://www.google.com/maps/search/Kapsalon+Allawy+Kruisstraat+97+Eindhoven" target="_blank" rel="noopener">Route in Google Maps</a></div>
-          </div>
-        </div>
-      </div>
+      <figure class="shot shot--hero" data-slot="hero" data-alt="Een fade wordt bijgewerkt met de tondeuse">
+        <img src="https://images.unsplash.com/photo-1672642150228-3fcd5826ec26?auto=format&fit=crop&q=70&w=1400" alt="Een fade wordt bijgewerkt met de tondeuse" width="1400" height="1750" fetchpriority="high">
+      </figure>
     </div>
   </section>
 
@@ -249,6 +240,9 @@ svg { display: block; }
       </div>
       <div class="chapters">
         <article class="chapter">
+          <figure class="shot shot--wide" data-slot="knippen" data-alt="Een klant wordt geknipt">
+            <img src="https://images.unsplash.com/photo-1634480257305-7f4ca3582e6a?auto=format&fit=crop&q=70&w=1200" alt="Een klant wordt geknipt" width="1200" height="800" loading="lazy">
+          </figure>
           <h3>Knippen</h3>
           <p>Fades, lijnen en klassiek op schaar.</p>
           <ul class="ruled">
@@ -283,6 +277,21 @@ svg { display: block; }
             <li><div><b>Baard</b></div><span class="price num">€ 10+</span></li>
           </ul>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="room" aria-labelledby="h-room">
+    <div class="container">
+      <figure class="shot shot--tall" data-slot="zaak" data-alt="De stoelen in de zaak">
+        <img src="https://images.unsplash.com/photo-1621645582931-d1d3e6564943?auto=format&fit=crop&q=70&w=1000" alt="De stoelen in de zaak" width="1000" height="1250" loading="lazy">
+      </figure>
+      <div class="room-side">
+        <h2 id="h-room">Gewoon binnenlopen.</h2>
+        <p class="lead">Of stuur een appje, dan staat je stoel klaar.</p>
+        <figure class="shot shot--wide" data-slot="spiegel" data-alt="Aan het werk, gezien in de spiegel">
+          <img src="https://images.unsplash.com/photo-1634480258143-ffb5e6df0029?auto=format&fit=crop&q=70&w=1000" alt="Aan het werk, gezien in de spiegel" width="1000" height="667" loading="lazy">
+        </figure>
       </div>
     </div>
   </section>
@@ -350,6 +359,7 @@ svg { display: block; }
         <a class="link" href="https://www.google.com/maps/search/Kapsalon+Allawy+Kruisstraat+97+Eindhoven" target="_blank" rel="noopener">Google Maps</a>
       </nav>
     </div>
+    <p class="credit">Sfeerfoto’s ter illustratie, via Unsplash: <a href="https://unsplash.com/photos/PDDvMlScofU" target="_blank" rel="noopener">Redd Francisco</a>, <a href="https://unsplash.com/photos/dU6eE_j2My8" target="_blank" rel="noopener">Joshua Lawrence</a>, <a href="https://unsplash.com/@hairspies" target="_blank" rel="noopener">Hair Spies</a>.</p>
   </div>
 </footer>
 
@@ -370,11 +380,6 @@ svg { display: block; }
   const [, o, c] = week[t];
   document.getElementById("todayhours").textContent = `${o} tot ${c}`;
   document.getElementById("closetime").textContent = c;
-  const open = cur >= mins(o) && cur < mins(c);
-  const st = document.getElementById("openstate");
-  st.textContent = open ? "Nu open" : (cur < mins(o) ? `Open vanaf ${o}` : "Nu gesloten");
-  st.className = "tag " + (open ? "tag--in" : "tag--out");
-  if (!open) document.getElementById("h-close").textContent = cur < mins(o) ? `Vandaag open vanaf ${o}.` : "Morgen weer open.";
 }
 (function(){
   var av=document.querySelector('.avoro-pill'); if(!av) return;
