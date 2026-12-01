@@ -110,7 +110,7 @@ h3{font-size:17px;font-weight:600;letter-spacing:.01em}
 /* showroom */
 .showroom{position:relative;background:var(--zwart)}
 .showroom figure{aspect-ratio:4/3;overflow:hidden}
-.showroom img{width:100%;height:100%;object-fit:cover}
+.showroom img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
 .showroom-tekst{display:grid;gap:16px;padding-top:32px;padding-bottom:64px}
 .showroom-tekst p{color:#cfc8bd;max-width:46ch}
 .open{border-top:1px solid var(--lijn);margin:6px 0 10px}
