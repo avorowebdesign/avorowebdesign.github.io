@@ -29,7 +29,9 @@ p{margin:0}
 nav{position:sticky;top:0;z-index:20;background:rgba(12,12,12,.94);border-bottom:1px solid #262523}
 nav .wrap{display:flex;align-items:center;gap:28px;padding:14px max(5vw,16px);flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
-.brand svg{width:34px;height:34px}
+.brand img{display:block;height:34px;width:auto}
+.hlogo{display:block;width:min(100%,760px);height:auto;margin-left:-.6%}
+footer .brand img{height:38px}
 .word{font-size:19px;letter-spacing:.06em}
 nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
 nav ul a{text-decoration:none;font-size:14.5px;color:#cfcac0}
@@ -135,7 +137,7 @@ footer strong{display:block;color:#e9e4da;font-weight:500;margin-bottom:6px}
 
 <nav>
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="Barbershop Majed"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#mark"/></svg><span class="word">Barbershop Majed</span></a>
+    <a class="brand" href="#top"><img src="logo-licht.png" alt="Barbershop Majed" width="211" height="34"></a>
     <ul>
       <li><a href="#zaak">De zaak</a></li>
       <li><a href="#behandelingen">Behandelingen</a></li>
@@ -150,7 +152,7 @@ footer strong{display:block;color:#e9e4da;font-weight:500;margin-bottom:6px}
   <div class="ceiling" aria-hidden="true"><svg id="hex"></svg></div>
   <div class="wrap">
     <div>
-      <h1>Barbershop Majed</h1>
+      <h1><img class="hlogo" src="logo-licht.png" alt="Barbershop Majed" width="1363" height="220"></h1>
       <p class="sub">Herenkapper en barbier aan de Kloosterdreef in Woensel. Precisiewerk met schaar, tondeuse en mes, in een zaak waar je rustig de tijd krijgt.</p>
       <div class="cta">
         <a class="btn gold" href="https://wa.me/31638604030">Plan je afspraak via WhatsApp</a>
@@ -162,7 +164,7 @@ footer strong{display:block;color:#e9e4da;font-weight:500;margin-bottom:6px}
       </div>
     </div>
     <div class="ring" aria-hidden="true">
-      <svg viewBox="0 0 200 200"><use href="#mark"/><text x="100" y="108" text-anchor="middle" font-family="Marcellus, Georgia, serif" font-size="25" fill="url(#brass)" letter-spacing="2">MAJED</text></svg>
+      <svg viewBox="0 0 200 200"><use href="#mark"/></svg>
     </div>
   </div>
 </header>
@@ -244,7 +246,7 @@ footer strong{display:block;color:#e9e4da;font-weight:500;margin-bottom:6px}
 
 <footer class="band" style="padding-block:48px">
   <div class="wrap">
-    <div><a class="brand" href="#top"><svg viewBox="0 0 200 200" width="30" height="30" aria-hidden="true"><use href="#mark"/></svg><span class="word" style="color:#f3f1ec">Barbershop Majed</span></a></div>
+    <div><a class="brand" href="#top"><img src="logo-licht.png" alt="Barbershop Majed" width="236" height="38"></a><p style="margin-top:12px">Herenkapper en barbier in Woensel</p></div>
     <div><strong>Adres</strong>Kloosterdreef 84A<br>5622 AB Eindhoven</div>
     <div><strong>Contact</strong>06 38604030<br><a href="https://wa.me/31638604030">WhatsApp</a></div>
   </div>
