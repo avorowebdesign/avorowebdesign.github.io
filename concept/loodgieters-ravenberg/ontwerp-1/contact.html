@@ -314,7 +314,29 @@ a{color:inherit}
 }
 .zonder .pkop-foto{background:color-mix(in srgb,var(--staal) 30%,var(--hero-bg));aspect-ratio:4/3}
 .zonder .kaart img{visibility:hidden}.zonder .kaart .fotovak{background:color-mix(in srgb,var(--staal) 16%,var(--steen))}
-@media (min-width:1040px){.twee .kopblok{align-items:start;gap:16px}.twee .kopblok h2{font-size:clamp(44px,4.6vw,66px)}}</style>
+@media (min-width:1040px){.twee .kopblok{align-items:start;gap:16px}.twee .kopblok h2{font-size:clamp(44px,4.6vw,66px)}}
+.score{display:inline-flex;align-items:center;gap:12px;margin-top:22px;padding:10px 14px 10px 10px;background:var(--wit);color:#1f2937;text-decoration:none}
+.score svg.g{width:26px;height:26px;flex:none}
+.score b{font:700 22px/1 var(--cond);color:#111}
+.score small{display:block;font-size:13px;line-height:1.25;color:#4b5563}
+.sterren{color:#f5a400;letter-spacing:1px;font-size:15px;line-height:1}
+.reviews-kop{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;margin-bottom:28px}
+.reviews-kop .groot{display:flex;align-items:center;gap:14px}
+.reviews-kop .groot b{font:700 64px/.9 var(--cond);color:var(--inkt)}
+.reviews-kop .groot span{display:block;color:var(--tekst);font-size:15px}
+.reviews{display:grid;grid-auto-flow:column;grid-auto-columns:86%;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.review{scroll-snap-align:start;min-width:0;background:var(--wit);border:1px solid var(--lijn);padding:22px;display:grid;gap:12px;align-content:start}
+.review-kop{display:flex;align-items:center;gap:12px}
+.review-kop i{width:40px;height:40px;display:grid;place-items:center;background:var(--staal);color:var(--wit);font:700 18px/1 var(--cond);font-style:normal;flex:none}
+.review-kop b{display:block;color:var(--inkt);font-weight:600;line-height:1.2}
+.review-kop svg.g{width:20px;height:20px;margin-left:auto;flex:none}
+.review p{color:var(--tekst);font-size:16px}
+.reviews-nav{display:flex;gap:8px;margin-top:14px}
+.reviews-nav button{width:48px;height:48px;border:2px solid var(--inkt);background:transparent;color:var(--inkt);cursor:pointer;font:700 20px/1 var(--body)}
+.reviews-nav button:hover{background:var(--inkt);color:var(--wit)}
+.reviews-alle{grid-auto-flow:row;grid-auto-columns:auto;grid-template-columns:minmax(0,1fr);overflow:visible}
+@media (min-width:700px){.reviews{grid-auto-columns:calc(50% - 7px)}.reviews-alle{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1040px){.reviews{grid-auto-columns:calc(33.333% - 10px)}.reviews-alle{grid-template-columns:repeat(3,minmax(0,1fr))}}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Plumber","@id":"https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/#bedrijf","name":"Ravenberg Loodgieters","url":"https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/","logo":"https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/media/logo.png","image":"https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/media/team-1400.webp","description":"Loodgieter voor lekkage, verstopping, riolering, cv-ketel, kranen en sanitair en lekdetectie. Dag en nacht bereikbaar.","areaServed":[{"@type":"AdministrativeArea","name":"Zuid-Holland"},{"@type":"AdministrativeArea","name":"Noord-Holland"},{"@type":"AdministrativeArea","name":"Utrecht"},{"@type":"AdministrativeArea","name":"Noord-Brabant"}],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"}],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Diensten","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Lekkage","url":"https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/lekkage.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Verstopping","url":"https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/verstopping.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Riolering","url":"https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/riolering.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Cv-ketel","url":"https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/cv-ketel.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Kranen en sanitair","url":"https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/kranen-sanitair.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Lekdetectie","url":"https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/lekdetectie.html"}}]}},{"@type":"WebSite","@id":"https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/#site","name":"Ravenberg Loodgieters","url":"https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/","inLanguage":"nl-NL","publisher":{"@id":"https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/#bedrijf"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/index.html"},{"@type":"ListItem","position":2,"name":"Contact","item":"https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/contact.html"}]},{"@type":"ContactPage","url":"https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/contact.html","about":{"@id":"https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/#bedrijf"}}]}</script>
 <script>try{var k=sessionStorage.getItem('rvKleur'),f=sessionStorage.getItem('rvFoto'),h=location.hash.slice(1);if(['origineel','groen','antraciet','licht','steen','wit','blauw'].indexOf(h)>-1){k=h==='blauw'?'':h;sessionStorage.setItem('rvKleur',k)}if(k)document.documentElement.dataset.kleur=k;if(f==='uit')document.documentElement.classList.add('zonder')}catch(e){}</script>
 <script src="app.js" defer></script>
