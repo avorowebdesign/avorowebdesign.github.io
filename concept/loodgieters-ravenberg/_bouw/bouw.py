@@ -70,7 +70,7 @@ def kop(actief=''):
         return f'<a href="{href}"{" aria-current=\"page\"" if actief == key else ""}>{naam}</a>'
     mob_d = ''.join(f'<li class="mob-sub"><a href="{d["slug"]}.html">{d["naam"]}</a></li>' for d in DIENSTEN)
     return f'''<div class="balk"><a href="#bellen">24/7 spoed? Bel <span class="nr leeg">{TEL}</span></a></div>
-<header class="kop"><div class="wrap">
+<header class="kop {'kop-vlak' if actief else 'kop-foto'}"><div class="wrap">
 <a class="merk" href="index.html" aria-label="Ravenberg Loodgieters, naar de homepage"><img class="logo-w" src="media/logo-wit.webp" width="312" height="96" alt="Ravenberg Loodgieters"><img class="logo-k" src="media/logo.webp" width="312" height="96" alt=""></a>
 <nav aria-label="Hoofdmenu"><div class="nav-item{' actief' if actief == 'diensten' else ''}"><button type="button" aria-expanded="false" aria-controls="uitklap">Diensten</button><div class="uitklap" id="uitklap"><ul>{dl}</ul></div></div>{a('werkgebied.html','Werkgebied','werkgebied')}{a('tarieven.html','Tarieven','tarieven')}{a('over-ons.html','Over ons','over')}{a('contact.html','Contact','contact')}</nav>
 <a class="kop-bel" href="#bellen" aria-label="Bel Ravenberg Loodgieters">{TELSVG}<span>Bel direct</span></a>

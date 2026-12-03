@@ -59,15 +59,16 @@ if (of) of.addEventListener('submit', e => { e.preventDefault(); of.hidden = tru
 const av = document.querySelector('.avoro-pill');
 if (av) {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const B = () => { const m = innerWidth < 821, w = av.offsetWidth, h = av.offsetHeight; return { x0: 8, x1: Math.max(8, innerWidth - w - 8), y0: m ? 74 : 96, y1: Math.max(m ? 74 : 96, innerHeight - h - (m ? 130 : 96)) }; };
+  const W = () => doc.clientWidth, H = () => doc.clientHeight;
+  const B = () => { const m = W() < 821, w = av.offsetWidth, h = av.offsetHeight; return { x0: 8, x1: Math.max(8, W() - w - 8), y0: m ? 74 : 96, y1: Math.max(m ? 74 : 96, H() - h - (m ? 130 : 96)) }; };
   let b = B(), x = b.x0 + 12, y = b.y0 + (b.y1 - b.y0) * .35, vx = Math.cos(.62), vy = Math.sin(.62), hold = false, last = 0;
   const put = () => { av.style.setProperty('--ax', x.toFixed(1) + 'px'); av.style.setProperty('--ay', y.toFixed(1) + 'px'); };
   if (reduce) { x = b.x1; y = b.y0; put(); } else {
     ['pointerenter', 'focus'].forEach(e => av.addEventListener(e, () => { hold = true; }));
     ['pointerleave', 'blur'].forEach(e => av.addEventListener(e, () => { hold = false; }));
     addEventListener('load', () => { b = B(); });
-    addEventListener('resize', () => { b = B(); sp = innerWidth < 821 ? 36 : 48; x = Math.min(Math.max(x, b.x0), b.x1); y = Math.min(Math.max(y, b.y0), b.y1); });
-    let sp = innerWidth < 821 ? 36 : 48;
+    addEventListener('resize', () => { b = B(); sp = W() < 821 ? 36 : 48; x = Math.min(Math.max(x, b.x0), b.x1); y = Math.min(Math.max(y, b.y0), b.y1); });
+    let sp = W() < 821 ? 36 : 48;
     const step = t => { const dt = last ? Math.min(.05, (t - last) / 1000) : 0; last = t; if (!hold) { x += vx * sp * dt; y += vy * sp * dt;
       if (x <= b.x0) { x = b.x0; vx = Math.abs(vx); } else if (x >= b.x1) { x = b.x1; vx = -Math.abs(vx); }
       if (y <= b.y0) { y = b.y0; vy = Math.abs(vy); } else if (y >= b.y1) { y = b.y1; vy = -Math.abs(vy); } put(); } requestAnimationFrame(step); };

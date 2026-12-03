@@ -123,5 +123,20 @@
 @media (min-width:700px){.reviews{grid-auto-columns:calc(50% - 7px)}.reviews-alle{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (min-width:1040px){.reviews{grid-auto-columns:calc(33.333% - 10px)}.reviews-alle{grid-template-columns:repeat(3,minmax(0,1fr))}}
 /* onder de vouw pas tekenen als het in beeld komt */
-main>.sectie{content-visibility:auto;contain-intrinsic-size:auto 700px}
 .reviews-kop .groot .sterren{color:#f5a400;display:block}
+/* reparaties 3 dec: verborgen tekst in de reviews maakte de pagina te breed op telefoons */
+.review{position:relative}
+.kaart .fotovak{position:relative;display:block}
+.zonder .kaart .fotovak::before{content:none}
+.score{border:1px solid rgba(11,20,34,.1)}
+/* logo en menuknop goed zichtbaar bij lichte kleurensets */
+.kop-foto .menuknop{color:#fff;border-color:rgba(255,255,255,.45)}
+@media (max-width:1039px){
+:is([data-kleur="licht"],[data-kleur="steen"],[data-kleur="wit"]) .kop-vlak .logo-w{display:none}
+:is([data-kleur="licht"],[data-kleur="steen"],[data-kleur="wit"]) .kop-vlak .logo-k{display:block}
+.zonder:is([data-kleur="licht"],[data-kleur="steen"],[data-kleur="wit"]) .kop-foto .logo-w{display:none}
+.zonder:is([data-kleur="licht"],[data-kleur="steen"],[data-kleur="wit"]) .kop-foto .logo-k{display:block}
+.zonder:is([data-kleur="licht"],[data-kleur="steen"],[data-kleur="wit"]) .kop-foto .menuknop{color:var(--hero-ink);border-color:var(--hero-lijn)}
+}
+@media (min-width:700px){.feiten b{font-size:clamp(30px,4.6vw,58px)}}
+.mobmenu .knop-oranje{background:#fff;color:#0b1422}
