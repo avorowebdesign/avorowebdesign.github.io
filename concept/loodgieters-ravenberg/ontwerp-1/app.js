@@ -65,8 +65,10 @@ if (av) {
   if (reduce) { x = b.x1; y = b.y0; put(); } else {
     ['pointerenter', 'focus'].forEach(e => av.addEventListener(e, () => { hold = true; }));
     ['pointerleave', 'blur'].forEach(e => av.addEventListener(e, () => { hold = false; }));
-    addEventListener('resize', () => { b = B(); x = Math.min(Math.max(x, b.x0), b.x1); y = Math.min(Math.max(y, b.y0), b.y1); });
-    const step = t => { const dt = last ? Math.min(.05, (t - last) / 1000) : 0; last = t; if (!hold) { const sp = innerWidth < 821 ? 36 : 48; b = B(); x += vx * sp * dt; y += vy * sp * dt;
+    addEventListener('load', () => { b = B(); });
+    addEventListener('resize', () => { b = B(); sp = innerWidth < 821 ? 36 : 48; x = Math.min(Math.max(x, b.x0), b.x1); y = Math.min(Math.max(y, b.y0), b.y1); });
+    let sp = innerWidth < 821 ? 36 : 48;
+    const step = t => { const dt = last ? Math.min(.05, (t - last) / 1000) : 0; last = t; if (!hold) { x += vx * sp * dt; y += vy * sp * dt;
       if (x <= b.x0) { x = b.x0; vx = Math.abs(vx); } else if (x >= b.x1) { x = b.x1; vx = -Math.abs(vx); }
       if (y <= b.y0) { y = b.y0; vy = Math.abs(vy); } else if (y >= b.y1) { y = b.y1; vy = -Math.abs(vy); } put(); } requestAnimationFrame(step); };
     put(); requestAnimationFrame(step);
