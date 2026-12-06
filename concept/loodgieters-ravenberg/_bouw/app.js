@@ -55,25 +55,28 @@ document.querySelectorAll('[data-zoeker]').forEach(f => f.addEventListener('subm
 const of = document.getElementById('offerteform');
 if (of) of.addEventListener('submit', e => { e.preventDefault(); of.hidden = true; const b = document.getElementById('bedankt'); b.hidden = false; b.setAttribute('tabindex', '-1'); b.focus(); });
 
-// AVORO-pil
+// AVORO-pil. Begint pas te bewegen na de eerste aanraking, scroll of toets (of na 8 s), zodat hij het laden niet vertraagt.
 const av = document.querySelector('.avoro-pill');
 if (av) {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const W = () => doc.clientWidth, H = () => doc.clientHeight;
   const B = () => { const m = W() < 821, w = av.offsetWidth, h = av.offsetHeight; return { x0: 8, x1: Math.max(8, W() - w - 8), y0: m ? 74 : 96, y1: Math.max(m ? 74 : 96, H() - h - (m ? 130 : 96)) }; };
-  let b = B(), x = b.x0 + 12, y = b.y0 + (b.y1 - b.y0) * .35, vx = Math.cos(.62), vy = Math.sin(.62), hold = false, last = 0;
+  let b, x = 14, y = 96, vx = Math.cos(.62), vy = Math.sin(.62), hold = false, last = 0, sp = 36, gestart = false;
   const put = () => { av.style.setProperty('--ax', x.toFixed(1) + 'px'); av.style.setProperty('--ay', y.toFixed(1) + 'px'); };
-  if (reduce) { x = b.x1; y = b.y0; put(); } else {
+  const step = t => { const dt = last ? Math.min(.05, (t - last) / 1000) : 0; last = t; if (!hold) { x += vx * sp * dt; y += vy * sp * dt;
+    if (x <= b.x0) { x = b.x0; vx = Math.abs(vx); } else if (x >= b.x1) { x = b.x1; vx = -Math.abs(vx); }
+    if (y <= b.y0) { y = b.y0; vy = Math.abs(vy); } else if (y >= b.y1) { y = b.y1; vy = -Math.abs(vy); } put(); } requestAnimationFrame(step); };
+  const start = () => {
+    if (gestart) return; gestart = true;
+    b = B(); sp = W() < 821 ? 36 : 48;
+    if (reduce) { x = b.x1; y = b.y0; put(); return; }
     ['pointerenter', 'focus'].forEach(e => av.addEventListener(e, () => { hold = true; }));
     ['pointerleave', 'blur'].forEach(e => av.addEventListener(e, () => { hold = false; }));
-    addEventListener('load', () => { b = B(); });
     addEventListener('resize', () => { b = B(); sp = W() < 821 ? 36 : 48; x = Math.min(Math.max(x, b.x0), b.x1); y = Math.min(Math.max(y, b.y0), b.y1); });
-    let sp = W() < 821 ? 36 : 48;
-    const step = t => { const dt = last ? Math.min(.05, (t - last) / 1000) : 0; last = t; if (!hold) { x += vx * sp * dt; y += vy * sp * dt;
-      if (x <= b.x0) { x = b.x0; vx = Math.abs(vx); } else if (x >= b.x1) { x = b.x1; vx = -Math.abs(vx); }
-      if (y <= b.y0) { y = b.y0; vy = Math.abs(vy); } else if (y >= b.y1) { y = b.y1; vy = -Math.abs(vy); } put(); } requestAnimationFrame(step); };
-    put(); requestAnimationFrame(step);
-  }
+    requestAnimationFrame(step);
+  };
+  ['pointerdown', 'pointermove', 'touchstart', 'scroll', 'keydown'].forEach(e => addEventListener(e, start, { once: true, passive: true }));
+  setTimeout(start, 8000);
 }
 }
 document.querySelectorAll('.reviews-nav').forEach(n => { const l = n.previousElementSibling; n.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; l.scrollBy({ left: Number(b.dataset.rv) * l.clientWidth * .9, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }); });
