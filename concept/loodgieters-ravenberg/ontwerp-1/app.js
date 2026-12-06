@@ -1,26 +1,5 @@
 {
 const doc = document.documentElement;
-const opslaan = (k, v) => { try { sessionStorage.setItem(k, v); } catch (e) {} };
-
-// kleurensets en fotoknop (blijven bewaard bij doorklikken)
-const K = [['', 'Nachtblauw', '#07111f', '#0a63b8'], ['origineel', 'Nachtblauw en oranje (origineel)', '#07111f', '#ea5f01'], ['groen', 'Diepgroen en messing', '#0c1f1b', '#c9a04a'], ['antraciet', 'Antraciet en wit', '#141516', '#ffffff'], ['licht', 'Licht en blauw', '#f4f6f9', '#0a63b8'], ['steen', 'Steen en groen', '#eeede8', '#1d5a4c'], ['wit', 'Wit en zwart', '#ffffff', '#111111']];
-const kb = document.querySelector('.kleuren');
-if (kb) {
-  kb.insertAdjacentHTML('beforeend', K.map(k => `<button type="button" data-k="${k[0]}" aria-label="${k[1]}" title="${k[1]}" aria-pressed="false"><i style="background:${k[2]}"></i><i style="background:${k[3]}"></i></button>`).join('') + '<button type="button" class="fotoknop" aria-pressed="true">Foto\'s</button>');
-  const zet = k => {
-    if (k) doc.dataset.kleur = k; else delete doc.dataset.kleur;
-    kb.querySelectorAll('button[data-k]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.k === k)));
-    opslaan('rvKleur', k);
-  };
-  zet(doc.dataset.kleur || '');
-  const fk = kb.querySelector('.fotoknop');
-  fk.setAttribute('aria-pressed', String(!doc.classList.contains('zonder')));
-  kb.addEventListener('click', e => {
-    const b = e.target.closest('button'); if (!b) return;
-    if (b === fk) { const uit = doc.classList.toggle('zonder'); fk.setAttribute('aria-pressed', String(!uit)); opslaan('rvFoto', uit ? 'uit' : 'aan'); return; }
-    zet(b.dataset.k);
-  });
-}
 
 // menu op mobiel
 const mm = document.getElementById('mobmenu'), mk = document.querySelector('.menuknop');
@@ -48,7 +27,8 @@ document.querySelectorAll('[data-zoeker]').forEach(f => f.addEventListener('subm
   if (!v) return;
   const opties = [...f.querySelectorAll('option')].map(o => o.value);
   const hit = opties.find(o => o.toLowerCase().replace(/\s+/g, '-') === v) || opties.find(o => o.toLowerCase().startsWith(v.replace(/-/g, ' ')));
-  location.href = hit ? 'loodgieter-' + hit.toLowerCase().replace(/\s+/g, '-') + '.html' : 'werkgebied.html';
+  const el = hit && [...f.querySelectorAll('option')].find(o => o.value === hit);
+  location.href = (el || f).dataset.u;
 }));
 
 // offerteformulier (concept)

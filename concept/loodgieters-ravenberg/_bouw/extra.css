@@ -96,8 +96,6 @@
  .twee-r{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:80px;align-items:start}
  .twee-r aside{position:sticky;top:40px}
 }
-.zonder .pkop-foto{background:color-mix(in srgb,var(--staal) 30%,var(--hero-bg));aspect-ratio:4/3}
-.zonder .kaart img{visibility:hidden}.zonder .kaart .fotovak{background:color-mix(in srgb,var(--staal) 16%,var(--steen))}
 @media (min-width:1040px){.twee .kopblok{align-items:start;gap:16px}.twee .kopblok h2{font-size:clamp(44px,4.6vw,66px)}}
 /* reviews */
 .score{display:inline-flex;align-items:center;gap:12px;margin-top:22px;padding:10px 14px 10px 10px;background:var(--wit);color:#1f2937;text-decoration:none}
@@ -127,16 +125,17 @@
 /* reparaties 3 dec: verborgen tekst in de reviews maakte de pagina te breed op telefoons */
 .review{position:relative}
 .kaart .fotovak{position:relative;display:block}
-.zonder .kaart .fotovak::before{content:none}
 .score{border:1px solid rgba(11,20,34,.1)}
-/* logo en menuknop goed zichtbaar bij lichte kleurensets */
+/* menuknop zichtbaar op de foto */
 .kop-foto .menuknop{color:#fff;border-color:rgba(255,255,255,.45)}
-@media (max-width:1039px){
-:is([data-kleur="licht"],[data-kleur="steen"],[data-kleur="wit"]) .kop-vlak .logo-w{display:none}
-:is([data-kleur="licht"],[data-kleur="steen"],[data-kleur="wit"]) .kop-vlak .logo-k{display:block}
-.zonder:is([data-kleur="licht"],[data-kleur="steen"],[data-kleur="wit"]) .kop-foto .logo-w{display:none}
-.zonder:is([data-kleur="licht"],[data-kleur="steen"],[data-kleur="wit"]) .kop-foto .logo-k{display:block}
-.zonder:is([data-kleur="licht"],[data-kleur="steen"],[data-kleur="wit"]) .kop-foto .menuknop{color:var(--hero-ink);border-color:var(--hero-lijn)}
-}
 @media (min-width:700px){.feiten b{font-size:clamp(30px,4.6vw,58px)}}
 .mobmenu .knop-oranje{background:#fff;color:#0b1422}
+
+/* 6 dec: provincies in de voet, vraaglijst */
+.voet-prov{margin-top:32px;padding-top:24px;border-top:1px solid rgba(255,255,255,.14)}
+.voet-prov ul{display:flex;flex-wrap:wrap;gap:4px 22px}
+.vraaglijst{list-style:none;padding:0}
+.vraaglijst li{padding:6px 0}
+.prov h3 a,.prov h2 a{color:inherit;text-decoration:none}
+.prov h3 a:hover,.prov h2 a:hover{text-decoration:underline}
+.prov p{margin-bottom:10px}

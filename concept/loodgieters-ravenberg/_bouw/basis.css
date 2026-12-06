@@ -210,36 +210,12 @@ a{color:inherit}
 .kop-bel span{display:none}
 @media (min-width:1040px){.kop-bel span{display:inline}}
 
-/* kleurensets */
+/* kleur: nachtblauw met oranje (gekozen 6 dec) */
 .logo-k{display:none}
-[data-kleur="origineel"]{--oranje:#ea5f01;--oranje-h:#ff7314}
-[data-kleur="groen"]{--nacht:#0c1f1b;--hero-bg:#0c1f1b;--staal:#1d5a4c;--staal-l:#d6a74a;--oranje:#c9a04a;--oranje-h:#d9b25e;--cta-ink:#0c1f1b}
-[data-kleur="antraciet"]{--nacht:#141516;--hero-bg:#141516;--staal:#2b2e33;--staal-l:#c9ced6;--oranje:#ffffff;--oranje-h:#e9ebee;--cta-ink:#141516}
-[data-kleur="licht"],[data-kleur="steen"],[data-kleur="wit"]{--hero-ink:#0b1422;--hero-zacht:#45505e;--hero-lijn:rgba(11,20,34,.16);--kop-ink:#0b1422}
-[data-kleur="licht"]{--hero-bg:#f4f6f9;--gebroken:#f4f6f9;--staal:#0a63b8;--staal-l:#0a63b8;--oranje:#0a63b8;--oranje-h:#0b72d4}
-[data-kleur="steen"]{--hero-bg:#eeede8;--gebroken:#eeede8;--staal:#1d5a4c;--staal-l:#1d5a4c;--oranje:#1d5a4c;--oranje-h:#24705e;--nacht:#10261f}
-[data-kleur="wit"]{--hero-bg:#ffffff;--gebroken:#f5f5f5;--staal:#111111;--staal-l:#111111;--oranje:#111111;--oranje-h:#333333;--nacht:#111111}
-@media (min-width:1040px){:is([data-kleur="licht"],[data-kleur="steen"],[data-kleur="wit"]) .hero-lijst{background:color-mix(in srgb,var(--hero-bg) 94%,transparent);padding:6px 22px;border-top:0}:is([data-kleur="licht"],[data-kleur="steen"],[data-kleur="wit"]) .hero-foto::after{background:linear-gradient(90deg,color-mix(in srgb,var(--hero-bg) 96%,transparent) 0%,color-mix(in srgb,var(--hero-bg) 80%,transparent) 42%,color-mix(in srgb,var(--hero-bg) 10%,transparent) 75%),linear-gradient(180deg,transparent 60%,var(--hero-bg) 100%)}
-[data-kleur="licht"] .logo-w,[data-kleur="steen"] .logo-w,[data-kleur="wit"] .logo-w{display:none}[data-kleur="licht"] .logo-k,[data-kleur="steen"] .logo-k,[data-kleur="wit"] .logo-k{display:block}}
-.kleuren{flex-wrap:wrap;max-width:calc(100vw - 24px);position:fixed;left:12px;bottom:calc(70px + env(safe-area-inset-bottom));z-index:65;display:flex;align-items:center;gap:6px;background:#fff;padding:6px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
-.kleuren span{font:700 13px/1 var(--cond);text-transform:uppercase;letter-spacing:.04em;color:#0b1422;padding:0 6px 0 4px}
-.kleuren button{width:30px;height:30px;border:1px solid #d0d4da;padding:0;cursor:pointer;display:grid;grid-template-columns:1fr 1fr;outline-offset:2px}
-.kleuren button i{display:block}
-.kleuren button[aria-pressed="true"]{outline:3px solid #0b1422}
-@media (min-width:700px){.kleuren{bottom:20px;left:20px}}
+:root{--oranje:#ea5f01;--oranje-h:#ff7314}
 
 .fotovak{display:block}.dienst .fotovak,.uitspraak .fotovak{position:relative}
 .dienst .fotovak img,.uitspraak .fotovak img{width:100%}
-.zonder .fotovak{background:color-mix(in srgb,var(--staal) 16%,var(--steen))}
-.zonder .fotovak img{visibility:hidden}
-.zonder .fotovak::before{content:attr(data-label);position:absolute;left:14px;bottom:12px;z-index:1;font:600 13px/1.2 var(--body);color:var(--tekst);background:rgba(255,255,255,.85);padding:6px 9px}
-.zonder .hero-foto{background:color-mix(in srgb,var(--staal) 30%,var(--hero-bg))}
-.zonder .hero-foto::after{background:linear-gradient(180deg,transparent 60%,var(--hero-bg) 100%)}
-.zonder .hero-foto::before{bottom:auto;top:110px;left:auto;right:var(--pad)}
-.zonder .uitspraak .fotovak{background:color-mix(in srgb,var(--staal) 30%,var(--nacht))}
-@media (min-width:1040px){.zonder .uitspraak .fotovak{height:100%;min-height:640px}.zonder .hero-foto::after{background:none}.zonder .hero-foto{background:color-mix(in srgb,var(--staal) 12%,var(--hero-bg))}}
-.kleuren .fotoknop{width:auto;padding:0 10px;display:block;font:700 13px/1 var(--cond);text-transform:uppercase;letter-spacing:.03em;background:#fff;color:#0b1422}
-.kleuren .fotoknop[aria-pressed="true"]{background:#0b1422;color:#fff;outline:0}
 @media (max-width:1039px){
  .hero{display:block;min-height:0}
  .hero-foto{position:relative;inset:auto;z-index:0;aspect-ratio:4/3.4}
