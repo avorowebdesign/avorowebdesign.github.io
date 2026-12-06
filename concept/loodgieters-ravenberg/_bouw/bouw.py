@@ -142,14 +142,14 @@ def dienstkaarten(uitsluiten=None, suffix=''):
 G = '<svg class="g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2A12 12 0 0 1 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3a12 12 0 0 1-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg>'
 STER = '<span class="sterren" aria-hidden="true">★★★★★</span>'
 def score():
-    return f'<div class="score" role="img" aria-label="4,9 van 5 sterren op Google, meer dan 7.000 tevreden klanten">{G}<span><b>4,9/5</b> {STER}<small>7.000+ tevreden klanten</small></span></div>'
+    return f'<div class="score" role="img" aria-label="4,9 van 5 sterren op Google, meer dan 3.500 tevreden klanten">{G}<span><b>4,9/5</b> {STER}<small>3.500+ tevreden klanten</small></span></div>'
 def review_html(r):
     n, t = r
     return f'<li class="review"><div class="review-kop"><i aria-hidden="true">{E(n[0])}</i><span><b>{E(n)}</b>{STER}<span class="vh">5 van 5 sterren</span></span>{G}</div><p>{E(t)}</p></li>'
 def reviews_blok(lijst, titel='Wat klanten zeggen', alle=False, wit=True):
     nav = '' if alle else '<div class="reviews-nav"><button type="button" data-rv="-1" aria-label="Vorige reviews">←</button><button type="button" data-rv="1" aria-label="Volgende reviews">→</button></div>'
     return f'''<section class="sectie{' sectie-wit' if wit else ''}" id="reviews"><div class="wrap">
-<div class="kopblok"><h2 class="kap">{titel}</h2><div class="reviews-kop"><div class="groot">{G.replace('class="g"','class="g" style="width:44px;height:44px"')}<div><b>4,9</b></div><div>{STER}<span>op Google</span><span>7.000+ tevreden klanten</span></div></div></div></div>
+<div class="kopblok"><h2 class="kap">{titel}</h2><div class="reviews-kop"><div class="groot">{G.replace('class="g"','class="g" style="width:44px;height:44px"')}<div><b>4,9</b></div><div>{STER}<span>op Google</span><span>3.500+ tevreden klanten</span></div></div></div></div>
 <ul class="reviews{' reviews-alle' if alle else ''}" aria-label="Reviews van klanten">{''.join(review_html(r) for r in lijst)}</ul>{nav}
 </div></section>
 '''
