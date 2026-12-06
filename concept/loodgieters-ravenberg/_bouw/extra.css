@@ -139,3 +139,5 @@
 .prov h3 a,.prov h2 a{color:inherit;text-decoration:none}
 .prov h3 a:hover,.prov h2 a:hover{text-decoration:underline}
 .prov p{margin-bottom:10px}
+/* wit op oranje: vanaf 19px vet telt als grote tekst, dan is contrast 3,4 voldoende (WCAG AA) */
+.knop-oranje,.belbalk .knop-oranje{font-size:19px}
