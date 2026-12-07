@@ -1,11 +1,19 @@
 #!/usr/bin/env python3
 """Bouwt de Ravenberg-concept-site (ontwerp 1) als statische pagina's. Gebruik: python3 bouw.py <uitvoermap>"""
 import html, json, os, sys
-from data import DIENSTEN, STEDEN, px
+from data import DIENSTEN, px
 from data2 import NIEUWE_DIENSTEN, PROV, ALGEMENE_VRAGEN, KOSTEN_OPBOUW, KOSTEN_WIE, KOSTEN_TIPS
 DIENSTEN = DIENSTEN + NIEUWE_DIENSTEN
 PROVINCIES = [p['naam'] for p in PROV]
 PV = {p['naam']: p for p in PROV}
+# plaatsen: gemaakt door maak_plaatsen.py (4pp + CBS 2023), grootste eerst
+PL = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'plaatsen.json'), encoding='utf-8'))
+PL.sort(key=lambda p: -p['n'])
+STEDEN = [(p['naam'], p['slug'], p['prov'], p['net'], p['wijken'], p['buren'], p['zin']) for p in PL]
+PX = {p['slug']: p for p in PL}
+WIJKPAGINAS = {}   # (plaats-slug, wijknaam) -> gegevens; gevuld door de wijkpagina's
+def wijklink(slug, w): return 'wijk-' + slug + '-' + re.sub(r'[^a-z0-9]+', '-', w.lower()).strip('-') + '.html'
+def blogs_bij(p): return ''
 from reviews import REVIEWS
 
 UIT = sys.argv[1]
@@ -37,7 +45,8 @@ for _s in STEDEN: ROUTES[stadlink(_s[1])] = 'loodgieter/' + pslug(_s[2]) + '/' +
 # oude platte adressen van het eerste concept blijven werken (sturen door)
 OUD = {'tarieven.html': 'kosten.html', 'werkgebied.html': 'werkgebied.html', 'over-ons.html': 'over-ons.html', 'contact.html': 'contact.html'}
 for _d in DIENSTEN[:6]: OUD[_d['slug'] + '.html'] = _d['slug'] + '.html'
-for _s in STEDEN: OUD[stadlink(_s[1])] = stadlink(_s[1])
+for _s in STEDEN:
+    if _s[6]: OUD[stadlink(_s[1])] = stadlink(_s[1])   # alleen de 26 plaatsen van het eerste concept
 
 def doel(naam, frag):
     if naam not in ROUTES: raise SystemExit('Onbekende interne link: ' + naam)
@@ -205,8 +214,8 @@ def schrijf(naam, inhoud):
 def home():
     lijst = ''.join(f'<a href="{d["slug"]}.html">{d["naam"]}</a>' for d in DIENSTEN)
     dl = ''.join(f'<a class="dienst" href="{d["slug"]}.html"><span class="fotovak" data-label="Foto: {d["naam"].lower()}"><img src="{E(fotosrc(d["foto"])[0])}" srcset="{E(fotosrc(d["foto"])[1])}" sizes="{fotosrc(d["foto"])[2]}" width="800" height="500" alt="{E(d["alt"])}" loading="lazy"></span><div><h3>{d["naam"]}</h3><p>{E(d["kort"])}</p><span class="meer">Meer over {d["naam"].lower()}{PIJL}</span></div></a>' for d in DIENSTEN)
-    geb = ''.join(f'<div class="prov"><h3><a href="{provlink(p)}">{p}</a></h3><div class="steden">' + ''.join(f'<a href="{stadlink(s[1])}">{s[0]}</a>' for s in STEDEN if s[2] == p) + '</div></div>' for p in PROVINCIES if any(s[2] == p for s in STEDEN))
-    opts = ''.join(f'<option value="{s[0]}" data-u="{stadlink(s[1])}">' for s in STEDEN)
+    geb = ''.join(f'<div class="prov"><h3><a href="{provlink(p)}">{p}</a></h3><div class="steden">' + ''.join(f'<a href="{stadlink(s[1])}">{s[0]}</a>' for s in [s for s in STEDEN if s[2] == p][:6]) + f'<a href="{provlink(p)}">Alle plaatsen</a></div></div>' for p in PROVINCIES)
+    opts = ''
     vr = [('Hoe snel kan er iemand komen?', 'Bij spoed proberen we zo snel mogelijk langs te komen. Hoe snel precies hangt af van waar u woont en hoe druk het is. Dat hoort u meteen aan de telefoon.'),
           ('Wat doe ik bij een lekkage?', 'Draai de hoofdkraan dicht, meestal bij de watermeter. Komt er water bij stopcontacten of lampen, zet dan die groep in de meterkast uit. Bel ons daarna.'),
           ('Weet ik vooraf wat het kost?', 'Ja. De loodgieter noemt de prijs voordat hij begint. Bij grotere klussen krijgt u een vaste prijs.'),
@@ -273,10 +282,10 @@ def home():
 KW = {'lekkage': ['lek'], 'verstopping': ['verstop', 'afvoer'], 'riolering': ['riool', 'riolering', 'afvoer'], 'cv-ketel': ['cv'], 'kranen-sanitair': ['kraan', 'wastafel', 'badkamer', 'waterdruk'], 'lekdetectie': ['opgespoord', 'lek'], 'spoed': ['snel', 'spoed', 'nacht', 'direct'], 'boiler': ['boiler', 'warm water', 'cv']}
 def dienst(d):
     items = [('Home', 'index.html'), ('Diensten', 'diensten.html'), (d['naam'], d['slug'] + '.html')]
-    sd = ''.join(f'<a href="{stadlink(s[1])}">{d["naam"]} {s[0]}</a>' for s in STEDEN)
+    sd = ''.join(f'<a href="{stadlink(s[1])}">{d["naam"]} {s[0]}</a>' for s in STEDEN[:24]) + '<a href="werkgebied.html">Alle plaatsen</a>'
     aanpak = ''.join(f'<h3>{E(t)}</h3><p>{E(p)}</p>' for t, p in d['aanpak'])
     srv = {"@type": "Service", "@id": BASIS + d['slug'] + '.html#dienst', "name": d['naam'], "serviceType": d['naam'], "description": d['intro'], "provider": {"@id": BASIS + "#bedrijf"},
-           "areaServed": [{"@type": "City", "name": s[0]} for s in STEDEN], "url": BASIS + d['slug'] + '.html', "image": px(d['foto'], 1200, 900)}
+           "areaServed": {"@type": "Country", "name": "Nederland"}, "url": BASIS + d['slug'] + '.html', "image": px(d['foto'], 1200, 900)}
     return head(d['slug'] + '.html', f"{d['titel']} | Ravenberg", d['meta'], [srv, kruimel_schema(items), faq_schema(d['vragen'])], fotosrc(d['foto'], True)) + kop('diensten') + '<main id="inhoud">' + pkop(items, d['naam'], d['intro'], d['foto'], d['alt'], 'Foto: ' + d['naam'].lower()) + f'''
 <section class="sectie sectie-wit"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">Herkent u dit?</h2><p>Dit zijn de signalen die we het vaakst horen bij {d['naam'].lower()}.</p></div>
@@ -312,42 +321,83 @@ def dienst(d):
 ''' + voet()
 
 # ---------- plaatspagina ----------
+ZH_WATER = {'Den Haag': 'Dunea', 'Leiden': 'Dunea', 'Zoetermeer': 'Dunea', 'Wassenaar': 'Dunea', 'Katwijk': 'Dunea', 'Leidschendam-Voorburg': 'Dunea', 'Voorschoten': 'Dunea', 'Oegstgeest': 'Dunea', 'Noordwijk': 'Dunea',
+            'Rotterdam': 'Evides', 'Schiedam': 'Evides', 'Vlaardingen': 'Evides', 'Maassluis': 'Evides', 'Capelle aan den IJssel': 'Evides', 'Dordrecht': 'Evides', 'Nissewaard': 'Evides', 'Barendrecht': 'Evides', 'Ridderkerk': 'Evides',
+            'Gouda': 'Oasen', 'Krimpenerwaard': 'Oasen', 'Gorinchem': 'Oasen', 'Molenlanden': 'Oasen', 'Bodegraven-Reeuwijk': 'Oasen', 'Alphen aan den Rijn': 'Oasen', 'Waddinxveen': 'Oasen'}
+def waterbedrijf(p):
+    """Alleen waar het zeker is; anders leeg (dan staat het niet op de pagina)."""
+    g, pr = p['gem'], p['prov']
+    if pr == 'Groningen': return 'Waterbedrijf Groningen'
+    if pr in ('Friesland', 'Overijssel', 'Flevoland', 'Gelderland'): return 'Vitens'
+    if pr == 'Utrecht': return '' if g in ('Eemnes', 'De Ronde Venen', 'Stichtse Vecht') else 'Vitens'
+    if pr == 'Drenthe': return '' if g in ('Tynaarlo', 'Noordenveld') else 'WMD'
+    if pr == 'Zeeland': return 'Evides'
+    if pr == 'Limburg': return 'WML'
+    if pr == 'Noord-Brabant': return 'Evides' if g in ('Bergen op Zoom', 'Woensdrecht') else '' if g in ('Steenbergen', 'Roosendaal', 'Moerdijk', 'Halderberge') else 'Brabant Water'
+    if pr == 'Noord-Holland': return 'Waternet' if g in ('Amsterdam', 'Amstelveen', 'Diemen', 'Ouder-Amstel', 'Heemstede') else '' if g in ('Hilversum', 'Gooise Meren', 'Huizen', 'Laren', 'Blaricum', 'Wijdemeren', 'Haarlemmermeer', 'Aalsmeer', 'Uithoorn') else 'PWN'
+    return ZH_WATER.get(g, '')
+def opsom(l): return l[0] if len(l) == 1 else ', '.join(l[:-1]) + ' en ' + l[-1]
+def kies(p, n): return (sum(ord(c) for c in p['slug']) + len(p['slug'])) % n
+def gelijk(a, b): return re.sub(r'[^a-z]', '', a.lower()) == re.sub(r'[^a-z]', '', b.lower())
+def plaatszinnen(p):
+    naam, nab, k, prov, gem = p['naam'], p['nabij'], p['km'], p['prov'], p['gem']
+    z = []
+    if k >= 3: z.append([f'{naam} ligt in {prov}, op {k} kilometer van {nab}.', f'Vanuit {nab} is het {k} kilometer naar {naam}.', f'{naam} ligt {k} kilometer van {nab}, in de provincie {prov}.'][kies(p, 3)])
+    if not gelijk(gem, naam): z.append([f'Het hoort bij de gemeente {gem}.', f'{naam} is onderdeel van de gemeente {gem}.'][kies(p, 2)])
+    if p['dorpen']: z.append([f'We komen ook in {opsom(p["dorpen"][:4])}.', f'Ook in {opsom(p["dorpen"][:4])} zijn we snel ter plaatse.'][kies(p, 2)])
+    return ' '.join(z)
+
 def stad(s):
     naam, slug, prov, net, wijken, buren, zin = s
+    p = PX[slug]; gem = p['gem']; wb = waterbedrijf(p)
     tel = f'{net} XXX XX XX'
-    items = [('Home', 'index.html'), ('Werkgebied', 'werkgebied.html'), (prov, provlink(prov)), (naam, stadlink(slug) )]
-    buur = ''.join(f'<a href="{stadlink(S[b.lower().replace(" ","-")][1])}">Loodgieter {b}</a>' if b.lower().replace(' ', '-') in S else f'<span>{b}</span>' for b in buren)
-    wk = ''.join(f'<span>{w}</span>' for w in wijken)
-    vr = [(f'Hoe snel is er een loodgieter in {naam}?', f'Bij spoed proberen we zo snel mogelijk in {naam} te zijn. Hoe snel precies hoort u meteen aan de telefoon, dat hangt af van de drukte en waar u woont.'),
-          (f'Werken jullie ook in de wijken van {naam}?', f'Ja, in heel {naam}, waaronder {", ".join(wijken[:-1])} en {wijken[-1]}, en in de plaatsen eromheen.'),
-          (f'Wat kost een loodgieter in {naam}?', 'U hoort de prijs voordat we beginnen. Bij grotere klussen krijgt u vooraf een vaste prijs.')]
+    items = [('Home', 'index.html'), ('Werkgebied', 'werkgebied.html'), (prov, provlink(prov)), (naam, stadlink(slug))]
+    langste = max(len(w) for w in re.split(r'[ -]', naam)); lang = 'xl' if langste >= 15 else 'lang' if langste >= 12 else ''
+    def slugvan(b):
+        k = [q for q in PL if q['naam'] == b]
+        k.sort(key=lambda q: q['prov'] != prov)
+        return k[0]['slug'] if k else None
+    buur = ''.join(f'<a href="{stadlink(slugvan(b))}">Loodgieter {b} <small>{p["burenkm"].get(b, "")} km</small></a>' for b in buren if slugvan(b))
+    wk = ''.join(f'<a href="{wijklink(slug, w)}">{w}</a>' if (slug, w) in WIJKPAGINAS else f'<span>{w}</span>' for w in wijken)
+    dp = ''.join(f'<span>{d}</span>' for d in p['dorpen'])
+    dn = ''.join(f'<a href="{d["slug"]}.html">{d["naam"]}</a>' for d in DIENSTEN) + '<a href="kosten.html">Kosten en tarieven</a>'
+    vr = [(f'Bij wie meld ik een verstopt riool in {naam}?', [f'Zit de verstopping in uw eigen afvoer of op uw eigen terrein, dan belt u ons. Ligt het probleem in het riool onder de straat, dan meldt u dat bij de gemeente {gem}. Hebben de buren ook last? Dan ligt het meestal aan het gemeenteriool.',
+          f'Het riool onder de straat is van de gemeente {gem}. Alles tot aan de erfgrens is van de eigenaar van het huis. Twijfelt u waar de verstopping zit, vraag dan of de buren hetzelfde merken. Zo ja, dan is het een zaak voor de gemeente.',
+          f'Tot aan de grens van uw perceel bent u zelf verantwoordelijk, daarna de gemeente {gem}. Loopt alleen bij u het water niet weg, dan zit de verstopping bijna altijd op uw eigen terrein en kunt u ons bellen.'][kies(p, 3)])]
+    if wb: vr.append((f'Wie levert het drinkwater in {naam}?', f'{wb}. Is er een storing in de levering, dan belt u {wb}. Voor alles achter de watermeter belt u ons.'))
+    rond = p['dorpen'][:4] or buren[:4]
+    if rond: vr.append((f'Komen jullie ook in de plaatsen rond {naam}?', f'Ja. We komen onder meer in {opsom(rond)}.'))
+    feiten = [('Lokaal nummer', f'<span class="leeg">{tel}</span>'), ('Gemeente', E(gem)), ('Provincie', f'<a href="{provlink(prov)}">{prov}</a>'), ('Riool onder de straat', f'Gemeente {E(gem)}')]
+    pc = p['pc']
+    if pc: feiten.insert(1, ('Postcodes', pc[0] if len(pc) == 1 else f'{pc[0]} t/m {pc[-1]}' if int(pc[-1]) - int(pc[0]) + 1 == len(pc) else ', '.join(pc) if len(pc) <= 6 else ', '.join(pc[:5]) + f' en {len(pc) - 5} andere'))
+    if wb: feiten.append(('Drinkwater', wb))
+    fl = ''.join(f'<div><dt>{k}</dt><dd>{v}</dd></div>' for k, v in feiten)
     srv = {"@type": "Service", "@id": BASIS + stadlink(slug) + '#dienst', "name": f"Loodgieter {naam}", "serviceType": "Loodgieter", "provider": {"@id": BASIS + "#bedrijf"},
            "areaServed": {"@type": "City", "name": naam, "containedInPlace": {"@type": "AdministrativeArea", "name": prov}}, "url": BASIS + stadlink(slug)}
     foto = '29226620'
-    return head(stadlink(slug), f'Loodgieter {naam}, dag en nacht bereikbaar | Ravenberg', f'Loodgieter nodig in {naam}? Ravenberg helpt bij lekkage, verstopping en cv-storingen in heel {naam} en omgeving. Dag en nacht bereikbaar, prijs vooraf.',
-                [srv, kruimel_schema(items), faq_schema(vr)], fotosrc(foto, True)) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, f'Loodgieter <span style="display:block">{naam}</span>', f'Lekkage, verstopping of een cv-storing in {naam}? Bel het lokale nummer. Onze loodgieters komen dag en nacht, en u hoort vooraf wat het kost.', foto, f'Loodgieter monteert een leiding in een woning in {naam}', f'Foto: loodgieter in {naam}', tel) + f'''
+    eigen = (f'<p>{E(zin)}</p>' if zin else '') + (f'<p>{E(plaatszinnen(p))}</p>' if plaatszinnen(p) else '')
+    wijkblok = (f'<div class="kopblok"><h2 class="kap">Wijken in {naam}</h2></div><div class="chips">{wk}</div>' if wk else '') + (f'<div class="kopblok"{" style=margin-top:28px" if wk else ""}><h2 class="kap">Dorpen bij {naam}</h2></div><div class="chips">{dp}</div>' if dp else '')
+    return head(stadlink(slug), f'Loodgieter {naam}, dag en nacht bereikbaar | Ravenberg', f'Loodgieter nodig in {naam}? Ravenberg helpt bij lekkage, verstopping en cv-storingen. Dag en nacht bereikbaar, u hoort vooraf de prijs.',
+                [srv, kruimel_schema(items), faq_schema(vr)], fotosrc(foto, True)) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, f'Loodgieter <span class="{lang}" style="display:block">{naam}</span>', [f'Lekkage, verstopping of een cv-storing in {naam}? Bel het lokale nummer. Onze loodgieters komen dag en nacht, en u hoort vooraf wat het kost.', f'Een lek, een verstopte afvoer of geen warm water in {naam}? We zijn dag en nacht bereikbaar op het lokale nummer. De prijs hoort u vooraf.', f'Heeft u in {naam} een loodgieter nodig? Bel ons, ook in de avond en het weekend. U weet vooraf wat het kost.'][kies(p, 3) - 2], foto, f'Loodgieter monteert een leiding in een woning in {naam}', f'Foto: loodgieter in {naam}', tel) + f'''
 <section class="sectie sectie-wit"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">Uw loodgieter in {naam}</h2></div>
-<div class="tekst"><p>{E(zin)}</p>
-<p>Belt u ons, dan krijgt u direct een loodgieter aan de lijn. Die vraagt wat er aan de hand is, vertelt wat u zelf alvast kunt doen en zegt wanneer we in {naam} kunnen zijn. Ter plekke bekijken we het probleem en noemen we de prijs, nog voordat we beginnen.</p>
-<p>We werken met eigen loodgieters in vaste dienst, niet met tussenpersonen. Onze bussen zijn goed gevuld, dus de meeste klussen in {naam} zijn in één bezoek klaar. U krijgt een werkbon met foto's, handig voor de verzekering.</p>
-<p class="klein">Voorbeeldtekst. Op de echte site krijgt elke plaats een eigen, uitgebreidere tekst.</p></div>
-</div></section>
-<section class="sectie"><div class="wrap">
-<div class="kopblok"><h2 class="kap">Diensten in {naam}</h2><p>Kies uw probleem voor uitleg, tarieven en wat u zelf alvast kunt doen.</p></div>
-{dienstkaarten(suffix=' ' + naam)}
-</div></section>
-<section class="sectie sectie-wit"><div class="wrap twee">
-<div class="kopblok"><h2 class="kap">Wijken</h2><p>We komen in alle wijken van {naam}.</p></div>
-<div class="chips">{wk}</div>
+<div class="tekst">{eigen}
+<p>{[f'Belt u ons, dan hoort u meteen wat u zelf kunt doen en wanneer we in {naam} kunnen zijn. De prijs hoort u voordat we beginnen.', f'Aan de telefoon hoort u direct wanneer de loodgieter in {naam} is en wat u in de tussentijd kunt doen. Pas na uw akkoord op de prijs gaan we aan het werk.', f'U krijgt meteen iemand aan de lijn die meedenkt. We zeggen hoe laat we in {naam} zijn en noemen ter plekke eerst de prijs.'][kies(p, 3) - 1]}</p>
+<dl class="tarief feit">{fl}</dl></div>
 </div></section>
 <section class="sectie"><div class="wrap twee">
-<div class="kopblok"><h2 class="kap">In de buurt</h2><p>Ook in de plaatsen rond {naam} zijn we dag en nacht bereikbaar.</p></div>
-<div class="chips">{buur}<a href="werkgebied.html">Alle plaatsen</a></div>
+<div class="kopblok"><h2 class="kap">Diensten in {naam}</h2><p>Kies uw probleem voor uitleg en wat u zelf kunt doen.</p></div>
+<div class="chips">{dn}</div>
 </div></section>
+{f'<section class="sectie sectie-wit"><div class="wrap">{wijkblok}</div></section>' if wijkblok else ''}
+<section class="sectie"><div class="wrap twee">
+<div class="kopblok"><h2 class="kap">In de buurt</h2><p>Ook rond {naam} zijn we dag en nacht bereikbaar.</p></div>
+<div class="chips">{buur}<a href="{provlink(prov)}">Heel {prov}</a></div>
+</div></section>
+{blogs_bij(p)}
 {reviews_blok(kies_reviews([], 6, STEDEN.index(s) * 3), 'Wat klanten zeggen', wit=True)}
-<section class="sectie"><div class="wrap twee">
-<div class="kopblok"><h2 class="kap">Vragen</h2></div>
+<section class="sectie" id="vragen"><div class="wrap twee">
+<div class="kopblok"><h2 class="kap">Vragen uit {naam}</h2></div>
 {vragen_html(vr)}
 </div></section>
 {slot(f'Loodgieter nodig in {naam}?', tel)}
@@ -357,7 +407,7 @@ def stad(s):
 # ---------- werkgebied ----------
 def werkgebied():
     items = [('Home', 'index.html'), ('Werkgebied', 'werkgebied.html')]
-    opts = ''.join(f'<option value="{s[0]}" data-u="{stadlink(s[1])}">' for s in STEDEN)
+    opts = ''
     def blok(p):
         st = [s for s in STEDEN if s[2] == p]
         lijst = ''.join(f'<a href="{stadlink(s[1])}">Loodgieter {s[0]}</a>' for s in st) if st else ''
@@ -573,5 +623,12 @@ print('ok', 4 + len(DIENSTEN) + len(STEDEN) + 1)
 for oud, nieuw in OUD.items():
     u = ROOT + ROUTES[nieuw]
     open(os.path.join(UIT, oud), 'w', encoding='utf-8').write(f'<!DOCTYPE html><html lang="nl"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Verplaatst</title><link rel="canonical" href="{BASIS}{ROUTES[nieuw]}"><meta http-equiv="refresh" content="0; url={u}"></head><body><p><a href="{u}">Deze pagina is verplaatst.</a></p></body></html>')
+# pagina's van een eerdere bouw die niet meer bestaan, weghalen
+for _d, _, _fs in os.walk(UIT, topdown=False):
+    _rel = os.path.relpath(_d, UIT).replace(os.sep, '/')
+    if 'index.html' in _fs and _rel != '.' and _rel + '/' not in GESCHREVEN and not _rel.startswith('media'):
+        os.remove(os.path.join(_d, 'index.html'))
+        if not os.listdir(_d): os.rmdir(_d)
+json.dump([[s[0], ROOT + ROUTES[stadlink(s[1])]] for s in STEDEN], open(os.path.join(UIT, 'zoek.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 json.dump(sorted(GESCHREVEN), open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'paginas.json'), 'w'))
 print(len(GESCHREVEN), "pagina's,", len(OUD), 'doorverwijzingen')

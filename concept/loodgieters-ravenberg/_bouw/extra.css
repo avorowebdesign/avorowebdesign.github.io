@@ -141,3 +141,16 @@
 .prov p{margin-bottom:10px}
 /* wit op oranje: vanaf 19px vet telt als grote tekst, dan is contrast 3,4 voldoende (WCAG AA) */
 .knop-oranje,.belbalk .knop-oranje{font-size:19px}
+
+/* 7 dec: feiten per plaats */
+.tarief.feit{margin-top:8px}
+.tarief.feit dd{font-size:20px;text-align:right}
+.tarief.feit dd a{color:inherit}
+.chips small{font-weight:400;color:var(--tekst-zacht,#5b6472);margin-left:4px}
+.kap .lang{font-size:.86em}
+.kap .xl{font-size:.74em}
+/* belbalk mag nooit breder worden dan het scherm, ook niet zolang het lettertype nog laadt */
+.belbalk{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}
+.belbalk .knop{padding:0 12px;min-width:0}
+/* lange plaatsnamen: zolang het eigen lettertype nog laadt is de kop breder; dan liever afbreken dan de pagina oprekken */
+.kap{overflow-wrap:anywhere}

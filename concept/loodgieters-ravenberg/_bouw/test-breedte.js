@@ -2,15 +2,18 @@
 // Gebruik: (in de hoofdmap van de repo) python3 -m http.server 8765 &   en dan: node test-breedte.js [alleen-dit-pad]
 const puppeteer = require('/tmp/pt/node_modules/puppeteer-core');
 const ROOT = '/concept/loodgieters-ravenberg/ontwerp-1/';
-const paginas = require('./paginas.json').filter(p => !process.argv[2] || p === process.argv[2]);
+// STAP=6 node test-breedte.js  -> alle vaste pagina's en elke 6e plaats- of wijkpagina (snelle controle); zonder STAP alles
+const stap = +process.env.STAP || 1; let teller = 0;
+const paginas = require('./paginas.json').filter(p => !process.argv[2] || p === process.argv[2]).filter(p => !(p.startsWith('loodgieter/') && p.split('/').length >= 4) || (teller++ % stap === 0));
 (async () => {
   const browser = await puppeteer.launch({ executablePath: '/usr/bin/google-chrome', args: ['--no-sandbox', '--disable-gpu'], headless: 'new' });
   let bad = 0, n = 0, mis = new Set();
   for (const w of [360, 390, 430, 768, 1280]) {
     const page = await browser.newPage();
     await page.setRequestInterception(true);
-    page.on('request', r => r.url().startsWith('http://localhost:8765/') ? r.continue() : r.abort());
-    page.on('response', r => { if (r.status() >= 400) mis.add(r.status() + ' ' + r.url().replace('http://localhost:8765', '')); });
+    // ZONDERFONT=1: lettertypen blokkeren, zo zie je of de pagina ook past zolang het eigen lettertype nog niet geladen is
+    page.on('request', r => r.url().startsWith('http://localhost:8765/') && !(process.env.ZONDERFONT && r.url().endsWith('.woff2')) ? r.continue() : r.abort());
+    page.on('response', r => { if (r.status() >= 400 && !process.env.ZONDERFONT) mis.add(r.status() + ' ' + r.url().replace('http://localhost:8765', '')); });
     await page.setViewport({ width: w, height: 800, isMobile: w < 800, hasTouch: w < 800 });
     for (const f of paginas) {
       await page.goto('http://localhost:8765' + ROOT + f, { waitUntil: 'load' });

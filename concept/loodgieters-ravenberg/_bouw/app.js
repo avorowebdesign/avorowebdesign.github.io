@@ -20,16 +20,23 @@ if (ni) {
   ni.addEventListener('keydown', e => { if (e.key === 'Escape') { ni.classList.remove('open'); b.setAttribute('aria-expanded', 'false'); b.focus(); } });
 }
 
-// plaats zoeken
-document.querySelectorAll('[data-zoeker]').forEach(f => f.addEventListener('submit', e => {
-  e.preventDefault();
-  const v = f.querySelector('input').value.trim().toLowerCase().replace(/['’]/g, '').replace(/\s+/g, '-');
-  if (!v) return;
-  const opties = [...f.querySelectorAll('option')].map(o => o.value);
-  const hit = opties.find(o => o.toLowerCase().replace(/\s+/g, '-') === v) || opties.find(o => o.toLowerCase().startsWith(v.replace(/-/g, ' ')));
-  const el = hit && [...f.querySelectorAll('option')].find(o => o.value === hit);
-  location.href = (el || f).dataset.u;
-}));
+// plaats zoeken: de lijst met plaatsen wordt pas opgehaald als iemand het zoekveld gebruikt
+const hier = new URL('.', document.currentScript ? document.currentScript.src : location.href);
+let plaatsen = null;
+const laad = () => plaatsen || (plaatsen = fetch(new URL('zoek.json', hier)).then(r => r.json()).catch(() => []));
+document.querySelectorAll('[data-zoeker]').forEach(f => {
+  const inp = f.querySelector('input'), dl = f.querySelector('datalist');
+  inp.addEventListener('focus', () => laad().then(l => { if (dl && !dl.children.length) dl.innerHTML = l.map(p => '<option value="' + p[0].replace(/"/g, '&quot;') + '">').join(''); }), { once: true });
+  f.addEventListener('submit', e => {
+    e.preventDefault();
+    const v = inp.value.trim().toLowerCase();
+    if (!v) return;
+    laad().then(l => {
+      const hit = l.find(p => p[0].toLowerCase() === v) || l.find(p => p[0].toLowerCase().startsWith(v));
+      location.href = hit ? hit[1] : f.dataset.u;
+    });
+  });
+});
 
 // offerteformulier (concept)
 const of = document.getElementById('offerteform');
