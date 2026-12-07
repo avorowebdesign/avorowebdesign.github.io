@@ -66,7 +66,7 @@ sh = {p: set(zip(*[tekst(t)[i:] for i in range(5)])) for p, t in paginas.items()
 woorden = {p: len(tekst(t)) for p, t in paginas.items()}
 def soort(p):
     d = p.count('/')
-    return 'plaats' if p.startswith('loodgieter/') and d == 3 else 'provincie' if p.startswith('loodgieter/') and d == 2 else 'dienst' if p.startswith('diensten/') and d == 2 else 'overig'
+    return 'wijk' if p.startswith('loodgieter/') and d == 4 else 'blog' if p.startswith('blog/') and d == 2 else 'plaats' if p.startswith('loodgieter/') and d == 3 else 'provincie' if p.startswith('loodgieter/') and d == 2 else 'dienst' if p.startswith('diensten/') and d == 2 else 'overig'
 paren = []
 for a, b in itertools.combinations(paginas, 2):
     if soort(a) != soort(b) or soort(a) == 'overig': continue
@@ -74,7 +74,7 @@ for a, b in itertools.combinations(paginas, 2):
     paren.append((j, a, b))
 paren.sort(reverse=True)
 print(f"{len(paginas)} pagina's gecontroleerd")
-for s in ('plaats', 'provincie', 'dienst'):
+for s in ('plaats', 'wijk', 'provincie', 'dienst', 'blog'):
     ps = [x for x in paren if soort(x[1]) == s]
     if ps: print(f'gelijkenis {s}: hoogste {ps[0][0]:.0%} ({ps[0][1]} / {ps[0][2]}), gemiddeld {sum(x[0] for x in ps)/len(ps):.0%}; woorden gemiddeld {sum(woorden[p] for p in paginas if soort(p)==s)//max(1,sum(1 for p in paginas if soort(p)==s))}')
 print('minste inkomende links:', sorted((len(v), p) for p, v in inkomend.items() if p)[:3])

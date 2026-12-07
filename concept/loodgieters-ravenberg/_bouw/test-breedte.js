@@ -8,7 +8,8 @@ const paginas = require('./paginas.json').filter(p => !process.argv[2] || p === 
 (async () => {
   const browser = await puppeteer.launch({ executablePath: '/usr/bin/google-chrome', args: ['--no-sandbox', '--disable-gpu'], headless: 'new' });
   let bad = 0, n = 0, mis = new Set();
-  for (const w of [360, 390, 430, 768, 1280]) {
+  // BREEDTES=360,390 node test-breedte.js -> alleen die schermbreedtes (handig om een volledige ronde in delen te draaien)
+  for (const w of (process.env.BREEDTES ? process.env.BREEDTES.split(',').map(Number) : [360, 390, 430, 768, 1280])) {
     const page = await browser.newPage();
     await page.setRequestInterception(true);
     // ZONDERFONT=1: lettertypen blokkeren, zo zie je of de pagina ook past zolang het eigen lettertype nog niet geladen is
