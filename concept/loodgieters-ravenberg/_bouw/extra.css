@@ -154,3 +154,20 @@
 .belbalk .knop{padding:0 12px;min-width:0}
 /* lange plaatsnamen: zolang het eigen lettertype nog laadt is de kop breder; dan liever afbreken dan de pagina oprekken */
 .kap{overflow-wrap:anywhere}
+/* 7 dec: blog */
+.blogs{display:grid;gap:14px}
+@media (min-width:700px){.blogs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1040px){.blogs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.blogkaart{display:grid;gap:8px;align-content:start;padding:22px;border:1px solid var(--lijn);background:var(--wit);color:var(--inkt);text-decoration:none}
+.blogkaart:hover{border-color:var(--staal)}
+.blogkaart h3{font:700 24px/1.05 var(--cond);text-transform:uppercase}
+.blogkaart p{font-size:16px;line-height:1.5}
+.blogdienst{font:700 14px/1 var(--cond);text-transform:uppercase;letter-spacing:.06em;color:var(--staal)}
+.blogkaart .meer{font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.artikel{margin:0 auto}
+.artikel h2{margin-top:22px}
+.tekst ol{display:grid;gap:10px;padding-left:24px;list-style:decimal}
+.tekst ol li{padding-left:4px}
+.tekst ol li::before{content:none}
+.belblok{margin-top:22px;padding:6px 20px 20px;border-left:4px solid var(--oranje);background:rgba(11,20,34,.05);display:grid;gap:12px}
+.leeslijst li{border-bottom:1px solid var(--lijn);padding:12px 0}

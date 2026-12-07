@@ -2,6 +2,11 @@
 """Bouwt de Ravenberg-concept-site (ontwerp 1) als statische pagina's. Gebruik: python3 bouw.py <uitvoermap>"""
 import html, json, os, sys
 from data import DIENSTEN, px
+from blogs1 import BLOGS1
+from blogs2 import BLOGS2
+BLOGS = BLOGS1 + BLOGS2
+BL = {b['slug']: b for b in BLOGS}
+BLOGDATUM = '2026-12-07'
 from data2 import NIEUWE_DIENSTEN, PROV, ALGEMENE_VRAGEN, KOSTEN_OPBOUW, KOSTEN_WIE, KOSTEN_TIPS
 DIENSTEN = DIENSTEN + NIEUWE_DIENSTEN
 PROVINCIES = [p['naam'] for p in PROV]
@@ -13,7 +18,6 @@ STEDEN = [(p['naam'], p['slug'], p['prov'], p['net'], p['wijken'], p['buren'], p
 PX = {p['slug']: p for p in PL}
 WIJKPAGINAS = {}   # (plaats-slug, wijknaam) -> gegevens; gevuld door de wijkpagina's
 def wijklink(slug, w): return 'wijk-' + slug + '-' + re.sub(r'[^a-z0-9]+', '-', w.lower()).strip('-') + '.html'
-def blogs_bij(p): return ''
 from reviews import REVIEWS
 
 UIT = sys.argv[1]
@@ -40,6 +44,8 @@ def pslug(p): return p.lower().replace(' ', '-')
 def provlink(p): return 'provincie-' + pslug(p) + '.html'
 ROUTES = {'index.html': '', 'diensten.html': 'diensten/', 'werkgebied.html': 'loodgieter/', 'kosten.html': 'kosten/', 'vragen.html': 'vragen/', 'over-ons.html': 'over-ons/', 'contact.html': 'contact/'}
 for _d in DIENSTEN: ROUTES[_d['slug'] + '.html'] = 'diensten/' + _d['slug'] + '/'
+ROUTES['blog.html'] = 'blog/'
+for _b in BLOGS: ROUTES['blog-' + _b['slug'] + '.html'] = 'blog/' + _b['slug'] + '/'
 for _p in PROVINCIES: ROUTES[provlink(_p)] = 'loodgieter/' + pslug(_p) + '/'
 for _s in STEDEN: ROUTES[stadlink(_s[1])] = 'loodgieter/' + pslug(_s[2]) + '/' + _s[1] + '/'
 # oude platte adressen van het eerste concept blijven werken (sturen door)
@@ -109,13 +115,13 @@ def kop(actief=''):
     return f'''<div class="balk"><a href="#bellen">24/7 spoed? Bel <span class="nr leeg">{TEL}</span></a></div>
 <header class="kop {'kop-vlak' if actief else 'kop-foto'}"><div class="wrap">
 <a class="merk" href="index.html" aria-label="Ravenberg Loodgieters, naar de homepage"><img class="logo-w" src="media/logo-wit.webp" width="312" height="96" alt="Ravenberg Loodgieters"><img class="logo-k" src="media/logo.webp" width="312" height="96" alt=""></a>
-<nav aria-label="Hoofdmenu"><div class="nav-item{' actief' if actief == 'diensten' else ''}"><button type="button" aria-expanded="false" aria-controls="uitklap">Diensten</button><div class="uitklap" id="uitklap"><ul>{dl}</ul></div></div>{a('werkgebied.html','Werkgebied','werkgebied')}{a('kosten.html','Kosten','kosten')}{a('over-ons.html','Over ons','over')}{a('contact.html','Contact','contact')}</nav>
+<nav aria-label="Hoofdmenu"><div class="nav-item{' actief' if actief == 'diensten' else ''}"><button type="button" aria-expanded="false" aria-controls="uitklap">Diensten</button><div class="uitklap" id="uitklap"><ul>{dl}</ul></div></div>{a('werkgebied.html','Werkgebied','werkgebied')}{a('kosten.html','Kosten','kosten')}{a('blog.html','Blog','blog')}{a('over-ons.html','Over ons','over')}{a('contact.html','Contact','contact')}</nav>
 <a class="kop-bel" href="#bellen" aria-label="Bel Ravenberg Loodgieters">{TELSVG}<span>Bel direct</span></a>
 <button class="menuknop" type="button" aria-expanded="false" aria-controls="mobmenu" aria-label="Menu openen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
 </div></header>
 <div class="mobmenu" id="mobmenu" role="dialog" aria-modal="true" aria-label="Menu">
 <div class="mob-top"><img src="media/logo-wit.webp" width="312" height="96" alt="Ravenberg Loodgieters"><button class="mob-dicht" type="button" aria-label="Menu sluiten">×</button></div>
-<ul><li><a href="index.html">Home</a></li><li><a href="diensten.html">Diensten</a></li>{mob_d}<li><a href="werkgebied.html">Werkgebied</a></li><li><a href="kosten.html">Kosten</a></li><li><a href="vragen.html">Vragen</a></li><li><a href="over-ons.html">Over ons</a></li><li><a href="contact.html">Contact en offerte</a></li></ul>
+<ul><li><a href="index.html">Home</a></li><li><a href="diensten.html">Diensten</a></li>{mob_d}<li><a href="werkgebied.html">Werkgebied</a></li><li><a href="kosten.html">Kosten</a></li><li><a href="vragen.html">Vragen</a></li><li><a href="blog.html">Blog</a></li><li><a href="over-ons.html">Over ons</a></li><li><a href="contact.html">Contact en offerte</a></li></ul>
 <a class="knop knop-oranje" href="#bellen">{TELSVG}Bel direct</a>
 </div>
 '''
@@ -136,7 +142,7 @@ def voet():
 <div><a class="merk" href="index.html" aria-label="Ravenberg Loodgieters, naar de homepage"><img src="media/logo-wit.webp" width="312" height="96" alt="Ravenberg Loodgieters" loading="lazy"></a><p style="margin-top:16px;max-width:34ch">Loodgieter voor lekkage, verstopping, riolering en cv-ketel. Dag en nacht bereikbaar, prijs vooraf.</p></div>
 <div><h2 class="vh">Menu</h2><h3>Diensten</h3><ul>{d}</ul></div>
 <div><h3>Veel gezocht</h3><ul>{s}<li><a href="werkgebied.html">Alle plaatsen</a></li></ul></div>
-<div><h3>Ravenberg</h3><ul><li><a href="over-ons.html">Over ons</a></li><li><a href="kosten.html">Kosten</a></li><li><a href="vragen.html">Vragen</a></li><li><a href="contact.html">Contact en offerte</a></li><li><a href="#bellen"><span class="nr leeg">{TEL}</span></a></li></ul></div>
+<div><h3>Ravenberg</h3><ul><li><a href="over-ons.html">Over ons</a></li><li><a href="kosten.html">Kosten</a></li><li><a href="vragen.html">Vragen</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact en offerte</a></li><li><a href="#bellen"><span class="nr leeg">{TEL}</span></a></li></ul></div>
 </div>
 <div class="voet-prov"><h3>Loodgieter per provincie</h3><ul>{pl}</ul></div>
 <p class="voet-onder">© Ravenberg Loodgieters · <span class="leeg">Adres</span> · <span class="leeg">KvK-nummer</span><br>Concept door AVORO. Telefoonnummers, tarieven en foto's zijn voorbeelden.</p>
@@ -274,12 +280,17 @@ def home():
 <div class="kopblok"><h2 class="kap">Vragen</h2></div>
 {vragen_html(vr)}
 </div></section>
+<section class="sectie"><div class="wrap"><div class="kopblok"><h2 class="kap">Uit ons blog</h2><p>Eerst zelf kijken wat er aan de hand is? Onze loodgieters leggen het uit. <a href="blog.html">Alle artikelen</a>.</p></div>{blogkaarten([BL['wc-verstopt'], BL['lekkage-in-de-muur-herkennen'], BL['cv-ketel-bijvullen']])}</div></section>
 {slot()}
 </main>
 ''' + voet()
 
 # ---------- dienstpagina ----------
 KW = {'lekkage': ['lek'], 'verstopping': ['verstop', 'afvoer'], 'riolering': ['riool', 'riolering', 'afvoer'], 'cv-ketel': ['cv'], 'kranen-sanitair': ['kraan', 'wastafel', 'badkamer', 'waterdruk'], 'lekdetectie': ['opgespoord', 'lek'], 'spoed': ['snel', 'spoed', 'nacht', 'direct'], 'boiler': ['boiler', 'warm water', 'cv']}
+def dienstblogs(d):
+    bl = [b for b in BLOGS if b['dienst'] == d['slug']]
+    return f'<section class="sectie sectie-wit"><div class="wrap"><div class="kopblok"><h2 class="kap">Uitleg en tips</h2><p>Wat u zelf kunt doen en wanneer u beter belt. Meer in het <a href="blog.html">blog</a>.</p></div>{blogkaarten(bl)}</div></section>' if bl else ''
+
 def dienst(d):
     items = [('Home', 'index.html'), ('Diensten', 'diensten.html'), (d['naam'], d['slug'] + '.html')]
     sd = ''.join(f'<a href="{stadlink(s[1])}">{d["naam"]} {s[0]}</a>' for s in STEDEN[:24]) + '<a href="werkgebied.html">Alle plaatsen</a>'
@@ -316,6 +327,7 @@ def dienst(d):
 <div class="kopblok"><h2 class="kap">Andere diensten</h2></div>
 {dienstkaarten(d['slug'])}
 </div></section>
+{dienstblogs(d)}
 {slot(d['naam'] + '? Bel ons meteen.')}
 </main>
 ''' + voet()
@@ -401,6 +413,83 @@ def stad(s):
 {vragen_html(vr)}
 </div></section>
 {slot(f'Loodgieter nodig in {naam}?', tel)}
+</main>
+''' + voet()
+
+# ---------- blog ----------
+def bloglink(slug): return 'blog-' + slug + '.html'
+def opmaak(tekst):
+    """Regels met '- ' worden een lijst, regels met '1. ' een genummerde lijst, de rest alinea's. Links: [[d:slug|tekst]], [[b:slug|tekst]], [[kosten|tekst]]."""
+    def link(m):
+        doel, txt = m.group(1), m.group(2)
+        if doel.startswith('d:'): href = doel[2:] + '.html'
+        elif doel.startswith('b:'): href = bloglink(doel[2:])
+        else: href = doel + '.html'
+        return f'<a href="{href}">{txt}</a>'
+    uit = []; soort = None
+    for r in tekst.split('\n'):
+        r = r.strip()
+        if not r: continue
+        m = re.match(r'^(\d+)\.\s+(.*)', r)
+        nu = 'ul' if r.startswith('- ') else 'ol' if m else None
+        if nu != soort:
+            if soort: uit.append(f'</{soort}>')
+            if nu: uit.append(f'<{nu}>')
+            soort = nu
+        inhoud = E(r[2:] if nu == 'ul' else m.group(2) if nu == 'ol' else r)
+        inhoud = re.sub(r'\[\[([a-z0-9:-]+)\|([^\]]+)\]\]', link, inhoud)
+        uit.append(f'<li>{inhoud}</li>' if nu else f'<p>{inhoud}</p>')
+    if soort: uit.append(f'</{soort}>')
+    return ''.join(uit)
+def blogkaarten(lijst):
+    return '<div class="blogs">' + ''.join(f'<a class="blogkaart" href="{bloglink(b["slug"])}"><span class="blogdienst">{D[b["dienst"]]["naam"]}</span><h3>{E(b["titel"])}</h3><p>{E(b["kort"])}</p><span class="meer">Lees verder</span></a>' for b in lijst) + '</div>'
+def blogs_bij(p):
+    i = kies(p, len(BLOGS))
+    kies3 = [BLOGS[i], BLOGS[(i + 7) % len(BLOGS)], BLOGS[(i + 13) % len(BLOGS)]]
+    if p['prov'] == 'Limburg' and BL['kalk-en-hard-water'] not in kies3: kies3[0] = BL['kalk-en-hard-water']
+    links = ''.join(f'<li><a href="{bloglink(b["slug"])}">{E(b["titel"])}</a></li>' for b in kies3)
+    return f'<section class="sectie sectie-wit"><div class="wrap twee"><div class="kopblok"><h2 class="kap">Zelf eerst kijken?</h2><p>Uitleg van onze loodgieters. Meer in het <a href="blog.html">blog</a>.</p></div><ul class="vraaglijst leeslijst">{links}</ul></div></section>'
+def blog(b):
+    naam = bloglink(b['slug']); d = D[b['dienst']]
+    items = [('Home', 'index.html'), ('Blog', 'blog.html'), (b['titel'], naam)]
+    woorden = len(' '.join([b['intro']] + [s[1] for s in b['secties']] + [b.get('bellen', '')] + [q + ' ' + a for q, a in b['vragen']]).split())
+    minuten = max(2, round(woorden / 200))
+    lijf = ''.join(f'<h2>{E(k)}</h2>{opmaak(t)}' for k, t in b['secties'])
+    bel = f'<div class="belblok"><h2>Wanneer belt u een loodgieter?</h2>{opmaak(b["bellen"])}</div>' if b.get('bellen') else ''
+    vr = [(q, re.sub(r'\[\[[a-z0-9:-]+\|([^\]]+)\]\]', r'\1', a)) for q, a in b['vragen']]
+    vrhtml = vragen_html([(q, a) for q, a in vr])
+    art = {"@type": "BlogPosting", "@id": BASIS + naam + '#artikel', "headline": b['titel'], "description": b['kort'], "inLanguage": "nl-NL", "datePublished": BLOGDATUM, "dateModified": BLOGDATUM,
+           "author": {"@id": BASIS + "#bedrijf"}, "publisher": {"@id": BASIS + "#bedrijf"}, "mainEntityOfPage": BASIS + naam, "image": px(d['foto'], 1200, 900), "wordCount": woorden}
+    verwant = [BL[s] for s in b['verwant'] if s in BL]
+    return head(naam, f'{b["titel"]} | Ravenberg', b['kort'], [kruimel_schema(items), art, faq_schema(vr)], fotosrc(d['foto'], True)) + kop('blog') + '<main id="inhoud">' + pkop(items, E(b['titel']), b['intro'], d['foto'], d['alt'], 'Foto: ' + d['naam'].lower()) + f'''
+<section class="sectie sectie-wit"><div class="wrap">
+<article class="tekst artikel">
+<p class="klein">Door Ravenberg Loodgieters · leestijd {minuten} minuten · hoort bij <a href="{d['slug']}.html">{d['naam']}</a></p>
+{lijf}
+{bel}
+</article>
+</div></section>
+<section class="sectie" id="vragen"><div class="wrap twee">
+<div class="kopblok"><h2 class="kap">Veelgestelde vragen</h2><p>Meer vragen? Kijk bij <a href="vragen.html">alle vragen</a> of bij <a href="kosten.html">kosten</a>.</p></div>
+{vrhtml}
+</div></section>
+<section class="sectie sectie-wit"><div class="wrap">
+<div class="kopblok"><h2 class="kap">Lees ook</h2></div>
+{blogkaarten(verwant)}
+</div></section>
+{slot()}
+</main>
+''' + voet()
+def blog_overzicht():
+    items = [('Home', 'index.html'), ('Blog', 'blog.html')]
+    per = ''.join(f'<h2 class="kap" style="margin:34px 0 14px">{d["naam"]}</h2>' + blogkaarten([b for b in BLOGS if b['dienst'] == d['slug']]) for d in DIENSTEN if any(b['dienst'] == d['slug'] for b in BLOGS))
+    lijst = {"@type": "Blog", "@id": BASIS + 'blog.html#blog', "name": "Blog van Ravenberg Loodgieters", "publisher": {"@id": BASIS + "#bedrijf"}, "blogPost": [{"@type": "BlogPosting", "headline": b['titel'], "url": BASIS + bloglink(b['slug'])} for b in BLOGS]}
+    return head('blog.html', 'Blog: uitleg en tips van de loodgieter | Ravenberg', 'Praktische uitleg van onze loodgieters: wat u zelf kunt doen bij een verstopping, lekkage of storing, en wanneer u beter kunt bellen.',
+                [kruimel_schema(items), lijst], fotosrc('4239131', True)) + kop('blog') + '<main id="inhoud">' + pkop(items, 'Blog', 'Wat kunt u zelf doen bij een verstopte afvoer, een druppende kraan of een ketel die uitvalt? Onze loodgieters leggen het stap voor stap uit, en zeggen erbij wanneer u beter kunt bellen.', '4239131', 'Loodgieter werkt aan een kraan', 'Foto: loodgieter aan het werk') + f'''
+<section class="sectie sectie-wit"><div class="wrap">
+{per}
+</div></section>
+{slot()}
 </main>
 ''' + voet()
 
@@ -537,7 +626,7 @@ def vragen():
     return head('vragen.html', 'Veelgestelde vragen over loodgieterswerk | Ravenberg', 'Veelgestelde vragen: waar zit de hoofdkraan, wie betaalt de loodgieter, wanneer belt u de gemeente en wat kunt u zelf doen bij een lekkage?',
                 [kruimel_schema(items), faq_schema(ALGEMENE_VRAGEN)], fotosrc('4239131', True)) + kop('vragen') + '<main id="inhoud">' + pkop(items, 'Veelgestelde vragen', 'De vragen die we het vaakst aan de telefoon krijgen, met een duidelijk antwoord. Staat uw vraag er niet bij? Bel ons gerust.', '4239131', 'Loodgieter werkt aan een kraan', 'Foto: loodgieter aan het werk') + f'''
 <section class="sectie sectie-wit"><div class="wrap twee">
-<div class="kopblok"><h2 class="kap">Algemene vragen</h2><p>Over de hoofdkraan, huur, de gemeente en wat u zelf mag doen.</p></div>
+<div class="kopblok"><h2 class="kap">Algemene vragen</h2><p>Over de hoofdkraan, huur, de gemeente en wat u zelf mag doen. Uitgebreide uitleg staat in het <a href="blog.html">blog</a>.</p></div>
 {vragen_html(ALGEMENE_VRAGEN)}
 </div></section>
 <section class="sectie"><div class="wrap">
@@ -615,6 +704,8 @@ schrijf('werkgebied.html', werkgebied())
 for pv in PROV: schrijf(provlink(pv['naam']), provincie(pv))
 schrijf('kosten.html', tarieven())
 schrijf('vragen.html', vragen())
+schrijf('blog.html', blog_overzicht())
+for b in BLOGS: schrijf(bloglink(b['slug']), blog(b))
 schrijf('over-ons.html', over())
 schrijf('contact.html', contact())
 print('ok', 4 + len(DIENSTEN) + len(STEDEN) + 1)
