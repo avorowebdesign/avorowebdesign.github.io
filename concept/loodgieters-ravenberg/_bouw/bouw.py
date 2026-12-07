@@ -27,10 +27,15 @@ from reviews import REVIEWS
 
 UIT = sys.argv[1]
 BASIS = 'https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/'
+# Live zetten: LIVE=1 DOMEIN=https://www.domein.nl/ python3 bouw.py <map>
+# Dan: geen noindex, geen conceptmelding, adressen vanaf de hoofdmap, en robots.txt erbij.
+LIVE = os.environ.get('LIVE') == '1'
+if LIVE: BASIS = os.environ['DOMEIN'].rstrip('/') + '/'
+VANDAAG = '2026-12-07'
 CSS = open(os.path.join(os.path.dirname(__file__), 'basis.css')).read() + open(os.path.join(os.path.dirname(__file__), 'extra.css')).read()
 import re
 CSS = re.sub(r'/\*.*?\*/', '', CSS, flags=re.S)
-CSS = '\n'.join(l.strip() for l in CSS.splitlines() if l.strip())
+CSS = '\n'.join(l.strip() for l in CSS.splitlines() if l.strip() and not (LIVE and 'avoro' in l))
 TEL = '0XX XXX XX XX'
 E = html.escape
 D = {d['slug']: d for d in DIENSTEN}
@@ -44,10 +49,11 @@ def stadlink(s): return f'loodgieter-{s}.html'
 # ---------- adressen ----------
 # In de code heeft elke pagina een korte naam (lekkage.html). ROUTES bepaalt het echte adres.
 # Bij het wegschrijven worden alle links, schema-adressen en bestanden omgezet (routeer).
-ROOT = '/concept/loodgieters-ravenberg/ontwerp-1/'   # op het echte domein: '/'
+ROOT = '/' if LIVE else '/concept/loodgieters-ravenberg/ontwerp-1/'
 def pslug(p): return p.lower().replace(' ', '-')
 def provlink(p): return 'provincie-' + pslug(p) + '.html'
-ROUTES = {'index.html': '', 'diensten.html': 'diensten/', 'werkgebied.html': 'loodgieter/', 'kosten.html': 'kosten/', 'vragen.html': 'vragen/', 'over-ons.html': 'over-ons/', 'contact.html': 'contact/'}
+ROUTES = {'index.html': '', 'diensten.html': 'diensten/', 'werkgebied.html': 'loodgieter/', 'kosten.html': 'kosten/', 'vragen.html': 'vragen/', 'over-ons.html': 'over-ons/', 'contact.html': 'contact/',
+          'privacy.html': 'privacy/', 'voorwaarden.html': 'voorwaarden/', 'overzicht.html': 'alle-paginas/'}
 for _d in DIENSTEN: ROUTES[_d['slug'] + '.html'] = 'diensten/' + _d['slug'] + '/'
 ROUTES['blog.html'] = 'blog/'
 for _b in BLOGS: ROUTES['blog-' + _b['slug'] + '.html'] = 'blog/' + _b['slug'] + '/'
@@ -97,7 +103,7 @@ def head(pad, titel, desc, schema, lcp=None):
     return f'''<!DOCTYPE html>
 <html lang="nl"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
+<meta name="robots" content="{'index, follow, max-image-preview:large' if LIVE else 'noindex, nofollow'}">
 <title>{E(titel)}</title>
 <meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{BASIS}{pad}">
@@ -139,6 +145,8 @@ def slot(titel='Water waar het niet hoort?', tel=TEL):
 </div></section>
 '''
 
+CONCEPTREGEL = '' if LIVE else "<br>Concept door AVORO. Telefoonnummers, tarieven en foto's zijn voorbeelden."
+PIL = '' if LIVE else '''<a class="avoro-pill" href="https://avoroweb.nl" target="_blank" rel="noopener"><span class="avoro-pill__dot" aria-hidden="true"></span><span>Concept <span class="avoro-pill__long">door </span><b>AVORO</b><span class="avoro-pill__long"> webdesign</span></span></a>'''
 def voet():
     d = ''.join(f'<li><a href="{x["slug"]}.html">{x["naam"]}</a></li>' for x in DIENSTEN)
     s = ''.join(f'<li><a href="{stadlink(x)}">Loodgieter {S[x][0]}</a></li>' for x in ['rotterdam', 'amsterdam', 'den-haag', 'utrecht', 'eindhoven', 'tilburg'])
@@ -151,10 +159,10 @@ def voet():
 <div><h3>Ravenberg</h3><ul><li><a href="over-ons.html">Over ons</a></li><li><a href="kosten.html">Kosten</a></li><li><a href="vragen.html">Vragen</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact en offerte</a></li><li><a href="#bellen"><span class="nr leeg">{TEL}</span></a></li></ul></div>
 </div>
 <div class="voet-prov"><h3>Loodgieter per provincie</h3><ul>{pl}</ul></div>
-<p class="voet-onder">© Ravenberg Loodgieters · <span class="leeg">Adres</span> · <span class="leeg">KvK-nummer</span><br>Concept door AVORO. Telefoonnummers, tarieven en foto's zijn voorbeelden.</p>
+<p class="voet-onder">© Ravenberg Loodgieters · <span class="leeg">Adres</span> · <span class="leeg">KvK-nummer</span> · <a href="privacy.html">Privacy</a> · <a href="voorwaarden.html">Voorwaarden</a> · <a href="overzicht.html">Alle pagina's</a>{CONCEPTREGEL}</p>
 </div></footer>
 <div class="belbalk"><a class="knop knop-oranje" href="#bellen">{TELSVG}Bel direct</a><a class="knop knop-lijn" href="contact.html">Offerte</a></div>
-<a class="avoro-pill" href="https://avoroweb.nl" target="_blank" rel="noopener"><span class="avoro-pill__dot" aria-hidden="true"></span><span>Concept <span class="avoro-pill__long">door </span><b>AVORO</b><span class="avoro-pill__long"> webdesign</span></span></a>
+{PIL}
 </body></html>
 '''
 
@@ -217,6 +225,7 @@ TARIEF = '''<dl class="tarief">
 
 GESCHREVEN = []
 def schrijf(naam, inhoud):
+    if LIVE and 'avoro' in inhoud.lower(): raise SystemExit('AVORO staat nog in ' + naam)
     pad = os.path.join(UIT, ROUTES[naam], 'index.html')
     os.makedirs(os.path.dirname(pad), exist_ok=True)
     open(pad, 'w', encoding='utf-8').write(routeer(inhoud))
@@ -572,6 +581,7 @@ def werkgebied():
 <section class="sectie sectie-wit"><div class="wrap">
 <form class="zoeker" role="search" data-zoeker data-u="werkgebied.html"><label class="vh" for="plaats">Uw plaats</label><input id="plaats" list="plaatsen" placeholder="Typ uw plaats, bijv. Utrecht" autocomplete="address-level2"><button type="submit">Zoek</button><datalist id="plaatsen">{opts}</datalist></form>
 <div class="gebied">{blokken}</div>
+<p class="klein">Liever alles onder elkaar? Op <a href="overzicht.html">alle pagina's</a> staan de provincies, plaatsen en wijken in één lijst.</p>
 </div></section>
 {slot()}
 </main>
@@ -760,6 +770,101 @@ def contact():
 </main>
 ''' + voet()
 
+# ---------- tekstpagina's: privacy, voorwaarden, alle pagina's ----------
+def tkop(items, h1, zin):
+    return f'''<section class="pkop pkop-tekst"><div class="wrap">{kruimel(items)}<h1 class="kap">{h1}</h1><p class="hero-zin">{zin}</p><div style="height:44px"></div></div></section>
+'''
+
+def privacy():
+    items = [('Home', 'index.html'), ('Privacy', 'privacy.html')]
+    L = lambda s: f'<span class="leeg">{s}</span>'
+    return head('privacy.html', 'Privacyverklaring | Ravenberg Loodgieters', 'Welke gegevens Ravenberg Loodgieters van u bewaart, waarvoor we ze gebruiken, hoe lang we ze houden en wat uw rechten zijn.',
+                [kruimel_schema(items)]) + kop('privacy') + '<main id="inhoud">' + tkop(items, 'Privacy', 'We vragen alleen wat we nodig hebben om u te helpen. Hier leest u wat we bewaren, waarom en hoe lang.') + f'''
+<section class="sectie sectie-wit"><div class="wrap">
+<article class="tekst artikel">
+<p class="klein">Privacyverklaring van Ravenberg Loodgieters · laatst gewijzigd op 7 december 2026</p>
+<h2>Wie we zijn</h2>
+<p>Ravenberg Loodgieters, {L('adres')}, KvK {L('nummer')}. Wij zijn verantwoordelijk voor de gegevens die u met ons deelt. Vragen over uw gegevens stuurt u naar {L('e-mailadres')} of u belt <span class="nr leeg">{TEL}</span>.</p>
+<h2>Welke gegevens we bewaren</h2>
+<ul><li>Uw naam, telefoonnummer en e-mailadres</li><li>Het adres waar het werk is</li><li>Wat er aan de hand is, in uw eigen woorden, en foto's die u meestuurt</li><li>Bij een opdracht: de offerte, de factuur en wat we hebben gedaan</li></ul>
+<p>U geeft deze gegevens zelf aan ons, aan de telefoon of via het <a href="contact.html">formulier op de contactpagina</a>. We vragen geen gegevens die we niet nodig hebben.</p>
+<h2>Waarvoor we ze gebruiken</h2>
+<ul><li>Om u terug te bellen en een afspraak te maken</li><li>Om het werk uit te voeren en u een offerte en factuur te sturen</li><li>Om later terug te kunnen vinden wat we bij u hebben gedaan, bijvoorbeeld bij een vraag over garantie</li><li>Om te voldoen aan de wet: de Belastingdienst wil dat we onze administratie bewaren</li></ul>
+<p>We sturen u geen reclame en we verkopen uw gegevens niet.</p>
+<h2>Hoe lang we ze bewaren</h2>
+<ul><li>Een aanvraag waar geen opdracht uit komt: {L('maximaal één jaar')}</li><li>Offertes, facturen en werkbonnen: zeven jaar. Dat is de wettelijke bewaartermijn voor de administratie.</li></ul>
+<h2>Met wie we ze delen</h2>
+<p>Alleen met bedrijven die we nodig hebben om ons werk te doen: het systeem waarin we aanvragen en afspraken bijhouden, onze boekhouder en het bedrijf dat deze website host. Met elk van hen is afgesproken dat ze uw gegevens alleen voor ons gebruiken. Moet een ander iets weten om u te helpen, zoals uw verzekeraar of de VvE, dan vragen we dat eerst aan u.</p>
+<h2>Cookies</h2>
+<p>Deze website plaatst geen cookies om u te volgen en toont geen advertenties. We houden niet bij wie u bent of welke andere websites u bezoekt.</p>
+<h2>Uw rechten</h2>
+<p>U mag ons vragen welke gegevens we van u hebben. U mag ze laten verbeteren of laten verwijderen, en u mag bezwaar maken tegen het gebruik ervan. Stuur een bericht naar {L('e-mailadres')}. U krijgt binnen een maand antwoord. Gegevens die we van de wet moeten bewaren, zoals facturen, kunnen we niet eerder verwijderen.</p>
+<p>Bent u het niet eens met hoe we met uw gegevens omgaan? Laat het ons weten, dan zoeken we een oplossing. U kunt ook een klacht indienen bij de Autoriteit Persoonsgegevens.</p>
+<h2>Beveiliging</h2>
+<p>De website werkt met een beveiligde verbinding. Alleen medewerkers die uw gegevens nodig hebben voor hun werk kunnen erbij.</p>
+</article>
+</div></section>
+{slot('Liever even bellen?')}
+</main>
+''' + voet()
+
+def voorwaarden():
+    items = [('Home', 'index.html'), ('Voorwaarden', 'voorwaarden.html')]
+    L = lambda s: f'<span class="leeg">{s}</span>'
+    return head('voorwaarden.html', 'Voorwaarden en werkwijze | Ravenberg Loodgieters', 'Zo werkt Ravenberg Loodgieters: de prijs vooraf, wat er gebeurt bij meerwerk, hoe u betaalt, garantie op het werk en wat u doet bij een klacht.',
+                [kruimel_schema(items)]) + kop('voorwaarden') + '<main id="inhoud">' + tkop(items, 'Voorwaarden', 'De afspraken die bij elke klus gelden, in gewone taal. Zo weet u vooraf waar u aan toe bent.') + f'''
+<section class="sectie sectie-wit"><div class="wrap">
+<article class="tekst artikel">
+<h2>De prijs hoort u vooraf</h2>
+<p>Aan de telefoon vertellen we wat een bezoek kost. Ter plaatse kijkt de loodgieter eerst wat er aan de hand is en noemt dan de prijs voor de reparatie. Pas als u akkoord bent, beginnen we. Hoe een prijs is opgebouwd leest u bij <a href="kosten.html">kosten</a>.</p>
+<h2>Meerwerk</h2>
+<p>Soms blijkt tijdens het werk dat er meer aan de hand is, bijvoorbeeld een tweede lek achter de wand. Dan stoppen we en overleggen we met u. U hoort wat het extra kost en u beslist of we doorgaan.</p>
+<h2>Betalen</h2>
+<p>{L('Hoe u betaalt: pin, betaalverzoek of factuur, en binnen welke termijn')}.</p>
+<h2>Garantie</h2>
+<p>U krijgt garantie op het werk dat we uitvoeren: {L('termijn voor reparaties en voor nieuw geplaatste onderdelen')}. Op onderdelen geldt daarnaast de garantie van de fabrikant. Gaat er binnen die tijd iets mis met ons werk, dan komen we terug en lossen we het op.</p>
+<h2>Een afspraak verzetten of afzeggen</h2>
+<p>{L('Tot wanneer afzeggen kosteloos kan en wat er daarna geldt')}.</p>
+<h2>Huurwoning, VvE of verzekering</h2>
+<p>De opdrachtgever is degene die ons belt, tenzij we iets anders afspreken. Huurt u, dan is uw verhuurder vaak verantwoordelijk voor de reparatie: bel die eerst. Meer daarover staat bij <a href="vragen.html">veelgestelde vragen</a> en in het blog over <a href="{bloglink('waterschade-verzekering')}">waterschade en de verzekering</a>.</p>
+<h2>Niet tevreden?</h2>
+<p>Bel ons of stuur een bericht via de <a href="contact.html">contactpagina</a>. We nemen {L('binnen hoeveel werkdagen')} contact met u op en komen zo nodig opnieuw kijken.</p>
+<h2>Algemene voorwaarden</h2>
+<p>Op elke opdracht zijn onze algemene voorwaarden van toepassing: {L('hier komt het document met de volledige voorwaarden')}.</p>
+</article>
+</div></section>
+{slot('Vragen over een offerte of factuur?')}
+</main>
+''' + voet()
+
+def overzicht():
+    items = [('Home', 'index.html'), ("Alle pagina's", 'overzicht.html')]
+    a = lambda u, t: f'<li><a href="{u}">{t}</a></li>'
+    alg = a('index.html', 'Home') + a('diensten.html', 'Diensten') + a('werkgebied.html', 'Werkgebied') + a('kosten.html', 'Kosten en tarieven') + a('vragen.html', 'Veelgestelde vragen') + a('blog.html', 'Blog') + a('over-ons.html', 'Over ons') + a('contact.html', 'Contact en offerte') + a('privacy.html', 'Privacy') + a('voorwaarden.html', 'Voorwaarden')
+    dn = ''.join(a(d['slug'] + '.html', d['naam']) for d in DIENSTEN)
+    bl = ''.join(a(bloglink(b['slug']), E(b['titel'])) for b in BLOGS)
+    def plaats(s):
+        w = ''
+        if s[1] in WIJKEN: w = '<ul class="sub">' + ''.join(a(wijklink(s[1], x[0]), x[0]) for x in WIJKEN[s[1]]) + '</ul>'
+        return f'<li><a href="{stadlink(s[1])}">{s[0]}</a>{w}</li>'
+    pr = ''.join(f'<div class="prov"><h3><a href="{provlink(p)}">{p}</a></h3><ul class="vraaglijst kolommen">' + ''.join(plaats(s) for s in sorted([s for s in STEDEN if s[2] == p], key=lambda s: s[0].lstrip("'")) ) + '</ul></div>' for p in PROVINCIES)
+    return head('overzicht.html', "Alle pagina's op een rij | Ravenberg Loodgieters", "Overzicht van alle pagina's van Ravenberg Loodgieters: diensten, kosten, blog en alle provincies, plaatsen en wijken waar we werken.",
+                [kruimel_schema(items)]) + kop('overzicht') + '<main id="inhoud">' + tkop(items, "Alle pagina's", 'Alles op een rij: de diensten, het blog en elke provincie, plaats en wijk waar we werken.') + f'''
+<section class="sectie sectie-wit"><div class="wrap">
+<div class="gebied"><div class="prov"><h2 class="vh">Algemeen en diensten</h2><h3>Algemeen</h3><ul class="vraaglijst">{alg}</ul></div><div class="prov"><h3><a href="diensten.html">Diensten</a></h3><ul class="vraaglijst">{dn}</ul></div></div>
+</div></section>
+<section class="sectie"><div class="wrap">
+<div class="kopblok"><h2 class="kap">Blog</h2></div>
+<div class="prov"><ul class="vraaglijst kolommen">{bl}</ul></div>
+</div></section>
+<section class="sectie sectie-wit"><div class="wrap">
+<div class="kopblok"><h2 class="kap">Werkgebied</h2><p>Per provincie alle plaatsen met een eigen pagina. Bij de grootste steden staan de stadsdelen eronder.</p></div>
+{pr}
+</div></section>
+{slot()}
+</main>
+''' + voet()
+
 schrijf('index.html', home())
 schrijf('diensten.html', diensten_overzicht())
 for d in DIENSTEN: schrijf(d['slug'] + '.html', dienst(d))
@@ -773,10 +878,13 @@ schrijf('blog.html', blog_overzicht())
 for b in BLOGS: schrijf(bloglink(b['slug']), blog(b))
 schrijf('over-ons.html', over())
 schrijf('contact.html', contact())
+schrijf('privacy.html', privacy())
+schrijf('voorwaarden.html', voorwaarden())
+schrijf('overzicht.html', overzicht())
 print('ok', 4 + len(DIENSTEN) + len(STEDEN) + 1)
 
 # oude platte adressen sturen door naar het nieuwe adres
-for oud, nieuw in OUD.items():
+for oud, nieuw in ({} if LIVE else OUD).items():   # alleen nodig voor oude conceptlinks
     u = ROOT + ROUTES[nieuw]
     open(os.path.join(UIT, oud), 'w', encoding='utf-8').write(f'<!DOCTYPE html><html lang="nl"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Verplaatst</title><link rel="canonical" href="{BASIS}{ROUTES[nieuw]}"><meta http-equiv="refresh" content="0; url={u}"></head><body><p><a href="{u}">Deze pagina is verplaatst.</a></p></body></html>')
 # pagina's van een eerdere bouw die niet meer bestaan, weghalen
@@ -787,4 +895,21 @@ for _d, _, _fs in os.walk(UIT, topdown=False):
         if not os.listdir(_d): os.rmdir(_d)
 json.dump([[s[0], ROOT + ROUTES[stadlink(s[1])]] for s in STEDEN], open(os.path.join(UIT, 'zoek.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 json.dump(sorted(GESCHREVEN), open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'paginas.json'), 'w'))
+# sitemap.xml met alle pagina's; robots.txt alleen op het echte domein (daar staat de site in de hoofdmap)
+with open(os.path.join(UIT, 'sitemap.xml'), 'w', encoding='utf-8') as _f:
+    _f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{BASIS}{_p}</loc><lastmod>{VANDAAG}</lastmod></url>\n' for _p in sorted(GESCHREVEN)) + '</urlset>\n')
+if LIVE: open(os.path.join(UIT, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\n\nSitemap: {BASIS}sitemap.xml\n')
+# 404-pagina (wordt op het echte domein door de host getoond)
+_nv = head('index.html', 'Pagina niet gevonden | Ravenberg Loodgieters', 'Deze pagina bestaat niet of is verplaatst.', []) + kop('nv') + '<main id="inhoud">' + tkop([('Home', 'index.html'), ('Niet gevonden', 'index.html')], 'Niet gevonden', 'Deze pagina bestaat niet of is verplaatst. Hieronder vindt u snel wat u zoekt.') + f'''
+<section class="sectie sectie-wit"><div class="wrap"><div class="tekst"><ul><li><a href="index.html">Naar de homepage</a></li><li><a href="diensten.html">Alle diensten</a></li><li><a href="werkgebied.html">Loodgieter in uw plaats</a></li><li><a href="kosten.html">Kosten</a></li><li><a href="contact.html">Contact en offerte</a></li></ul></div></div></section>
+{slot()}
+</main>
+''' + voet()
+_nv = re.sub(r'<link rel="canonical"[^>]*>\n?', '', _nv); _nv = re.sub(r'<meta property="og:url"[^>]*>', '', _nv); _nv = re.sub(r'<meta name="robots"[^>]*>', '<meta name="robots" content="noindex">', _nv)
+open(os.path.join(UIT, '404.html'), 'w', encoding='utf-8').write(routeer(_nv))
+# app.js meeleveren; live zonder het conceptblok
+_js = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'app.js'), encoding='utf-8').read()
+if LIVE: _js = re.sub(r'// PIL-BEGIN.*?// PIL-EIND\n', '', _js, flags=re.S)
+if LIVE and 'avoro' in _js.lower(): raise SystemExit('AVORO staat nog in app.js')
+open(os.path.join(UIT, 'app.js'), 'w', encoding='utf-8').write(_js)
 print(len(GESCHREVEN), "pagina's,", len(OUD), 'doorverwijzingen')

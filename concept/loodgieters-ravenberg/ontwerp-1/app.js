@@ -42,6 +42,7 @@ document.querySelectorAll('[data-zoeker]').forEach(f => {
 const of = document.getElementById('offerteform');
 if (of) of.addEventListener('submit', e => { e.preventDefault(); of.hidden = true; const b = document.getElementById('bedankt'); b.hidden = false; b.setAttribute('tabindex', '-1'); b.focus(); });
 
+// PIL-BEGIN
 // AVORO-pil. Begint pas te bewegen na de eerste aanraking, scroll of toets (of na 8 s), zodat hij het laden niet vertraagt.
 const av = document.querySelector('.avoro-pill');
 if (av) {
@@ -65,5 +66,6 @@ if (av) {
   ['pointerdown', 'pointermove', 'touchstart', 'scroll', 'keydown'].forEach(e => addEventListener(e, start, { once: true, passive: true }));
   setTimeout(start, 8000);
 }
+// PIL-EIND
 }
 document.querySelectorAll('.reviews-nav').forEach(n => { const l = n.previousElementSibling; n.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; l.scrollBy({ left: Number(b.dataset.rv) * l.clientWidth * .9, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }); });

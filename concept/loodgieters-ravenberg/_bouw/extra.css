@@ -171,3 +171,11 @@
 .tekst ol li::before{content:none}
 .belblok{margin-top:22px;padding:6px 20px 20px;border-left:4px solid var(--oranje);background:rgba(11,20,34,.05);display:grid;gap:12px}
 .leeslijst li{border-bottom:1px solid var(--lijn);padding:12px 0}
+
+/* tekstpagina's zonder foto, en lijsten in kolommen */
+.pkop-tekst h1{font-size:clamp(40px,10vw,84px)}
+.pkop-tekst .hero-zin{margin-top:14px}
+.vraaglijst .sub{list-style:none;padding:2px 0 4px 14px;font-size:15px}
+.vraaglijst .sub li{padding:2px 0}
+@media (min-width:700px){.kolommen{columns:2;column-gap:56px}.kolommen>li{break-inside:avoid}}
+@media (min-width:1040px){.kolommen{columns:3}}
