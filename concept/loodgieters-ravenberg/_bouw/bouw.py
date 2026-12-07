@@ -6,6 +6,9 @@ from data import DIENSTEN, px
 from blogs1 import BLOGS1
 from blogs2 import BLOGS2
 BLOGS = BLOGS1 + BLOGS2
+from blogs_extra1 import EXTRA1
+from blogs_extra2 import EXTRA2
+for _b in BLOGS: _b['secties'] = list(_b['secties']) + [list(x) for x in {**EXTRA1, **EXTRA2}[_b['slug']]]
 BL = {b['slug']: b for b in BLOGS}
 BLOGDATUM = '2026-12-07'
 from data2 import NIEUWE_DIENSTEN, PROV, ALGEMENE_VRAGEN, KOSTEN_OPBOUW, KOSTEN_WIE, KOSTEN_TIPS
