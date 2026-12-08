@@ -374,7 +374,11 @@ def waterbedrijf(p):
     if pr == 'Noord-Holland': return 'Waternet' if g in ('Amsterdam', 'Amstelveen', 'Diemen', 'Ouder-Amstel', 'Heemstede') else '' if g in ('Hilversum', 'Gooise Meren', 'Huizen', 'Laren', 'Blaricum', 'Wijdemeren', 'Haarlemmermeer', 'Aalsmeer', 'Uithoorn') else 'PWN'
     return ZH_WATER.get(g, '')
 def opsom(l): return l[0] if len(l) == 1 else ', '.join(l[:-1]) + ' en ' + l[-1]
-def kies(p, n): return (sum(ord(c) for c in p['slug']) + len(p['slug'])) % n
+# variant per plaats: plaatsen in dezelfde gemeente krijgen altijd een andere formulering dan hun buren
+_RANG = {}
+for _g in sorted({q['gem'] for q in PL}):
+    for _i, _q in enumerate(sorted((q for q in PL if q['gem'] == _g), key=lambda q: q['slug'])): _RANG[_q['slug']] = _i
+def kies(p, n): return (sum(ord(c) for c in p['gem']) + _RANG[p['slug']] * (1 if n < 4 else 3)) % n
 def gelijk(a, b): return re.sub(r'[^a-z]', '', a.lower()) == re.sub(r'[^a-z]', '', b.lower())
 def plaatszinnen(p):
     naam, nab, k, prov, gem = p['naam'], p['nabij'], p['km'], p['prov'], p['gem']
@@ -530,8 +534,8 @@ def wijk(slug, w):
     kopje, alle, blogs = SOORT[soort]
     # drie van de vijf punten, per wijk een andere combinatie
     rang = [x[0] for x in WIJKEN[slug] if x[1] == soort].index(wn)
-    start = (zlib.crc32(slug.encode()) + 2 * rang) % len(alle)
-    punten = [alle[(start + i) % len(alle)] for i in range(3)]
+    start = (zlib.crc32(slug.encode()) + 3 * rang) % len(alle)
+    punten = [alle[(start + i) % len(alle)] for i in range(3)]   # binnen één stad schuift elke wijk drie punten op
     tel = f'{p["net"]} XXX XX XX'
     langste = max(len(x) for x in re.split(r'[ -]', vol)); lang = 'xl' if langste >= 15 or len(vol) > 30 else 'lang' if langste >= 12 or len(vol) > 22 else ''
     bu = ''.join(f'<span>{E(b)}</span>' for b in buurten)

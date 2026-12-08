@@ -180,3 +180,26 @@ SOORT = {
    ('Oud en nieuw aan elkaar', 'Koper op staal, pvc op gres: op de overgang tussen oud en nieuw ontstaan de meeste lekken. Daar kijken we het eerst.')],
    ['lekkage-in-de-muur-herkennen', 'loden-leidingen', 'riool-verstopt-gemeente-of-eigenaar']),
 }
+
+# extra aandachtspunten per bouwperiode, zodat twee wijken uit dezelfde tijd niet dezelfde drie punten krijgen
+_EXTRA = {
+ 'oud': [('Monumenten', 'Aan een monument mag niet alles. Leidingen leggen we zo dat balken en stucwerk heel blijven, en zo nodig in het zicht.'),
+         ('Stijgleidingen in schoorstenen', 'Oude rookkanalen zijn later gebruikt als koker voor leidingen. Handig, maar moeilijk bereikbaar als er iets lekt.'),
+         ('Regenwater binnendoor', 'Bij dicht op elkaar gebouwde panden loopt de regenpijp soms door het huis. Een verstopping daarin geeft waterschade binnen.')],
+ 'vooroorlogs': [('Kelderkasten en kruipruimtes', 'De watermeter zit vaak in een kelderkast onder de trap. Daar begint ook het oudste stuk leiding van het huis.'),
+                 ('Granito en oude tegels', 'Een granito vloer of oude tegels wilt u heel houden. We zoeken een lek daarom eerst met meetapparatuur.'),
+                 ('Aanbouwen', 'Keuken en badkamer zitten vaak in een latere aanbouw. De afvoer daarvan sluit met een bocht aan op de oude leiding, en daar loopt het vast.')],
+ 'naoorlogs': [('Leidingkokers', 'Water, afvoer en verwarming lopen samen door een koker van boven naar beneden. Bij werk daaraan is afstemming met de buren nodig.'),
+               ('Betonnen vloeren', 'Afvoeren zijn in het beton gestort. Een toilet of douche verplaatsen kan daardoor niet zonder een verhoogde vloer.'),
+               ('Vernieuwde blokken', 'Waar een blok is gerenoveerd, zijn de leidingen in de woning nieuw maar de standleiding soms niet. Daar ontstaat het lek.')],
+ 'jaren70': [('Woonerven', 'Huizen staan in hofjes met gedeelde paden. De rioolaansluiting loopt soms onder het pad of de tuin van de buren door.'),
+             ('Expansievat en radiatoren', 'Radiatoren uit de bouwtijd roesten van binnen. Het slib komt in de ketel en geeft geluid en storingen.'),
+             ('Dakdoorvoeren', 'De ontluchting van het riool gaat door het dak. Is die doorvoer verstopt of lek, dan ruikt u het in huis.')],
+ 'nieuwbouw': [('Verdelers', 'Vloerverwarming en soms ook de waterleiding komen samen in een verdeler. Daar zitten de afsluiters en de meeste koppelingen.'),
+               ('Ventilatie en vocht', 'Nieuwe huizen zijn luchtdicht. Vocht van een klein lek kan niet weg en geeft snel schimmel. Wacht dus niet te lang.'),
+               ('Garantie van de bouwer', 'Is de woning jonger dan zes jaar, dan valt een gebrek soms onder de garantie van de bouwer. Ons rapport helpt bij de melding.')],
+ 'gemengd': [('Splitsing en samenvoeging', 'Woningen zijn hier gesplitst of juist samengevoegd. Leidingen lopen daardoor door ruimtes waar u ze niet verwacht.'),
+             ('Winkels en horeca beneden', 'Onder woningen zit vaak een winkel of restaurant. Die lozen op dezelfde afvoer, met meer vet en meer kans op verstopping.'),
+             ('Verschillende eigenaren', 'Huur, koop en VvE lopen door elkaar. We zoeken eerst uit wie opdracht moet geven voordat het werk begint.')],
+}
+SOORT = {k: (v[0], v[1] + _EXTRA[k], v[2]) for k, v in SOORT.items()}
