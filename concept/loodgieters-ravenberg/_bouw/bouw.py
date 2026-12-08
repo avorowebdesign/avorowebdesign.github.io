@@ -911,7 +911,7 @@ def overzicht():
     items = [('Home', 'index.html'), ("Alle pagina's", 'overzicht.html')]
     a = lambda u, t: f'<li><a href="{u}">{t}</a></li>'
     alg = a('index.html', 'Home') + a('diensten.html', 'Diensten') + a('werkgebied.html', 'Werkgebied') + a('kosten.html', 'Kosten en tarieven') + a('vragen.html', 'Veelgestelde vragen') + a('blog.html', 'Blog') + a('over-ons.html', 'Over ons') + a('contact.html', 'Contact en offerte') + a('privacy.html', 'Privacy') + a('voorwaarden.html', 'Voorwaarden')
-    dn = ''.join(a(d['slug'] + '.html', d['naam']) for d in DIENSTEN)
+    dn = ''.join(f'<li><a href="{d["slug"]}.html">{d["naam"]}</a><ul class="sub">' + ''.join(a(dslink(d['slug'], s), PX[s]['naam']) for s in WIJKEN) + '</ul></li>' for d in DIENSTEN)
     bl = ''.join(a(bloglink(b['slug']), E(b['titel'])) for b in BLOGS)
     def plaats(s):
         w = ''
@@ -921,7 +921,7 @@ def overzicht():
     return head('overzicht.html', "Alle pagina's op een rij | Ravenberg Loodgieters", "Overzicht van alle pagina's van Ravenberg Loodgieters: diensten, kosten, blog en alle provincies, plaatsen en wijken waar we werken.",
                 [kruimel_schema(items)]) + kop('overzicht') + '<main id="inhoud">' + tkop(items, "Alle pagina's", 'Alles op een rij: de diensten, het blog en elke provincie, plaats en wijk waar we werken.') + f'''
 <section class="sectie sectie-wit"><div class="wrap">
-<div class="gebied"><div class="prov"><h2 class="vh">Algemeen en diensten</h2><h3>Algemeen</h3><ul class="vraaglijst">{alg}</ul></div><div class="prov"><h3><a href="diensten.html">Diensten</a></h3><ul class="vraaglijst">{dn}</ul></div></div>
+<div class="gebied"><div class="prov"><h2 class="vh">Algemeen en diensten</h2><h3>Algemeen</h3><ul class="vraaglijst">{alg}</ul></div><div class="prov"><h3><a href="diensten.html">Diensten</a></h3><p class="klein">Per dienst ook een pagina voor de 15 grootste steden.</p><ul class="vraaglijst kolommen">{dn}</ul></div></div>
 </div></section>
 <section class="sectie"><div class="wrap">
 <div class="kopblok"><h2 class="kap">Blog</h2></div>
