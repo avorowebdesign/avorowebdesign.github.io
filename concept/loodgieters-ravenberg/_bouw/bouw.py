@@ -21,6 +21,7 @@ PL.sort(key=lambda p: -p['n'])
 from wijken import WIJKEN, SOORT
 from dienststad import DS
 from dienststad2 import P2, INTRO2, VR2
+from dienststad3 import EIGEN
 for _p in PL:
     if _p['slug'] in WIJKEN: _p['wijken'] = [w[0] for w in WIJKEN[_p['slug']]]
 STEDEN = [(p['naam'], p['slug'], p['prov'], p['net'], p['wijken'], p['buren'], p['zin']) for p in PL]
@@ -232,6 +233,8 @@ TARIEF = '''<dl class="tarief">
 
 GESCHREVEN = []
 def schrijf(naam, inhoud):
+    # in de gemeente Amsterdam beheert Waternet het riool; meldingen gaan daarheen
+    for _a, _b in (('meldt u dat bij de gemeente Amsterdam', 'meldt u dat bij Waternet, dat in Amsterdam het riool beheert'), ('Het riool onder de straat is van de gemeente Amsterdam', 'Het riool onder de straat wordt in Amsterdam beheerd door Waternet'), ('daarna de gemeente Amsterdam', 'daarna Waternet, dat in Amsterdam het riool beheert'), ('<dd>Gemeente Amsterdam</dd>', '<dd>Waternet</dd>')): inhoud = inhoud.replace(_a, _b)
     if LIVE and 'avoro' in inhoud.lower(): raise SystemExit('AVORO staat nog in ' + naam)
     pad = os.path.join(UIT, ROUTES[naam], 'index.html')
     os.makedirs(os.path.dirname(pad), exist_ok=True)
@@ -585,12 +588,14 @@ def dienststad(d, slug):
     key = dslink(d['slug'], slug); h1 = F(x['h1'])
     items = [('Home', 'index.html'), ('Diensten', 'diensten.html'), (d['naam'], d['slug'] + '.html'), (s, key)]
     tel = f'{p["net"]} XXX XX XX'
+    eigen = f'<p>{E(EIGEN[(d["slug"], slug)])}</p>' if (d['slug'], slug) in EIGEN else ''
     groepen = {}
     for w in WIJKEN[slug]: groepen.setdefault(w[1], []).append(w)
     eerste = lambda w: re.split(r'(?<=[.!?]) ', w[2])[0]   # alleen de eerste zin: die is zonder de rest te volgen
     rijen = ''.join(f'<h3>{SOORT[so][0]}</h3><p>{E(zin(so))}</p><ul>' + ''.join(f'<li><a href="{wijklink(slug, w[0])}">{E(w[0])}</a>: {E(eerste(w))}</li>' for w in ws) + '</ul>' for so, ws in groepen.items())
     vr = [(F(q), F(a)) for q, a in [x['vr'], VR2[d['slug']]][(i // 2 + j) % 2]]
-    feiten = [('Lokaal nummer', f'<span class="leeg">{tel}</span>'), ('Stad', f'<a href="{stadlink(slug)}">Loodgieter {s}</a>'), ('Riool onder de straat', 'Gemeente ' + E(g)), ('Dienst', f'<a href="{d["slug"]}.html">Alles over {d["naam"].lower()}</a>')]
+    if slug == 'amsterdam': vr = [(q, a.replace('bij de gemeente Amsterdam', 'bij Waternet, dat in Amsterdam het riool beheert').replace('van de gemeente Amsterdam', 'van Waternet')) for q, a in vr]
+    feiten = [('Lokaal nummer', f'<span class="leeg">{tel}</span>'), ('Stad', f'<a href="{stadlink(slug)}">Loodgieter {s}</a>'), ('Riool onder de straat', 'Waternet' if slug == 'amsterdam' else 'Gemeente ' + E(g)), ('Dienst', f'<a href="{d["slug"]}.html">Alles over {d["naam"].lower()}</a>')]
     if wb: feiten.insert(3, ('Drinkwater', wb))
     fl = ''.join(f'<div><dt>{k}</dt><dd>{v}</dd></div>' for k, v in feiten)
     andere = ''.join(f'<a href="{dslink(o["slug"], slug)}">{F(DS[o["slug"]]["h1"])}</a>' for o in DIENSTEN if o['slug'] != d['slug'])
@@ -602,7 +607,7 @@ def dienststad(d, slug):
     return head(key, F(x['titel']) + ' | Ravenberg', F(x['meta']), [srv, kruimel_schema(items), faq_schema(vr)], fotosrc(d['foto'], True)) + kop('diensten') + '<main id="inhoud">' + pkop(items, f'<span class="{lang}">{h1}</span>', F(intro), d['foto'], d['alt'], f'Foto: {d["naam"].lower()}', tel) + f'''
 <section class="sectie sectie-wit"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">{x["kop"]}</h2><p>{s} is niet overal hetzelfde gebouwd. De bouwperiode bepaalt wat er het vaakst misgaat.</p></div>
-<div class="tekst">{rijen}</div>
+<div class="tekst">{eigen}{rijen}</div>
 </div></section>
 <section class="sectie"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">Goed om te weten in {s}</h2><p>{E(p["zin"]) if p.get("zin") else ""}</p></div>
