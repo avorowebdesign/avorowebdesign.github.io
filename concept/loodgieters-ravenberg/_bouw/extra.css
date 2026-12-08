@@ -179,3 +179,6 @@
 .vraaglijst .sub li{padding:2px 0}
 @media (min-width:700px){.kolommen{columns:2;column-gap:56px}.kolommen>li{break-inside:avoid}}
 @media (min-width:1040px){.kolommen{columns:3}}
+
+/* lange woorden in artikelen mogen afbreken (bleek op 360px zonder eigen lettertype te breed) */
+.tekst,.artikel{overflow-wrap:anywhere}
