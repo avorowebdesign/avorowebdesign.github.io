@@ -20,6 +20,7 @@ PL = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'pl
 PL.sort(key=lambda p: -p['n'])
 from wijken import WIJKEN, SOORT
 from dienststad import DS
+from dienststad2 import P2, INTRO2, VR2
 for _p in PL:
     if _p['slug'] in WIJKEN: _p['wijken'] = [w[0] for w in WIJKEN[_p['slug']]]
 STEDEN = [(p['naam'], p['slug'], p['prov'], p['net'], p['wijken'], p['buren'], p['zin']) for p in PL]
@@ -577,13 +578,18 @@ def dslink(dslug, sslug): return f'ds-{dslug}-{sslug}.html'
 def dienststad(d, slug):
     x = DS[d['slug']]; p = PX[slug]; s = p['naam']; prov = p['prov']; g = p['gem']; wb = waterbedrijf(p)
     F = lambda t: t.format(s=s, g=g)
+    # per stad een andere formulering: i = volgnummer van de stad, j = volgnummer van de dienst
+    i = list(WIJKEN).index(slug); j = [o['slug'] for o in DIENSTEN].index(d['slug']); SO = list(SOORT)
+    zin = lambda so: ([x['p'][so]] + P2[d['slug']][so])[(i + j + SO.index(so) * (1 + i // 3)) % 3]
+    intro = [x['intro'], INTRO2[d['slug']]][(i + j) % 2]
     key = dslink(d['slug'], slug); h1 = F(x['h1'])
     items = [('Home', 'index.html'), ('Diensten', 'diensten.html'), (d['naam'], d['slug'] + '.html'), (s, key)]
     tel = f'{p["net"]} XXX XX XX'
     groepen = {}
     for w in WIJKEN[slug]: groepen.setdefault(w[1], []).append(w)
-    rijen = ''.join(f'<h3>{SOORT[so][0]}</h3><p>{E(x["p"][so])}</p><p class="klein">In ' + ', '.join(f'<a href="{wijklink(slug, w[0])}">{E(w[0])}</a>' for w in ws) + f', met buurten als {E(opsom([b for w in ws for b in w[3][:2]][:5]))}.</p>' for so, ws in groepen.items())
-    vr = [(F(q), F(a)) for q, a in x['vr']]
+    eerste = lambda w: re.split(r'(?<=[.!?]) ', w[2])[0]   # alleen de eerste zin: die is zonder de rest te volgen
+    rijen = ''.join(f'<h3>{SOORT[so][0]}</h3><p>{E(zin(so))}</p><ul>' + ''.join(f'<li><a href="{wijklink(slug, w[0])}">{E(w[0])}</a>: {E(eerste(w))}</li>' for w in ws) + '</ul>' for so, ws in groepen.items())
+    vr = [(F(q), F(a)) for q, a in [x['vr'], VR2[d['slug']]][(i // 2 + j) % 2]]
     feiten = [('Lokaal nummer', f'<span class="leeg">{tel}</span>'), ('Stad', f'<a href="{stadlink(slug)}">Loodgieter {s}</a>'), ('Riool onder de straat', 'Gemeente ' + E(g)), ('Dienst', f'<a href="{d["slug"]}.html">Alles over {d["naam"].lower()}</a>')]
     if wb: feiten.insert(3, ('Drinkwater', wb))
     fl = ''.join(f'<div><dt>{k}</dt><dd>{v}</dd></div>' for k, v in feiten)
@@ -593,7 +599,7 @@ def dienststad(d, slug):
     bll = ''.join(f'<li><a href="{bloglink(b["slug"])}">{E(b["titel"])}</a></li>' for b in bl)
     srv = {"@type": "Service", "@id": BASIS + key + '#dienst', "name": h1, "serviceType": d['naam'], "provider": {"@id": BASIS + "#bedrijf"}, "areaServed": {"@type": "City", "name": s}, "url": BASIS + key}
     langste = max(len(w) for w in re.split(r'[ -]', h1)); lang = 'xl' if langste >= 12 or len(h1) > 24 else 'lang'
-    return head(key, F(x['titel']) + ' | Ravenberg', F(x['meta']), [srv, kruimel_schema(items), faq_schema(vr)], fotosrc(d['foto'], True)) + kop('diensten') + '<main id="inhoud">' + pkop(items, f'<span class="{lang}">{h1}</span>', F(x['intro']), d['foto'], d['alt'], f'Foto: {d["naam"].lower()}', tel) + f'''
+    return head(key, F(x['titel']) + ' | Ravenberg', F(x['meta']), [srv, kruimel_schema(items), faq_schema(vr)], fotosrc(d['foto'], True)) + kop('diensten') + '<main id="inhoud">' + pkop(items, f'<span class="{lang}">{h1}</span>', F(intro), d['foto'], d['alt'], f'Foto: {d["naam"].lower()}', tel) + f'''
 <section class="sectie sectie-wit"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">{x["kop"]}</h2><p>{s} is niet overal hetzelfde gebouwd. De bouwperiode bepaalt wat er het vaakst misgaat.</p></div>
 <div class="tekst">{rijen}</div>

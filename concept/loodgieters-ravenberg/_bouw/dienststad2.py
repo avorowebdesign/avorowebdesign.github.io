@@ -1,0 +1,88 @@
+"""Tweede en derde formulering per dienst en bouwperiode, een tweede intro en een tweede set vragen.
+Zo krijgen twee steden met dezelfde bouwperiodes niet dezelfde tekst."""
+P2 = {
+ 'lekkage': {
+  'oud': ['Achter lambrisering en onder oude balken loopt water meters weg voordat u het ziet. De vlek zit zelden onder het lek.', 'Eeuwenoude panden zijn vaak gesplitst. Bij een lek zoeken we eerst uit welke woning en welke leiding het is.'],
+  'vooroorlogs': ['Etagewoningen delen hun standleidingen. Een lek op de tweede verdieping komt beneden uit het plafond.', 'Gietijzeren afvoeren van een eeuw oud lekken bij de verbindingen. Dat merkt u alleen na gebruik van water.'],
+  'naoorlogs': ['Stalen waterleidingen uit deze tijd roesten van binnenuit. Eerst zakt de druk, later komt het lek.', 'Betonvloeren laten water op een andere plek door dan waar het lek zit. Een vochtmeter wijst de weg.'],
+  'jaren70': ['Veel lekken zitten hier in de vloer, bij koppelingen van koper. De watermeter verraadt ze als alle kranen dicht staan.', 'Na veertig jaar laten gelijmde afvoeren los. Dat geeft een lek dat alleen na het douchen te zien is.'],
+  'nieuwbouw': ['Lekken zitten hier vaak achter de voorzetwand van het toilet of bij de verdeler. Die plekken controleren we als eerste.', 'Kitvoegen in inloopdouches zijn de zwakke plek. Water trekt onder de tegels door naar de ruimte ernaast.'],
+  'gemengd': ['Per straat verschilt wat er in de muur zit. We vragen naar het bouwjaar en naar wat er verbouwd is.', 'Na een verbouwing lopen leidingen anders dan u denkt. Daarom meten we voordat er iets opengaat.']},
+ 'verstopping': {
+  'oud': ['Oude afvoeren zijn smal en maken scherpe bochten. Papier en doekjes blijven daar hangen.', 'Panden zijn in appartementen verdeeld die samen één afvoer gebruiken. Die raakt sneller vol.'],
+  'vooroorlogs': ['Boven- en benedenwoningen lozen op dezelfde leiding. Borrelt het beneden als boven de wc wordt doorgetrokken, dan zit de prop gezamenlijk.', 'Keukenafvoeren lopen hier lang en bijna vlak onder de vloer. Vet stolt onderweg.'],
+  'naoorlogs': ['In flats zit de verstopping vaak in de liggende leiding in de kelder. De onderste woning merkt het als eerste.', 'Afvoeren van zestig jaar oud zijn van binnen ruw geworden. Vuil hecht daar makkelijker aan.'],
+  'jaren70': ['Bij woonerven loopt de afvoer soms via de tuin van de buren. Dan is het een gezamenlijke leiding.', 'Na veertig jaar hebben boomwortels de weg naar de afvoer gevonden. Dat ziet u pas met een camera.'],
+  'nieuwbouw': ['Spaarknoppen geven weinig water. In een lange afvoer blijft papier dan liggen.', 'Bouwresten zoals cement en tegellijm in de afvoer geven jaren later nog verstoppingen.'],
+  'gemengd': ['Oude en nieuwe buizen zijn hier aan elkaar gezet. Op de overgang blijft vuil haken.', 'Waar winkels en horeca onder woningen zitten, komt vet in de gezamenlijke afvoer.']},
+ 'riolering': {
+  'oud': ['Onder oude panden liggen riolen die niet op tekening staan. Een camera brengt ze in beeld.', 'Smalle straten en kelders maken graven lastig. We kijken eerst wat van binnenuit kan.'],
+  'vooroorlogs': ['Onder rijen van vier of zes woningen ligt vaak één gezamenlijke leiding door de achtertuinen.', 'De overgang van de oude gresbuis naar nieuw pvc is de plek waar het meestal verzakt.'],
+  'naoorlogs': ['Flats hebben een grondleiding onder het hele blok. Herstel loopt dan via de VvE of de corporatie.', 'Op slappe grond zakken leidingen met de tuin mee, terwijl het huis blijft staan.'],
+  'jaren70': ['Pvc van de eerste generatie is dunner dan wat er nu wordt gebruikt. Onder een oprit drukt het soms plat.', 'Veel woningen hebben een ontstoppingsputje bij de erfgrens. Daarmee zien we snel aan welke kant het zit.'],
+  'nieuwbouw': ['De grond klinkt de eerste jaren na de bouw in. Daardoor breekt de aansluiting bij de gevel.', 'Regenwater gaat hier vaak naar een wadi of sloot. Een afvoer die daarop is aangesloten mag geen afvalwater krijgen.'],
+  'gemengd': ['Een deel van de straten heeft al een gescheiden riool, een ander deel niet. Dat bepaalt wat u mag aansluiten.', 'Bij vernieuwde straten is het gemeenteriool nieuw, maar de leiding op uw eigen terrein niet.']},
+ 'cv-ketel': {
+  'oud': ['Dikke muren en hoge plafonds vragen veel van de ketel. Te lage druk merkt u het eerst op de bovenste verdieping.', 'Radiatoren en leidingen zijn hier vaak in delen aangelegd. Inregelen voorkomt koude kamers.'],
+  'vooroorlogs': ['Oude gietijzeren radiatoren houden veel slib vast. Dat komt in de ketel terecht en geeft geluid en storingen.', 'Bij een bovenwoning hangt de ketel in de keuken of op zolder, met een afvoer door het dak.'],
+  'naoorlogs': ['Blokverwarming komt hier nog voor. Dan regelt de VvE of verhuurder de ketel en doet u alleen de radiatoren.', 'Een oude moederhaard of gevelkachel is hier vaak vervangen door een combiketel. De leidingen zijn van later datum.'],
+  'jaren70': ['Cv-leidingen liggen in de vloer. Zakt de druk steeds, dan zit daar meestal het lek.', 'De eerste hr-ketels zijn hier al een of twee keer vervangen. Het expansievat is dan vaak vergeten.'],
+  'nieuwbouw': ['Vloerverwarming reageert traag. Een koude kamer komt vaker door de instelling van de verdeler dan door een storing.', 'Bij stadsverwarming is de afleverset van de leverancier. Alles daarachter is van u.'],
+  'gemengd': ['Het ene blok heeft een eigen ketel, het andere stadsverwarming. We vragen het eerst na.', 'In verbouwde panden hangt de ketel soms op een onhandige plek. Onderhoud vraagt dan meer tijd.']},
+ 'kranen-sanitair': {
+  'oud': ['Scheve muren en houten vloeren: een wastafel of toilet plaatsen vraagt hier om maatwerk.', 'Oude koperen en loden aanvoerleidingen vervangen we mee als we er toch bij zijn.'],
+  'vooroorlogs': ['Toiletten staan hier vaak nog op een loden of gietijzeren afvoer. Bij vervanging maken we een nieuwe aansluiting.', 'Kleine badkamers vragen om passend sanitair. We meten eerst wat er kan.'],
+  'naoorlogs': ['Douchecellen uit de bouwtijd zijn klein en de afvoer zit vast in het beton. Verplaatsen kan niet altijd.', 'Kranen op een stalen leiding zitten vaak vastgeroest. Losmaken vraagt geduld en soms een nieuw stuk leiding.'],
+  'jaren70': ['Opbouwreservoirs van veertig jaar oud lopen door. Onderdelen zijn er meestal nog, anders plaatsen we een nieuw reservoir.', 'Thermostaatkranen uit deze jaren zitten vol kalk. Vervangen is dan beter dan repareren.'],
+  'nieuwbouw': ['Inbouwreservoirs gaan lang mee, maar de rubbers niet. Die vervangen we via de bedieningsplaat.', 'Regendouches en inbouwkranen hebben een eigen binnenwerk per merk. Noteer het merk voordat u belt.'],
+  'gemengd': ['In de ene woning een granito wasbak, in de andere een hangend toilet. We vragen eerst wat er hangt.', 'Bij een nieuwe badkamer in een oud huis sluiten we aan op wat er ligt, of leggen we nieuwe leidingen.']},
+ 'lekdetectie': {
+  'oud': ['Stucplafonds op riet en houten balken verbergen een lek lang. Vocht meten gaat sneller dan zoeken.', 'In panden met meerdere eigenaren legt een rapport vast waar het lek zat en van wie de leiding is.'],
+  'vooroorlogs': ['Leidingen lopen tussen de balklagen. Met een endoscoop kijken we ertussen via een klein gaatje.', 'Een vochtplek bij de schoorsteen of gevel is niet altijd een leiding. We sluiten eerst regenwater uit.'],
+  'naoorlogs': ['In een portiek kan het water van drie kanten komen. We testen de woningen een voor een.', 'Leidingkokers lopen van boven naar beneden door de flat. Een lek daarin vinden we met een camera.'],
+  'jaren70': ['Loopt de watermeter terwijl alles dicht is, dan zit het lek aan de drinkwaterkant. Zakt de ketel, dan aan de cv-kant.', 'In de kruipruimte zien we of er water uit een leiding komt of dat het grondwater is.'],
+  'nieuwbouw': ['Leidingen liggen in mantelbuizen in het beton. Soms kan een lekke leiding erdoorheen vervangen worden zonder te hakken.', 'Bij een lek kort na oplevering legt ons rapport vast wat de oorzaak is. Dat helpt bij een garantieclaim.'],
+  'gemengd': ['Oude en nieuwe leidingen lopen door elkaar. We testen ze apart op druk.', 'In verbouwde panden zitten dode leidingen die nog onder druk staan. Die sporen we op en sluiten we af.']},
+ 'spoed': {
+  'oud': ['Parkeren en bereikbaarheid vragen in de binnenstad extra tijd. Zeg aan de telefoon hoe we het best bij u komen.', 'In een gesplitst pand heeft elke woning een eigen afsluiter, maar niet altijd op een logische plek.'],
+  'vooroorlogs': ['Bij een bovenwoning zit de hoofdkraan soms beneden bij de buren of in de gang. Spreek af wie erbij kan.', 'Oude stopkranen breken af als u er hard aan draait. Gaat hij niet, forceer dan niet en bel.'],
+  'naoorlogs': ['Komt er water uit het plafond, bel dan eerst aan bij de bovenburen. Vaak kan het daar al dicht.', 'De meterkast zit op de galerij of in het trappenhuis. Zoek de sleutel op voordat u hem nodig heeft.'],
+  'jaren70': ['Wasmachineslangen en flexibele slangen onder de wastafel zijn hier de meest voorkomende oorzaak van waterschade.', 'Staat de kruipruimte blank, schakel dan de stroom uit als er stopcontacten of een pomp in zitten.'],
+  'nieuwbouw': ['Een lek in de vloerverwarming stopt u door de ketel uit te zetten en de verdeler dicht te draaien.', 'Bij stadsverwarming belt u voor een lek aan de afleverset het storingsnummer van de leverancier.'],
+  'gemengd': ['Zeg aan de telefoon wat voor woning het is: appartement, rijtjeshuis of bovenwoning. Dan weten we wat we meenemen.', 'In een appartement boven een winkel of bedrijf is snel afsluiten extra belangrijk. Waarschuw ook de gebruiker beneden.']},
+ 'boiler': {
+  'oud': ['Kelders en zolders zijn hier de plek voor een boiler. We letten op vorst en op een goede afvoer voor het overdrukventiel.', 'Elektra in oude panden is niet altijd berekend op een grote boiler. We kijken eerst naar de groep in de meterkast.'],
+  'vooroorlogs': ['In een etagewoning is weinig ruimte. Een platte of liggende boiler past vaak wel in een kast of boven een deur.', 'Een keukenboiler scheelt hier meters koude leiding vanaf de ketel op zolder.'],
+  'naoorlogs': ['Veel flats hadden een huurboiler of geiser. Bij vervanging kijken we of die van u is of van de verhuurder.', 'Een badgeiser met een open afvoer hoort niet meer in een badkamer. We vervangen hem door een veilige oplossing.'],
+  'jaren70': ['Elektrische nachtstroomboilers uit deze tijd zijn groot en traag. Een nieuwe boiler is kleiner en zuiniger.', 'Zit er kalk in de boiler, dan hoort u hem borrelen en tikken. Ontkalken verlengt de levensduur.'],
+  'nieuwbouw': ['Een boilervat bij een warmtepomp heeft een anode die opraakt. Die controleren we bij het onderhoud.', 'Bij stadsverwarming komt het warme water uit de afleverset. Een extra boiler is alleen nodig voor een verre keuken.'],
+  'gemengd': ['Gas, stroom of warmtenet: de warmwatervoorziening verschilt hier per gebouw.', 'In verbouwde panden delen appartementen soms één boiler. Dan is een eigen boiler per woning de oplossing.']},
+}
+INTRO2 = {
+ 'lekkage': 'Druppelt het ergens of ziet u een vochtplek? In {s} sporen we het lek op, repareren we de leiding en krijgt u een beschrijving voor de verzekering.',
+ 'verstopping': 'Borrelt de afvoer of zakt het water niet meer weg? In {s} halen we de prop weg en zoeken we uit waardoor hij ontstond.',
+ 'riolering': 'Ruikt u rioollucht of komt er water omhoog uit een putje? In {s} inspecteren, reinigen en herstellen we de riolering op uw terrein.',
+ 'cv-ketel': 'Geeft de ketel een storingscode of blijven de radiatoren koud? In {s} lossen we storingen op en doen we onderhoud.',
+ 'kranen-sanitair': 'Van een lekkende keukenkraan tot een nieuw toilet: in {s} repareren en plaatsen we kranen en sanitair.',
+ 'lekdetectie': 'Een vochtplek zonder duidelijke oorzaak? In {s} vinden we het lek met meten in plaats van breken.',
+ 'spoed': 'Een gesprongen leiding of rioolwater in huis in {s}? Bel direct. We zeggen wat u nu kunt doen en wat het bezoek kost.',
+ 'boiler': 'Wordt het water niet meer warm of lekt de boiler? In {s} kijken we of repareren nog loont of dat vervangen beter is.',
+}
+VR2 = {
+ 'lekkage': [('Mijn watermeter in {s} loopt terwijl alles dicht staat. Is dat een lek?', 'Bijna zeker. Kijk eerst of het toilet doorloopt. Is dat niet zo, dan lekt er een leiding die u niet ziet.'),
+             ('Vergoedt de verzekering een lekkage?', 'Schade door een plotseling lek is meestal gedekt op de opstal- of inboedelverzekering. De reparatie van de leiding zelf vaak niet. Lees uw polis of bel uw verzekeraar.')],
+ 'verstopping': [('Het borrelt in de douche als ik de wc doortrek. Wat is dat?', 'Dan zit de verstopping niet in de wc, maar verderop in de afvoer. Een ontstopper helpt dan niet.'),
+                 ('Wie betaalt een verstopping in een huurwoning in {s}?', 'Kleine verstoppingen in uw eigen afvoer zijn meestal voor de huurder. Zit het in de gezamenlijke leiding of het riool, dan is de verhuurder aan zet.')],
+ 'riolering': [('Rioolwater komt omhoog in {s} bij een hoosbui. Wat kan ik doen?', 'Gebruik geen water meer en meld het bij de gemeente {g}. Een terugslagklep of pompput voorkomt dat het bij de volgende bui weer gebeurt.'),
+               ('Wat laat een camera-inspectie zien?', 'Scheuren, verzakkingen, wortels en verkeerde aansluitingen, met de afstand erbij. U krijgt de beelden en weet wat er hersteld moet worden.')],
+ 'cv-ketel': [('Mijn ketel in {s} verliest steeds druk. Hoe komt dat?', 'Dan lekt er ergens water, druppelt het overstortventiel of is het expansievat leeg. Steeds bijvullen is geen oplossing.'),
+              ('Repareren of vervangen?', 'Bij een ketel ouder dan vijftien jaar die steeds vaker in storing valt, zetten we beide naast elkaar. U beslist.')],
+ 'kranen-sanitair': [('Mijn toilet in {s} loopt door. Is dat erg?', 'Het kost ongemerkt veel water. Meestal is het kalk op de bodemklep of een vlotterkraan die niet sluit. Dat is snel verholpen.'),
+                     ('Kunnen jullie een inbouwkraan repareren?', 'Ja. Noteer het merk, dan nemen we het juiste binnenwerk mee.')],
+ 'lekdetectie': [('Moet er gebroken worden om een lek te vinden in {s}?', 'Meestal niet. We bepalen de plek met een vochtmeter, warmtebeeldcamera, microfoon of tracergas. Alleen daar gaat het open.'),
+                 ('Krijg ik een rapport?', 'Ja, met foto\'s, de plek van het lek, de oorzaak en het herstel. Verzekeraars en VvE\'s vragen daarom.')],
+ 'spoed': [('Wat doe ik in {s} tot de loodgieter er is?', 'Hoofdkraan dicht, stroom uit waar water bij elektra komt, water opvangen en foto\'s maken. Aan de telefoon lopen we het met u door.'),
+           ('Komen jullie ook \'s nachts in {s}?', 'Ja, we zijn dag en nacht bereikbaar. De toeslag voor de nacht hoort u vooraf.')],
+ 'boiler': [('Mijn boiler in {s} druppelt bij de trechter. Is dat normaal?', 'Tijdens het opwarmen wel: het water zet uit. Druppelt hij de hele dag, dan is het overdrukventiel aan vervanging toe.'),
+            ('Welke inhoud heb ik nodig?', 'Dat hangt af van het aantal bewoners en of u een bad heeft. Aan de telefoon rekenen we het met u uit.')],
+}
