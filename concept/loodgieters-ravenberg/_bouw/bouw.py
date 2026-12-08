@@ -285,7 +285,7 @@ def home():
 </section>
 {reviews_blok(REVIEWS[:9], wit=False)}
 <section class="sectie sectie-wit" id="werkwijze"><div class="wrap">
-<div class="kopblok"><h2 class="kap">Zo werken we</h2><p>Bij elke klus hetzelfde, of het nu drie uur 's nachts is of dinsdagmiddag.</p></div>
+<div class="kopblok"><h2 class="kap">Zo werken we</h2><p>Bij elke klus hetzelfde, overdag en 's nachts.</p></div>
 <ol class="stappen">
 <li><h3>U belt</h3><p>U krijgt direct een loodgieter aan de lijn, geen callcenter.</p></li>
 <li><h3>U hoort de prijs</h3><p>We bekijken het probleem en noemen de prijs voordat we beginnen.</p></li>
@@ -779,7 +779,7 @@ def vragen():
 def over():
     items = [('Home', 'index.html'), ('Over ons', 'over-ons.html')]
     return head('over-ons.html', 'Over Ravenberg Loodgieters: eigen vakmensen | Ravenberg', 'Ravenberg Loodgieters werkt met eigen loodgieters in vaste dienst. Dag en nacht bereikbaar, eerlijk over de prijs en netjes in uw huis. Lees hoe we werken.',
-                [kruimel_schema(items), {"@type": "AboutPage", "url": BASIS + "over-ons.html", "about": {"@id": BASIS + "#bedrijf"}}], ('media/team-1400.webp', 'media/team-640.webp 640w, media/team-740.webp 740w, media/team-1000.webp 1000w, media/team-1400.webp 1400w', '(min-width:1040px) 45vw, 100vw')) + kop('over') + '<main id="inhoud">' + pkop(items, 'Over ons', 'Ravenberg is een loodgietersbedrijf met eigen vakmensen. Geen callcenter en geen tussenpersonen, maar loodgieters die hun werk kennen en eerlijk zeggen wat er aan de hand is.', 'team', 'Het team van Ravenberg Loodgieters', 'Hier komt uw eigen teamfoto') + f'''
+                [kruimel_schema(items), {"@type": "AboutPage", "url": BASIS + "over-ons.html", "about": {"@id": BASIS + "#bedrijf"}}], ('media/team-1400.webp', 'media/team-640.webp 640w, media/team-740.webp 740w, media/team-1000.webp 1000w, media/team-1400.webp 1400w', '(min-width:1040px) 45vw, 100vw')) + kop('over') + '<main id="inhoud">' + pkop(items, 'Over ons', 'Ravenberg is een loodgietersbedrijf met eigen vakmensen. Onze loodgieters kennen hun werk en zeggen eerlijk wat er aan de hand is.', 'team', 'Het team van Ravenberg Loodgieters', 'Hier komt uw eigen teamfoto') + f'''
 <section class="sectie sectie-wit"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">Wie we zijn</h2></div>
 <div class="tekst">
@@ -792,7 +792,7 @@ def over():
 </div>
 </div></section>
 <section class="sectie"><div class="wrap">
-<div class="kopblok"><h2 class="kap">Zo werken we</h2><p>Bij elke klus hetzelfde, of het nu drie uur 's nachts is of dinsdagmiddag.</p></div>
+<div class="kopblok"><h2 class="kap">Zo werken we</h2><p>Bij elke klus hetzelfde, overdag en 's nachts.</p></div>
 <ol class="stappen"><li><h3>U belt</h3><p>U krijgt direct een loodgieter aan de lijn, geen callcenter.</p></li><li><h3>U hoort de prijs</h3><p>We bekijken het probleem en noemen de prijs voordat we beginnen.</p></li><li><h3>Opgelost</h3><p>We testen of alles werkt en laten de ruimte netjes achter.</p></li></ol>
 </div></section>
 {reviews_blok(REVIEWS, 'Alle reviews', alle=True, wit=True)}

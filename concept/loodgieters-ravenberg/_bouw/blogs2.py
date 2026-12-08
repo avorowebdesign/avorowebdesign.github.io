@@ -39,7 +39,7 @@ BLOGS2 = [
   verwant=['kalk-en-hard-water', 'geen-warm-water', 'lage-waterdruk']),
 
  dict(slug='geen-warm-water', dienst='cv-ketel', titel='Geen warm water: wat u zelf kunt controleren', kort='Blijft het water koud? Loop eerst deze controles langs voor de cv-ketel, de boiler en de kraan. Vaak is het in vijf minuten opgelost.',
-  intro='Geen warm water is vervelend, maar lang niet altijd een dure storing. Begin met één vraag: is het bij alle kranen koud, of bij één? Is het bij één kraan, dan ligt het aan die kraan. Is het overal, dan kijkt u naar het toestel.',
+  intro='Geen warm water is lang niet altijd een dure storing. Begin met één vraag: is het bij alle kranen koud, of bij één? Is het bij één kraan, dan ligt het aan die kraan. Is het overal, dan kijkt u naar het toestel.',
   secties=[
    ('Alleen bij één kraan koud', 'Een thermostaatkraan in de douche heeft een beveiliging die vast kan gaan zitten door kalk. Draai de temperatuurknop een paar keer helemaal heen en weer. Helpt dat niet, dan is het binnenwerk verkalkt. Bij een mengkraan kan het stopkraantje van de warme leiding dichtstaan.'),
    ('U heeft een cv-ketel', '1. Kijk op het display. Staat er een storingscode, zoek die dan op in de handleiding.\n2. Controleer de druk. Onder 1 bar schakelt de ketel uit. [[b:cv-ketel-bijvullen|Vul dan bij]].\n3. Druk één keer op de resetknop. Blijft de storing terugkomen, reset dan niet opnieuw.\n4. Wordt de verwarming wel warm maar het kraanwater niet, dan is de driewegklep of de warmtewisselaar de oorzaak. Dat is werk voor een monteur.'),

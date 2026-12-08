@@ -30,7 +30,7 @@ P2 = {
   'nieuwbouw': ['Vloerverwarming reageert traag. Een koude kamer komt vaker door de instelling van de verdeler dan door een storing.', 'Bij stadsverwarming is de afleverset van de leverancier. Alles daarachter is van u.'],
   'gemengd': ['Het ene blok heeft een eigen ketel, het andere stadsverwarming. We vragen het eerst na.', 'In verbouwde panden hangt de ketel soms op een onhandige plek. Onderhoud vraagt dan meer tijd.']},
  'kranen-sanitair': {
-  'oud': ['Scheve muren en houten vloeren: een wastafel of toilet plaatsen vraagt hier om maatwerk.', 'Oude koperen en loden aanvoerleidingen vervangen we mee als we er toch bij zijn.'],
+  'oud': ['Scheve muren en houten vloeren: een wastafel of toilet plaatsen moet hier op maat worden gemaakt.', 'Oude koperen en loden aanvoerleidingen vervangen we mee als we er toch bij zijn.'],
   'vooroorlogs': ['Toiletten staan hier vaak nog op een loden of gietijzeren afvoer. Bij vervanging maken we een nieuwe aansluiting.', 'Kleine badkamers vragen om passend sanitair. We meten eerst wat er kan.'],
   'naoorlogs': ['Douchecellen uit de bouwtijd zijn klein en de afvoer zit vast in het beton. Verplaatsen kan niet altijd.', 'Kranen op een stalen leiding zitten vaak vastgeroest. Losmaken vraagt geduld en soms een nieuw stuk leiding.'],
   'jaren70': ['Opbouwreservoirs van veertig jaar oud lopen door. Onderdelen zijn er meestal nog, anders plaatsen we een nieuw reservoir.', 'Thermostaatkranen uit deze jaren zitten vol kalk. Vervangen is dan beter dan repareren.'],
