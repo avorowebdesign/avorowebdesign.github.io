@@ -182,3 +182,6 @@
 
 /* lange woorden in artikelen mogen afbreken (bleek op 360px zonder eigen lettertype te breed) */
 .tekst,.artikel{overflow-wrap:anywhere}
+
+/* blogtitels zijn lang: kleinere kop dan op de andere pagina's */
+body:has(.artikel) .pkop h1{font-size:clamp(38px,9vw,68px)}
