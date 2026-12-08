@@ -19,6 +19,8 @@ PV = {p['naam']: p for p in PROV}
 PL = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'plaatsen.json'), encoding='utf-8'))
 PL.sort(key=lambda p: -p['n'])
 from wijken import WIJKEN, SOORT
+from wijken2 import W2
+from plaatsen2 import PL2
 from dienststad import DS
 from dienststad2 import P2, INTRO2, VR2
 from dienststad3 import EIGEN
@@ -416,7 +418,7 @@ def stad(s):
     srv = {"@type": "Service", "@id": BASIS + stadlink(slug) + '#dienst', "name": f"Loodgieter {naam}", "serviceType": "Loodgieter", "provider": {"@id": BASIS + "#bedrijf"},
            "areaServed": {"@type": "City", "name": naam, "containedInPlace": {"@type": "AdministrativeArea", "name": prov}}, "url": BASIS + stadlink(slug)}
     foto = '29226620'
-    eigen = (f'<p>{E(zin)}</p>' if zin else '') + (f'<p>{E(plaatszinnen(p))}</p>' if plaatszinnen(p) else '')
+    eigen = (f'<p>{E(PL2[naam])}</p>' if naam in PL2 else '') + (f'<p>{E(zin)}</p>' if zin else '') + (f'<p>{E(plaatszinnen(p))}</p>' if plaatszinnen(p) else '')
     wijkblok = (f'<div class="kopblok"><h2 class="kap">Wijken in {naam}</h2></div><div class="chips">{wk}</div>' if wk else '') + (f'<div class="kopblok"{" style=margin-top:28px" if wk else ""}><h2 class="kap">Dorpen bij {naam}</h2></div><div class="chips">{dp}</div>' if dp else '')
     return head(stadlink(slug), f'Loodgieter {naam}, dag en nacht bereikbaar | Ravenberg', f'Loodgieter nodig in {naam}? Ravenberg helpt bij lekkage, verstopping en cv-storingen. Dag en nacht bereikbaar, u hoort vooraf de prijs.',
                 [srv, kruimel_schema(items), faq_schema(vr)], fotosrc(foto, True)) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, f'Loodgieter <span class="{lang}" style="display:block">{naam}</span>', [f'Lekkage, verstopping of een cv-storing in {naam}? Bel het lokale nummer. Onze loodgieters komen dag en nacht, en u hoort vooraf wat het kost.', f'Een lek, een verstopte afvoer of geen warm water in {naam}? We zijn dag en nacht bereikbaar op het lokale nummer. De prijs hoort u vooraf.', f'Heeft u in {naam} een loodgieter nodig? Bel ons, ook in de avond en het weekend. U weet vooraf wat het kost.'][kies(p, 3) - 2], foto, f'Loodgieter monteert een leiding in een woning in {naam}', f'Foto: loodgieter in {naam}', tel) + f'''
@@ -556,7 +558,7 @@ def wijk(slug, w):
                 [srv, kruimel_schema(items), faq_schema(vr)], fotosrc(foto, True)) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, f'Loodgieter <span class="{lang}" style="display:block">{vol}</span>', zin, foto, f'Loodgieter aan het werk in {vol}', f'Foto: loodgieter in {wn}', tel) + f'''
 <section class="sectie sectie-wit"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">Wat we in {wt} tegenkomen</h2><p>{kopje}. De bouwperiode bepaalt welke leidingen er liggen en wat er het vaakst stukgaat.</p></div>
-<div class="tekst">{pt}
+<div class="tekst"><p>{E(W2[slug][wn])}</p>{pt}
 <dl class="tarief feit">{fl}</dl></div>
 </div></section>
 <section class="sectie"><div class="wrap twee">
