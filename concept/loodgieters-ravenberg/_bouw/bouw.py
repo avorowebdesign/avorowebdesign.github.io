@@ -43,7 +43,7 @@ VANDAAG = '2026-12-07'
 CSS = open(os.path.join(os.path.dirname(__file__), 'basis.css')).read() + open(os.path.join(os.path.dirname(__file__), 'extra.css')).read()
 import re
 CSS = re.sub(r'/\*.*?\*/', '', CSS, flags=re.S)
-CSS = '\n'.join(l.strip() for l in CSS.splitlines() if l.strip() and not (LIVE and 'avoro' in l))
+CSS = '\n'.join(l.strip() for l in CSS.splitlines() if l.strip() and 'avoro' not in l)
 TEL = '0XX XXX XX XX'
 E = html.escape
 D = {d['slug']: d for d in DIENSTEN}
@@ -156,7 +156,7 @@ def slot(titel='Water waar het niet hoort?', tel=TEL):
 '''
 
 CONCEPTREGEL = '' if LIVE else "<br>Concept door AVORO. Telefoonnummers, tarieven en foto's zijn voorbeelden."
-PIL = '' if LIVE else '''<a class="avoro-pill" href="https://avoroweb.nl" target="_blank" rel="noopener"><span class="avoro-pill__dot" aria-hidden="true"></span><span>Concept <span class="avoro-pill__long">door </span><b>AVORO</b><span class="avoro-pill__long"> webdesign</span></span></a>'''
+PIL = ''   # conceptpil weggehaald op verzoek (9 dec)
 def voet():
     d = ''.join(f'<li><a href="{x["slug"]}.html">{x["naam"]}</a></li>' for x in DIENSTEN)
     s = ''.join(f'<li><a href="{stadlink(x)}">Loodgieter {S[x][0]}</a></li>' for x in ['rotterdam', 'amsterdam', 'den-haag', 'utrecht', 'eindhoven', 'tilburg'])
@@ -981,7 +981,7 @@ _nv = re.sub(r'<link rel="canonical"[^>]*>\n?', '', _nv); _nv = re.sub(r'<meta p
 open(os.path.join(UIT, '404.html'), 'w', encoding='utf-8').write(routeer(_nv))
 # app.js meeleveren; live zonder het conceptblok
 _js = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'app.js'), encoding='utf-8').read()
-if LIVE: _js = re.sub(r'// PIL-BEGIN.*?// PIL-EIND\n', '', _js, flags=re.S)
+_js = re.sub(r'// PIL-BEGIN.*?// PIL-EIND\n', '', _js, flags=re.S)
 if LIVE and 'avoro' in _js.lower(): raise SystemExit('AVORO staat nog in app.js')
 open(os.path.join(UIT, 'app.js'), 'w', encoding='utf-8').write(_js)
 print(len(GESCHREVEN), "pagina's,", len(OUD), 'doorverwijzingen')
