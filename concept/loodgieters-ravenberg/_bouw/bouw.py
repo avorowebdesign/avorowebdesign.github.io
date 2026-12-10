@@ -254,7 +254,7 @@ def home():
           ('Weet ik vooraf wat het kost?', 'Ja. De loodgieter noemt de prijs voordat hij begint. Bij grotere klussen krijgt u een vaste prijs.'),
           ('Betaalt mijn verzekering?', "Dat hangt af van uw polis. U krijgt een werkbon met foto's, zodat u de schade makkelijk kunt melden.")]
     u = px('35290675', 900, 1100)
-    return head('', 'Ravenberg Loodgieters | Loodgieter dag en nacht bereikbaar', 'Ravenberg Loodgieters lost lekkage, verstopping, rioolproblemen en cv-storingen op. Loodgieter sinds 1987, dag en nacht bereikbaar en u hoort vooraf wat het kost.',
+    return head('', 'Ravenberg Loodgieters | Loodgieter dag en nacht bereikbaar', 'Ravenberg Loodgieters lost lekkage, verstopping, rioolproblemen en cv-storingen op. Loodgieter sinds 1987, dag en nacht bereikbaar, met de prijs vooraf.',
                 [faq_schema(vr), {"@type": "WebPage", "@id": BASIS + "#pagina", "url": BASIS, "name": "Ravenberg Loodgieters", "isPartOf": {"@id": BASIS + "#site"}, "about": {"@id": BASIS + "#bedrijf"}}],
                 ('media/team-1400.webp', 'media/team-640.webp 640w, media/team-740.webp 740w, media/team-1000.webp 1000w, media/team-1400.webp 1400w', '100vw')) + kop() + f'''<main id="inhoud">
 <section class="hero">
