@@ -61,7 +61,7 @@ ROOT = '/' if LIVE else '/concept/loodgieters-ravenberg/ontwerp-1/'
 def pslug(p): return p.lower().replace(' ', '-')
 def provlink(p): return 'provincie-' + pslug(p) + '.html'
 ROUTES = {'index.html': '', 'diensten.html': 'diensten/', 'werkgebied.html': 'loodgieter/', 'kosten.html': 'kosten/', 'vragen.html': 'vragen/', 'over-ons.html': 'over-ons/', 'contact.html': 'contact/',
-          'privacy.html': 'privacy/', 'voorwaarden.html': 'voorwaarden/', 'overzicht.html': 'alle-paginas/'}
+          'privacy.html': 'privacy/', 'voorwaarden.html': 'voorwaarden/', 'overzicht.html': 'alle-paginas/', 'vacatures.html': 'vacatures/'}
 for _d in DIENSTEN: ROUTES[_d['slug'] + '.html'] = 'diensten/' + _d['slug'] + '/'
 ROUTES['blog.html'] = 'blog/'
 for _b in BLOGS: ROUTES['blog-' + _b['slug'] + '.html'] = 'blog/' + _b['slug'] + '/'
@@ -137,13 +137,13 @@ def kop(actief=''):
     return f'''<div class="balk"><a href="#bellen">24/7 spoed? Bel <span class="nr leeg">{TEL}</span></a></div>
 <header class="kop {'kop-vlak' if actief else 'kop-foto'}"><div class="wrap">
 <a class="merk" href="index.html" aria-label="Ravenberg Loodgieters, naar de homepage"><img class="logo-w" src="media/logo-wit.webp" width="312" height="96" alt="Ravenberg Loodgieters"><img class="logo-k" src="media/logo.webp" width="312" height="96" alt=""></a>
-<nav aria-label="Hoofdmenu"><div class="nav-item{' actief' if actief == 'diensten' else ''}"><button type="button" aria-expanded="false" aria-controls="uitklap">Diensten</button><div class="uitklap" id="uitklap"><ul>{dl}</ul></div></div>{a('werkgebied.html','Werkgebied','werkgebied')}{a('kosten.html','Kosten','kosten')}{a('blog.html','Blog','blog')}{a('over-ons.html','Over ons','over')}{a('contact.html','Contact','contact')}</nav>
+<nav aria-label="Hoofdmenu"><div class="nav-item{' actief' if actief == 'diensten' else ''}"><button type="button" aria-expanded="false" aria-controls="uitklap">Diensten</button><div class="uitklap" id="uitklap"><ul>{dl}</ul></div></div>{a('werkgebied.html','Werkgebieden','werkgebied')}{a('kosten.html','Tarieven','kosten')}{a('blog.html','Blog','blog')}{a('over-ons.html','Over ons','over')}{a('contact.html','Contact','contact')}</nav>
 <a class="kop-bel" href="#bellen" aria-label="Bel Ravenberg Loodgieters">{TELSVG}<span>Bel direct</span></a>
 <button class="menuknop" type="button" aria-expanded="false" aria-controls="mobmenu" aria-label="Menu openen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
 </div></header>
 <div class="mobmenu" id="mobmenu" role="dialog" aria-modal="true" aria-label="Menu">
 <div class="mob-top"><img src="media/logo-wit.webp" width="312" height="96" alt="Ravenberg Loodgieters"><button class="mob-dicht" type="button" aria-label="Menu sluiten">×</button></div>
-<ul><li><a href="index.html">Home</a></li><li><a href="diensten.html">Diensten</a></li>{mob_d}<li><a href="werkgebied.html">Werkgebied</a></li><li><a href="kosten.html">Kosten</a></li><li><a href="vragen.html">Vragen</a></li><li><a href="blog.html">Blog</a></li><li><a href="over-ons.html">Over ons</a></li><li><a href="contact.html">Contact en offerte</a></li></ul>
+<ul><li><a href="index.html">Home</a></li><li><a href="diensten.html">Diensten</a></li>{mob_d}<li><a href="werkgebied.html">Werkgebieden</a></li><li><a href="kosten.html">Tarieven</a></li><li><a href="vragen.html">Vragen</a></li><li><a href="blog.html">Blog</a></li><li><a href="over-ons.html">Over ons</a></li><li><a href="vacatures.html">Vacatures</a></li><li><a href="voorwaarden.html">Algemene voorwaarden</a></li><li><a href="contact.html">Contact en offerte</a></li></ul>
 <a class="knop knop-oranje" href="#bellen">{TELSVG}Bel direct</a>
 </div>
 '''
@@ -155,7 +155,7 @@ def slot(titel='Water waar het niet hoort?', tel=TEL):
 </div></section>
 '''
 
-CONCEPTREGEL = '' if LIVE else "<br>Concept door AVORO. Telefoonnummers, tarieven en foto's zijn voorbeelden."
+CONCEPTREGEL = '' if LIVE else "<br>Concept door AVORO. Telefoonnummers en foto's zijn voorbeelden."
 PIL = ''   # conceptpil weggehaald op verzoek (9 dec)
 def voet():
     d = ''.join(f'<li><a href="{x["slug"]}.html">{x["naam"]}</a></li>' for x in DIENSTEN)
@@ -166,10 +166,10 @@ def voet():
 <div><a class="merk" href="index.html" aria-label="Ravenberg Loodgieters, naar de homepage"><img src="media/logo-wit.webp" width="312" height="96" alt="Ravenberg Loodgieters" loading="lazy"></a><p style="margin-top:16px;max-width:34ch">Loodgieter voor lekkage, verstopping, riolering en cv-ketel. Dag en nacht bereikbaar, prijs vooraf.</p></div>
 <div><h2 class="vh">Menu</h2><h3>Diensten</h3><ul>{d}</ul></div>
 <div><h3>Veel gezocht</h3><ul>{s}<li><a href="werkgebied.html">Alle plaatsen</a></li></ul></div>
-<div><h3>Ravenberg</h3><ul><li><a href="over-ons.html">Over ons</a></li><li><a href="kosten.html">Kosten</a></li><li><a href="vragen.html">Vragen</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact en offerte</a></li><li><a href="#bellen"><span class="nr leeg">{TEL}</span></a></li></ul></div>
+<div><h3>Ravenberg</h3><ul><li><a href="over-ons.html">Over ons</a></li><li><a href="vacatures.html">Vacatures</a></li><li><a href="kosten.html">Tarieven</a></li><li><a href="vragen.html">Vragen</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact en offerte</a></li><li><a href="#bellen"><span class="nr leeg">{TEL}</span></a></li></ul></div>
 </div>
 <div class="voet-prov"><h3>Loodgieter per provincie</h3><ul>{pl}</ul></div>
-<p class="voet-onder">© Ravenberg Loodgieters · <span class="leeg">Adres</span> · <span class="leeg">KvK-nummer</span> · <a href="privacy.html">Privacy</a> · <a href="voorwaarden.html">Voorwaarden</a> · <a href="overzicht.html">Alle pagina's</a>{CONCEPTREGEL}</p>
+<p class="voet-onder">© Ravenberg Loodgieters · Industrieweg 64, Nijmegen · <a href="privacy.html">Privacy</a> · <a href="voorwaarden.html">Algemene voorwaarden</a> · <a href="overzicht.html">Alle pagina's</a>{CONCEPTREGEL}</p>
 </div></footer>
 <div class="belbalk"><a class="knop knop-oranje" href="#bellen">{TELSVG}Bel direct</a><a class="knop knop-lijn" href="contact.html">Offerte</a></div>
 {PIL}
@@ -187,7 +187,7 @@ def fotosrc(i, groot=False):
 
 def pkop(items, h1, zin, foto, alt, label, tel=TEL, lijst=None):
     src, srcset, sizes = fotosrc(foto, True) if foto.isdigit() else (f'media/{foto}-1400.webp', f'media/{foto}-640.webp 640w, media/{foto}-740.webp 740w, media/{foto}-1000.webp 1000w, media/{foto}-1400.webp 1400w', '(min-width:1040px) 45vw, 100vw')
-    l = lijst or [('24/7', 'Dag en nacht bereikbaar'), ('Vooraf', 'U hoort eerst de prijs'), ('Eigen', 'Loodgieters in vaste dienst'), ('Garantie', 'Op ons werk')]
+    l = lijst or [('24/7', 'Dag en nacht bereikbaar'), ('Vooraf', 'U hoort eerst de prijs'), ('1987', 'Loodgieter sinds 1987'), ('Garantie', 'Op ons werk')]
     return f'''<section class="pkop"><div class="wrap pkop-in">
 <div>{kruimel(items)}<h1 class="kap">{h1}</h1><p class="hero-zin">{zin}</p>
 <div class="knoppen"><a class="knop knop-oranje" href="#bellen">{TELSVG}Bel <span class="nr leeg">{tel}</span></a><a class="knop knop-lijn" href="contact.html">Offerte aanvragen</a></div>{score()}</div>
@@ -228,10 +228,10 @@ def kies_reviews(woorden, n=6, start=0):
     return (hit + rest)[:n]
 
 TARIEF = '''<dl class="tarief">
-<div><dt>Voorrijkosten</dt><dd class="leeg">€ ..</dd></div>
-<div><dt>Uurtarief</dt><dd class="leeg">€ ..</dd></div>
-<div><dt>Toeslag avond, nacht en weekend</dt><dd class="leeg">€ ..</dd></div>
-</dl><p class="klein">Voorbeeld. De echte tarieven vullen we in met Ravenberg.</p>'''
+<div><dt>Voorrijkosten</dt><dd>€ 45</dd></div>
+<div><dt>Starttarief</dt><dd>vanaf € 149</dd></div>
+<div><dt>Ontstoppen</dt><dd>vanaf € 139</dd></div>
+</dl><p class="klein">Vanaf-prijzen, exclusief btw. Alle tarieven staan op de <a href="kosten.html">tarievenpagina</a>.</p>'''
 
 GESCHREVEN = []
 def schrijf(naam, inhoud):
@@ -254,7 +254,7 @@ def home():
           ('Weet ik vooraf wat het kost?', 'Ja. De loodgieter noemt de prijs voordat hij begint. Bij grotere klussen krijgt u een vaste prijs.'),
           ('Betaalt mijn verzekering?', "Dat hangt af van uw polis. U krijgt een werkbon met foto's, zodat u de schade makkelijk kunt melden.")]
     u = px('35290675', 900, 1100)
-    return head('', 'Ravenberg Loodgieters | Loodgieter dag en nacht bereikbaar', 'Ravenberg Loodgieters lost lekkage, verstopping, rioolproblemen en cv-storingen op. Eigen loodgieters, dag en nacht bereikbaar en u hoort vooraf wat het kost.',
+    return head('', 'Ravenberg Loodgieters | Loodgieter dag en nacht bereikbaar', 'Ravenberg Loodgieters lost lekkage, verstopping, rioolproblemen en cv-storingen op. Loodgieter sinds 1987, dag en nacht bereikbaar en u hoort vooraf wat het kost.',
                 [faq_schema(vr), {"@type": "WebPage", "@id": BASIS + "#pagina", "url": BASIS, "name": "Ravenberg Loodgieters", "isPartOf": {"@id": BASIS + "#site"}, "about": {"@id": BASIS + "#bedrijf"}}],
                 ('media/team-1400.webp', 'media/team-640.webp 640w, media/team-740.webp 740w, media/team-1000.webp 1000w, media/team-1400.webp 1400w', '100vw')) + kop() + f'''<main id="inhoud">
 <section class="hero">
@@ -272,7 +272,7 @@ def home():
 <section class="feiten" aria-label="Waarom Ravenberg"><div class="wrap"><ul>
 <li><b>24/7</b>Dag en nacht bereikbaar, ook in het weekend</li>
 <li><b>Vooraf</b>U hoort de prijs voordat we beginnen</li>
-<li><b>Eigen</b>Loodgieters in vaste dienst, geen tussenpersonen</li>
+<li><b>Sinds 1987</b>Ruim dertig jaar ervaring in het vak</li>
 <li><b>Garantie</b>Op het werk dat we uitvoeren</li>
 </ul></div></section>
 <section class="sectie sectie-wit" id="diensten"><div class="wrap">
@@ -289,7 +289,7 @@ def home():
 <section class="sectie sectie-wit" id="werkwijze"><div class="wrap">
 <div class="kopblok"><h2 class="kap">Zo werken we</h2><p>Bij elke klus hetzelfde, overdag en 's nachts.</p></div>
 <ol class="stappen">
-<li><h3>U belt</h3><p>U krijgt direct een loodgieter aan de lijn, geen callcenter.</p></li>
+<li><h3>U belt</h3><p>U vertelt wat er aan de hand is en hoort wat u zelf alvast kunt doen.</p></li>
 <li><h3>U hoort de prijs</h3><p>We bekijken het probleem en noemen de prijs voordat we beginnen.</p></li>
 <li><h3>Opgelost</h3><p>We testen of alles werkt en laten de ruimte netjes achter.</p></li>
 </ol>
@@ -702,9 +702,9 @@ def provincie(pv):
 def tarieven():
     items = [('Home', 'index.html'), ('Kosten', 'kosten.html')]
     vr = [('Waarom noemen jullie de prijs vooraf?', 'Omdat niemand van verrassingen houdt. De loodgieter bekijkt eerst het probleem en zegt dan wat het kost. Pas als u akkoord bent, beginnen we.'),
-          ('Hoe kan ik betalen?', 'Na afloop met pin of via een betaalverzoek. Bij grotere klussen krijgt u een factuur.'),
+          ('Hoe kan ik betalen?', 'Direct na het werk: met pin, per overboeking, met een Tikkie of contant.'),
           ('Wat als het meer werk is dan gedacht?', 'Dan overleggen we eerst met u voordat we verder gaan. U betaalt nooit voor werk waar u niet mee akkoord bent.'),
-          ('Is een loodgieter in het weekend duurder?', 'Ja, ’s avonds, ’s nachts en in het weekend geldt een toeslag. Kan de klus wachten tot de volgende werkdag, dan zeggen we dat erbij. De keuze is aan u.'),
+          ('Is een loodgieter in het weekend duurder?', 'Ja. In het weekend geldt een toeslag vanaf € 125, in de avond vanaf € 75 en bij spoed vanaf € 75, alles exclusief btw. Kan de klus wachten tot de volgende werkdag, dan zeggen we dat erbij. De keuze is aan u.'),
           ('Krijg ik een vaste prijs?', 'Bij grotere klussen, zoals een boiler vervangen of een stuk riolering vernieuwen, krijgt u vooraf een vaste prijs. Kleine reparaties rekenen we op basis van tijd en materiaal.')]
     opbouw = ''.join(f'<h3>{E(k)}</h3><p>{E(v)}</p>' for k, v in KOSTEN_OPBOUW)
     wie = ''.join(f'<h3>{E(k)}</h3><p>{E(v)}</p>' for k, v in KOSTEN_WIE)
@@ -712,15 +712,17 @@ def tarieven():
     return head('kosten.html', 'Wat kost een loodgieter? Kosten en tarieven | Ravenberg', 'Wat kost een loodgieter? Bekijk de tarieven van Ravenberg, waar de prijs van afhangt en wie de rekening betaalt: u, de verhuurder, de VvE of de verzekering.',
                 [kruimel_schema(items), faq_schema(vr)], fotosrc('7859953', True)) + kop('kosten') + '<main id="inhoud">' + pkop(items, 'Wat kost een loodgieter?', 'U hoort de prijs altijd voordat we beginnen. Hier leest u hoe die prijs is opgebouwd, wie de rekening betaalt en hoe u onnodige kosten voorkomt.', '7859953', 'Monteur werkt aan een cv-ketel', 'Foto: monteur aan het werk') + f'''
 <section class="sectie sectie-wit" id="tarieven"><div class="wrap twee">
-<div class="kopblok"><h2 class="kap">Onze tarieven</h2><p>Alle prijzen inclusief btw.</p></div>
+<div class="kopblok"><h2 class="kap">Onze tarieven</h2><p>Alle bedragen zijn vanaf-prijzen en exclusief btw. De prijs voor uw klus hoort u voordat we beginnen.</p></div>
 <div><dl class="tarief">
-<div><dt>Voorrijkosten</dt><dd class="leeg">€ ..</dd></div>
-<div><dt>Uurtarief, per kwartier gerekend</dt><dd class="leeg">€ ..</dd></div>
-<div><dt>Toeslag avond (18:00 tot 22:00)</dt><dd class="leeg">€ ..</dd></div>
-<div><dt>Toeslag nacht en weekend</dt><dd class="leeg">€ ..</dd></div>
-<div><dt>Camera-inspectie riool</dt><dd class="leeg">€ ..</dd></div>
-<div><dt>Onderhoud cv-ketel</dt><dd class="leeg">€ ..</dd></div>
-</dl><p class="klein">Voorbeeld. De echte tarieven vullen we in met Ravenberg.</p></div>
+<div><dt>Voorrijkosten</dt><dd>€ 45</dd></div>
+<div><dt>Starttarief</dt><dd>vanaf € 149</dd></div>
+<div><dt>Ontstoppen</dt><dd>vanaf € 139</dd></div>
+<div><dt>Lekdetectie</dt><dd>vanaf € 389</dd></div>
+<div><dt>Onderhoud cv-ketel</dt><dd>vanaf € 115</dd></div>
+<div><dt>Toeslag avond</dt><dd>vanaf € 75</dd></div>
+<div><dt>Toeslag weekend</dt><dd>vanaf € 125</dd></div>
+<div><dt>Toeslag spoed</dt><dd>vanaf € 75</dd></div>
+</dl><p class="klein">Bij particulieren komt er btw bij. Het bedrag inclusief btw noemen we aan de telefoon en staat op de werkbon.</p></div>
 </div></section>
 <section class="sectie"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">Waar de prijs uit bestaat</h2><p>Een rekening van de loodgieter heeft vier onderdelen.</p></div>
@@ -756,7 +758,7 @@ def diensten_overzicht():
 <div class="kopblok"><h2 class="kap">Goed om te weten</h2></div>
 <div class="tekst"><h3>U hoort vooraf de prijs</h3><p>Bij elke dienst geldt hetzelfde: eerst kijken, dan de prijs, dan pas beginnen. Hoe die prijs is opgebouwd, leest u bij <a href="kosten.html">kosten en tarieven</a>.</p>
 <h3>Bij u in de buurt</h3><p>We werken in alle provincies, met een lokaal nummer per plaats. Bekijk ons <a href="werkgebied.html">werkgebied</a>.</p>
-<h3>Wie er bij u komt</h3><p>Onze eigen loodgieters, in vaste dienst. Lees meer <a href="over-ons.html">over ons</a>.</p>
+<h3>Wie er bij u komt</h3><p>Een loodgieter van Ravenberg, met een bus vol gereedschap en onderdelen. Lees meer <a href="over-ons.html">over ons</a>.</p>
 <h3>Eerst zelf iets proberen?</h3><p>Bij <a href="vragen.html">veelgestelde vragen</a> staat wat u zelf kunt doen en wanneer u beter kunt bellen.</p></div>
 </div></section>
 {slot()}
@@ -784,22 +786,21 @@ def vragen():
 # ---------- over ons ----------
 def over():
     items = [('Home', 'index.html'), ('Over ons', 'over-ons.html')]
-    return head('over-ons.html', 'Over Ravenberg Loodgieters: eigen vakmensen | Ravenberg', 'Ravenberg Loodgieters werkt met eigen loodgieters in vaste dienst. Dag en nacht bereikbaar, eerlijk over de prijs en netjes in uw huis. Lees hoe we werken.',
+    return head('over-ons.html', 'Over Ravenberg Loodgieters: sinds 1987 | Ravenberg', 'Ravenberg Loodgieters bestaat sinds 1987 en werkt vanuit Nijmegen door heel Nederland. Dag en nacht bereikbaar en eerlijk over de prijs.',
                 [kruimel_schema(items), {"@type": "AboutPage", "url": BASIS + "over-ons.html", "about": {"@id": BASIS + "#bedrijf"}}], ('media/team-1400.webp', 'media/team-640.webp 640w, media/team-740.webp 740w, media/team-1000.webp 1000w, media/team-1400.webp 1400w', '(min-width:1040px) 45vw, 100vw')) + kop('over') + '<main id="inhoud">' + pkop(items, 'Over ons', 'Ravenberg is een loodgietersbedrijf met eigen vakmensen. Onze loodgieters kennen hun werk en zeggen eerlijk wat er aan de hand is.', 'team', 'Het team van Ravenberg Loodgieters', 'Hier komt uw eigen teamfoto') + f'''
 <section class="sectie sectie-wit"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">Wie we zijn</h2></div>
 <div class="tekst">
-<p>Hier komt het verhaal van Ravenberg: <span class="leeg">sinds wanneer het bedrijf bestaat</span>, <span class="leeg">hoeveel loodgieters er werken</span> en waar het team vandaan komt.</p>
+<p>Ravenberg Loodgieters bestaat sinds 1987. Wat begon als loodgietersbedrijf in de regio Nijmegen, werkt nu door heel Nederland. Het werk is in al die jaren veranderd: van loden leidingen naar kunststof, van geisers naar warmtepompen. De aanpak is dezelfde gebleven. Eerst kijken wat er aan de hand is, dan zeggen wat het kost, dan pas beginnen.</p><p>U vindt ons aan de Industrieweg 64 in Nijmegen. Van daaruit en vanuit de regio's rijden onze loodgieters dag en nacht uit voor lekkages, verstoppingen en storingen aan de verwarming.</p>
 <h3>Waar we voor staan</h3>
-<ul><li>Dag en nacht bereikbaar, ook in het weekend en op feestdagen</li><li>De prijs vooraf, zonder verrassingen achteraf</li><li>Eigen loodgieters in vaste dienst, geen tussenpersonen</li><li>Netjes werken en de ruimte schoon achterlaten</li><li>Garantie op het werk dat we uitvoeren</li></ul>
+<ul><li>Dag en nacht bereikbaar, ook in het weekend en op feestdagen</li><li>De prijs vooraf, zonder verrassingen achteraf</li><li>Vakmensen met een goed gevulde bus</li><li>Netjes werken en de ruimte schoon achterlaten</li><li>Tot zes maanden garantie op het werk, afhankelijk van de klus</li></ul>
 <h3>Goed uitgerust</h3>
 <p>Onze bussen zijn goed gevuld met onderdelen en gereedschap, van ontstoppingsmachine tot warmtecamera. Daardoor zijn de meeste klussen in één bezoek klaar.</p>
-<p class="klein">Voorbeeldtekst. De echte gegevens vullen we in met Ravenberg.</p>
 </div>
 </div></section>
 <section class="sectie"><div class="wrap">
 <div class="kopblok"><h2 class="kap">Zo werken we</h2><p>Bij elke klus hetzelfde, overdag en 's nachts.</p></div>
-<ol class="stappen"><li><h3>U belt</h3><p>U krijgt direct een loodgieter aan de lijn, geen callcenter.</p></li><li><h3>U hoort de prijs</h3><p>We bekijken het probleem en noemen de prijs voordat we beginnen.</p></li><li><h3>Opgelost</h3><p>We testen of alles werkt en laten de ruimte netjes achter.</p></li></ol>
+<ol class="stappen"><li><h3>U belt</h3><p>U vertelt wat er aan de hand is en hoort wat u zelf alvast kunt doen.</p></li><li><h3>U hoort de prijs</h3><p>We bekijken het probleem en noemen de prijs voordat we beginnen.</p></li><li><h3>Opgelost</h3><p>We testen of alles werkt en laten de ruimte netjes achter.</p></li></ol>
 </div></section>
 {reviews_blok(REVIEWS, 'Alle reviews', alle=True, wit=True)}
 <section class="sectie"><div class="wrap"><div class="kopblok"><h2 class="kap">Onze diensten</h2></div>{dienstkaarten()}</div></section>
@@ -831,9 +832,7 @@ def contact():
 </div>
 <aside><dl class="contactlijst">
 <div><dt>Spoed, 24/7</dt><dd><a href="#bellen"><span class="nr leeg">{TEL}</span></a></dd></div>
-<div><dt>E-mail</dt><dd><span class="leeg">info@loodgieters-ravenberg.nl</span></dd></div>
-<div><dt>Adres</dt><dd><span class="leeg">Straat en huisnummer, plaats</span></dd></div>
-<div><dt>KvK</dt><dd><span class="leeg">KvK-nummer</span></dd></div>
+<div><dt>Adres</dt><dd>Industrieweg 64, Nijmegen</dd></div>
 </dl></aside>
 </div></section>
 {slot()}
@@ -854,7 +853,7 @@ def privacy():
 <article class="tekst artikel">
 <p class="klein">Privacyverklaring van Ravenberg Loodgieters · laatst gewijzigd op 7 december 2026</p>
 <h2>Wie we zijn</h2>
-<p>Ravenberg Loodgieters, {L('adres')}, KvK {L('nummer')}. Wij zijn verantwoordelijk voor de gegevens die u met ons deelt. Vragen over uw gegevens stuurt u naar {L('e-mailadres')} of u belt <span class="nr leeg">{TEL}</span>.</p>
+<p>Ravenberg Loodgieters, Industrieweg 64, Nijmegen. Wij zijn verantwoordelijk voor de gegevens die u met ons deelt. Vragen over uw gegevens stelt u via het <a href="contact.html">contactformulier</a> of u belt <span class="nr leeg">{TEL}</span>.</p>
 <h2>Welke gegevens we bewaren</h2>
 <ul><li>Uw naam, telefoonnummer en e-mailadres</li><li>Het adres waar het werk is</li><li>Wat er aan de hand is, in uw eigen woorden, en foto's die u meestuurt</li><li>Bij een opdracht: de offerte, de factuur en wat we hebben gedaan</li></ul>
 <p>U geeft deze gegevens zelf aan ons, aan de telefoon of via het <a href="contact.html">formulier op de contactpagina</a>. We vragen geen gegevens die we niet nodig hebben.</p>
@@ -862,13 +861,13 @@ def privacy():
 <ul><li>Om u terug te bellen en een afspraak te maken</li><li>Om het werk uit te voeren en u een offerte en factuur te sturen</li><li>Om later terug te kunnen vinden wat we bij u hebben gedaan, bijvoorbeeld bij een vraag over garantie</li><li>Om te voldoen aan de wet: de Belastingdienst wil dat we onze administratie bewaren</li></ul>
 <p>We sturen u geen reclame en we verkopen uw gegevens niet.</p>
 <h2>Hoe lang we ze bewaren</h2>
-<ul><li>Een aanvraag waar geen opdracht uit komt: {L('maximaal één jaar')}</li><li>Offertes, facturen en werkbonnen: zeven jaar. Dat is de wettelijke bewaartermijn voor de administratie.</li></ul>
+<ul><li>Een aanvraag waar geen opdracht uit komt: maximaal één jaar</li><li>Offertes, facturen en werkbonnen: zeven jaar. Dat is de wettelijke bewaartermijn voor de administratie.</li></ul>
 <h2>Met wie we ze delen</h2>
 <p>Alleen met bedrijven die we nodig hebben om ons werk te doen: het systeem waarin we aanvragen en afspraken bijhouden, onze boekhouder en het bedrijf dat deze website host. Met elk van hen is afgesproken dat ze uw gegevens alleen voor ons gebruiken. Moet een ander iets weten om u te helpen, zoals uw verzekeraar of de VvE, dan vragen we dat eerst aan u.</p>
 <h2>Cookies</h2>
 <p>Deze website plaatst geen cookies om u te volgen en toont geen advertenties. We houden niet bij wie u bent of welke andere websites u bezoekt.</p>
 <h2>Uw rechten</h2>
-<p>U mag ons vragen welke gegevens we van u hebben. U mag ze laten verbeteren of laten verwijderen, en u mag bezwaar maken tegen het gebruik ervan. Stuur een bericht naar {L('e-mailadres')}. U krijgt binnen een maand antwoord. Gegevens die we van de wet moeten bewaren, zoals facturen, kunnen we niet eerder verwijderen.</p>
+<p>U mag ons vragen welke gegevens we van u hebben. U mag ze laten verbeteren of laten verwijderen, en u mag bezwaar maken tegen het gebruik ervan. Stuur een bericht via het <a href="contact.html">contactformulier</a>. U krijgt binnen een maand antwoord. Gegevens die we van de wet moeten bewaren, zoals facturen, kunnen we niet eerder verwijderen.</p>
 <p>Bent u het niet eens met hoe we met uw gegevens omgaan? Laat het ons weten, dan zoeken we een oplossing. U kunt ook een klacht indienen bij de Autoriteit Persoonsgegevens.</p>
 <h2>Beveiliging</h2>
 <p>De website werkt met een beveiligde verbinding. Alleen medewerkers die uw gegevens nodig hebben voor hun werk kunnen erbij.</p>
@@ -890,27 +889,47 @@ def voorwaarden():
 <h2>Meerwerk</h2>
 <p>Soms blijkt tijdens het werk dat er meer aan de hand is, bijvoorbeeld een tweede lek achter de wand. Dan stoppen we en overleggen we met u. U hoort wat het extra kost en u beslist of we doorgaan.</p>
 <h2>Betalen</h2>
-<p>{L('Hoe u betaalt: pin, betaalverzoek of factuur, en binnen welke termijn')}.</p>
+<p>U betaalt direct na het werk. Dat kan met pin, per overboeking, met een Tikkie of contant. Alle genoemde tarieven zijn vanaf-prijzen en exclusief btw.</p>
 <h2>Garantie</h2>
-<p>U krijgt garantie op het werk dat we uitvoeren: {L('termijn voor reparaties en voor nieuw geplaatste onderdelen')}. Op onderdelen geldt daarnaast de garantie van de fabrikant. Gaat er binnen die tijd iets mis met ons werk, dan komen we terug en lossen we het op.</p>
+<p>U krijgt tot zes maanden garantie op het werk dat we uitvoeren. De precieze termijn hangt af van het soort werk en hoort u vooraf. Op onderdelen geldt daarnaast de garantie van de fabrikant. Gaat er binnen die tijd iets mis met ons werk, dan komen we terug en lossen we het op.</p>
 <h2>Een afspraak verzetten of afzeggen</h2>
-<p>{L('Tot wanneer afzeggen kosteloos kan en wat er daarna geldt')}.</p>
+<p>Afzeggen kan kosteloos zolang de monteur nog niet onderweg is. Is de monteur al bijna bij u, dan betaalt u de voorrijkosten van € 45 en € 50 annuleringskosten.</p>
 <h2>Huurwoning, VvE of verzekering</h2>
 <p>De opdrachtgever is degene die ons belt, tenzij we iets anders afspreken. Huurt u, dan is uw verhuurder vaak verantwoordelijk voor de reparatie: bel die eerst. Meer daarover staat bij <a href="vragen.html">veelgestelde vragen</a> en in het blog over <a href="{bloglink('waterschade-verzekering')}">waterschade en de verzekering</a>.</p>
 <h2>Niet tevreden?</h2>
-<p>Bel ons of stuur een bericht via de <a href="contact.html">contactpagina</a>. We nemen {L('binnen hoeveel werkdagen')} contact met u op en komen zo nodig opnieuw kijken.</p>
-<h2>Algemene voorwaarden</h2>
-<p>Op elke opdracht zijn onze algemene voorwaarden van toepassing: {L('hier komt het document met de volledige voorwaarden')}.</p>
+<p>Bel ons of stuur een bericht via de <a href="contact.html">contactpagina</a>. We nemen contact met u op en komen zo nodig opnieuw kijken.</p>
+<h2>Voor elke opdracht</h2>
+<p>De afspraken op deze pagina gelden voor elke opdracht die u ons geeft, tenzij we vooraf samen iets anders afspreken.</p>
 </article>
 </div></section>
 {slot('Vragen over een offerte of factuur?')}
 </main>
 ''' + voet()
 
+def vacatures():
+    items = [('Home', 'index.html'), ('Vacatures', 'vacatures.html')]
+    return head('vacatures.html', 'Vacatures: werken als loodgieter | Ravenberg Loodgieters', 'Werken bij Ravenberg Loodgieters? We zoeken loodgieters en monteurs die zelfstandig werken en goed met klanten omgaan. Bel of stuur een bericht.',
+                [kruimel_schema(items)]) + kop('vacatures') + '<main id="inhoud">' + tkop(items, 'Vacatures', 'We zoeken vakmensen die zelfstandig een lek opsporen, een riool ontstoppen of een ketel repareren, en die dat netjes uitleggen aan de klant.') + f'''
+<section class="sectie sectie-wit"><div class="wrap">
+<article class="tekst artikel">
+<h2>Wie we zoeken</h2>
+<ul><li>Loodgieters met ervaring in lekkages, sanitair en leidingwerk</li><li>Rioolspecialisten en ontstoppers</li><li>Cv-monteurs voor onderhoud, storingen en installatie</li><li>Leerling-monteurs die het vak willen leren</li></ul>
+<h2>Wat het werk inhoudt</h2>
+<p>U rijdt met een eigen bus naar klanten in uw regio. Elke dag is anders: de ene keer een verstopte keukenafvoer, de volgende keer een lek dat u met meetapparatuur opspoort. U zegt de klant vooraf wat het kost en laat de werkplek netjes achter. Dat staat ook in onze <a href="voorwaarden.html">voorwaarden</a> en bij <a href="over-ons.html">over ons</a>.</p>
+<h2>Wat u meebrengt</h2>
+<ul><li>U werkt zelfstandig en denkt in oplossingen</li><li>U legt in gewone woorden uit wat er aan de hand is</li><li>U heeft rijbewijs B</li><li>Voor werk aan gastoestellen: de papieren die daarvoor nodig zijn</li></ul>
+<h2>Reageren</h2>
+<p>Bel ons of laat een bericht achter via de <a href="contact.html">contactpagina</a>. Vertel kort wat u doet en in welke regio u wilt werken. Dan bellen we u terug.</p>
+</article>
+</div></section>
+{slot('Liever eerst even bellen?')}
+</main>
+''' + voet()
+
 def overzicht():
     items = [('Home', 'index.html'), ("Alle pagina's", 'overzicht.html')]
     a = lambda u, t: f'<li><a href="{u}">{t}</a></li>'
-    alg = a('index.html', 'Home') + a('diensten.html', 'Diensten') + a('werkgebied.html', 'Werkgebied') + a('kosten.html', 'Kosten en tarieven') + a('vragen.html', 'Veelgestelde vragen') + a('blog.html', 'Blog') + a('over-ons.html', 'Over ons') + a('contact.html', 'Contact en offerte') + a('privacy.html', 'Privacy') + a('voorwaarden.html', 'Voorwaarden')
+    alg = a('index.html', 'Home') + a('diensten.html', 'Diensten') + a('werkgebied.html', 'Werkgebied') + a('kosten.html', 'Kosten en tarieven') + a('vragen.html', 'Veelgestelde vragen') + a('blog.html', 'Blog') + a('over-ons.html', 'Over ons') + a('vacatures.html', 'Vacatures') + a('contact.html', 'Contact en offerte') + a('privacy.html', 'Privacy') + a('voorwaarden.html', 'Voorwaarden')
     dn = ''.join(f'<li><a href="{d["slug"]}.html">{d["naam"]}</a><ul class="sub">' + ''.join(a(dslink(d['slug'], s), PX[s]['naam']) for s in WIJKEN) + '</ul></li>' for d in DIENSTEN)
     bl = ''.join(a(bloglink(b['slug']), E(b['titel'])) for b in BLOGS)
     def plaats(s):
@@ -951,6 +970,7 @@ for b in BLOGS: schrijf(bloglink(b['slug']), blog(b))
 schrijf('over-ons.html', over())
 schrijf('contact.html', contact())
 schrijf('privacy.html', privacy())
+schrijf('vacatures.html', vacatures())
 schrijf('voorwaarden.html', voorwaarden())
 schrijf('overzicht.html', overzicht())
 print('ok', 4 + len(DIENSTEN) + len(STEDEN) + 1)

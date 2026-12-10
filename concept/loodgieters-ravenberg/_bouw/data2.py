@@ -118,7 +118,7 @@ ALGEMENE_VRAGEN = [
 
 KOSTEN_OPBOUW = [
  ('Voorrijkosten','Een vast bedrag voor het komen. Daarin zitten de reistijd en de bus met gereedschap en onderdelen.'),
- ('Arbeid','Het uurtarief, per kwartier gerekend. U betaalt dus voor de tijd die de loodgieter echt bij u bezig is.'),
+ ('Starttarief','Het bedrag waarmee een klus begint. Wat er voor uw klus bij komt, hoort u voordat we beginnen.'),
  ('Materiaal','Onderdelen zoals een koppeling, een kraan of een stuk leiding. Die staan apart op de werkbon.'),
  ('Tijdstip','’s Avonds, ’s nachts en in het weekend geldt een toeslag. Kan het wachten tot de volgende werkdag, dan zeggen we dat.'),
 ]
