@@ -23,10 +23,13 @@ PROVINCIES = [p['naam'] for p in PROV]
 PV = {p['naam']: p for p in PROV}
 # plaatsen: gemaakt door maak_plaatsen.py (4pp + CBS 2023), grootste eerst
 PL = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'plaatsen.json'), encoding='utf-8'))
+PL += json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'dorpen.json'), encoding='utf-8'))
 PL.sort(key=lambda p: -p['n'])
 from wijken import WIJKEN, SOORT
 from wijken2 import W2
 from plaatsen2 import PL2
+from plaatsen3 import PL3
+PL2.update(PL3)
 from dienststad import DS
 from dienststad2 import P2, INTRO2, VR2
 from dienststad3 import EIGEN
@@ -344,7 +347,7 @@ def home():
 </div>
 </div></section>
 <section class="sectie" id="werkgebied"><div class="wrap">
-<div class="kopblok"><h2 class="kap">Werkgebied</h2><p>We werken in 300 plaatsen en in 101 stadsdelen van de vijftien grootste steden. Kies uw plaats voor het lokale nummer en informatie over uw regio. <a href="werkgebied.html">Bekijk het hele werkgebied</a></p></div>
+<div class="kopblok"><h2 class="kap">Werkgebied</h2><p>We werken in {len(PL)} plaatsen en in 101 stadsdelen van de vijftien grootste steden. Kies uw plaats voor het lokale nummer en informatie over uw regio. <a href="werkgebied.html">Bekijk het hele werkgebied</a></p></div>
 <form class="zoeker" role="search" data-zoeker data-u="werkgebied.html"><label class="vh" for="plaats">Uw plaats</label><input id="plaats" list="plaatsen" placeholder="Typ uw plaats, bijv. Rotterdam" autocomplete="address-level2"><button type="submit">Zoek</button><datalist id="plaatsen">{opts}</datalist></form>
 <div class="gebied">{geb}</div>
 </div></section>
@@ -451,7 +454,7 @@ def stad(s):
         return k[0]['slug'] if k else None
     buur = ''.join(f'<a href="{stadlink(slugvan(b))}">Loodgieter {b} <small>{p["burenkm"].get(b, "")} km</small></a>' for b in buren if slugvan(b))
     wk = ''.join(f'<a href="{wijklink(slug, w)}">{w}</a>' if (slug, w) in WIJKPAGINAS else f'<span>{w}</span>' for w in wijken)
-    dp = ''.join(f'<span>{d}</span>' for d in p['dorpen'])
+    dp = ''.join(f'<a href="{stadlink(slugvan(d))}">{d}</a>' if slugvan(d) else f'<span>{d}</span>' for d in p['dorpen'])
     dn = ''.join(f'<a href="{dslink(d["slug"], slug) if slug in WIJKEN and d["slug"] in DS else d["slug"] + ".html"}">{d["naam"]}</a>' for d in DIENSTEN) + '<a href="kosten.html">Kosten en tarieven</a>'
     vr = [(f'Bij wie meld ik een verstopt riool in {naam}?', [f'Zit de verstopping in uw eigen afvoer of op uw eigen terrein, dan belt u ons. Ligt het probleem in het riool onder de straat, dan meldt u dat bij de gemeente {gem}. Hebben de buren ook last? Dan ligt het meestal aan het gemeenteriool.',
           f'Het riool onder de straat is van de gemeente {gem}. Alles tot aan de erfgrens is van de eigenaar van het huis. Twijfelt u waar de verstopping zit, vraag dan of de buren hetzelfde merken. Zo ja, dan is het een zaak voor de gemeente.',

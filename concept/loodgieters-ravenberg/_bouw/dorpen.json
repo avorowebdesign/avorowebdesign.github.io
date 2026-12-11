@@ -1,0 +1,1847 @@
+[
+{
+"naam": "Lent",
+"slug": "lent",
+"prov": "Gelderland",
+"gem": "Nijmegen",
+"net": "024",
+"lat": 51.8621,
+"lon": 5.8672,
+"n": 1,
+"wijken": [],
+"pc": [
+"6663"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Weurt",
+"Bemmel",
+"Ubbergen",
+"Nijmegen",
+"Haalderen",
+"Ooij"
+],
+"burenkm": {
+"Weurt": 4,
+"Bemmel": 4,
+"Ubbergen": 4,
+"Nijmegen": 4,
+"Haalderen": 5,
+"Ooij": 5
+},
+"nabij": "Nijmegen",
+"km": 4
+},
+{
+"naam": "Groesbeek",
+"slug": "groesbeek",
+"prov": "Gelderland",
+"gem": "Berg en Dal",
+"net": "024",
+"lat": 51.7764,
+"lon": 5.9412,
+"n": 2,
+"wijken": [],
+"pc": [
+"6561",
+"6562"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Berg en Dal",
+"Heilig Landstichting",
+"Malden",
+"Beek-Ubbergen",
+"Heumen",
+"Cuijk"
+],
+"burenkm": {
+"Berg en Dal": 4,
+"Heilig Landstichting": 6,
+"Malden": 6,
+"Beek-Ubbergen": 6,
+"Heumen": 7,
+"Cuijk": 7
+},
+"nabij": "Nijmegen",
+"km": 9
+},
+{
+"naam": "Heilig Landstichting",
+"slug": "heilig-landstichting",
+"prov": "Gelderland",
+"gem": "Berg en Dal",
+"net": "024",
+"lat": 51.8145,
+"lon": 5.8894,
+"n": 1,
+"wijken": [],
+"pc": [
+"6564"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ubbergen",
+"Berg en Dal",
+"Beek-Ubbergen",
+"Nijmegen",
+"Malden",
+"Lent"
+],
+"burenkm": {
+"Ubbergen": 3,
+"Berg en Dal": 3,
+"Beek-Ubbergen": 3,
+"Nijmegen": 4,
+"Malden": 4,
+"Lent": 6
+},
+"nabij": "Nijmegen",
+"km": 4
+},
+{
+"naam": "Berg en Dal",
+"slug": "berg-en-dal",
+"prov": "Gelderland",
+"gem": "Berg en Dal",
+"net": "024",
+"lat": 51.816,
+"lon": 5.9306,
+"n": 2,
+"wijken": [],
+"pc": [
+"6571",
+"6572"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Beek-Ubbergen",
+"Heilig Landstichting",
+"Ubbergen",
+"Ooij",
+"Groesbeek",
+"Leuth"
+],
+"burenkm": {
+"Beek-Ubbergen": 2,
+"Heilig Landstichting": 3,
+"Ubbergen": 3,
+"Ooij": 4,
+"Groesbeek": 4,
+"Leuth": 5
+},
+"nabij": "Nijmegen",
+"km": 7
+},
+{
+"naam": "Ubbergen",
+"slug": "ubbergen",
+"prov": "Gelderland",
+"gem": "Berg en Dal",
+"net": "024",
+"lat": 51.8368,
+"lon": 5.9022,
+"n": 1,
+"wijken": [],
+"pc": [
+"6574"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Beek-Ubbergen",
+"Heilig Landstichting",
+"Berg en Dal",
+"Ooij",
+"Lent",
+"Nijmegen"
+],
+"burenkm": {
+"Beek-Ubbergen": 2,
+"Heilig Landstichting": 3,
+"Berg en Dal": 3,
+"Ooij": 3,
+"Lent": 4,
+"Nijmegen": 4
+},
+"nabij": "Nijmegen",
+"km": 4
+},
+{
+"naam": "Beek-Ubbergen",
+"slug": "beek-ubbergen",
+"prov": "Gelderland",
+"gem": "Berg en Dal",
+"net": "024",
+"lat": 51.8326,
+"lon": 5.93,
+"n": 1,
+"wijken": [],
+"pc": [
+"6573"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Berg en Dal",
+"Ubbergen",
+"Ooij",
+"Heilig Landstichting",
+"Leuth",
+"Lent"
+],
+"burenkm": {
+"Berg en Dal": 2,
+"Ubbergen": 2,
+"Ooij": 3,
+"Heilig Landstichting": 3,
+"Leuth": 4,
+"Lent": 5
+},
+"nabij": "Nijmegen",
+"km": 6
+},
+{
+"naam": "Ooij",
+"slug": "ooij",
+"prov": "Gelderland",
+"gem": "Berg en Dal",
+"net": "024",
+"lat": 51.8546,
+"lon": 5.9392,
+"n": 1,
+"wijken": [],
+"pc": [
+"6576"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Beek-Ubbergen",
+"Ubbergen",
+"Gendt",
+"Haalderen",
+"Leuth",
+"Berg en Dal"
+],
+"burenkm": {
+"Beek-Ubbergen": 3,
+"Ubbergen": 3,
+"Gendt": 3,
+"Haalderen": 4,
+"Leuth": 4,
+"Berg en Dal": 4
+},
+"nabij": "Nijmegen",
+"km": 7
+},
+{
+"naam": "Leuth",
+"slug": "leuth",
+"prov": "Gelderland",
+"gem": "Berg en Dal",
+"net": "024",
+"lat": 51.8376,
+"lon": 5.9931,
+"n": 1,
+"wijken": [],
+"pc": [
+"6578"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kekerdom",
+"Ooij",
+"Gendt",
+"Beek-Ubbergen",
+"Millingen aan de Rijn",
+"Berg en Dal"
+],
+"burenkm": {
+"Kekerdom": 3,
+"Ooij": 4,
+"Gendt": 4,
+"Beek-Ubbergen": 4,
+"Millingen aan de Rijn": 5,
+"Berg en Dal": 5
+},
+"nabij": "Nijmegen",
+"km": 11
+},
+{
+"naam": "Kekerdom",
+"slug": "kekerdom",
+"prov": "Gelderland",
+"gem": "Berg en Dal",
+"net": "0481",
+"lat": 51.8646,
+"lon": 6.0094,
+"n": 1,
+"wijken": [],
+"pc": [
+"6579"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Millingen aan de Rijn",
+"Gendt",
+"Doornenburg",
+"Leuth",
+"Ooij",
+"Haalderen"
+],
+"burenkm": {
+"Millingen aan de Rijn": 3,
+"Gendt": 3,
+"Doornenburg": 3,
+"Leuth": 3,
+"Ooij": 5,
+"Haalderen": 6
+},
+"nabij": "Nijmegen",
+"km": 12
+},
+{
+"naam": "Millingen aan de Rijn",
+"slug": "millingen-aan-de-rijn",
+"prov": "Gelderland",
+"gem": "Berg en Dal",
+"net": "0481",
+"lat": 51.8633,
+"lon": 6.0475,
+"n": 1,
+"wijken": [],
+"pc": [
+"6566"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kekerdom",
+"Doornenburg",
+"Leuth",
+"Gendt",
+"Ooij",
+"Zevenaar"
+],
+"burenkm": {
+"Kekerdom": 3,
+"Doornenburg": 4,
+"Leuth": 5,
+"Gendt": 5,
+"Ooij": 8,
+"Zevenaar": 8
+},
+"nabij": "Nijmegen",
+"km": 15
+},
+{
+"naam": "Malden",
+"slug": "malden",
+"prov": "Gelderland",
+"gem": "Heumen",
+"net": "024",
+"lat": 51.7833,
+"lon": 5.8533,
+"n": 1,
+"wijken": [],
+"pc": [
+"6581"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Heumen",
+"Heilig Landstichting",
+"Overasselt",
+"Nijmegen",
+"Cuijk",
+"Groesbeek"
+],
+"burenkm": {
+"Heumen": 2,
+"Heilig Landstichting": 4,
+"Overasselt": 5,
+"Nijmegen": 5,
+"Cuijk": 6,
+"Groesbeek": 6
+},
+"nabij": "Nijmegen",
+"km": 5
+},
+{
+"naam": "Heumen",
+"slug": "heumen",
+"prov": "Gelderland",
+"gem": "Heumen",
+"net": "024",
+"lat": 51.7645,
+"lon": 5.8432,
+"n": 1,
+"wijken": [],
+"pc": [
+"6582"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Malden",
+"Cuijk",
+"Overasselt",
+"Heilig Landstichting",
+"Groesbeek",
+"Nederasselt"
+],
+"burenkm": {
+"Malden": 2,
+"Cuijk": 4,
+"Overasselt": 4,
+"Heilig Landstichting": 6,
+"Groesbeek": 7,
+"Nederasselt": 7
+},
+"nabij": "Nijmegen",
+"km": 7
+},
+{
+"naam": "Overasselt",
+"slug": "overasselt",
+"prov": "Gelderland",
+"gem": "Heumen",
+"net": "024",
+"lat": 51.7599,
+"lon": 5.7866,
+"n": 1,
+"wijken": [],
+"pc": [
+"6611"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nederasselt",
+"Heumen",
+"Malden",
+"Balgoij",
+"Cuijk",
+"Wijchen"
+],
+"burenkm": {
+"Nederasselt": 3,
+"Heumen": 4,
+"Malden": 5,
+"Balgoij": 5,
+"Cuijk": 6,
+"Wijchen": 7
+},
+"nabij": "Nijmegen",
+"km": 9
+},
+{
+"naam": "Nederasselt",
+"slug": "nederasselt",
+"prov": "Gelderland",
+"gem": "Heumen",
+"net": "024",
+"lat": 51.7722,
+"lon": 5.7435,
+"n": 1,
+"wijken": [],
+"pc": [
+"6612"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Balgoij",
+"Overasselt",
+"Wijchen",
+"Niftrik",
+"Leur",
+"Heumen"
+],
+"burenkm": {
+"Balgoij": 2,
+"Overasselt": 3,
+"Wijchen": 4,
+"Niftrik": 6,
+"Leur": 6,
+"Heumen": 7
+},
+"nabij": "Nijmegen",
+"km": 9
+},
+{
+"naam": "Wijchen",
+"slug": "wijchen",
+"prov": "Gelderland",
+"gem": "Wijchen",
+"net": "024",
+"lat": 51.8094,
+"lon": 5.7296,
+"n": 5,
+"wijken": [],
+"pc": [
+"6601",
+"6602",
+"6603",
+"6604",
+"6605"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Leur",
+"Balgoij",
+"Nederasselt",
+"Niftrik",
+"Hernen",
+"Beuningen"
+],
+"burenkm": {
+"Leur": 3,
+"Balgoij": 3,
+"Nederasselt": 4,
+"Niftrik": 4,
+"Hernen": 4,
+"Beuningen": 6
+},
+"nabij": "Nijmegen",
+"km": 8
+},
+{
+"naam": "Niftrik",
+"slug": "niftrik",
+"prov": "Gelderland",
+"gem": "Wijchen",
+"net": "0486",
+"lat": 51.7964,
+"lon": 5.6712,
+"n": 1,
+"wijken": [],
+"pc": [
+"6606"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Leur",
+"Balgoij",
+"Batenburg",
+"Hernen",
+"Wijchen",
+"Nederasselt"
+],
+"burenkm": {
+"Leur": 3,
+"Balgoij": 3,
+"Batenburg": 4,
+"Hernen": 4,
+"Wijchen": 4,
+"Nederasselt": 6
+},
+"nabij": "Nijmegen",
+"km": 12
+},
+{
+"naam": "Balgoij",
+"slug": "balgoij",
+"prov": "Gelderland",
+"gem": "Wijchen",
+"net": "024",
+"lat": 51.7803,
+"lon": 5.7139,
+"n": 1,
+"wijken": [],
+"pc": [
+"6613"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nederasselt",
+"Wijchen",
+"Niftrik",
+"Leur",
+"Overasselt",
+"Hernen"
+],
+"burenkm": {
+"Nederasselt": 2,
+"Wijchen": 3,
+"Niftrik": 3,
+"Leur": 4,
+"Overasselt": 5,
+"Hernen": 6
+},
+"nabij": "Nijmegen",
+"km": 10
+},
+{
+"naam": "Leur",
+"slug": "leur",
+"prov": "Gelderland",
+"gem": "Wijchen",
+"net": "024",
+"lat": 51.8185,
+"lon": 5.6937,
+"n": 1,
+"wijken": [],
+"pc": [
+"6615"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Hernen",
+"Wijchen",
+"Niftrik",
+"Bergharen",
+"Batenburg",
+"Balgoij"
+],
+"burenkm": {
+"Hernen": 2,
+"Wijchen": 3,
+"Niftrik": 3,
+"Bergharen": 4,
+"Batenburg": 4,
+"Balgoij": 4
+},
+"nabij": "Nijmegen",
+"km": 10
+},
+{
+"naam": "Hernen",
+"slug": "hernen",
+"prov": "Gelderland",
+"gem": "Wijchen",
+"net": "0487",
+"lat": 51.8339,
+"lon": 5.6806,
+"n": 1,
+"wijken": [],
+"pc": [
+"6616"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Leur",
+"Bergharen",
+"Batenburg",
+"Niftrik",
+"Wijchen",
+"Horssen"
+],
+"burenkm": {
+"Leur": 2,
+"Bergharen": 2,
+"Batenburg": 4,
+"Niftrik": 4,
+"Wijchen": 4,
+"Horssen": 5
+},
+"nabij": "Nijmegen",
+"km": 11
+},
+{
+"naam": "Bergharen",
+"slug": "bergharen",
+"prov": "Gelderland",
+"gem": "Wijchen",
+"net": "0487",
+"lat": 51.8504,
+"lon": 5.6662,
+"n": 1,
+"wijken": [],
+"pc": [
+"6617"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Hernen",
+"Afferden",
+"Horssen",
+"Batenburg",
+"Leur",
+"Deest"
+],
+"burenkm": {
+"Hernen": 2,
+"Afferden": 4,
+"Horssen": 4,
+"Batenburg": 4,
+"Leur": 4,
+"Deest": 4
+},
+"nabij": "Nijmegen",
+"km": 12
+},
+{
+"naam": "Batenburg",
+"slug": "batenburg",
+"prov": "Gelderland",
+"gem": "Wijchen",
+"net": "0487",
+"lat": 51.8225,
+"lon": 5.6295,
+"n": 1,
+"wijken": [],
+"pc": [
+"6634"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Appeltern",
+"Hernen",
+"Horssen",
+"Bergharen",
+"Niftrik",
+"Leur"
+],
+"burenkm": {
+"Appeltern": 3,
+"Hernen": 4,
+"Horssen": 4,
+"Bergharen": 4,
+"Niftrik": 4,
+"Leur": 4
+},
+"nabij": "Nijmegen",
+"km": 14
+},
+{
+"naam": "Beuningen",
+"slug": "beuningen",
+"prov": "Gelderland",
+"gem": "Beuningen",
+"net": "024",
+"lat": 51.8579,
+"lon": 5.7675,
+"n": 2,
+"wijken": [],
+"pc": [
+"6641",
+"6642"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ewijk",
+"Slijk-Ewijk",
+"Weurt",
+"Winssen",
+"Herveld",
+"Nijmegen"
+],
+"burenkm": {
+"Ewijk": 2,
+"Slijk-Ewijk": 3,
+"Weurt": 3,
+"Winssen": 5,
+"Herveld": 5,
+"Nijmegen": 6
+},
+"nabij": "Nijmegen",
+"km": 6
+},
+{
+"naam": "Weurt",
+"slug": "weurt",
+"prov": "Gelderland",
+"gem": "Beuningen",
+"net": "024",
+"lat": 51.8571,
+"lon": 5.8161,
+"n": 1,
+"wijken": [],
+"pc": [
+"6551"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nijmegen",
+"Beuningen",
+"Lent",
+"Slijk-Ewijk",
+"Ewijk",
+"Valburg"
+],
+"burenkm": {
+"Nijmegen": 3,
+"Beuningen": 3,
+"Lent": 4,
+"Slijk-Ewijk": 4,
+"Ewijk": 6,
+"Valburg": 6
+},
+"nabij": "Nijmegen",
+"km": 3
+},
+{
+"naam": "Ewijk",
+"slug": "ewijk",
+"prov": "Gelderland",
+"gem": "Beuningen",
+"net": "0487",
+"lat": 51.87,
+"lon": 5.7375,
+"n": 1,
+"wijken": [],
+"pc": [
+"6644"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Beuningen",
+"Winssen",
+"Herveld",
+"Slijk-Ewijk",
+"Andelst",
+"Deest"
+],
+"burenkm": {
+"Beuningen": 2,
+"Winssen": 2,
+"Herveld": 4,
+"Slijk-Ewijk": 4,
+"Andelst": 4,
+"Deest": 5
+},
+"nabij": "Nijmegen",
+"km": 8
+},
+{
+"naam": "Winssen",
+"slug": "winssen",
+"prov": "Gelderland",
+"gem": "Beuningen",
+"net": "0487",
+"lat": 51.8818,
+"lon": 5.7068,
+"n": 1,
+"wijken": [],
+"pc": [
+"6645"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ewijk",
+"Deest",
+"Andelst",
+"Herveld",
+"Bergharen",
+"Beuningen"
+],
+"burenkm": {
+"Ewijk": 2,
+"Deest": 3,
+"Andelst": 3,
+"Herveld": 4,
+"Bergharen": 4,
+"Beuningen": 5
+},
+"nabij": "Nijmegen",
+"km": 11
+},
+{
+"naam": "Druten",
+"slug": "druten",
+"prov": "Gelderland",
+"gem": "Druten",
+"net": "0487",
+"lat": 51.8852,
+"lon": 5.5999,
+"n": 2,
+"wijken": [],
+"pc": [
+"6651",
+"6652"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Puiflijk",
+"Afferden",
+"Boven-Leeuwen",
+"Horssen",
+"Deest",
+"Altforst"
+],
+"burenkm": {
+"Puiflijk": 1,
+"Afferden": 2,
+"Boven-Leeuwen": 3,
+"Horssen": 3,
+"Deest": 5,
+"Altforst": 5
+},
+"nabij": "Nijmegen",
+"km": 17
+},
+{
+"naam": "Horssen",
+"slug": "horssen",
+"prov": "Gelderland",
+"gem": "Druten",
+"net": "0487",
+"lat": 51.8552,
+"lon": 5.6093,
+"n": 1,
+"wijken": [],
+"pc": [
+"6631"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Puiflijk",
+"Appeltern",
+"Altforst",
+"Afferden",
+"Druten",
+"Batenburg"
+],
+"burenkm": {
+"Puiflijk": 3,
+"Appeltern": 3,
+"Altforst": 3,
+"Afferden": 3,
+"Druten": 3,
+"Batenburg": 4
+},
+"nabij": "Nijmegen",
+"km": 16
+},
+{
+"naam": "Deest",
+"slug": "deest",
+"prov": "Gelderland",
+"gem": "Druten",
+"net": "0487",
+"lat": 51.8892,
+"lon": 5.666,
+"n": 1,
+"wijken": [],
+"pc": [
+"6653"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Afferden",
+"Winssen",
+"Bergharen",
+"Druten",
+"Andelst",
+"Puiflijk"
+],
+"burenkm": {
+"Afferden": 2,
+"Winssen": 3,
+"Bergharen": 4,
+"Druten": 5,
+"Andelst": 5,
+"Puiflijk": 5
+},
+"nabij": "Nijmegen",
+"km": 13
+},
+{
+"naam": "Afferden",
+"slug": "afferden",
+"prov": "Gelderland",
+"gem": "Druten",
+"net": "0487",
+"lat": 51.8794,
+"lon": 5.6339,
+"n": 1,
+"wijken": [],
+"pc": [
+"6654"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Druten",
+"Deest",
+"Puiflijk",
+"Horssen",
+"Bergharen",
+"Winssen"
+],
+"burenkm": {
+"Druten": 2,
+"Deest": 2,
+"Puiflijk": 3,
+"Horssen": 3,
+"Bergharen": 4,
+"Winssen": 5
+},
+"nabij": "Nijmegen",
+"km": 15
+},
+{
+"naam": "Puiflijk",
+"slug": "puiflijk",
+"prov": "Gelderland",
+"gem": "Druten",
+"net": "0487",
+"lat": 51.8784,
+"lon": 5.5909,
+"n": 1,
+"wijken": [],
+"pc": [
+"6655"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Druten",
+"Boven-Leeuwen",
+"Horssen",
+"Afferden",
+"Altforst",
+"Beneden-Leeuwen"
+],
+"burenkm": {
+"Druten": 1,
+"Boven-Leeuwen": 3,
+"Horssen": 3,
+"Afferden": 3,
+"Altforst": 4,
+"Beneden-Leeuwen": 5
+},
+"nabij": "Nijmegen",
+"km": 18
+},
+{
+"naam": "Dreumel",
+"slug": "dreumel",
+"prov": "Gelderland",
+"gem": "West Maas en Waal",
+"net": "0487",
+"lat": 51.8505,
+"lon": 5.4293,
+"n": 1,
+"wijken": [],
+"pc": [
+"6621"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wamel",
+"Alphen",
+"Tiel",
+"Beneden-Leeuwen",
+"Maasbommel",
+"Boven-Leeuwen"
+],
+"burenkm": {
+"Wamel": 4,
+"Alphen": 4,
+"Tiel": 4,
+"Beneden-Leeuwen": 7,
+"Maasbommel": 8,
+"Boven-Leeuwen": 9
+},
+"nabij": "Den Bosch",
+"km": 18
+},
+{
+"naam": "Alphen",
+"slug": "alphen",
+"prov": "Gelderland",
+"gem": "West Maas en Waal",
+"net": "0487",
+"lat": 51.8228,
+"lon": 5.4731,
+"n": 1,
+"wijken": [],
+"pc": [
+"6626"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Maasbommel",
+"Dreumel",
+"Wamel",
+"Altforst",
+"Beneden-Leeuwen",
+"Oss"
+],
+"burenkm": {
+"Maasbommel": 4,
+"Dreumel": 4,
+"Wamel": 6,
+"Altforst": 7,
+"Beneden-Leeuwen": 7,
+"Oss": 7
+},
+"nabij": "Den Bosch",
+"km": 18
+},
+{
+"naam": "Maasbommel",
+"slug": "maasbommel",
+"prov": "Gelderland",
+"gem": "West Maas en Waal",
+"net": "0487",
+"lat": 51.8216,
+"lon": 5.5345,
+"n": 1,
+"wijken": [],
+"pc": [
+"6627"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Appeltern",
+"Altforst",
+"Alphen",
+"Oss",
+"Horssen",
+"Batenburg"
+],
+"burenkm": {
+"Appeltern": 4,
+"Altforst": 4,
+"Alphen": 4,
+"Oss": 6,
+"Horssen": 6,
+"Batenburg": 7
+},
+"nabij": "Den Bosch",
+"km": 20
+},
+{
+"naam": "Altforst",
+"slug": "altforst",
+"prov": "Gelderland",
+"gem": "West Maas en Waal",
+"net": "0487",
+"lat": 51.8493,
+"lon": 5.5654,
+"n": 1,
+"wijken": [],
+"pc": [
+"6628"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Appeltern",
+"Horssen",
+"Puiflijk",
+"Maasbommel",
+"Boven-Leeuwen",
+"Druten"
+],
+"burenkm": {
+"Appeltern": 2,
+"Horssen": 3,
+"Puiflijk": 4,
+"Maasbommel": 4,
+"Boven-Leeuwen": 4,
+"Druten": 5
+},
+"nabij": "Nijmegen",
+"km": 19
+},
+{
+"naam": "Appeltern",
+"slug": "appeltern",
+"prov": "Gelderland",
+"gem": "West Maas en Waal",
+"net": "0487",
+"lat": 51.8321,
+"lon": 5.5847,
+"n": 1,
+"wijken": [],
+"pc": [
+"6629"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Altforst",
+"Horssen",
+"Batenburg",
+"Maasbommel",
+"Puiflijk",
+"Bergharen"
+],
+"burenkm": {
+"Altforst": 2,
+"Horssen": 3,
+"Batenburg": 3,
+"Maasbommel": 4,
+"Puiflijk": 5,
+"Bergharen": 6
+},
+"nabij": "Nijmegen",
+"km": 17
+},
+{
+"naam": "Boven-Leeuwen",
+"slug": "boven-leeuwen",
+"prov": "Gelderland",
+"gem": "West Maas en Waal",
+"net": "0487",
+"lat": 51.8856,
+"lon": 5.5516,
+"n": 1,
+"wijken": [],
+"pc": [
+"6657"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Beneden-Leeuwen",
+"Puiflijk",
+"Druten",
+"Altforst",
+"Horssen",
+"Afferden"
+],
+"burenkm": {
+"Beneden-Leeuwen": 2,
+"Puiflijk": 3,
+"Druten": 3,
+"Altforst": 4,
+"Horssen": 5,
+"Afferden": 6
+},
+"nabij": "Nijmegen",
+"km": 21
+},
+{
+"naam": "Beneden-Leeuwen",
+"slug": "beneden-leeuwen",
+"prov": "Gelderland",
+"gem": "West Maas en Waal",
+"net": "0487",
+"lat": 51.8823,
+"lon": 5.5179,
+"n": 1,
+"wijken": [],
+"pc": [
+"6658"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Boven-Leeuwen",
+"Wamel",
+"Altforst",
+"Puiflijk",
+"Druten",
+"Tiel"
+],
+"burenkm": {
+"Boven-Leeuwen": 2,
+"Wamel": 4,
+"Altforst": 5,
+"Puiflijk": 5,
+"Druten": 6,
+"Tiel": 7
+},
+"nabij": "Nijmegen",
+"km": 23
+},
+{
+"naam": "Wamel",
+"slug": "wamel",
+"prov": "Gelderland",
+"gem": "West Maas en Waal",
+"net": "0487",
+"lat": 51.8775,
+"lon": 5.4577,
+"n": 1,
+"wijken": [],
+"pc": [
+"6659"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Tiel",
+"Dreumel",
+"Beneden-Leeuwen",
+"Alphen",
+"Boven-Leeuwen",
+"Altforst"
+],
+"burenkm": {
+"Tiel": 3,
+"Dreumel": 4,
+"Beneden-Leeuwen": 4,
+"Alphen": 6,
+"Boven-Leeuwen": 7,
+"Altforst": 8
+},
+"nabij": "Den Bosch",
+"km": 22
+},
+{
+"naam": "Bemmel",
+"slug": "bemmel",
+"prov": "Gelderland",
+"gem": "Lingewaard",
+"net": "0481",
+"lat": 51.8894,
+"lon": 5.8954,
+"n": 1,
+"wijken": [],
+"pc": [
+"6681"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Haalderen",
+"Lent",
+"Ooij",
+"Elst",
+"Angeren",
+"Gendt"
+],
+"burenkm": {
+"Haalderen": 2,
+"Lent": 4,
+"Ooij": 5,
+"Elst": 5,
+"Angeren": 5,
+"Gendt": 6
+},
+"nabij": "Nijmegen",
+"km": 8
+},
+{
+"naam": "Haalderen",
+"slug": "haalderen",
+"prov": "Gelderland",
+"gem": "Lingewaard",
+"net": "0481",
+"lat": 51.8861,
+"lon": 5.9278,
+"n": 1,
+"wijken": [],
+"pc": [
+"6685"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Bemmel",
+"Gendt",
+"Ooij",
+"Angeren",
+"Lent",
+"Doornenburg"
+],
+"burenkm": {
+"Bemmel": 2,
+"Gendt": 3,
+"Ooij": 4,
+"Angeren": 4,
+"Lent": 5,
+"Doornenburg": 5
+},
+"nabij": "Nijmegen",
+"km": 9
+},
+{
+"naam": "Doornenburg",
+"slug": "doornenburg",
+"prov": "Gelderland",
+"gem": "Lingewaard",
+"net": "0481",
+"lat": 51.89,
+"lon": 5.9997,
+"n": 1,
+"wijken": [],
+"pc": [
+"6686"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Gendt",
+"Kekerdom",
+"Angeren",
+"Millingen aan de Rijn",
+"Haalderen",
+"Ooij"
+],
+"burenkm": {
+"Gendt": 2,
+"Kekerdom": 3,
+"Angeren": 4,
+"Millingen aan de Rijn": 4,
+"Haalderen": 5,
+"Ooij": 6
+},
+"nabij": "Arnhem",
+"km": 12
+},
+{
+"naam": "Angeren",
+"slug": "angeren",
+"prov": "Gelderland",
+"gem": "Lingewaard",
+"net": "026",
+"lat": 51.9163,
+"lon": 5.9569,
+"n": 1,
+"wijken": [],
+"pc": [
+"6687"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Huissen",
+"Haalderen",
+"Doornenburg",
+"Westervoort",
+"Gendt",
+"Bemmel"
+],
+"burenkm": {
+"Huissen": 3,
+"Haalderen": 4,
+"Doornenburg": 4,
+"Westervoort": 4,
+"Gendt": 5,
+"Bemmel": 5
+},
+"nabij": "Arnhem",
+"km": 8
+},
+{
+"naam": "Gendt",
+"slug": "gendt",
+"prov": "Gelderland",
+"gem": "Lingewaard",
+"net": "0481",
+"lat": 51.8746,
+"lon": 5.9732,
+"n": 1,
+"wijken": [],
+"pc": [
+"6691"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Doornenburg",
+"Kekerdom",
+"Ooij",
+"Haalderen",
+"Leuth",
+"Angeren"
+],
+"burenkm": {
+"Doornenburg": 2,
+"Kekerdom": 3,
+"Ooij": 3,
+"Haalderen": 3,
+"Leuth": 4,
+"Angeren": 5
+},
+"nabij": "Nijmegen",
+"km": 10
+},
+{
+"naam": "Huissen",
+"slug": "huissen",
+"prov": "Gelderland",
+"gem": "Lingewaard",
+"net": "026",
+"lat": 51.9422,
+"lon": 5.9384,
+"n": 2,
+"wijken": [],
+"pc": [
+"6851",
+"6852"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Westervoort",
+"Angeren",
+"Arnhem",
+"Duiven",
+"Haalderen",
+"Bemmel"
+],
+"burenkm": {
+"Westervoort": 3,
+"Angeren": 3,
+"Arnhem": 5,
+"Duiven": 5,
+"Haalderen": 6,
+"Bemmel": 7
+},
+"nabij": "Arnhem",
+"km": 5
+},
+{
+"naam": "Driel",
+"slug": "driel",
+"prov": "Gelderland",
+"gem": "Overbetuwe",
+"net": "026",
+"lat": 51.9621,
+"lon": 5.8119,
+"n": 1,
+"wijken": [],
+"pc": [
+"6665"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Homoet",
+"Heteren",
+"Elst",
+"Valburg",
+"Arnhem",
+"Randwijk"
+],
+"burenkm": {
+"Homoet": 3,
+"Heteren": 4,
+"Elst": 5,
+"Valburg": 6,
+"Arnhem": 7,
+"Randwijk": 7
+},
+"nabij": "Arnhem",
+"km": 7
+},
+{
+"naam": "Heteren",
+"slug": "heteren",
+"prov": "Gelderland",
+"gem": "Overbetuwe",
+"net": "026",
+"lat": 51.96,
+"lon": 5.7509,
+"n": 1,
+"wijken": [],
+"pc": [
+"6666"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Randwijk",
+"Homoet",
+"Driel",
+"Zetten",
+"Hemmen",
+"Wageningen"
+],
+"burenkm": {
+"Randwijk": 3,
+"Homoet": 4,
+"Driel": 4,
+"Zetten": 4,
+"Hemmen": 5,
+"Wageningen": 6
+},
+"nabij": "Arnhem",
+"km": 11
+},
+{
+"naam": "Randwijk",
+"slug": "randwijk",
+"prov": "Gelderland",
+"gem": "Overbetuwe",
+"net": "0488",
+"lat": 51.953,
+"lon": 5.7091,
+"n": 1,
+"wijken": [],
+"pc": [
+"6668"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Hemmen",
+"Zetten",
+"Heteren",
+"Wageningen",
+"Andelst",
+"Bennekom"
+],
+"burenkm": {
+"Hemmen": 2,
+"Zetten": 3,
+"Heteren": 3,
+"Wageningen": 3,
+"Andelst": 5,
+"Bennekom": 6
+},
+"nabij": "Arnhem",
+"km": 14
+},
+{
+"naam": "Zetten",
+"slug": "zetten",
+"prov": "Gelderland",
+"gem": "Overbetuwe",
+"net": "0488",
+"lat": 51.93,
+"lon": 5.7123,
+"n": 1,
+"wijken": [],
+"pc": [
+"6671"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Hemmen",
+"Randwijk",
+"Andelst",
+"Herveld",
+"Heteren",
+"Homoet"
+],
+"burenkm": {
+"Hemmen": 1,
+"Randwijk": 3,
+"Andelst": 3,
+"Herveld": 4,
+"Heteren": 4,
+"Homoet": 5
+},
+"nabij": "Nijmegen",
+"km": 14
+},
+{
+"naam": "Hemmen",
+"slug": "hemmen",
+"prov": "Gelderland",
+"gem": "Overbetuwe",
+"net": "0488",
+"lat": 51.9343,
+"lon": 5.6999,
+"n": 1,
+"wijken": [],
+"pc": [
+"6672"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Zetten",
+"Randwijk",
+"Andelst",
+"Heteren",
+"Wageningen",
+"Herveld"
+],
+"burenkm": {
+"Zetten": 1,
+"Randwijk": 2,
+"Andelst": 4,
+"Heteren": 5,
+"Wageningen": 5,
+"Herveld": 5
+},
+"nabij": "Arnhem",
+"km": 15
+},
+{
+"naam": "Andelst",
+"slug": "andelst",
+"prov": "Gelderland",
+"gem": "Overbetuwe",
+"net": "0488",
+"lat": 51.9075,
+"lon": 5.7288,
+"n": 1,
+"wijken": [],
+"pc": [
+"6673"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Herveld",
+"Zetten",
+"Winssen",
+"Hemmen",
+"Valburg",
+"Ewijk"
+],
+"burenkm": {
+"Herveld": 2,
+"Zetten": 3,
+"Winssen": 3,
+"Hemmen": 4,
+"Valburg": 4,
+"Ewijk": 4
+},
+"nabij": "Nijmegen",
+"km": 11
+},
+{
+"naam": "Herveld",
+"slug": "herveld",
+"prov": "Gelderland",
+"gem": "Overbetuwe",
+"net": "0488",
+"lat": 51.9031,
+"lon": 5.7536,
+"n": 1,
+"wijken": [],
+"pc": [
+"6674"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Andelst",
+"Valburg",
+"Slijk-Ewijk",
+"Ewijk",
+"Winssen",
+"Zetten"
+],
+"burenkm": {
+"Andelst": 2,
+"Valburg": 3,
+"Slijk-Ewijk": 3,
+"Ewijk": 4,
+"Winssen": 4,
+"Zetten": 4
+},
+"nabij": "Nijmegen",
+"km": 10
+},
+{
+"naam": "Valburg",
+"slug": "valburg",
+"prov": "Gelderland",
+"gem": "Overbetuwe",
+"net": "0488",
+"lat": 51.9109,
+"lon": 5.7881,
+"n": 1,
+"wijken": [],
+"pc": [
+"6675"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Herveld",
+"Homoet",
+"Slijk-Ewijk",
+"Elst",
+"Andelst",
+"Zetten"
+],
+"burenkm": {
+"Herveld": 3,
+"Homoet": 3,
+"Slijk-Ewijk": 3,
+"Elst": 4,
+"Andelst": 4,
+"Zetten": 6
+},
+"nabij": "Nijmegen",
+"km": 9
+},
+{
+"naam": "Homoet",
+"slug": "homoet",
+"prov": "Gelderland",
+"gem": "Overbetuwe",
+"net": "0481",
+"lat": 51.9338,
+"lon": 5.7903,
+"n": 1,
+"wijken": [],
+"pc": [
+"6676"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Valburg",
+"Driel",
+"Elst",
+"Heteren",
+"Herveld",
+"Andelst"
+],
+"burenkm": {
+"Valburg": 3,
+"Driel": 3,
+"Elst": 4,
+"Heteren": 4,
+"Herveld": 4,
+"Andelst": 5
+},
+"nabij": "Arnhem",
+"km": 9
+},
+{
+"naam": "Slijk-Ewijk",
+"slug": "slijk-ewijk",
+"prov": "Gelderland",
+"gem": "Overbetuwe",
+"net": "0481",
+"lat": 51.885,
+"lon": 5.7883,
+"n": 1,
+"wijken": [],
+"pc": [
+"6677"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Valburg",
+"Herveld",
+"Beuningen",
+"Weurt",
+"Ewijk",
+"Andelst"
+],
+"burenkm": {
+"Valburg": 3,
+"Herveld": 3,
+"Beuningen": 3,
+"Weurt": 4,
+"Ewijk": 4,
+"Andelst": 5
+},
+"nabij": "Nijmegen",
+"km": 7
+}
+]
