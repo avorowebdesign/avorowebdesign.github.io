@@ -265,7 +265,7 @@ def home():
     HOOFD = ('spoed', 'riolering', 'verstopping', 'lekkage', 'cv-ketel', 'lekdetectie')
     meerd = ''.join(f'<a href="{d["slug"]}.html">{d["naam"]}</a>' for d in DIENSTEN if d['slug'] not in HOOFD) + '<a href="diensten.html">Alle diensten</a>'
     dl = ''.join(f'<a class="dienst" href="{d["slug"]}.html"><span class="fotovak" data-label="Foto: {d["naam"].lower()}"><img src="{E(fotosrc(d["foto"])[0])}" srcset="{E(fotosrc(d["foto"])[1])}" sizes="{fotosrc(d["foto"])[2]}" width="800" height="500" alt="{E(d["alt"])}" loading="lazy"></span><div><h3>{d["naam"]}</h3><p>{E(d["kort"])}</p><span class="meer">Meer over {d["naam"].lower()}{PIJL}</span></div></a>' for d in [D[s] for s in HOOFD])
-    geb = ''.join(f'<div class="prov"><h3><a href="{provlink(p)}">{p}</a></h3><div class="steden">' + ''.join(f'<a href="{stadlink(s[1])}">{s[0]}</a>' for s in [s for s in STEDEN if s[2] == p][:6]) + f'<a href="{provlink(p)}">Alle plaatsen</a></div></div>' for p in PROVINCIES)
+    geb = ''.join(f'<div class="prov"><h3><a href="{provlink(p)}">{p}</a></h3><div class="steden">' + ''.join(f'<a href="{stadlink(s[1])}">{s[0]}</a>' for s in [s for s in STEDEN if s[2] == p][:14]) + f'<a href="{provlink(p)}">Alle plaatsen</a></div></div>' for p in PROVINCIES)
     opts = ''
     vr = [('Hoe snel kan er iemand komen?', 'Bij spoed proberen we zo snel mogelijk langs te komen. Hoe snel precies hangt af van waar u woont en hoe druk het is. Dat hoort u meteen aan de telefoon.'),
           ('Wat doe ik bij een lekkage?', 'Draai de hoofdkraan dicht, meestal bij de watermeter. Komt er water bij stopcontacten of lampen, zet dan die groep in de meterkast uit. Bel ons daarna.'),
@@ -280,7 +280,7 @@ def home():
 <div class="wrap hero-in">
 <div>
 <h1 class="kap"><span>Vakwerk</span><span>achter elke</span><span>kraan.</span></h1>
-<p class="hero-zin">Lekkage, verstopping of storing? Onze eigen loodgieters komen dag en nacht. U hoort vooraf wat het kost.</p>
+<p class="hero-zin">Lekkage, verstopping of storing? We komen dag en nacht, door heel Nederland. U hoort vooraf wat het kost.</p>
 <div class="knoppen"><a class="knop knop-oranje" href="#bellen">{TELSVG}Bel direct</a><a class="knop knop-lijn" href="contact.html">Offerte aanvragen</a></div>
 {score()}
 </div>
@@ -290,7 +290,7 @@ def home():
 <section class="feiten" aria-label="Waarom Ravenberg"><div class="wrap"><ul>
 <li><b>24/7</b>Dag en nacht bereikbaar, ook in het weekend</li>
 <li><b>Vooraf</b>U hoort de prijs voordat we beginnen</li>
-<li><b>Sinds 1987</b>Ruim dertig jaar ervaring in het vak</li>
+<li><b>Sinds 1987</b>Bijna veertig jaar ervaring in het vak</li>
 <li><b>Garantie</b>Op het werk dat we uitvoeren</li>
 </ul></div></section>
 <section class="sectie sectie-wit" id="diensten"><div class="wrap">
@@ -317,8 +317,34 @@ def home():
 <div class="kopblok"><h2 class="kap">Tarieven</h2><p>Duidelijke prijzen. Bij grotere klussen krijgt u vooraf een vaste prijs. <a href="kosten.html">Alle kosten en tarieven</a></p></div>
 <div>{TARIEF}</div>
 </div></section>
+<section class="sectie" id="lokaal"><div class="wrap twee">
+<div class="kopblok"><h2 class="kap">We kennen uw wijk en uw leidingen</h2><p>Wat er in een huis misgaat, hangt af van wanneer het is gebouwd en op welke grond het staat. Daarom kijken we eerst naar de wijk.</p></div>
+<div class="tekst">
+<h3>Huizen van voor 1940</h3>
+<p>In de oude binnensteden en de stadswijken uit de jaren twintig en dertig liggen nog leidingen uit de bouwtijd. De waterleiding is soms van lood, de standleiding van gietijzer en het riool van gres. Lood lekt bij oude soldeernaden, gietijzer roest dicht en gres laat wortels binnen bij de naden. U vindt dit in de grachtengordel van <a href="loodgieter-amsterdam.html">Amsterdam</a>, in <a href="loodgieter-haarlem.html">Haarlem</a>-Noord, in de Utrechtse wijken rond het centrum en in Assendorp in <a href="loodgieter-zwolle.html">Zwolle</a>.</p>
+<h3>Wederopbouw: 1945 tot 1970</h3>
+<p>Portiekflats en rijwoningen, snel en zuinig gebouwd. Meerdere woningen delen één standleiding. De waterleiding is vaak van verzinkt staal, dat van binnenuit roest. In afvoeren uit deze tijd kan asbestcement zitten, en daar mag niet zomaar in gezaagd worden. Denk aan <a href="loodgieter-rotterdam.html">Rotterdam</a>-Zuid, Schalkwijk, de Haagse naoorlogse wijken en Woensel in <a href="loodgieter-eindhoven.html">Eindhoven</a>.</p>
+<h3>Jaren zeventig en tachtig</h3>
+<p>Ruime wijken met eengezinswoningen en een kruipruimte. Het riool is van pvc en blijft dicht, maar zakt mee met de grond. Cv-leidingen liggen vaak in de vloer gestort. Zakt de druk op de ketel, dan zoeken we daar. Dit is het beeld in Dukenburg in <a href="loodgieter-nijmegen.html">Nijmegen</a>, Kronenburg in <a href="loodgieter-arnhem.html">Arnhem</a>, Enschede-Zuid en de eerste wijken van <a href="loodgieter-almere.html">Almere</a>.</p>
+<h3>Nieuwbouw na 1990</h3>
+<p>Kunststof leidingen, een gescheiden riool, vloerverwarming en in veel wijken stadsverwarming in plaats van een ketel. De leidingen zelf zijn jong. Wat misgaat, zit bij koppelingen, bij de afvoer die knikt waar de tuin zakt en bij doorvoeren in het dak. Zo is het in Leidsche Rijn, Vathorst, Stadshagen en de Waalsprong.</p>
+</div>
+</div></section>
+<section class="sectie sectie-wit" id="grond"><div class="wrap twee">
+<div class="kopblok"><h2 class="kap">De grond onder uw huis</h2><p>Nederland heeft vier soorten ondergrond. Elke soort geeft zijn eigen problemen met riool en leidingen.</p></div>
+<div class="tekst">
+<h3>Veen</h3>
+<p>In het westen zakt de bodem elk jaar een beetje. Huizen staan op palen en blijven op hoogte, de tuin en de leidingen zakken mee. Bij de gevel breekt of knikt de afvoer. Dat zien we in <a href="loodgieter-gouda.html">Gouda</a>, <a href="loodgieter-woerden.html">Woerden</a>, grote delen van <a href="loodgieter-rotterdam.html">Rotterdam</a> en rond <a href="loodgieter-amsterdam.html">Amsterdam</a>.</p>
+<h3>Zand</h3>
+<p>In Brabant, op de Veluwe, in Twente en in Drenthe ligt een riool stabiel. Daar zijn boomwortels de oorzaak van de meeste verstoppingen. Ze groeien door de kleinste opening naar binnen. Bekend uit <a href="loodgieter-breda.html">Breda</a>, <a href="loodgieter-tilburg.html">Tilburg</a>, <a href="loodgieter-apeldoorn.html">Apeldoorn</a>, <a href="loodgieter-enschede.html">Enschede</a> en <a href="loodgieter-assen.html">Assen</a>.</p>
+<h3>Klei</h3>
+<p>Langs de rivieren en in de kustprovincies krimpt klei in een droge zomer en zwelt hij in een natte winter. Leidingen in de grond bewegen mee en verbindingen gaan wijken. Dat speelt in de Betuwe rond <a href="loodgieter-tiel.html">Tiel</a>, in <a href="loodgieter-leeuwarden.html">Leeuwarden</a>, <a href="loodgieter-groningen.html">Groningen</a>, <a href="loodgieter-middelburg.html">Middelburg</a> en <a href="loodgieter-lelystad.html">Lelystad</a>.</p>
+<h3>Heuvels en löss</h3>
+<p>In Zuid-Limburg loopt regenwater bij een hoosbui snel naar het laagste punt. Putten en kelders krijgen dan in korte tijd veel water en modder te verwerken. In <a href="loodgieter-maastricht.html">Maastricht</a> en <a href="loodgieter-heerlen.html">Heerlen</a> letten we daarom extra op terugslagkleppen en op de afvoer rond het huis.</p>
+</div>
+</div></section>
 <section class="sectie" id="werkgebied"><div class="wrap">
-<div class="kopblok"><h2 class="kap">Werkgebied</h2><p>Kies uw plaats voor het lokale nummer en informatie over uw regio. <a href="werkgebied.html">Bekijk het hele werkgebied</a></p></div>
+<div class="kopblok"><h2 class="kap">Werkgebied</h2><p>We werken in 300 plaatsen en in 101 stadsdelen van de vijftien grootste steden. Kies uw plaats voor het lokale nummer en informatie over uw regio. <a href="werkgebied.html">Bekijk het hele werkgebied</a></p></div>
 <form class="zoeker" role="search" data-zoeker data-u="werkgebied.html"><label class="vh" for="plaats">Uw plaats</label><input id="plaats" list="plaatsen" placeholder="Typ uw plaats, bijv. Rotterdam" autocomplete="address-level2"><button type="submit">Zoek</button><datalist id="plaatsen">{opts}</datalist></form>
 <div class="gebied">{geb}</div>
 </div></section>
