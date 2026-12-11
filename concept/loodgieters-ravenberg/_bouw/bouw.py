@@ -162,7 +162,7 @@ def kop(actief=''):
 </div></header>
 <div class="mobmenu" id="mobmenu" role="dialog" aria-modal="true" aria-label="Menu">
 <div class="mob-top"><img src="media/logo-wit.webp" width="312" height="96" alt="Ravenberg Loodgieters"><button class="mob-dicht" type="button" aria-label="Menu sluiten">×</button></div>
-<ul><li><a href="index.html">Home</a></li><li><a href="diensten.html">Diensten</a></li>{mob_d}<li><a href="werkgebied.html">Werkgebieden</a></li><li><a href="kosten.html">Tarieven</a></li><li><a href="vragen.html">Vragen</a></li><li><a href="blog.html">Blog</a></li><li><a href="over-ons.html">Over ons</a></li><li><a href="vacatures.html">Vacatures</a></li><li><a href="voorwaarden.html">Algemene voorwaarden</a></li><li><a href="contact.html">Contact en offerte</a></li></ul>
+<ul><li><a href="index.html">Home</a></li><li class="mob-groep"><details><summary>Diensten</summary><ul>{mob_d}<li class="mob-sub"><a href="diensten.html">Alle diensten</a></li></ul></details></li><li><a href="werkgebied.html">Werkgebieden</a></li><li><a href="kosten.html">Tarieven</a></li><li><a href="vragen.html">Vragen</a></li><li><a href="blog.html">Blog</a></li><li><a href="over-ons.html">Over ons</a></li><li><a href="vacatures.html">Vacatures</a></li><li><a href="voorwaarden.html">Algemene voorwaarden</a></li><li><a href="contact.html">Contact en offerte</a></li></ul>
 <a class="knop knop-oranje" href="#bellen">{TELSVG}Bel direct</a>
 </div>
 '''

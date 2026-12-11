@@ -185,3 +185,11 @@
 
 /* blogtitels zijn lang: kleinere kop dan op de andere pagina's */
 body:has(.artikel) .pkop h1{font-size:clamp(38px,9vw,68px)}
+
+/* mobiel menu: diensten uitklappen */
+.mobmenu summary{display:flex;justify-content:space-between;align-items:center;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.16);font:700 26px/1 var(--cond);text-transform:uppercase;cursor:pointer;list-style:none;min-height:58px}
+.mobmenu summary::-webkit-details-marker{display:none}
+.mobmenu summary::after{content:"+";font:400 34px/1 var(--body);width:44px;text-align:center;color:#fff}
+.mobmenu details[open] summary::after{content:"\2212"}
+.mobmenu details ul{border-top:0}
+.mobmenu summary:focus-visible{outline:2px solid #fff;outline-offset:2px}
