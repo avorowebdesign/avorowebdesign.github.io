@@ -30,6 +30,9 @@ from plaatsen2 import PL2
 from dienststad import DS
 from dienststad2 import P2, INTRO2, VR2
 from dienststad3 import EIGEN
+from diep1 import DIEP1
+from diep2 import DIEP2
+DIEP = {**DIEP1, **DIEP2}
 from dienststad4 import DS4, P4, INTRO4, VR4, E4
 DS.update(DS4); P2.update(P4); INTRO2.update(INTRO4); VR2.update(VR4); EIGEN.update(E4)
 for _p in PL:
@@ -340,6 +343,7 @@ def dienst(d):
     items = [('Home', 'index.html'), ('Diensten', 'diensten.html'), (d['naam'], d['slug'] + '.html')]
     sd = ''.join(f'<a href="{dslink(d["slug"], s[1]) if s[1] in WIJKEN and d["slug"] in DS else stadlink(s[1])}">{d["naam"]} {s[0]}</a>' for s in STEDEN[:24]) + '<a href="werkgebied.html">Alle plaatsen</a>'
     aanpak = ''.join(f'<h3>{E(t)}</h3><p>{E(p)}</p>' for t, p in d['aanpak'])
+    diep = ''.join(f'<section class="sectie{" sectie-wit" if n % 2 else ""}"><div class="wrap twee"><div class="kopblok"><h2 class="kap">{E(k)}</h2><p>{E(z)}</p></div><div class="tekst">' + ''.join(f'<h3>{E(h)}</h3><p>{E(x)}</p>' for h, x in delen) + '</div></div></section>\n' for n, (k, z, delen) in enumerate(DIEP[d['slug']]))
     srv = {"@type": "Service", "@id": BASIS + d['slug'] + '.html#dienst', "name": d['naam'], "serviceType": d['naam'], "description": d['intro'], "provider": {"@id": BASIS + "#bedrijf"},
            "areaServed": {"@type": "Country", "name": "Nederland"}, "url": BASIS + d['slug'] + '.html', "image": px(d['foto'], 1200, 900)}
     return head(d['slug'] + '.html', f"{d['titel']} | Ravenberg", d['meta'], [srv, kruimel_schema(items), faq_schema(d['vragen'])], fotosrc(d['foto'], True)) + kop('diensten') + '<main id="inhoud">' + pkop(items, d['naam'], d['intro'], d['foto'], d['alt'], 'Foto: ' + d['naam'].lower()) + f'''
@@ -355,6 +359,7 @@ def dienst(d):
 <div class="kopblok"><h2 class="kap">Zo pakken we het aan</h2><p>Snel waar het moet, zorgvuldig waar het kan.</p></div>
 <div class="tekst">{aanpak}</div>
 </div></section>
+{diep}
 <section class="sectie" id="tarieven"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">Wat kost het?</h2><p>U hoort de prijs altijd voordat we beginnen. <a href="kosten.html">Alle kosten en tarieven</a></p></div>
 <div>{TARIEF}</div>
