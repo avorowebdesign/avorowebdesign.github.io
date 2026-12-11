@@ -30,6 +30,8 @@ from plaatsen2 import PL2
 from dienststad import DS
 from dienststad2 import P2, INTRO2, VR2
 from dienststad3 import EIGEN
+from dienststad4 import DS4, P4, INTRO4, VR4, E4
+DS.update(DS4); P2.update(P4); INTRO2.update(INTRO4); VR2.update(VR4); EIGEN.update(E4)
 for _p in PL:
     if _p['slug'] in WIJKEN: _p['wijken'] = [w[0] for w in WIJKEN[_p['slug']]]
 STEDEN = [(p['naam'], p['slug'], p['prov'], p['net'], p['wijken'], p['buren'], p['zin']) for p in PL]
