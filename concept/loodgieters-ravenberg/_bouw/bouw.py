@@ -805,15 +805,18 @@ def vragen():
 def over():
     items = [('Home', 'index.html'), ('Over ons', 'over-ons.html')]
     return head('over-ons.html', 'Over Ravenberg Loodgieters: sinds 1987 | Ravenberg', 'Ravenberg Loodgieters bestaat sinds 1987 en werkt vanuit Nijmegen door heel Nederland. Dag en nacht bereikbaar en eerlijk over de prijs.',
-                [kruimel_schema(items), {"@type": "AboutPage", "url": BASIS + "over-ons.html", "about": {"@id": BASIS + "#bedrijf"}}], ('media/team-1400.webp', 'media/team-640.webp 640w, media/team-740.webp 740w, media/team-1000.webp 1000w, media/team-1400.webp 1400w', '(min-width:1040px) 45vw, 100vw')) + kop('over') + '<main id="inhoud">' + pkop(items, 'Over ons', 'Ravenberg is een loodgietersbedrijf met eigen vakmensen. Onze loodgieters kennen hun werk en zeggen eerlijk wat er aan de hand is.', 'team', 'Het team van Ravenberg Loodgieters', 'Hier komt uw eigen teamfoto') + f'''
+                [kruimel_schema(items), {"@type": "AboutPage", "url": BASIS + "over-ons.html", "about": {"@id": BASIS + "#bedrijf"}}], ('media/team-1400.webp', 'media/team-640.webp 640w, media/team-740.webp 740w, media/team-1000.webp 1000w, media/team-1400.webp 1400w', '(min-width:1040px) 45vw, 100vw')) + kop('over') + '<main id="inhoud">' + pkop(items, 'Over ons', 'Sinds 1987 uw loodgieter, voor particulieren en bedrijven. We leggen uit wat er aan de hand is en doen alleen het werk dat nodig is.', 'team', 'Het team van Ravenberg Loodgieters', 'Hier komt uw eigen teamfoto') + f'''
 <section class="sectie sectie-wit"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">Wie we zijn</h2></div>
 <div class="tekst">
-<p>Ravenberg Loodgieters bestaat sinds 1987. Wat begon als loodgietersbedrijf in de regio Nijmegen, werkt nu door heel Nederland. Het werk is in al die jaren veranderd: van loden leidingen naar kunststof, van geisers naar warmtepompen. De aanpak is dezelfde gebleven. Eerst kijken wat er aan de hand is, dan zeggen wat het kost, dan pas beginnen.</p><p>U vindt ons aan de Industrieweg 64 in Nijmegen. Van daaruit en vanuit de regio's rijden onze loodgieters dag en nacht uit voor lekkages, verstoppingen en storingen aan de verwarming.</p>
-<h3>Waar we voor staan</h3>
-<ul><li>Dag en nacht bereikbaar, ook in het weekend en op feestdagen</li><li>De prijs vooraf, zonder verrassingen achteraf</li><li>Vakmensen met een goed gevulde bus</li><li>Netjes werken en de ruimte schoon achterlaten</li><li>Tot zes maanden garantie op het werk, afhankelijk van de klus</li></ul>
-<h3>Goed uitgerust</h3>
-<p>Onze bussen zijn goed gevuld met onderdelen en gereedschap, van ontstoppingsmachine tot warmtecamera. Daardoor zijn de meeste klussen in één bezoek klaar.</p>
+<p>Ravenberg Loodgieters bestaat sinds 1987. We werken voor particulieren en voor bedrijven, vanuit de Industrieweg 64 in Nijmegen en inmiddels door heel Nederland. Elke dag helpen we mensen met een lekkage, een verstopte afvoer, een kapotte waterleiding of sanitair dat vervangen moet worden. Ook het aanleggen en onderhouden van installaties hoort bij ons werk.</p>
+<p>In bijna veertig jaar is het vak veranderd. Loden leidingen werden kunststof en de geiser maakte plaats voor de cv-ketel. Wat we in die tijd hebben geleerd, nemen we mee naar elke klus, of het nu om een druppelende kraan gaat of om een heel leidingnet.</p>
+<h3>U weet waar u aan toe bent</h3>
+<p>Een probleem met water komt bijna altijd onverwacht. Dan wilt u iemand die snel komt en duidelijk is. We kijken eerst wat er aan de hand is en leggen uit wat we zien. Daarna hoort u wat er moet gebeuren en wat het kost. We doen alleen het werk dat nodig is. Is een kleine reparatie genoeg, dan zeggen we dat.</p>
+<h3>Dag en nacht bereikbaar</h3>
+<p>Een leiding springt ook om drie uur 's nachts of op zondag. Daarom kunt u ons 24 uur per dag bellen, zeven dagen per week, ook bij spoed. Hebt u geen haast en zoekt u een loodgieter voor gepland onderhoud, dan maken we een afspraak op een moment dat u past.</p>
+<h3>Waar u op kunt rekenen</h3>
+<ul><li>Dag en nacht bereikbaar, ook in het weekend en op feestdagen</li><li>U hoort de prijs voordat we beginnen</li><li>Eerlijk advies, geen onnodig werk</li><li>Netjes werken en de ruimte schoon achterlaten</li><li>Tot zes maanden garantie op het werk, afhankelijk van de klus</li></ul>
 </div>
 </div></section>
 <section class="sectie"><div class="wrap">
