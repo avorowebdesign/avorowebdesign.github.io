@@ -244,7 +244,7 @@ TARIEF = '''<dl class="tarief">
 <div><dt>Voorrijkosten</dt><dd>€ 45</dd></div>
 <div><dt>Starttarief</dt><dd>vanaf € 149</dd></div>
 <div><dt>Ontstoppen</dt><dd>vanaf € 139</dd></div>
-</dl><p class="klein">Vanaf-prijzen, inclusief btw. Alle tarieven staan op de <a href="kosten.html">tarievenpagina</a>.</p>'''
+</dl><p class="klein">Vanaf-prijzen, exclusief btw. Alle tarieven staan op de <a href="kosten.html">tarievenpagina</a>.</p>'''
 
 GESCHREVEN = []
 def schrijf(naam, inhoud):
@@ -722,7 +722,7 @@ def tarieven():
     vr = [('Waarom noemen jullie de prijs vooraf?', 'Omdat niemand van verrassingen houdt. De loodgieter bekijkt eerst het probleem en zegt dan wat het kost. Pas als u akkoord bent, beginnen we.'),
           ('Hoe kan ik betalen?', 'Direct na het werk: met pin, per overboeking, met een Tikkie of contant.'),
           ('Wat als het meer werk is dan gedacht?', 'Dan overleggen we eerst met u voordat we verder gaan. U betaalt nooit voor werk waar u niet mee akkoord bent.'),
-          ('Is een loodgieter in het weekend duurder?', 'Ja. In het weekend geldt een toeslag vanaf € 125, in de avond vanaf € 75 en bij spoed vanaf € 75, alles inclusief btw. Kan de klus wachten tot de volgende werkdag, dan zeggen we dat erbij. De keuze is aan u.'),
+          ('Is een loodgieter in het weekend duurder?', 'Ja. In het weekend geldt een toeslag vanaf € 125, in de avond vanaf € 75 en bij spoed vanaf € 75, alles exclusief btw. Kan de klus wachten tot de volgende werkdag, dan zeggen we dat erbij. De keuze is aan u.'),
           ('Krijg ik een vaste prijs?', 'Bij grotere klussen, zoals een boiler vervangen of een stuk riolering vernieuwen, krijgt u vooraf een vaste prijs. Kleine reparaties rekenen we op basis van tijd en materiaal.')]
     opbouw = ''.join(f'<h3>{E(k)}</h3><p>{E(v)}</p>' for k, v in KOSTEN_OPBOUW)
     wie = ''.join(f'<h3>{E(k)}</h3><p>{E(v)}</p>' for k, v in KOSTEN_WIE)
@@ -730,7 +730,7 @@ def tarieven():
     return head('kosten.html', 'Wat kost een loodgieter? Kosten en tarieven | Ravenberg', 'Wat kost een loodgieter? Bekijk de tarieven van Ravenberg, waar de prijs van afhangt en wie de rekening betaalt: u, de verhuurder, de VvE of de verzekering.',
                 [kruimel_schema(items), faq_schema(vr)], fotosrc('7859953', True)) + kop('kosten') + '<main id="inhoud">' + pkop(items, 'Wat kost een loodgieter?', 'U hoort de prijs altijd voordat we beginnen. Hier leest u hoe die prijs is opgebouwd, wie de rekening betaalt en hoe u onnodige kosten voorkomt.', '7859953', 'Monteur werkt aan een cv-ketel', 'Foto: monteur aan het werk') + f'''
 <section class="sectie sectie-wit" id="tarieven"><div class="wrap twee">
-<div class="kopblok"><h2 class="kap">Onze tarieven</h2><p>Alle bedragen zijn vanaf-prijzen en inclusief btw. De prijs voor uw klus hoort u voordat we beginnen.</p></div>
+<div class="kopblok"><h2 class="kap">Onze tarieven</h2><p>Alle bedragen zijn vanaf-prijzen en exclusief btw. De prijs voor uw klus hoort u voordat we beginnen.</p></div>
 <div><dl class="tarief">
 <div><dt>Voorrijkosten</dt><dd>€ 45</dd></div>
 <div><dt>Starttarief</dt><dd>vanaf € 149</dd></div>
@@ -907,7 +907,7 @@ def voorwaarden():
 <h2>Meerwerk</h2>
 <p>Soms blijkt tijdens het werk dat er meer aan de hand is, bijvoorbeeld een tweede lek achter de wand. Dan stoppen we en overleggen we met u. U hoort wat het extra kost en u beslist of we doorgaan.</p>
 <h2>Betalen</h2>
-<p>U betaalt direct na het werk. Dat kan met pin, per overboeking, met een Tikkie of contant. Alle genoemde tarieven zijn vanaf-prijzen en inclusief btw.</p>
+<p>U betaalt direct na het werk. Dat kan met pin, per overboeking, met een Tikkie of contant. Alle genoemde tarieven zijn vanaf-prijzen en exclusief btw.</p>
 <h2>Garantie</h2>
 <p>U krijgt tot zes maanden garantie op het werk dat we uitvoeren. De precieze termijn hangt af van het soort werk en hoort u vooraf. Op onderdelen geldt daarnaast de garantie van de fabrikant. Gaat er binnen die tijd iets mis met ons werk, dan komen we terug en lossen we het op.</p>
 <h2>Een afspraak verzetten of afzeggen</h2>
