@@ -29,6 +29,7 @@ from wijken import WIJKEN, SOORT
 from wijken2 import W2
 from plaatsen2 import PL2
 from plaatsen3 import PL3
+from stad_diep import STADDIEP
 PL2.update(PL3)
 from dienststad import DS
 from dienststad2 import P2, INTRO2, VR2
@@ -470,6 +471,10 @@ def stad(s):
     srv = {"@type": "Service", "@id": BASIS + stadlink(slug) + '#dienst', "name": f"Loodgieter {naam}", "serviceType": "Loodgieter", "provider": {"@id": BASIS + "#bedrijf"},
            "areaServed": {"@type": "City", "name": naam, "containedInPlace": {"@type": "AdministrativeArea", "name": prov}}, "url": BASIS + stadlink(slug)}
     foto = '29226620'
+    sdiep = ''
+    if slug in STADDIEP:
+        z, delen = STADDIEP[slug]
+        sdiep = f'<section class="sectie"><div class="wrap twee"><div class="kopblok"><h2 class="kap">Leidingen en ondergrond in {naam}</h2><p>{E(z)}</p></div><div class="tekst">' + ''.join(f'<h3>{E(h)}</h3><p>{E(x)}</p>' for h, x in delen) + '</div></div></section>\n'
     eigen = (f'<p>{E(PL2[naam])}</p>' if naam in PL2 else '') + (f'<p>{E(zin)}</p>' if zin else '') + (f'<p>{E(plaatszinnen(p))}</p>' if plaatszinnen(p) else '')
     wijkblok = (f'<div class="kopblok"><h2 class="kap">Wijken in {naam}</h2></div><div class="chips">{wk}</div>' if wk else '') + (f'<div class="kopblok"{" style=margin-top:28px" if wk else ""}><h2 class="kap">Dorpen bij {naam}</h2></div><div class="chips">{dp}</div>' if dp else '')
     return head(stadlink(slug), f'Loodgieter {naam}, dag en nacht bereikbaar | Ravenberg', f'Loodgieter nodig in {naam}? Ravenberg helpt bij lekkage, verstopping en cv-storingen. Dag en nacht bereikbaar, u hoort vooraf de prijs.',
@@ -480,7 +485,7 @@ def stad(s):
 <p>{[f'Belt u ons, dan hoort u meteen wat u zelf kunt doen en wanneer we in {naam} kunnen zijn. De prijs hoort u voordat we beginnen.', f'Aan de telefoon hoort u direct wanneer de loodgieter in {naam} is en wat u in de tussentijd kunt doen. Pas na uw akkoord op de prijs gaan we aan het werk.', f'U krijgt meteen iemand aan de lijn die meedenkt. We zeggen hoe laat we in {naam} zijn en noemen ter plekke eerst de prijs.'][kies(p, 3) - 1]}</p>
 <dl class="tarief feit">{fl}</dl></div>
 </div></section>
-<section class="sectie"><div class="wrap twee">
+{sdiep}<section class="sectie{' sectie-wit' if sdiep else ''}"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">Diensten in {naam}</h2><p>Kies uw probleem voor uitleg en wat u zelf kunt doen.</p></div>
 <div class="chips">{dn}</div>
 </div></section>

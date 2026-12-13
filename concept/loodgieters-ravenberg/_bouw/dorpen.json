@@ -293,16 +293,16 @@
 "Gendt",
 "Doornenburg",
 "Leuth",
-"Ooij",
-"Haalderen"
+"Pannerden",
+"Ooij"
 ],
 "burenkm": {
 "Millingen aan de Rijn": 3,
 "Gendt": 3,
 "Doornenburg": 3,
 "Leuth": 3,
-"Ooij": 5,
-"Haalderen": 6
+"Pannerden": 4,
+"Ooij": 5
 },
 "nabij": "Nijmegen",
 "km": 12
@@ -324,19 +324,19 @@
 "zin": "",
 "buren": [
 "Kekerdom",
+"Pannerden",
+"Tolkamer",
+"Aerdt",
 "Doornenburg",
-"Leuth",
-"Gendt",
-"Ooij",
-"Zevenaar"
+"Herwen"
 ],
 "burenkm": {
 "Kekerdom": 3,
+"Pannerden": 3,
+"Tolkamer": 4,
+"Aerdt": 4,
 "Doornenburg": 4,
-"Leuth": 5,
-"Gendt": 5,
-"Ooij": 8,
-"Zevenaar": 8
+"Herwen": 5
 },
 "nabij": "Nijmegen",
 "km": 15
@@ -843,7 +843,7 @@
 "Andelst",
 "Herveld",
 "Bergharen",
-"Beuningen"
+"Dodewaard"
 ],
 "burenkm": {
 "Ewijk": 2,
@@ -851,7 +851,7 @@
 "Andelst": 3,
 "Herveld": 4,
 "Bergharen": 4,
-"Beuningen": 5
+"Dodewaard": 5
 },
 "nabij": "Nijmegen",
 "km": 11
@@ -877,16 +877,16 @@
 "Afferden",
 "Boven-Leeuwen",
 "Horssen",
-"Deest",
-"Altforst"
+"Ochten",
+"Deest"
 ],
 "burenkm": {
 "Puiflijk": 1,
 "Afferden": 2,
 "Boven-Leeuwen": 3,
 "Horssen": 3,
-"Deest": 5,
-"Altforst": 5
+"Ochten": 3,
+"Deest": 5
 },
 "nabij": "Nijmegen",
 "km": 17
@@ -941,20 +941,20 @@
 "dorpen": [],
 "zin": "",
 "buren": [
+"Dodewaard",
 "Afferden",
 "Winssen",
 "Bergharen",
 "Druten",
-"Andelst",
-"Puiflijk"
+"Andelst"
 ],
 "burenkm": {
+"Dodewaard": 2,
 "Afferden": 2,
 "Winssen": 3,
 "Bergharen": 4,
 "Druten": 5,
-"Andelst": 5,
-"Puiflijk": 5
+"Andelst": 5
 },
 "nabij": "Nijmegen",
 "km": 13
@@ -979,16 +979,16 @@
 "Deest",
 "Puiflijk",
 "Horssen",
-"Bergharen",
-"Winssen"
+"Dodewaard",
+"Bergharen"
 ],
 "burenkm": {
 "Druten": 2,
 "Deest": 2,
 "Puiflijk": 3,
 "Horssen": 3,
-"Bergharen": 4,
-"Winssen": 5
+"Dodewaard": 4,
+"Bergharen": 4
 },
 "nabij": "Nijmegen",
 "km": 15
@@ -1014,7 +1014,7 @@
 "Horssen",
 "Afferden",
 "Altforst",
-"Beneden-Leeuwen"
+"Ochten"
 ],
 "burenkm": {
 "Druten": 1,
@@ -1022,7 +1022,7 @@
 "Horssen": 3,
 "Afferden": 3,
 "Altforst": 4,
-"Beneden-Leeuwen": 5
+"Ochten": 4
 },
 "nabij": "Nijmegen",
 "km": 18
@@ -1043,20 +1043,20 @@
 "dorpen": [],
 "zin": "",
 "buren": [
+"Zennewijnen",
 "Wamel",
 "Alphen",
 "Tiel",
-"Beneden-Leeuwen",
-"Maasbommel",
-"Boven-Leeuwen"
+"Wadenoijen",
+"Kerk-Avezaath"
 ],
 "burenkm": {
+"Zennewijnen": 1,
 "Wamel": 4,
 "Alphen": 4,
 "Tiel": 4,
-"Beneden-Leeuwen": 7,
-"Maasbommel": 8,
-"Boven-Leeuwen": 9
+"Wadenoijen": 5,
+"Kerk-Avezaath": 6
 },
 "nabij": "Den Bosch",
 "km": 18
@@ -1079,18 +1079,18 @@
 "buren": [
 "Maasbommel",
 "Dreumel",
+"Zennewijnen",
 "Wamel",
 "Altforst",
-"Beneden-Leeuwen",
-"Oss"
+"Beneden-Leeuwen"
 ],
 "burenkm": {
 "Maasbommel": 4,
 "Dreumel": 4,
+"Zennewijnen": 6,
 "Wamel": 6,
 "Altforst": 7,
-"Beneden-Leeuwen": 7,
-"Oss": 7
+"Beneden-Leeuwen": 7
 },
 "nabij": "Den Bosch",
 "km": 18
@@ -1214,19 +1214,19 @@
 "zin": "",
 "buren": [
 "Beneden-Leeuwen",
+"IJzendoorn",
+"Ochten",
 "Puiflijk",
 "Druten",
-"Altforst",
-"Horssen",
-"Afferden"
+"Altforst"
 ],
 "burenkm": {
 "Beneden-Leeuwen": 2,
+"IJzendoorn": 3,
+"Ochten": 3,
 "Puiflijk": 3,
 "Druten": 3,
-"Altforst": 4,
-"Horssen": 5,
-"Afferden": 6
+"Altforst": 4
 },
 "nabij": "Nijmegen",
 "km": 21
@@ -1248,19 +1248,19 @@
 "zin": "",
 "buren": [
 "Boven-Leeuwen",
+"IJzendoorn",
+"Echteld",
 "Wamel",
-"Altforst",
-"Puiflijk",
-"Druten",
-"Tiel"
+"Ochten",
+"Altforst"
 ],
 "burenkm": {
 "Boven-Leeuwen": 2,
+"IJzendoorn": 3,
+"Echteld": 3,
 "Wamel": 4,
-"Altforst": 5,
-"Puiflijk": 5,
-"Druten": 6,
-"Tiel": 7
+"Ochten": 4,
+"Altforst": 5
 },
 "nabij": "Nijmegen",
 "km": 23
@@ -1283,18 +1283,18 @@
 "buren": [
 "Tiel",
 "Dreumel",
+"Zennewijnen",
 "Beneden-Leeuwen",
-"Alphen",
-"Boven-Leeuwen",
-"Altforst"
+"Echteld",
+"Kerk-Avezaath"
 ],
 "burenkm": {
 "Tiel": 3,
 "Dreumel": 4,
+"Zennewijnen": 4,
 "Beneden-Leeuwen": 4,
-"Alphen": 6,
-"Boven-Leeuwen": 7,
-"Altforst": 8
+"Echteld": 5,
+"Kerk-Avezaath": 5
 },
 "nabij": "Den Bosch",
 "km": 22
@@ -1385,18 +1385,18 @@
 "buren": [
 "Gendt",
 "Kekerdom",
+"Pannerden",
 "Angeren",
 "Millingen aan de Rijn",
-"Haalderen",
-"Ooij"
+"Loo"
 ],
 "burenkm": {
 "Gendt": 2,
 "Kekerdom": 3,
+"Pannerden": 3,
 "Angeren": 4,
 "Millingen aan de Rijn": 4,
-"Haalderen": 5,
-"Ooij": 6
+"Loo": 5
 },
 "nabij": "Arnhem",
 "km": 12
@@ -1417,20 +1417,20 @@
 "dorpen": [],
 "zin": "",
 "buren": [
+"Loo",
 "Huissen",
 "Haalderen",
 "Doornenburg",
 "Westervoort",
-"Gendt",
-"Bemmel"
+"Gendt"
 ],
 "burenkm": {
+"Loo": 3,
 "Huissen": 3,
 "Haalderen": 4,
 "Doornenburg": 4,
 "Westervoort": 4,
-"Gendt": 5,
-"Bemmel": 5
+"Gendt": 5
 },
 "nabij": "Arnhem",
 "km": 8
@@ -1488,18 +1488,18 @@
 "buren": [
 "Westervoort",
 "Angeren",
+"Loo",
 "Arnhem",
 "Duiven",
-"Haalderen",
-"Bemmel"
+"Haalderen"
 ],
 "burenkm": {
 "Westervoort": 3,
 "Angeren": 3,
+"Loo": 4,
 "Arnhem": 5,
 "Duiven": 5,
-"Haalderen": 6,
-"Bemmel": 7
+"Haalderen": 6
 },
 "nabij": "Arnhem",
 "km": 5
@@ -1520,20 +1520,20 @@
 "dorpen": [],
 "zin": "",
 "buren": [
+"Doorwerth",
+"Oosterbeek",
 "Homoet",
 "Heteren",
-"Elst",
-"Valburg",
-"Arnhem",
-"Randwijk"
+"Heelsum",
+"Wolfheze"
 ],
 "burenkm": {
+"Doorwerth": 2,
+"Oosterbeek": 3,
 "Homoet": 3,
 "Heteren": 4,
-"Elst": 5,
-"Valburg": 6,
-"Arnhem": 7,
-"Randwijk": 7
+"Heelsum": 5,
+"Wolfheze": 5
 },
 "nabij": "Arnhem",
 "km": 7
@@ -1554,20 +1554,20 @@
 "dorpen": [],
 "zin": "",
 "buren": [
+"Heelsum",
+"Renkum",
 "Randwijk",
 "Homoet",
-"Driel",
-"Zetten",
-"Hemmen",
-"Wageningen"
+"Doorwerth",
+"Driel"
 ],
 "burenkm": {
+"Heelsum": 2,
+"Renkum": 3,
 "Randwijk": 3,
 "Homoet": 4,
-"Driel": 4,
-"Zetten": 4,
-"Hemmen": 5,
-"Wageningen": 6
+"Doorwerth": 4,
+"Driel": 4
 },
 "nabij": "Arnhem",
 "km": 11
@@ -1592,16 +1592,16 @@
 "Zetten",
 "Heteren",
 "Wageningen",
-"Andelst",
-"Bennekom"
+"Renkum",
+"Heelsum"
 ],
 "burenkm": {
 "Hemmen": 2,
 "Zetten": 3,
 "Heteren": 3,
 "Wageningen": 3,
-"Andelst": 5,
-"Bennekom": 6
+"Renkum": 4,
+"Heelsum": 4
 },
 "nabij": "Arnhem",
 "km": 14
@@ -1627,7 +1627,7 @@
 "Andelst",
 "Herveld",
 "Heteren",
-"Homoet"
+"Dodewaard"
 ],
 "burenkm": {
 "Hemmen": 1,
@@ -1635,7 +1635,7 @@
 "Andelst": 3,
 "Herveld": 4,
 "Heteren": 4,
-"Homoet": 5
+"Dodewaard": 4
 },
 "nabij": "Nijmegen",
 "km": 14
@@ -1659,17 +1659,17 @@
 "Zetten",
 "Randwijk",
 "Andelst",
+"Dodewaard",
 "Heteren",
-"Wageningen",
-"Herveld"
+"Wageningen"
 ],
 "burenkm": {
 "Zetten": 1,
 "Randwijk": 2,
 "Andelst": 4,
+"Dodewaard": 4,
 "Heteren": 5,
-"Wageningen": 5,
-"Herveld": 5
+"Wageningen": 5
 },
 "nabij": "Arnhem",
 "km": 15
@@ -1843,5 +1843,1507 @@
 },
 "nabij": "Nijmegen",
 "km": 7
+},
+{
+"naam": "Kesteren",
+"slug": "kesteren",
+"prov": "Gelderland",
+"gem": "Neder-Betuwe",
+"net": "0488",
+"lat": 51.9341,
+"lon": 5.572,
+"n": 1,
+"wijken": [],
+"pc": [
+"4041"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ochten",
+"Rhenen",
+"Opheusden",
+"Lienden",
+"IJzendoorn",
+"Ommeren"
+],
+"burenkm": {
+"Ochten": 3,
+"Rhenen": 4,
+"Opheusden": 4,
+"Lienden": 4,
+"IJzendoorn": 4,
+"Ommeren": 6
+},
+"nabij": "Nijmegen",
+"km": 22
+},
+{
+"naam": "Opheusden",
+"slug": "opheusden",
+"prov": "Gelderland",
+"gem": "Neder-Betuwe",
+"net": "0488",
+"lat": 51.933,
+"lon": 5.6297,
+"n": 1,
+"wijken": [],
+"pc": [
+"4043"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Dodewaard",
+"Kesteren",
+"Hemmen",
+"Rhenen",
+"Ochten",
+"Wageningen"
+],
+"burenkm": {
+"Dodewaard": 3,
+"Kesteren": 4,
+"Hemmen": 5,
+"Rhenen": 5,
+"Ochten": 5,
+"Wageningen": 5
+},
+"nabij": "Nijmegen",
+"km": 18
+},
+{
+"naam": "Ochten",
+"slug": "ochten",
+"prov": "Gelderland",
+"gem": "Neder-Betuwe",
+"net": "0344",
+"lat": 51.9086,
+"lon": 5.5667,
+"n": 1,
+"wijken": [],
+"pc": [
+"4051"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"IJzendoorn",
+"Boven-Leeuwen",
+"Kesteren",
+"Druten",
+"Puiflijk",
+"Beneden-Leeuwen"
+],
+"burenkm": {
+"IJzendoorn": 2,
+"Boven-Leeuwen": 3,
+"Kesteren": 3,
+"Druten": 3,
+"Puiflijk": 4,
+"Beneden-Leeuwen": 4
+},
+"nabij": "Nijmegen",
+"km": 21
+},
+{
+"naam": "IJzendoorn",
+"slug": "ijzendoorn",
+"prov": "Gelderland",
+"gem": "Neder-Betuwe",
+"net": "0344",
+"lat": 51.9069,
+"lon": 5.533,
+"n": 1,
+"wijken": [],
+"pc": [
+"4053"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ochten",
+"Echteld",
+"Boven-Leeuwen",
+"Beneden-Leeuwen",
+"Kesteren",
+"Lienden"
+],
+"burenkm": {
+"Ochten": 2,
+"Echteld": 2,
+"Boven-Leeuwen": 3,
+"Beneden-Leeuwen": 3,
+"Kesteren": 4,
+"Lienden": 5
+},
+"nabij": "Nijmegen",
+"km": 23
+},
+{
+"naam": "Echteld",
+"slug": "echteld",
+"prov": "Gelderland",
+"gem": "Neder-Betuwe",
+"net": "0344",
+"lat": 51.9091,
+"lon": 5.4988,
+"n": 1,
+"wijken": [],
+"pc": [
+"4054"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"IJzendoorn",
+"Beneden-Leeuwen",
+"Ommeren",
+"Boven-Leeuwen",
+"Lienden",
+"Wamel"
+],
+"burenkm": {
+"IJzendoorn": 2,
+"Beneden-Leeuwen": 3,
+"Ommeren": 4,
+"Boven-Leeuwen": 4,
+"Lienden": 4,
+"Wamel": 5
+},
+"nabij": "Nijmegen",
+"km": 25
+},
+{
+"naam": "Dodewaard",
+"slug": "dodewaard",
+"prov": "Gelderland",
+"gem": "Neder-Betuwe",
+"net": "0488",
+"lat": 51.9105,
+"lon": 5.6568,
+"n": 1,
+"wijken": [],
+"pc": [
+"6669"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Deest",
+"Opheusden",
+"Afferden",
+"Hemmen",
+"Zetten",
+"Winssen"
+],
+"burenkm": {
+"Deest": 2,
+"Opheusden": 3,
+"Afferden": 4,
+"Hemmen": 4,
+"Zetten": 4,
+"Winssen": 5
+},
+"nabij": "Nijmegen",
+"km": 15
+},
+{
+"naam": "Zoelen",
+"slug": "zoelen",
+"prov": "Gelderland",
+"gem": "Buren",
+"net": "0344",
+"lat": 51.912,
+"lon": 5.4023,
+"n": 1,
+"wijken": [],
+"pc": [
+"4011"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kerk-Avezaath",
+"Tiel",
+"Erichem",
+"Kapel-Avezaath",
+"Wadenoijen",
+"Buren"
+],
+"burenkm": {
+"Kerk-Avezaath": 2,
+"Tiel": 3,
+"Erichem": 4,
+"Kapel-Avezaath": 4,
+"Wadenoijen": 5,
+"Buren": 5
+},
+"nabij": "Den Bosch",
+"km": 24
+},
+{
+"naam": "Maurik",
+"slug": "maurik",
+"prov": "Gelderland",
+"gem": "Buren",
+"net": "0344",
+"lat": 51.9618,
+"lon": 5.421,
+"n": 1,
+"wijken": [],
+"pc": [
+"4021"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Eck en Wiel",
+"Ingen",
+"Ommeren",
+"Zoelen",
+"Wijk bij Duurstede",
+"Ravenswaaij"
+],
+"burenkm": {
+"Eck en Wiel": 3,
+"Ingen": 5,
+"Ommeren": 5,
+"Zoelen": 6,
+"Wijk bij Duurstede": 6,
+"Ravenswaaij": 7
+},
+"nabij": "Amersfoort",
+"km": 23
+},
+{
+"naam": "Eck en Wiel",
+"slug": "eck-en-wiel",
+"prov": "Gelderland",
+"gem": "Buren",
+"net": "0344",
+"lat": 51.9703,
+"lon": 5.4566,
+"n": 1,
+"wijken": [],
+"pc": [
+"4024"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ingen",
+"Maurik",
+"Ommeren",
+"Lienden",
+"Echteld",
+"Zoelen"
+],
+"burenkm": {
+"Ingen": 2,
+"Maurik": 3,
+"Ommeren": 4,
+"Lienden": 5,
+"Echteld": 7,
+"Zoelen": 7
+},
+"nabij": "Amersfoort",
+"km": 23
+},
+{
+"naam": "Ingen",
+"slug": "ingen",
+"prov": "Gelderland",
+"gem": "Buren",
+"net": "0344",
+"lat": 51.9602,
+"lon": 5.4868,
+"n": 1,
+"wijken": [],
+"pc": [
+"4031"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ommeren",
+"Eck en Wiel",
+"Lienden",
+"Maurik",
+"Echteld",
+"Rhenen"
+],
+"burenkm": {
+"Ommeren": 1,
+"Eck en Wiel": 2,
+"Lienden": 3,
+"Maurik": 5,
+"Echteld": 6,
+"Rhenen": 6
+},
+"nabij": "Amersfoort",
+"km": 24
+},
+{
+"naam": "Ommeren",
+"slug": "ommeren",
+"prov": "Gelderland",
+"gem": "Buren",
+"net": "0344",
+"lat": 51.9479,
+"lon": 5.4939,
+"n": 1,
+"wijken": [],
+"pc": [
+"4032"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ingen",
+"Lienden",
+"Eck en Wiel",
+"Echteld",
+"Maurik",
+"IJzendoorn"
+],
+"burenkm": {
+"Ingen": 1,
+"Lienden": 2,
+"Eck en Wiel": 4,
+"Echteld": 4,
+"Maurik": 5,
+"IJzendoorn": 5
+},
+"nabij": "Amersfoort",
+"km": 26
+},
+{
+"naam": "Lienden",
+"slug": "lienden",
+"prov": "Gelderland",
+"gem": "Buren",
+"net": "0344",
+"lat": 51.9476,
+"lon": 5.5184,
+"n": 1,
+"wijken": [],
+"pc": [
+"4033"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ommeren",
+"Ingen",
+"Kesteren",
+"Echteld",
+"IJzendoorn",
+"Rhenen"
+],
+"burenkm": {
+"Ommeren": 2,
+"Ingen": 3,
+"Kesteren": 4,
+"Echteld": 4,
+"IJzendoorn": 5,
+"Rhenen": 5
+},
+"nabij": "Nijmegen",
+"km": 25
+},
+{
+"naam": "Zoelmond",
+"slug": "zoelmond",
+"prov": "Gelderland",
+"gem": "Buren",
+"net": "0345",
+"lat": 51.9428,
+"lon": 5.3097,
+"n": 1,
+"wijken": [],
+"pc": [
+"4111"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Asch",
+"Ravenswaaij",
+"Beusichem",
+"Buren",
+"Wijk bij Duurstede",
+"Erichem"
+],
+"burenkm": {
+"Asch": 1,
+"Ravenswaaij": 2,
+"Beusichem": 2,
+"Buren": 4,
+"Wijk bij Duurstede": 4,
+"Erichem": 5
+},
+"nabij": "Utrecht",
+"km": 22
+},
+{
+"naam": "Beusichem",
+"slug": "beusichem",
+"prov": "Gelderland",
+"gem": "Buren",
+"net": "0345",
+"lat": 51.9476,
+"lon": 5.2879,
+"n": 1,
+"wijken": [],
+"pc": [
+"4112"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Zoelmond",
+"Asch",
+"Ravenswaaij",
+"Wijk bij Duurstede",
+"Culemborg",
+"Buren"
+],
+"burenkm": {
+"Zoelmond": 2,
+"Asch": 2,
+"Ravenswaaij": 3,
+"Wijk bij Duurstede": 5,
+"Culemborg": 5,
+"Buren": 5
+},
+"nabij": "Utrecht",
+"km": 20
+},
+{
+"naam": "Asch",
+"slug": "asch",
+"prov": "Gelderland",
+"gem": "Buren",
+"net": "0345",
+"lat": 51.9304,
+"lon": 5.3108,
+"n": 1,
+"wijken": [],
+"pc": [
+"4115"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Zoelmond",
+"Beusichem",
+"Ravenswaaij",
+"Buren",
+"Erichem",
+"Wijk bij Duurstede"
+],
+"burenkm": {
+"Zoelmond": 1,
+"Beusichem": 2,
+"Ravenswaaij": 3,
+"Buren": 3,
+"Erichem": 4,
+"Wijk bij Duurstede": 5
+},
+"nabij": "Utrecht",
+"km": 23
+},
+{
+"naam": "Buren",
+"slug": "buren",
+"prov": "Gelderland",
+"gem": "Buren",
+"net": "0344",
+"lat": 51.9104,
+"lon": 5.3341,
+"n": 1,
+"wijken": [],
+"pc": [
+"4116"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Erichem",
+"Asch",
+"Kapel-Avezaath",
+"Zoelmond",
+"Kerk-Avezaath",
+"Ravenswaaij"
+],
+"burenkm": {
+"Erichem": 2,
+"Asch": 3,
+"Kapel-Avezaath": 4,
+"Zoelmond": 4,
+"Kerk-Avezaath": 4,
+"Ravenswaaij": 5
+},
+"nabij": "Den Bosch",
+"km": 23
+},
+{
+"naam": "Erichem",
+"slug": "erichem",
+"prov": "Gelderland",
+"gem": "Buren",
+"net": "0344",
+"lat": 51.9,
+"lon": 5.3487,
+"n": 1,
+"wijken": [],
+"pc": [
+"4117"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Buren",
+"Kapel-Avezaath",
+"Kerk-Avezaath",
+"Wadenoijen",
+"Zoelen",
+"Asch"
+],
+"burenkm": {
+"Buren": 2,
+"Kapel-Avezaath": 2,
+"Kerk-Avezaath": 3,
+"Wadenoijen": 3,
+"Zoelen": 4,
+"Asch": 4
+},
+"nabij": "Den Bosch",
+"km": 22
+},
+{
+"naam": "Ravenswaaij",
+"slug": "ravenswaaij",
+"prov": "Gelderland",
+"gem": "Buren",
+"net": "0345",
+"lat": 51.952,
+"lon": 5.3272,
+"n": 1,
+"wijken": [],
+"pc": [
+"4119"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Zoelmond",
+"Asch",
+"Wijk bij Duurstede",
+"Beusichem",
+"Buren",
+"Erichem"
+],
+"burenkm": {
+"Zoelmond": 2,
+"Asch": 3,
+"Wijk bij Duurstede": 3,
+"Beusichem": 3,
+"Buren": 5,
+"Erichem": 6
+},
+"nabij": "Utrecht",
+"km": 22
+},
+{
+"naam": "Kerk-Avezaath",
+"slug": "kerk-avezaath",
+"prov": "Gelderland",
+"gem": "Tiel",
+"net": "0344",
+"lat": 51.894,
+"lon": 5.3886,
+"n": 2,
+"wijken": [],
+"pc": [
+"4012",
+"4017"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kapel-Avezaath",
+"Zoelen",
+"Tiel",
+"Wadenoijen",
+"Erichem",
+"Buren"
+],
+"burenkm": {
+"Kapel-Avezaath": 2,
+"Zoelen": 2,
+"Tiel": 2,
+"Wadenoijen": 2,
+"Erichem": 3,
+"Buren": 4
+},
+"nabij": "Den Bosch",
+"km": 22
+},
+{
+"naam": "Kapel-Avezaath",
+"slug": "kapel-avezaath",
+"prov": "Gelderland",
+"gem": "Tiel",
+"net": "0344",
+"lat": 51.8835,
+"lon": 5.3629,
+"n": 2,
+"wijken": [],
+"pc": [
+"4013",
+"4016"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wadenoijen",
+"Erichem",
+"Kerk-Avezaath",
+"Buren",
+"Zoelen",
+"Tiel"
+],
+"burenkm": {
+"Wadenoijen": 1,
+"Erichem": 2,
+"Kerk-Avezaath": 2,
+"Buren": 4,
+"Zoelen": 4,
+"Tiel": 4
+},
+"nabij": "Den Bosch",
+"km": 20
+},
+{
+"naam": "Wadenoijen",
+"slug": "wadenoijen",
+"prov": "Gelderland",
+"gem": "Tiel",
+"net": "0344",
+"lat": 51.8741,
+"lon": 5.3729,
+"n": 1,
+"wijken": [],
+"pc": [
+"4014"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kapel-Avezaath",
+"Kerk-Avezaath",
+"Zennewijnen",
+"Erichem",
+"Tiel",
+"Zoelen"
+],
+"burenkm": {
+"Kapel-Avezaath": 1,
+"Kerk-Avezaath": 2,
+"Zennewijnen": 3,
+"Erichem": 3,
+"Tiel": 4,
+"Zoelen": 5
+},
+"nabij": "Den Bosch",
+"km": 19
+},
+{
+"naam": "Zennewijnen",
+"slug": "zennewijnen",
+"prov": "Gelderland",
+"gem": "Tiel",
+"net": "0344",
+"lat": 51.8581,
+"lon": 5.4122,
+"n": 1,
+"wijken": [],
+"pc": [
+"4062"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Dreumel",
+"Wadenoijen",
+"Tiel",
+"Wamel",
+"Kerk-Avezaath",
+"Kapel-Avezaath"
+],
+"burenkm": {
+"Dreumel": 1,
+"Wadenoijen": 3,
+"Tiel": 4,
+"Wamel": 4,
+"Kerk-Avezaath": 4,
+"Kapel-Avezaath": 4
+},
+"nabij": "Den Bosch",
+"km": 19
+},
+{
+"naam": "Oosterbeek",
+"slug": "oosterbeek",
+"prov": "Gelderland",
+"gem": "Renkum",
+"net": "026",
+"lat": 51.9858,
+"lon": 5.8359,
+"n": 2,
+"wijken": [],
+"pc": [
+"6861",
+"6862"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Doorwerth",
+"Driel",
+"Wolfheze",
+"Arnhem",
+"Heelsum",
+"Renkum"
+],
+"burenkm": {
+"Doorwerth": 3,
+"Driel": 3,
+"Wolfheze": 4,
+"Arnhem": 5,
+"Heelsum": 6,
+"Renkum": 6
+},
+"nabij": "Arnhem",
+"km": 5
+},
+{
+"naam": "Doorwerth",
+"slug": "doorwerth",
+"prov": "Gelderland",
+"gem": "Renkum",
+"net": "026",
+"lat": 51.98,
+"lon": 5.7998,
+"n": 1,
+"wijken": [],
+"pc": [
+"6865"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Driel",
+"Oosterbeek",
+"Wolfheze",
+"Heelsum",
+"Renkum",
+"Heteren"
+],
+"burenkm": {
+"Driel": 2,
+"Oosterbeek": 3,
+"Wolfheze": 3,
+"Heelsum": 3,
+"Renkum": 4,
+"Heteren": 4
+},
+"nabij": "Arnhem",
+"km": 7
+},
+{
+"naam": "Heelsum",
+"slug": "heelsum",
+"prov": "Gelderland",
+"gem": "Renkum",
+"net": "0317",
+"lat": 51.9821,
+"lon": 5.7523,
+"n": 1,
+"wijken": [],
+"pc": [
+"6866"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Renkum",
+"Heteren",
+"Wolfheze",
+"Doorwerth",
+"Randwijk",
+"Driel"
+],
+"burenkm": {
+"Renkum": 1,
+"Heteren": 2,
+"Wolfheze": 3,
+"Doorwerth": 3,
+"Randwijk": 4,
+"Driel": 5
+},
+"nabij": "Arnhem",
+"km": 10
+},
+{
+"naam": "Renkum",
+"slug": "renkum",
+"prov": "Gelderland",
+"gem": "Renkum",
+"net": "0317",
+"lat": 51.9835,
+"lon": 5.7421,
+"n": 1,
+"wijken": [],
+"pc": [
+"6871"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Heelsum",
+"Heteren",
+"Wolfheze",
+"Doorwerth",
+"Randwijk",
+"Bennekom"
+],
+"burenkm": {
+"Heelsum": 1,
+"Heteren": 3,
+"Wolfheze": 4,
+"Doorwerth": 4,
+"Randwijk": 4,
+"Bennekom": 5
+},
+"nabij": "Arnhem",
+"km": 11
+},
+{
+"naam": "Wolfheze",
+"slug": "wolfheze",
+"prov": "Gelderland",
+"gem": "Renkum",
+"net": "026",
+"lat": 52.0024,
+"lon": 5.7861,
+"n": 1,
+"wijken": [],
+"pc": [
+"6874"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Doorwerth",
+"Heelsum",
+"Renkum",
+"Oosterbeek",
+"Driel",
+"Heteren"
+],
+"burenkm": {
+"Doorwerth": 3,
+"Heelsum": 3,
+"Renkum": 4,
+"Oosterbeek": 4,
+"Driel": 5,
+"Heteren": 5
+},
+"nabij": "Arnhem",
+"km": 9
+},
+{
+"naam": "Ellecom",
+"slug": "ellecom",
+"prov": "Gelderland",
+"gem": "Rheden",
+"net": "0313",
+"lat": 52.0318,
+"lon": 6.0875,
+"n": 1,
+"wijken": [],
+"pc": [
+"6955"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Dieren",
+"De Steeg",
+"Spankeren",
+"Doesburg",
+"Giesbeek",
+"Rheden"
+],
+"burenkm": {
+"Dieren": 2,
+"De Steeg": 2,
+"Spankeren": 3,
+"Doesburg": 4,
+"Giesbeek": 4,
+"Rheden": 5
+},
+"nabij": "Arnhem",
+"km": 14
+},
+{
+"naam": "Spankeren",
+"slug": "spankeren",
+"prov": "Gelderland",
+"gem": "Rheden",
+"net": "0313",
+"lat": 52.058,
+"lon": 6.1125,
+"n": 1,
+"wijken": [],
+"pc": [
+"6956"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Dieren",
+"Ellecom",
+"Laag-Soeren",
+"Doesburg",
+"De Steeg",
+"Angerlo"
+],
+"burenkm": {
+"Dieren": 2,
+"Ellecom": 3,
+"Laag-Soeren": 4,
+"Doesburg": 5,
+"De Steeg": 6,
+"Angerlo": 7
+},
+"nabij": "Arnhem",
+"km": 17
+},
+{
+"naam": "Laag-Soeren",
+"slug": "laag-soeren",
+"prov": "Gelderland",
+"gem": "Rheden",
+"net": "0313",
+"lat": 52.0836,
+"lon": 6.074,
+"n": 1,
+"wijken": [],
+"pc": [
+"6957"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Spankeren",
+"Dieren",
+"Ellecom",
+"De Steeg",
+"Doesburg",
+"Rheden"
+],
+"burenkm": {
+"Spankeren": 4,
+"Dieren": 4,
+"Ellecom": 6,
+"De Steeg": 7,
+"Doesburg": 9,
+"Rheden": 9
+},
+"nabij": "Apeldoorn",
+"km": 16
+},
+{
+"naam": "De Steeg",
+"slug": "de-steeg",
+"prov": "Gelderland",
+"gem": "Rheden",
+"net": "026",
+"lat": 52.0191,
+"lon": 6.0598,
+"n": 1,
+"wijken": [],
+"pc": [
+"6994"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ellecom",
+"Rheden",
+"Giesbeek",
+"Dieren",
+"Lathum",
+"Spankeren"
+],
+"burenkm": {
+"Ellecom": 2,
+"Rheden": 3,
+"Giesbeek": 3,
+"Dieren": 4,
+"Lathum": 4,
+"Spankeren": 6
+},
+"nabij": "Arnhem",
+"km": 12
+},
+{
+"naam": "Rozendaal",
+"slug": "rozendaal",
+"prov": "Gelderland",
+"gem": "Rozendaal",
+"net": "026",
+"lat": 52.0098,
+"lon": 5.9665,
+"n": 1,
+"wijken": [],
+"pc": [
+"6891"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Velp",
+"Rheden",
+"Lathum",
+"Arnhem",
+"Westervoort",
+"De Steeg"
+],
+"burenkm": {
+"Velp": 2,
+"Rheden": 4,
+"Lathum": 4,
+"Arnhem": 6,
+"Westervoort": 6,
+"De Steeg": 6
+},
+"nabij": "Arnhem",
+"km": 6
+},
+{
+"naam": "Groessen",
+"slug": "groessen",
+"prov": "Gelderland",
+"gem": "Duiven",
+"net": "0316",
+"lat": 51.9319,
+"lon": 6.0291,
+"n": 1,
+"wijken": [],
+"pc": [
+"6923"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Duiven",
+"Loo",
+"Zevenaar",
+"Westervoort",
+"Pannerden",
+"Doornenburg"
+],
+"burenkm": {
+"Duiven": 3,
+"Loo": 3,
+"Zevenaar": 3,
+"Westervoort": 5,
+"Pannerden": 5,
+"Doornenburg": 5
+},
+"nabij": "Arnhem",
+"km": 10
+},
+{
+"naam": "Loo",
+"slug": "loo",
+"prov": "Gelderland",
+"gem": "Duiven",
+"net": "0316",
+"lat": 51.9304,
+"lon": 5.9871,
+"n": 1,
+"wijken": [],
+"pc": [
+"6924"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Angeren",
+"Duiven",
+"Westervoort",
+"Groessen",
+"Huissen",
+"Doornenburg"
+],
+"burenkm": {
+"Angeren": 3,
+"Duiven": 3,
+"Westervoort": 3,
+"Groessen": 3,
+"Huissen": 4,
+"Doornenburg": 5
+},
+"nabij": "Arnhem",
+"km": 8
+},
+{
+"naam": "Babberich",
+"slug": "babberich",
+"prov": "Gelderland",
+"gem": "Zevenaar",
+"net": "0316",
+"lat": 51.9068,
+"lon": 6.1122,
+"n": 1,
+"wijken": [],
+"pc": [
+"6909"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Herwen",
+"Aerdt",
+"Zevenaar",
+"Didam",
+"Lobith",
+"Pannerden"
+],
+"burenkm": {
+"Herwen": 2,
+"Aerdt": 2,
+"Zevenaar": 4,
+"Didam": 5,
+"Lobith": 5,
+"Pannerden": 5
+},
+"nabij": "Arnhem",
+"km": 16
+},
+{
+"naam": "Angerlo",
+"slug": "angerlo",
+"prov": "Gelderland",
+"gem": "Zevenaar",
+"net": "0313",
+"lat": 51.9957,
+"lon": 6.1334,
+"n": 1,
+"wijken": [],
+"pc": [
+"6986"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Doesburg",
+"Giesbeek",
+"Ellecom",
+"De Steeg",
+"Didam",
+"Wehl"
+],
+"burenkm": {
+"Doesburg": 2,
+"Giesbeek": 4,
+"Ellecom": 5,
+"De Steeg": 6,
+"Didam": 6,
+"Wehl": 6
+},
+"nabij": "Arnhem",
+"km": 16
+},
+{
+"naam": "Giesbeek",
+"slug": "giesbeek",
+"prov": "Gelderland",
+"gem": "Zevenaar",
+"net": "0313",
+"lat": 51.9937,
+"lon": 6.0708,
+"n": 1,
+"wijken": [],
+"pc": [
+"6987"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"De Steeg",
+"Rheden",
+"Lathum",
+"Angerlo",
+"Ellecom",
+"Doesburg"
+],
+"burenkm": {
+"De Steeg": 3,
+"Rheden": 3,
+"Lathum": 4,
+"Angerlo": 4,
+"Ellecom": 4,
+"Doesburg": 5
+},
+"nabij": "Arnhem",
+"km": 12
+},
+{
+"naam": "Lathum",
+"slug": "lathum",
+"prov": "Gelderland",
+"gem": "Zevenaar",
+"net": "0313",
+"lat": 51.9877,
+"lon": 6.02,
+"n": 1,
+"wijken": [],
+"pc": [
+"6988"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Rheden",
+"Velp",
+"Giesbeek",
+"Duiven",
+"Rozendaal",
+"De Steeg"
+],
+"burenkm": {
+"Rheden": 2,
+"Velp": 3,
+"Giesbeek": 4,
+"Duiven": 4,
+"Rozendaal": 4,
+"De Steeg": 4
+},
+"nabij": "Arnhem",
+"km": 8
+},
+{
+"naam": "Pannerden",
+"slug": "pannerden",
+"prov": "Gelderland",
+"gem": "Zevenaar",
+"net": "0316",
+"lat": 51.888,
+"lon": 6.0447,
+"n": 1,
+"wijken": [],
+"pc": [
+"6911"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Aerdt",
+"Millingen aan de Rijn",
+"Doornenburg",
+"Kekerdom",
+"Herwen",
+"Groessen"
+],
+"burenkm": {
+"Aerdt": 3,
+"Millingen aan de Rijn": 3,
+"Doornenburg": 3,
+"Kekerdom": 4,
+"Herwen": 4,
+"Groessen": 5
+},
+"nabij": "Arnhem",
+"km": 14
+},
+{
+"naam": "Aerdt",
+"slug": "aerdt",
+"prov": "Gelderland",
+"gem": "Zevenaar",
+"net": "0316",
+"lat": 51.894,
+"lon": 6.0831,
+"n": 1,
+"wijken": [],
+"pc": [
+"6913"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Herwen",
+"Babberich",
+"Pannerden",
+"Millingen aan de Rijn",
+"Lobith",
+"Zevenaar"
+],
+"burenkm": {
+"Herwen": 2,
+"Babberich": 2,
+"Pannerden": 3,
+"Millingen aan de Rijn": 4,
+"Lobith": 4,
+"Zevenaar": 4
+},
+"nabij": "Arnhem",
+"km": 15
+},
+{
+"naam": "Herwen",
+"slug": "herwen",
+"prov": "Gelderland",
+"gem": "Zevenaar",
+"net": "0316",
+"lat": 51.8872,
+"lon": 6.1022,
+"n": 1,
+"wijken": [],
+"pc": [
+"6914"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Aerdt",
+"Babberich",
+"Lobith",
+"Tolkamer",
+"Pannerden",
+"Millingen aan de Rijn"
+],
+"burenkm": {
+"Aerdt": 2,
+"Babberich": 2,
+"Lobith": 3,
+"Tolkamer": 4,
+"Pannerden": 4,
+"Millingen aan de Rijn": 5
+},
+"nabij": "Arnhem",
+"km": 17
+},
+{
+"naam": "Lobith",
+"slug": "lobith",
+"prov": "Gelderland",
+"gem": "Zevenaar",
+"net": "0316",
+"lat": 51.8619,
+"lon": 6.1186,
+"n": 1,
+"wijken": [],
+"pc": [
+"6915"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Tolkamer",
+"Herwen",
+"Aerdt",
+"Millingen aan de Rijn",
+"Babberich",
+"Pannerden"
+],
+"burenkm": {
+"Tolkamer": 2,
+"Herwen": 3,
+"Aerdt": 4,
+"Millingen aan de Rijn": 5,
+"Babberich": 5,
+"Pannerden": 6
+},
+"nabij": "Arnhem",
+"km": 20
+},
+{
+"naam": "Tolkamer",
+"slug": "tolkamer",
+"prov": "Gelderland",
+"gem": "Zevenaar",
+"net": "0316",
+"lat": 51.8521,
+"lon": 6.1032,
+"n": 1,
+"wijken": [],
+"pc": [
+"6916"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Lobith",
+"Herwen",
+"Millingen aan de Rijn",
+"Aerdt",
+"Pannerden",
+"Babberich"
+],
+"burenkm": {
+"Lobith": 2,
+"Herwen": 4,
+"Millingen aan de Rijn": 4,
+"Aerdt": 5,
+"Pannerden": 6,
+"Babberich": 6
+},
+"nabij": "Nijmegen",
+"km": 18
+},
+{
+"naam": "Doesburg",
+"slug": "doesburg",
+"prov": "Gelderland",
+"gem": "Doesburg",
+"net": "0313",
+"lat": 52.0121,
+"lon": 6.142,
+"n": 4,
+"wijken": [],
+"pc": [
+"6981",
+"6982",
+"6983",
+"6984"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Angerlo",
+"Ellecom",
+"Giesbeek",
+"Dieren",
+"Spankeren",
+"De Steeg"
+],
+"burenkm": {
+"Angerlo": 2,
+"Ellecom": 4,
+"Giesbeek": 5,
+"Dieren": 5,
+"Spankeren": 5,
+"De Steeg": 6
+},
+"nabij": "Arnhem",
+"km": 17
 }
 ]
