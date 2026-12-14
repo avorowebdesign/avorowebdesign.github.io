@@ -51,19 +51,19 @@
 "zin": "",
 "buren": [
 "Berg en Dal",
+"Plasmolen",
+"Mook",
+"Molenhoek",
 "Heilig Landstichting",
-"Malden",
-"Beek-Ubbergen",
-"Heumen",
-"Cuijk"
+"Milsbeek"
 ],
 "burenkm": {
 "Berg en Dal": 4,
+"Plasmolen": 5,
+"Mook": 5,
+"Molenhoek": 5,
 "Heilig Landstichting": 6,
-"Malden": 6,
-"Beek-Ubbergen": 6,
-"Heumen": 7,
-"Cuijk": 7
+"Milsbeek": 6
 },
 "nabij": "Nijmegen",
 "km": 9
@@ -358,19 +358,19 @@
 "zin": "",
 "buren": [
 "Heumen",
+"Molenhoek",
 "Linden",
+"Mook",
 "Heilig Landstichting",
-"Overasselt",
-"Nijmegen",
-"Cuijk"
+"Overasselt"
 ],
 "burenkm": {
 "Heumen": 2,
+"Molenhoek": 2,
 "Linden": 4,
+"Mook": 4,
 "Heilig Landstichting": 4,
-"Overasselt": 5,
-"Nijmegen": 5,
-"Cuijk": 6
+"Overasselt": 5
 },
 "nabij": "Nijmegen",
 "km": 5
@@ -392,19 +392,19 @@
 "zin": "",
 "buren": [
 "Linden",
+"Molenhoek",
 "Malden",
+"Mook",
 "Cuijk",
-"Overasselt",
-"Beers",
-"Gassel"
+"Overasselt"
 ],
 "burenkm": {
 "Linden": 2,
+"Molenhoek": 2,
 "Malden": 2,
+"Mook": 3,
 "Cuijk": 4,
-"Overasselt": 4,
-"Beers": 4,
-"Gassel": 5
+"Overasselt": 4
 },
 "nabij": "Nijmegen",
 "km": 7
@@ -7752,18 +7752,18 @@
 "buren": [
 "Sambeek",
 "Beugen",
+"Heijen",
 "Rijkevoort",
 "Sint Anthonis",
-"Oeffelt",
-"Vierlingsbeek"
+"Oeffelt"
 ],
 "burenkm": {
 "Sambeek": 1,
 "Beugen": 3,
+"Heijen": 4,
 "Rijkevoort": 5,
 "Sint Anthonis": 5,
-"Oeffelt": 5,
-"Vierlingsbeek": 6
+"Oeffelt": 5
 },
 "nabij": "Nijmegen",
 "km": 22
@@ -7785,19 +7785,19 @@
 "zin": "",
 "buren": [
 "Beugen",
+"Gennep",
 "Sint Agatha",
-"Haps",
-"Rijkevoort",
-"Boxmeer",
-"Sambeek"
+"Ottersum",
+"Heijen",
+"Milsbeek"
 ],
 "burenkm": {
 "Beugen": 2,
+"Gennep": 2,
 "Sint Agatha": 3,
-"Haps": 5,
-"Rijkevoort": 5,
-"Boxmeer": 5,
-"Sambeek": 7
+"Ottersum": 3,
+"Heijen": 3,
+"Milsbeek": 4
 },
 "nabij": "Nijmegen",
 "km": 17
@@ -7855,17 +7855,17 @@
 "Maashees",
 "Overloon",
 "Sambeek",
+"Geysteren",
 "Boxmeer",
-"Venray",
-"Sint Anthonis"
+"Venray"
 ],
 "burenkm": {
 "Maashees": 3,
 "Overloon": 5,
 "Sambeek": 5,
+"Geysteren": 6,
 "Boxmeer": 6,
-"Venray": 7,
-"Sint Anthonis": 9
+"Venray": 7
 },
 "nabij": "Nijmegen",
 "km": 29
@@ -7886,20 +7886,20 @@
 "dorpen": [],
 "zin": "",
 "buren": [
+"Geysteren",
 "Vierlingsbeek",
-"Venray",
-"Overloon",
-"Sambeek",
-"Boxmeer",
-"Oploo"
+"Well",
+"Wanssum",
+"Oostrum",
+"Venray"
 ],
 "burenkm": {
+"Geysteren": 2,
 "Vierlingsbeek": 3,
-"Venray": 6,
-"Overloon": 6,
-"Sambeek": 9,
-"Boxmeer": 10,
-"Oploo": 12
+"Well": 4,
+"Wanssum": 5,
+"Oostrum": 5,
+"Venray": 6
 },
 "nabij": "Nijmegen",
 "km": 32
@@ -7921,19 +7921,19 @@
 "zin": "",
 "buren": [
 "Venray",
+"Merselo",
 "Vierlingsbeek",
 "Maashees",
 "Oploo",
-"Sambeek",
-"Sint Anthonis"
+"Oostrum"
 ],
 "burenkm": {
 "Venray": 5,
+"Merselo": 5,
 "Vierlingsbeek": 5,
 "Maashees": 6,
 "Oploo": 6,
-"Sambeek": 7,
-"Sint Anthonis": 8
+"Oostrum": 7
 },
 "nabij": "Nijmegen",
 "km": 30
@@ -7955,19 +7955,19 @@
 "zin": "",
 "buren": [
 "Oeffelt",
+"Heijen",
 "Boxmeer",
+"Gennep",
 "Rijkevoort",
-"Sambeek",
-"Sint Agatha",
-"Haps"
+"Sambeek"
 ],
 "burenkm": {
 "Oeffelt": 2,
+"Heijen": 3,
 "Boxmeer": 3,
+"Gennep": 4,
 "Rijkevoort": 4,
-"Sambeek": 5,
-"Sint Agatha": 5,
-"Haps": 5
+"Sambeek": 5
 },
 "nabij": "Nijmegen",
 "km": 19
@@ -7989,19 +7989,19 @@
 "zin": "",
 "buren": [
 "Boxmeer",
+"Heijen",
 "Beugen",
 "Vierlingsbeek",
 "Sint Anthonis",
-"Rijkevoort",
-"Oeffelt"
+"Rijkevoort"
 ],
 "burenkm": {
 "Boxmeer": 1,
+"Heijen": 4,
 "Beugen": 5,
 "Vierlingsbeek": 5,
 "Sint Anthonis": 6,
-"Rijkevoort": 6,
-"Oeffelt": 7
+"Rijkevoort": 6
 },
 "nabij": "Nijmegen",
 "km": 23
@@ -8022,20 +8022,20 @@
 "dorpen": [],
 "zin": "",
 "buren": [
+"Middelaar",
+"Plasmolen",
 "Oeffelt",
+"Milsbeek",
 "Cuijk",
-"Haps",
-"Beugen",
-"Beers",
-"Rijkevoort"
+"Haps"
 ],
 "burenkm": {
+"Middelaar": 1,
+"Plasmolen": 3,
 "Oeffelt": 3,
+"Milsbeek": 3,
 "Cuijk": 4,
-"Haps": 4,
-"Beugen": 5,
-"Beers": 6,
-"Rijkevoort": 6
+"Haps": 4
 },
 "nabij": "Nijmegen",
 "km": 14
@@ -8093,17 +8093,17 @@
 "Heumen",
 "Beers",
 "Cuijk",
+"Molenhoek",
 "Overasselt",
-"Gassel",
-"Malden"
+"Mook"
 ],
 "burenkm": {
 "Heumen": 2,
 "Beers": 3,
 "Cuijk": 3,
+"Molenhoek": 3,
 "Overasselt": 3,
-"Gassel": 4,
-"Malden": 4
+"Mook": 3
 },
 "nabij": "Nijmegen",
 "km": 9
@@ -9496,7 +9496,7 @@
 "Rips",
 "Mortel",
 "Vlierden",
-"Gemert"
+"Ysselsteyn"
 ],
 "burenkm": {
 "Bakel": 3,
@@ -9504,7 +9504,7 @@
 "Rips": 6,
 "Mortel": 6,
 "Vlierden": 7,
-"Gemert": 8
+"Ysselsteyn": 8
 },
 "nabij": "Eindhoven",
 "km": 22
@@ -9904,16 +9904,16 @@
 "Vlierden",
 "Deurne",
 "Asten",
-"Neerkant",
-"Helenaveen"
+"Griendtsveen",
+"Neerkant"
 ],
 "burenkm": {
 "Ommel": 5,
 "Vlierden": 5,
 "Deurne": 5,
 "Asten": 5,
-"Neerkant": 6,
-"Helenaveen": 7
+"Griendtsveen": 6,
+"Neerkant": 6
 },
 "nabij": "Eindhoven",
 "km": 25
@@ -9934,20 +9934,20 @@
 "dorpen": [],
 "zin": "",
 "buren": [
+"Meijel",
 "Helenaveen",
+"Grashoek",
 "Liessel",
-"Asten",
-"Ommel",
-"Deurne",
-"Vlierden"
+"Beringe",
+"Griendtsveen"
 ],
 "burenkm": {
+"Meijel": 3,
 "Helenaveen": 4,
+"Grashoek": 5,
 "Liessel": 6,
-"Asten": 9,
-"Ommel": 10,
-"Deurne": 11,
-"Vlierden": 11
+"Beringe": 7,
+"Griendtsveen": 8
 },
 "nabij": "Eindhoven",
 "km": 29
@@ -9968,20 +9968,20 @@
 "dorpen": [],
 "zin": "",
 "buren": [
+"Grashoek",
 "Neerkant",
-"Liessel",
-"Deurne",
-"Horst",
-"Asten",
-"Ommel"
+"Meijel",
+"Griendtsveen",
+"Kronenberg",
+"Beringe"
 ],
 "burenkm": {
+"Grashoek": 4,
 "Neerkant": 4,
-"Liessel": 7,
-"Deurne": 11,
-"Horst": 11,
-"Asten": 12,
-"Ommel": 12
+"Meijel": 6,
+"Griendtsveen": 6,
+"Kronenberg": 6,
+"Beringe": 6
 },
 "nabij": "Eindhoven",
 "km": 32
@@ -10143,7 +10143,7 @@
 "Soerendonk",
 "Weert",
 "Maarheeze",
-"Sterksel"
+"Stramproy"
 ],
 "burenkm": {
 "Budel-Schoot": 2,
@@ -10151,7 +10151,7 @@
 "Soerendonk": 7,
 "Weert": 8,
 "Maarheeze": 8,
-"Sterksel": 13
+"Stramproy": 10
 },
 "nabij": "Eindhoven",
 "km": 25
@@ -13766,5 +13766,4802 @@
 },
 "nabij": "Breda",
 "km": 19
+},
+{
+"naam": "Gennep",
+"slug": "gennep",
+"prov": "Limburg",
+"gem": "Gennep",
+"net": "0485",
+"lat": 51.6979,
+"lon": 5.9727,
+"n": 1,
+"wijken": [],
+"pc": [
+"6591"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ottersum",
+"Oeffelt",
+"Heijen",
+"Milsbeek",
+"Beugen",
+"Sint Agatha"
+],
+"burenkm": {
+"Ottersum": 1,
+"Oeffelt": 2,
+"Heijen": 3,
+"Milsbeek": 4,
+"Beugen": 4,
+"Sint Agatha": 5
+},
+"nabij": "Nijmegen",
+"km": 18
+},
+{
+"naam": "Ottersum",
+"slug": "ottersum",
+"prov": "Limburg",
+"gem": "Gennep",
+"net": "0485",
+"lat": 51.7025,
+"lon": 5.9846,
+"n": 1,
+"wijken": [],
+"pc": [
+"6595"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Gennep",
+"Heijen",
+"Oeffelt",
+"Milsbeek",
+"Beugen",
+"Sint Agatha"
+],
+"burenkm": {
+"Gennep": 1,
+"Heijen": 3,
+"Oeffelt": 3,
+"Milsbeek": 4,
+"Beugen": 5,
+"Sint Agatha": 5
+},
+"nabij": "Nijmegen",
+"km": 18
+},
+{
+"naam": "Milsbeek",
+"slug": "milsbeek",
+"prov": "Limburg",
+"gem": "Gennep",
+"net": "0485",
+"lat": 51.7266,
+"lon": 5.9507,
+"n": 1,
+"wijken": [],
+"pc": [
+"6596"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Plasmolen",
+"Middelaar",
+"Sint Agatha",
+"Gennep",
+"Ottersum",
+"Oeffelt"
+],
+"burenkm": {
+"Plasmolen": 2,
+"Middelaar": 2,
+"Sint Agatha": 3,
+"Gennep": 4,
+"Ottersum": 4,
+"Oeffelt": 4
+},
+"nabij": "Nijmegen",
+"km": 14
+},
+{
+"naam": "Heijen",
+"slug": "heijen",
+"prov": "Limburg",
+"gem": "Gennep",
+"net": "0485",
+"lat": 51.6746,
+"lon": 5.9788,
+"n": 1,
+"wijken": [],
+"pc": [
+"6598"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Gennep",
+"Beugen",
+"Ottersum",
+"Oeffelt",
+"Boxmeer",
+"Sambeek"
+],
+"burenkm": {
+"Gennep": 3,
+"Beugen": 3,
+"Ottersum": 3,
+"Oeffelt": 3,
+"Boxmeer": 4,
+"Sambeek": 4
+},
+"nabij": "Nijmegen",
+"km": 20
+},
+{
+"naam": "Mook",
+"slug": "mook",
+"prov": "Limburg",
+"gem": "Mook en Middelaar",
+"net": "024",
+"lat": 51.7514,
+"lon": 5.8835,
+"n": 1,
+"wijken": [],
+"pc": [
+"6585"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Molenhoek",
+"Cuijk",
+"Heumen",
+"Plasmolen",
+"Linden",
+"Middelaar"
+],
+"burenkm": {
+"Molenhoek": 2,
+"Cuijk": 2,
+"Heumen": 3,
+"Plasmolen": 3,
+"Linden": 3,
+"Middelaar": 4
+},
+"nabij": "Nijmegen",
+"km": 9
+},
+{
+"naam": "Molenhoek",
+"slug": "molenhoek",
+"prov": "Limburg",
+"gem": "Mook en Middelaar",
+"net": "024",
+"lat": 51.765,
+"lon": 5.87,
+"n": 1,
+"wijken": [],
+"pc": [
+"6584"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Mook",
+"Heumen",
+"Malden",
+"Linden",
+"Cuijk",
+"Plasmolen"
+],
+"burenkm": {
+"Mook": 2,
+"Heumen": 2,
+"Malden": 2,
+"Linden": 3,
+"Cuijk": 4,
+"Plasmolen": 5
+},
+"nabij": "Nijmegen",
+"km": 8
+},
+{
+"naam": "Middelaar",
+"slug": "middelaar",
+"prov": "Limburg",
+"gem": "Mook en Middelaar",
+"net": "024",
+"lat": 51.7247,
+"lon": 5.9156,
+"n": 1,
+"wijken": [],
+"pc": [
+"6587"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Sint Agatha",
+"Plasmolen",
+"Milsbeek",
+"Cuijk",
+"Mook",
+"Oeffelt"
+],
+"burenkm": {
+"Sint Agatha": 1,
+"Plasmolen": 1,
+"Milsbeek": 2,
+"Cuijk": 4,
+"Mook": 4,
+"Oeffelt": 4
+},
+"nabij": "Nijmegen",
+"km": 13
+},
+{
+"naam": "Plasmolen",
+"slug": "plasmolen",
+"prov": "Limburg",
+"gem": "Mook en Middelaar",
+"net": "024",
+"lat": 51.7358,
+"lon": 5.9252,
+"n": 1,
+"wijken": [],
+"pc": [
+"6586"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Middelaar",
+"Milsbeek",
+"Sint Agatha",
+"Mook",
+"Cuijk",
+"Groesbeek"
+],
+"burenkm": {
+"Middelaar": 1,
+"Milsbeek": 2,
+"Sint Agatha": 3,
+"Mook": 3,
+"Cuijk": 4,
+"Groesbeek": 5
+},
+"nabij": "Nijmegen",
+"km": 12
+},
+{
+"naam": "Siebengewald",
+"slug": "siebengewald",
+"prov": "Limburg",
+"gem": "Bergen (L.)",
+"net": "0485",
+"lat": 51.6499,
+"lon": 6.1055,
+"n": 1,
+"wijken": [],
+"pc": [
+"5853"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Vierlingsbeek",
+"Heijen",
+"Sambeek",
+"Maashees",
+"Ottersum",
+"Boxmeer"
+],
+"burenkm": {
+"Vierlingsbeek": 9,
+"Heijen": 9,
+"Sambeek": 10,
+"Maashees": 10,
+"Ottersum": 10,
+"Boxmeer": 10
+},
+"nabij": "Nijmegen",
+"km": 27
+},
+{
+"naam": "Well",
+"slug": "well",
+"prov": "Limburg",
+"gem": "Bergen (L.)",
+"net": "0478",
+"lat": 51.549,
+"lon": 6.0898,
+"n": 1,
+"wijken": [],
+"pc": [
+"5855"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wanssum",
+"Blitterswijck",
+"Geysteren",
+"Wellerlooi",
+"Meerlo",
+"Maashees"
+],
+"burenkm": {
+"Wanssum": 2,
+"Blitterswijck": 2,
+"Geysteren": 3,
+"Wellerlooi": 4,
+"Meerlo": 4,
+"Maashees": 4
+},
+"nabij": "Nijmegen",
+"km": 36
+},
+{
+"naam": "Wellerlooi",
+"slug": "wellerlooi",
+"prov": "Limburg",
+"gem": "Bergen (L.)",
+"net": "0478",
+"lat": 51.5348,
+"lon": 6.1369,
+"n": 1,
+"wijken": [],
+"pc": [
+"5856"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Blitterswijck",
+"Well",
+"Wanssum",
+"Meerlo",
+"Broekhuizenvorst",
+"Swolgen"
+],
+"burenkm": {
+"Blitterswijck": 2,
+"Well": 4,
+"Wanssum": 4,
+"Meerlo": 4,
+"Broekhuizenvorst": 5,
+"Swolgen": 5
+},
+"nabij": "Nijmegen",
+"km": 39
+},
+{
+"naam": "Arcen",
+"slug": "arcen",
+"prov": "Limburg",
+"gem": "Venlo",
+"net": "077",
+"lat": 51.4764,
+"lon": 6.1809,
+"n": 1,
+"wijken": [],
+"pc": [
+"5944"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Broekhuizen",
+"Lottum",
+"Broekhuizenvorst",
+"Lomm",
+"Swolgen",
+"Tienray"
+],
+"burenkm": {
+"Broekhuizen": 2,
+"Lottum": 2,
+"Broekhuizenvorst": 3,
+"Lomm": 3,
+"Swolgen": 5,
+"Tienray": 6
+},
+"nabij": "Nijmegen",
+"km": 46
+},
+{
+"naam": "Lomm",
+"slug": "lomm",
+"prov": "Limburg",
+"gem": "Venlo",
+"net": "077",
+"lat": 51.4483,
+"lon": 6.1697,
+"n": 1,
+"wijken": [],
+"pc": [
+"5943"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Lottum",
+"Arcen",
+"Grubbenvorst",
+"Velden",
+"Broekhuizen",
+"Broekhuizenvorst"
+],
+"burenkm": {
+"Lottum": 2,
+"Arcen": 3,
+"Grubbenvorst": 4,
+"Velden": 4,
+"Broekhuizen": 4,
+"Broekhuizenvorst": 5
+},
+"nabij": "Nijmegen",
+"km": 48
+},
+{
+"naam": "Velden",
+"slug": "velden",
+"prov": "Limburg",
+"gem": "Venlo",
+"net": "077",
+"lat": 51.4145,
+"lon": 6.1644,
+"n": 1,
+"wijken": [],
+"pc": [
+"5941"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Grubbenvorst",
+"Lomm",
+"Venlo",
+"Lottum",
+"Arcen",
+"Melderslo"
+],
+"burenkm": {
+"Grubbenvorst": 1,
+"Lomm": 4,
+"Venlo": 5,
+"Lottum": 5,
+"Arcen": 7,
+"Melderslo": 8
+},
+"nabij": "Eindhoven",
+"km": 48
+},
+{
+"naam": "Steijl",
+"slug": "steijl",
+"prov": "Limburg",
+"gem": "Venlo",
+"net": "077",
+"lat": 51.3332,
+"lon": 6.1219,
+"n": 1,
+"wijken": [],
+"pc": [
+"5935"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Baarlo",
+"Tegelen",
+"Belfeld",
+"Venlo",
+"Maasbree",
+"Reuver"
+],
+"burenkm": {
+"Baarlo": 2,
+"Tegelen": 2,
+"Belfeld": 2,
+"Venlo": 5,
+"Maasbree": 6,
+"Reuver": 6
+},
+"nabij": "Eindhoven",
+"km": 47
+},
+{
+"naam": "Belfeld",
+"slug": "belfeld",
+"prov": "Limburg",
+"gem": "Venlo",
+"net": "077",
+"lat": 51.3137,
+"lon": 6.1209,
+"n": 1,
+"wijken": [],
+"pc": [
+"5951"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Steijl",
+"Baarlo",
+"Tegelen",
+"Reuver",
+"Kessel",
+"Venlo"
+],
+"burenkm": {
+"Steijl": 2,
+"Baarlo": 3,
+"Tegelen": 4,
+"Reuver": 4,
+"Kessel": 5,
+"Venlo": 7
+},
+"nabij": "Eindhoven",
+"km": 47
+},
+{
+"naam": "Reuver",
+"slug": "reuver",
+"prov": "Limburg",
+"gem": "Beesel",
+"net": "077",
+"lat": 51.2862,
+"lon": 6.0828,
+"n": 1,
+"wijken": [],
+"pc": [
+"5953"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kessel",
+"Beesel",
+"Belfeld",
+"Baarlo",
+"Steijl",
+"Swalmen"
+],
+"burenkm": {
+"Kessel": 2,
+"Beesel": 3,
+"Belfeld": 4,
+"Baarlo": 5,
+"Steijl": 6,
+"Swalmen": 7
+},
+"nabij": "Eindhoven",
+"km": 46
+},
+{
+"naam": "Beesel",
+"slug": "beesel",
+"prov": "Limburg",
+"gem": "Beesel",
+"net": "077",
+"lat": 51.2697,
+"lon": 6.0468,
+"n": 1,
+"wijken": [],
+"pc": [
+"5954"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kessel",
+"Reuver",
+"Neer",
+"Swalmen",
+"Buggenum",
+"Helden"
+],
+"burenkm": {
+"Kessel": 3,
+"Reuver": 3,
+"Neer": 4,
+"Swalmen": 4,
+"Buggenum": 6,
+"Helden": 6
+},
+"nabij": "Eindhoven",
+"km": 45
+},
+{
+"naam": "Kessel",
+"slug": "kessel",
+"prov": "Limburg",
+"gem": "Peel en Maas",
+"net": "077",
+"lat": 51.2927,
+"lon": 6.054,
+"n": 1,
+"wijken": [],
+"pc": [
+"5995"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Reuver",
+"Beesel",
+"Helden",
+"Baarlo",
+"Belfeld",
+"Neer"
+],
+"burenkm": {
+"Reuver": 2,
+"Beesel": 3,
+"Helden": 5,
+"Baarlo": 5,
+"Belfeld": 5,
+"Neer": 6
+},
+"nabij": "Eindhoven",
+"km": 44
+},
+{
+"naam": "Baarlo",
+"slug": "baarlo",
+"prov": "Limburg",
+"gem": "Peel en Maas",
+"net": "077",
+"lat": 51.3301,
+"lon": 6.0951,
+"n": 1,
+"wijken": [],
+"pc": [
+"5991"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Steijl",
+"Belfeld",
+"Tegelen",
+"Maasbree",
+"Reuver",
+"Kessel"
+],
+"burenkm": {
+"Steijl": 2,
+"Belfeld": 3,
+"Tegelen": 4,
+"Maasbree": 4,
+"Reuver": 5,
+"Kessel": 5
+},
+"nabij": "Eindhoven",
+"km": 45
+},
+{
+"naam": "Maasbree",
+"slug": "maasbree",
+"prov": "Limburg",
+"gem": "Peel en Maas",
+"net": "077",
+"lat": 51.3585,
+"lon": 6.0503,
+"n": 1,
+"wijken": [],
+"pc": [
+"5993"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Baarlo",
+"Helden",
+"Steijl",
+"Panningen",
+"Sevenum",
+"Belfeld"
+],
+"burenkm": {
+"Baarlo": 4,
+"Helden": 6,
+"Steijl": 6,
+"Panningen": 6,
+"Sevenum": 6,
+"Belfeld": 7
+},
+"nabij": "Eindhoven",
+"km": 41
+},
+{
+"naam": "Grubbenvorst",
+"slug": "grubbenvorst",
+"prov": "Limburg",
+"gem": "Horst aan de Maas",
+"net": "077",
+"lat": 51.42,
+"lon": 6.1448,
+"n": 1,
+"wijken": [],
+"pc": [
+"5971"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Velden",
+"Lomm",
+"Lottum",
+"Venlo",
+"Melderslo",
+"Arcen"
+],
+"burenkm": {
+"Velden": 1,
+"Lomm": 4,
+"Lottum": 5,
+"Venlo": 5,
+"Melderslo": 6,
+"Arcen": 7
+},
+"nabij": "Eindhoven",
+"km": 47
+},
+{
+"naam": "Lottum",
+"slug": "lottum",
+"prov": "Limburg",
+"gem": "Horst aan de Maas",
+"net": "077",
+"lat": 51.4609,
+"lon": 6.1605,
+"n": 1,
+"wijken": [],
+"pc": [
+"5973"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Lomm",
+"Arcen",
+"Broekhuizen",
+"Broekhuizenvorst",
+"Swolgen",
+"Grubbenvorst"
+],
+"burenkm": {
+"Lomm": 2,
+"Arcen": 2,
+"Broekhuizen": 3,
+"Broekhuizenvorst": 4,
+"Swolgen": 5,
+"Grubbenvorst": 5
+},
+"nabij": "Nijmegen",
+"km": 47
+},
+{
+"naam": "Broekhuizen",
+"slug": "broekhuizen",
+"prov": "Limburg",
+"gem": "Horst aan de Maas",
+"net": "077",
+"lat": 51.4861,
+"lon": 6.1637,
+"n": 1,
+"wijken": [],
+"pc": [
+"5872"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Broekhuizenvorst",
+"Arcen",
+"Lottum",
+"Swolgen",
+"Lomm",
+"Tienray"
+],
+"burenkm": {
+"Broekhuizenvorst": 1,
+"Arcen": 2,
+"Lottum": 3,
+"Swolgen": 3,
+"Lomm": 4,
+"Tienray": 5
+},
+"nabij": "Nijmegen",
+"km": 44
+},
+{
+"naam": "Broekhuizenvorst",
+"slug": "broekhuizenvorst",
+"prov": "Limburg",
+"gem": "Horst aan de Maas",
+"net": "077",
+"lat": 51.4951,
+"lon": 6.1569,
+"n": 1,
+"wijken": [],
+"pc": [
+"5871"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Broekhuizen",
+"Arcen",
+"Swolgen",
+"Lottum",
+"Tienray",
+"Wellerlooi"
+],
+"burenkm": {
+"Broekhuizen": 1,
+"Arcen": 3,
+"Swolgen": 3,
+"Lottum": 4,
+"Tienray": 4,
+"Wellerlooi": 5
+},
+"nabij": "Nijmegen",
+"km": 43
+},
+{
+"naam": "Blitterswijck",
+"slug": "blitterswijck",
+"prov": "Limburg",
+"gem": "Venray",
+"net": "0478",
+"lat": 51.5318,
+"lon": 6.1089,
+"n": 1,
+"wijken": [],
+"pc": [
+"5863"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wellerlooi",
+"Well",
+"Wanssum",
+"Meerlo",
+"Tienray",
+"Swolgen"
+],
+"burenkm": {
+"Wellerlooi": 2,
+"Well": 2,
+"Wanssum": 2,
+"Meerlo": 3,
+"Tienray": 4,
+"Swolgen": 4
+},
+"nabij": "Nijmegen",
+"km": 38
+},
+{
+"naam": "Wanssum",
+"slug": "wanssum",
+"prov": "Limburg",
+"gem": "Venray",
+"net": "0478",
+"lat": 51.5364,
+"lon": 6.0757,
+"n": 1,
+"wijken": [],
+"pc": [
+"5861"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Well",
+"Blitterswijck",
+"Geysteren",
+"Meerlo",
+"Oirlo",
+"Oostrum"
+],
+"burenkm": {
+"Well": 2,
+"Blitterswijck": 2,
+"Geysteren": 2,
+"Meerlo": 3,
+"Oirlo": 4,
+"Oostrum": 4
+},
+"nabij": "Nijmegen",
+"km": 37
+},
+{
+"naam": "Geysteren",
+"slug": "geysteren",
+"prov": "Limburg",
+"gem": "Venray",
+"net": "0478",
+"lat": 51.5506,
+"lon": 6.05,
+"n": 1,
+"wijken": [],
+"pc": [
+"5862"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wanssum",
+"Maashees",
+"Well",
+"Oostrum",
+"Oirlo",
+"Blitterswijck"
+],
+"burenkm": {
+"Wanssum": 2,
+"Maashees": 2,
+"Well": 3,
+"Oostrum": 3,
+"Oirlo": 4,
+"Blitterswijck": 5
+},
+"nabij": "Nijmegen",
+"km": 34
+},
+{
+"naam": "Meerlo",
+"slug": "meerlo",
+"prov": "Limburg",
+"gem": "Horst aan de Maas",
+"net": "0478",
+"lat": 51.5136,
+"lon": 6.0855,
+"n": 1,
+"wijken": [],
+"pc": [
+"5864"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Tienray",
+"Blitterswijck",
+"Wanssum",
+"Swolgen",
+"Oirlo",
+"Well"
+],
+"burenkm": {
+"Tienray": 2,
+"Blitterswijck": 3,
+"Wanssum": 3,
+"Swolgen": 3,
+"Oirlo": 4,
+"Well": 4
+},
+"nabij": "Nijmegen",
+"km": 39
+},
+{
+"naam": "Tienray",
+"slug": "tienray",
+"prov": "Limburg",
+"gem": "Horst aan de Maas",
+"net": "0478",
+"lat": 51.4953,
+"lon": 6.0927,
+"n": 1,
+"wijken": [],
+"pc": [
+"5865"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Swolgen",
+"Meerlo",
+"Melderslo",
+"Blitterswijck",
+"Broekhuizenvorst",
+"Oirlo"
+],
+"burenkm": {
+"Swolgen": 2,
+"Meerlo": 2,
+"Melderslo": 4,
+"Blitterswijck": 4,
+"Broekhuizenvorst": 4,
+"Oirlo": 5
+},
+"nabij": "Nijmegen",
+"km": 41
+},
+{
+"naam": "Swolgen",
+"slug": "swolgen",
+"prov": "Limburg",
+"gem": "Horst aan de Maas",
+"net": "0478",
+"lat": 51.492,
+"lon": 6.1173,
+"n": 1,
+"wijken": [],
+"pc": [
+"5866"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Tienray",
+"Broekhuizenvorst",
+"Meerlo",
+"Broekhuizen",
+"Melderslo",
+"Blitterswijck"
+],
+"burenkm": {
+"Tienray": 2,
+"Broekhuizenvorst": 3,
+"Meerlo": 3,
+"Broekhuizen": 3,
+"Melderslo": 4,
+"Blitterswijck": 4
+},
+"nabij": "Nijmegen",
+"km": 42
+},
+{
+"naam": "Melderslo",
+"slug": "melderslo",
+"prov": "Limburg",
+"gem": "Horst aan de Maas",
+"net": "077",
+"lat": 51.4616,
+"lon": 6.0849,
+"n": 1,
+"wijken": [],
+"pc": [
+"5962"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Horst",
+"Tienray",
+"Swolgen",
+"Meterik",
+"Lottum",
+"Hegelsom"
+],
+"burenkm": {
+"Horst": 3,
+"Tienray": 4,
+"Swolgen": 4,
+"Meterik": 4,
+"Lottum": 5,
+"Hegelsom": 5
+},
+"nabij": "Eindhoven",
+"km": 43
+},
+{
+"naam": "Hegelsom",
+"slug": "hegelsom",
+"prov": "Limburg",
+"gem": "Horst aan de Maas",
+"net": "077",
+"lat": 51.4342,
+"lon": 6.0229,
+"n": 1,
+"wijken": [],
+"pc": [
+"5963"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Meterik",
+"Kronenberg",
+"Sevenum",
+"Horst",
+"America",
+"Melderslo"
+],
+"burenkm": {
+"Meterik": 2,
+"Kronenberg": 3,
+"Sevenum": 3,
+"Horst": 3,
+"America": 3,
+"Melderslo": 5
+},
+"nabij": "Eindhoven",
+"km": 38
+},
+{
+"naam": "Meterik",
+"slug": "meterik",
+"prov": "Limburg",
+"gem": "Horst aan de Maas",
+"net": "077",
+"lat": 51.4553,
+"lon": 6.0249,
+"n": 1,
+"wijken": [],
+"pc": [
+"5964"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Horst",
+"Hegelsom",
+"America",
+"Melderslo",
+"Kronenberg",
+"Sevenum"
+],
+"burenkm": {
+"Horst": 2,
+"Hegelsom": 2,
+"America": 4,
+"Melderslo": 4,
+"Kronenberg": 5,
+"Sevenum": 5
+},
+"nabij": "Eindhoven",
+"km": 38
+},
+{
+"naam": "America",
+"slug": "america",
+"prov": "Limburg",
+"gem": "Horst aan de Maas",
+"net": "077",
+"lat": 51.4362,
+"lon": 5.9792,
+"n": 1,
+"wijken": [],
+"pc": [
+"5966"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kronenberg",
+"Hegelsom",
+"Meterik",
+"Sevenum",
+"Horst",
+"Griendtsveen"
+],
+"burenkm": {
+"Kronenberg": 3,
+"Hegelsom": 3,
+"Meterik": 4,
+"Sevenum": 4,
+"Horst": 5,
+"Griendtsveen": 6
+},
+"nabij": "Eindhoven",
+"km": 35
+},
+{
+"naam": "Griendtsveen",
+"slug": "griendtsveen",
+"prov": "Limburg",
+"gem": "Horst aan de Maas",
+"net": "0493",
+"lat": 51.4422,
+"lon": 5.8912,
+"n": 1,
+"wijken": [],
+"pc": [
+"5766"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ysselsteyn",
+"Liessel",
+"Helenaveen",
+"America",
+"Deurne",
+"Kronenberg"
+],
+"burenkm": {
+"Ysselsteyn": 5,
+"Liessel": 6,
+"Helenaveen": 6,
+"America": 6,
+"Deurne": 6,
+"Kronenberg": 8
+},
+"nabij": "Eindhoven",
+"km": 29
+},
+{
+"naam": "Sevenum",
+"slug": "sevenum",
+"prov": "Limburg",
+"gem": "Horst aan de Maas",
+"net": "077",
+"lat": 51.4106,
+"lon": 6.0262,
+"n": 1,
+"wijken": [],
+"pc": [
+"5975"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kronenberg",
+"Hegelsom",
+"America",
+"Horst",
+"Meterik",
+"Maasbree"
+],
+"burenkm": {
+"Kronenberg": 2,
+"Hegelsom": 3,
+"America": 4,
+"Horst": 5,
+"Meterik": 5,
+"Maasbree": 6
+},
+"nabij": "Eindhoven",
+"km": 39
+},
+{
+"naam": "Kronenberg",
+"slug": "kronenberg",
+"prov": "Limburg",
+"gem": "Horst aan de Maas",
+"net": "077",
+"lat": 51.4152,
+"lon": 6.0006,
+"n": 1,
+"wijken": [],
+"pc": [
+"5976"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Sevenum",
+"Hegelsom",
+"America",
+"Meterik",
+"Horst",
+"Helenaveen"
+],
+"burenkm": {
+"Sevenum": 2,
+"Hegelsom": 3,
+"America": 3,
+"Meterik": 5,
+"Horst": 5,
+"Helenaveen": 6
+},
+"nabij": "Eindhoven",
+"km": 37
+},
+{
+"naam": "Oirlo",
+"slug": "oirlo",
+"prov": "Limburg",
+"gem": "Venray",
+"net": "0478",
+"lat": 51.5148,
+"lon": 6.0332,
+"n": 1,
+"wijken": [],
+"pc": [
+"5808"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Oostrum",
+"Meerlo",
+"Leunen",
+"Wanssum",
+"Geysteren",
+"Venray"
+],
+"burenkm": {
+"Oostrum": 2,
+"Meerlo": 4,
+"Leunen": 4,
+"Wanssum": 4,
+"Geysteren": 4,
+"Venray": 4
+},
+"nabij": "Nijmegen",
+"km": 38
+},
+{
+"naam": "Leunen",
+"slug": "leunen",
+"prov": "Limburg",
+"gem": "Venray",
+"net": "0478",
+"lat": 51.5083,
+"lon": 5.9797,
+"n": 1,
+"wijken": [],
+"pc": [
+"5809"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Venray",
+"Oostrum",
+"Oirlo",
+"Merselo",
+"Ysselsteyn",
+"Meterik"
+],
+"burenkm": {
+"Venray": 3,
+"Oostrum": 3,
+"Oirlo": 4,
+"Merselo": 4,
+"Ysselsteyn": 6,
+"Meterik": 7
+},
+"nabij": "Eindhoven",
+"km": 36
+},
+{
+"naam": "Oostrum",
+"slug": "oostrum",
+"prov": "Limburg",
+"gem": "Venray",
+"net": "0478",
+"lat": 51.5286,
+"lon": 6.0162,
+"n": 1,
+"wijken": [],
+"pc": [
+"5807"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Oirlo",
+"Venray",
+"Geysteren",
+"Leunen",
+"Wanssum",
+"Maashees"
+],
+"burenkm": {
+"Oirlo": 2,
+"Venray": 3,
+"Geysteren": 3,
+"Leunen": 3,
+"Wanssum": 4,
+"Maashees": 5
+},
+"nabij": "Nijmegen",
+"km": 36
+},
+{
+"naam": "Merselo",
+"slug": "merselo",
+"prov": "Limburg",
+"gem": "Venray",
+"net": "0478",
+"lat": 51.5298,
+"lon": 5.9283,
+"n": 1,
+"wijken": [],
+"pc": [
+"5815"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Venray",
+"Leunen",
+"Overloon",
+"Ysselsteyn",
+"Oostrum",
+"Oirlo"
+],
+"burenkm": {
+"Venray": 3,
+"Leunen": 4,
+"Overloon": 5,
+"Ysselsteyn": 5,
+"Oostrum": 6,
+"Oirlo": 7
+},
+"nabij": "Eindhoven",
+"km": 33
+},
+{
+"naam": "Ysselsteyn",
+"slug": "ysselsteyn",
+"prov": "Limburg",
+"gem": "Venray",
+"net": "0478",
+"lat": 51.4898,
+"lon": 5.8968,
+"n": 1,
+"wijken": [],
+"pc": [
+"5813"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Merselo",
+"Griendtsveen",
+"Leunen",
+"Deurne",
+"Venray",
+"Milheeze"
+],
+"burenkm": {
+"Merselo": 5,
+"Griendtsveen": 5,
+"Leunen": 6,
+"Deurne": 7,
+"Venray": 7,
+"Milheeze": 8
+},
+"nabij": "Eindhoven",
+"km": 30
+},
+{
+"naam": "Meijel",
+"slug": "meijel",
+"prov": "Limburg",
+"gem": "Peel en Maas",
+"net": "077",
+"lat": 51.3441,
+"lon": 5.8908,
+"n": 1,
+"wijken": [],
+"pc": [
+"5768"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Neerkant",
+"Grashoek",
+"Beringe",
+"Helenaveen",
+"Panningen",
+"Helden"
+],
+"burenkm": {
+"Neerkant": 3,
+"Grashoek": 4,
+"Beringe": 4,
+"Helenaveen": 6,
+"Panningen": 6,
+"Helden": 8
+},
+"nabij": "Eindhoven",
+"km": 31
+},
+{
+"naam": "Panningen",
+"slug": "panningen",
+"prov": "Limburg",
+"gem": "Peel en Maas",
+"net": "077",
+"lat": 51.3289,
+"lon": 5.9794,
+"n": 1,
+"wijken": [],
+"pc": [
+"5981"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Helden",
+"Beringe",
+"Grashoek",
+"Maasbree",
+"Meijel",
+"Kessel"
+],
+"burenkm": {
+"Helden": 2,
+"Beringe": 2,
+"Grashoek": 4,
+"Maasbree": 6,
+"Meijel": 6,
+"Kessel": 7
+},
+"nabij": "Eindhoven",
+"km": 38
+},
+{
+"naam": "Beringe",
+"slug": "beringe",
+"prov": "Limburg",
+"gem": "Peel en Maas",
+"net": "077",
+"lat": 51.3368,
+"lon": 5.9483,
+"n": 1,
+"wijken": [],
+"pc": [
+"5986"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Panningen",
+"Grashoek",
+"Meijel",
+"Helden",
+"Helenaveen",
+"Neerkant"
+],
+"burenkm": {
+"Panningen": 2,
+"Grashoek": 3,
+"Meijel": 4,
+"Helden": 4,
+"Helenaveen": 6,
+"Neerkant": 7
+},
+"nabij": "Eindhoven",
+"km": 35
+},
+{
+"naam": "Helden",
+"slug": "helden",
+"prov": "Limburg",
+"gem": "Peel en Maas",
+"net": "077",
+"lat": 51.3199,
+"lon": 6.0004,
+"n": 1,
+"wijken": [],
+"pc": [
+"5988"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Panningen",
+"Beringe",
+"Kessel",
+"Maasbree",
+"Grashoek",
+"Beesel"
+],
+"burenkm": {
+"Panningen": 2,
+"Beringe": 4,
+"Kessel": 5,
+"Maasbree": 6,
+"Grashoek": 6,
+"Beesel": 6
+},
+"nabij": "Eindhoven",
+"km": 39
+},
+{
+"naam": "Grashoek",
+"slug": "grashoek",
+"prov": "Limburg",
+"gem": "Peel en Maas",
+"net": "077",
+"lat": 51.36,
+"lon": 5.9417,
+"n": 1,
+"wijken": [],
+"pc": [
+"5985"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Beringe",
+"Helenaveen",
+"Meijel",
+"Panningen",
+"Neerkant",
+"Helden"
+],
+"burenkm": {
+"Beringe": 3,
+"Helenaveen": 4,
+"Meijel": 4,
+"Panningen": 4,
+"Neerkant": 5,
+"Helden": 6
+},
+"nabij": "Eindhoven",
+"km": 34
+},
+{
+"naam": "Nederweert",
+"slug": "nederweert",
+"prov": "Limburg",
+"gem": "Nederweert",
+"net": "0495",
+"lat": 51.2866,
+"lon": 5.7527,
+"n": 1,
+"wijken": [],
+"pc": [
+"6031"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nederweert-Eind",
+"Ospel",
+"Weert",
+"Leveroy",
+"Ell",
+"Kelpen-Oler"
+],
+"burenkm": {
+"Nederweert-Eind": 2,
+"Ospel": 3,
+"Weert": 5,
+"Leveroy": 7,
+"Ell": 8,
+"Kelpen-Oler": 9
+},
+"nabij": "Eindhoven",
+"km": 26
+},
+{
+"naam": "Nederweert-Eind",
+"slug": "nederweert-eind",
+"prov": "Limburg",
+"gem": "Nederweert",
+"net": "0495",
+"lat": 51.2761,
+"lon": 5.7797,
+"n": 1,
+"wijken": [],
+"pc": [
+"6034"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nederweert",
+"Ospel",
+"Leveroy",
+"Weert",
+"Ell",
+"Kelpen-Oler"
+],
+"burenkm": {
+"Nederweert": 2,
+"Ospel": 3,
+"Leveroy": 5,
+"Weert": 6,
+"Ell": 6,
+"Kelpen-Oler": 7
+},
+"nabij": "Eindhoven",
+"km": 29
+},
+{
+"naam": "Ospel",
+"slug": "ospel",
+"prov": "Limburg",
+"gem": "Nederweert",
+"net": "0495",
+"lat": 51.2995,
+"lon": 5.7862,
+"n": 1,
+"wijken": [],
+"pc": [
+"6035"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nederweert-Eind",
+"Nederweert",
+"Leveroy",
+"Weert",
+"Meijel",
+"Ell"
+],
+"burenkm": {
+"Nederweert-Eind": 3,
+"Nederweert": 3,
+"Leveroy": 6,
+"Weert": 8,
+"Meijel": 9,
+"Ell": 9
+},
+"nabij": "Eindhoven",
+"km": 27
+},
+{
+"naam": "Leveroy",
+"slug": "leveroy",
+"prov": "Limburg",
+"gem": "Nederweert",
+"net": "0495",
+"lat": 51.2522,
+"lon": 5.8376,
+"n": 2,
+"wijken": [],
+"pc": [
+"6091",
+"6092"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kelpen-Oler",
+"Baexem",
+"Heythuysen",
+"Ell",
+"Nederweert-Eind",
+"Roggel"
+],
+"burenkm": {
+"Kelpen-Oler": 4,
+"Baexem": 4,
+"Heythuysen": 4,
+"Ell": 5,
+"Nederweert-Eind": 5,
+"Roggel": 6
+},
+"nabij": "Eindhoven",
+"km": 33
+},
+{
+"naam": "Stramproy",
+"slug": "stramproy",
+"prov": "Limburg",
+"gem": "Weert",
+"net": "0495",
+"lat": 51.1943,
+"lon": 5.7221,
+"n": 1,
+"wijken": [],
+"pc": [
+"6039"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ell",
+"Weert",
+"Hunsel",
+"Neeritter",
+"Ittervoort",
+"Kelpen-Oler"
+],
+"burenkm": {
+"Ell": 6,
+"Weert": 6,
+"Hunsel": 6,
+"Neeritter": 7,
+"Ittervoort": 7,
+"Kelpen-Oler": 8
+},
+"nabij": "Eindhoven",
+"km": 33
+},
+{
+"naam": "Ell",
+"slug": "ell",
+"prov": "Limburg",
+"gem": "Leudal",
+"net": "0495",
+"lat": 51.2201,
+"lon": 5.7951,
+"n": 1,
+"wijken": [],
+"pc": [
+"6011"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kelpen-Oler",
+"Hunsel",
+"Leveroy",
+"Grathem",
+"Ittervoort",
+"Stramproy"
+],
+"burenkm": {
+"Kelpen-Oler": 2,
+"Hunsel": 4,
+"Leveroy": 5,
+"Grathem": 5,
+"Ittervoort": 6,
+"Stramproy": 6
+},
+"nabij": "Eindhoven",
+"km": 34
+},
+{
+"naam": "Hunsel",
+"slug": "hunsel",
+"prov": "Limburg",
+"gem": "Leudal",
+"net": "0475",
+"lat": 51.1882,
+"lon": 5.8132,
+"n": 1,
+"wijken": [],
+"pc": [
+"6013"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ittervoort",
+"Neeritter",
+"Grathem",
+"Kelpen-Oler",
+"Thorn",
+"Ell"
+],
+"burenkm": {
+"Ittervoort": 2,
+"Neeritter": 3,
+"Grathem": 3,
+"Kelpen-Oler": 3,
+"Thorn": 4,
+"Ell": 4
+},
+"nabij": "Eindhoven",
+"km": 37
+},
+{
+"naam": "Ittervoort",
+"slug": "ittervoort",
+"prov": "Limburg",
+"gem": "Leudal",
+"net": "0475",
+"lat": 51.1699,
+"lon": 5.818,
+"n": 1,
+"wijken": [],
+"pc": [
+"6014"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Neeritter",
+"Thorn",
+"Hunsel",
+"Grathem",
+"Wessem",
+"Stevensweert"
+],
+"burenkm": {
+"Neeritter": 1,
+"Thorn": 2,
+"Hunsel": 2,
+"Grathem": 4,
+"Wessem": 5,
+"Stevensweert": 5
+},
+"nabij": "Maastricht",
+"km": 37
+},
+{
+"naam": "Neeritter",
+"slug": "neeritter",
+"prov": "Limburg",
+"gem": "Leudal",
+"net": "0475",
+"lat": 51.1645,
+"lon": 5.8031,
+"n": 1,
+"wijken": [],
+"pc": [
+"6015"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ittervoort",
+"Hunsel",
+"Thorn",
+"Stevensweert",
+"Grathem",
+"Wessem"
+],
+"burenkm": {
+"Ittervoort": 1,
+"Hunsel": 3,
+"Thorn": 3,
+"Stevensweert": 5,
+"Grathem": 5,
+"Wessem": 5
+},
+"nabij": "Maastricht",
+"km": 36
+},
+{
+"naam": "Kelpen-Oler",
+"slug": "kelpen-oler",
+"prov": "Limburg",
+"gem": "Leudal",
+"net": "0495",
+"lat": 51.218,
+"lon": 5.8284,
+"n": 1,
+"wijken": [],
+"pc": [
+"6037"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ell",
+"Grathem",
+"Hunsel",
+"Baexem",
+"Leveroy",
+"Ittervoort"
+],
+"burenkm": {
+"Ell": 2,
+"Grathem": 3,
+"Hunsel": 3,
+"Baexem": 4,
+"Leveroy": 4,
+"Ittervoort": 5
+},
+"nabij": "Eindhoven",
+"km": 36
+},
+{
+"naam": "Haelen",
+"slug": "haelen",
+"prov": "Limburg",
+"gem": "Leudal",
+"net": "0475",
+"lat": 51.236,
+"lon": 5.9549,
+"n": 1,
+"wijken": [],
+"pc": [
+"6081"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nunhem",
+"Buggenum",
+"Horn",
+"Neer",
+"Roggel",
+"Heythuysen"
+],
+"burenkm": {
+"Nunhem": 1,
+"Buggenum": 2,
+"Horn": 3,
+"Neer": 4,
+"Roggel": 4,
+"Heythuysen": 4
+},
+"nabij": "Eindhoven",
+"km": 41
+},
+{
+"naam": "Buggenum",
+"slug": "buggenum",
+"prov": "Limburg",
+"gem": "Leudal",
+"net": "0475",
+"lat": 51.2324,
+"lon": 5.981,
+"n": 1,
+"wijken": [],
+"pc": [
+"6082"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Haelen",
+"Nunhem",
+"Neer",
+"Horn",
+"Swalmen",
+"Roggel"
+],
+"burenkm": {
+"Haelen": 2,
+"Nunhem": 2,
+"Neer": 3,
+"Horn": 3,
+"Swalmen": 5,
+"Roggel": 5
+},
+"nabij": "Eindhoven",
+"km": 43
+},
+{
+"naam": "Nunhem",
+"slug": "nunhem",
+"prov": "Limburg",
+"gem": "Leudal",
+"net": "0475",
+"lat": 51.2454,
+"lon": 5.9609,
+"n": 1,
+"wijken": [],
+"pc": [
+"6083"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Haelen",
+"Buggenum",
+"Neer",
+"Roggel",
+"Horn",
+"Heythuysen"
+],
+"burenkm": {
+"Haelen": 1,
+"Buggenum": 2,
+"Neer": 3,
+"Roggel": 3,
+"Horn": 4,
+"Heythuysen": 4
+},
+"nabij": "Eindhoven",
+"km": 41
+},
+{
+"naam": "Horn",
+"slug": "horn",
+"prov": "Limburg",
+"gem": "Leudal",
+"net": "0475",
+"lat": 51.2101,
+"lon": 5.9472,
+"n": 1,
+"wijken": [],
+"pc": [
+"6085"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Haelen",
+"Beegden",
+"Herten",
+"Buggenum",
+"Nunhem",
+"Roermond"
+],
+"burenkm": {
+"Haelen": 3,
+"Beegden": 3,
+"Herten": 3,
+"Buggenum": 3,
+"Nunhem": 4,
+"Roermond": 5
+},
+"nabij": "Eindhoven",
+"km": 42
+},
+{
+"naam": "Neer",
+"slug": "neer",
+"prov": "Limburg",
+"gem": "Leudal",
+"net": "0475",
+"lat": 51.2598,
+"lon": 5.9893,
+"n": 1,
+"wijken": [],
+"pc": [
+"6086"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nunhem",
+"Buggenum",
+"Haelen",
+"Beesel",
+"Roggel",
+"Swalmen"
+],
+"burenkm": {
+"Nunhem": 3,
+"Buggenum": 3,
+"Haelen": 4,
+"Beesel": 4,
+"Roggel": 5,
+"Swalmen": 5
+},
+"nabij": "Eindhoven",
+"km": 42
+},
+{
+"naam": "Roggel",
+"slug": "roggel",
+"prov": "Limburg",
+"gem": "Leudal",
+"net": "0475",
+"lat": 51.2625,
+"lon": 5.9225,
+"n": 1,
+"wijken": [],
+"pc": [
+"6088"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Heythuysen",
+"Nunhem",
+"Haelen",
+"Neer",
+"Baexem",
+"Buggenum"
+],
+"burenkm": {
+"Heythuysen": 2,
+"Nunhem": 3,
+"Haelen": 4,
+"Neer": 5,
+"Baexem": 5,
+"Buggenum": 5
+},
+"nabij": "Eindhoven",
+"km": 37
+},
+{
+"naam": "Heythuysen",
+"slug": "heythuysen",
+"prov": "Limburg",
+"gem": "Leudal",
+"net": "0475",
+"lat": 51.2475,
+"lon": 5.9014,
+"n": 1,
+"wijken": [],
+"pc": [
+"6093"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Roggel",
+"Baexem",
+"Haelen",
+"Nunhem",
+"Leveroy",
+"Horn"
+],
+"burenkm": {
+"Roggel": 2,
+"Baexem": 3,
+"Haelen": 4,
+"Nunhem": 4,
+"Leveroy": 4,
+"Horn": 5
+},
+"nabij": "Eindhoven",
+"km": 37
+},
+{
+"naam": "Baexem",
+"slug": "baexem",
+"prov": "Limburg",
+"gem": "Leudal",
+"net": "0475",
+"lat": 51.2247,
+"lon": 5.88,
+"n": 1,
+"wijken": [],
+"pc": [
+"6095"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Heythuysen",
+"Kelpen-Oler",
+"Grathem",
+"Leveroy",
+"Beegden",
+"Horn"
+],
+"burenkm": {
+"Heythuysen": 3,
+"Kelpen-Oler": 4,
+"Grathem": 4,
+"Leveroy": 4,
+"Beegden": 5,
+"Horn": 5
+},
+"nabij": "Eindhoven",
+"km": 38
+},
+{
+"naam": "Grathem",
+"slug": "grathem",
+"prov": "Limburg",
+"gem": "Leudal",
+"net": "0475",
+"lat": 51.1942,
+"lon": 5.8576,
+"n": 1,
+"wijken": [],
+"pc": [
+"6096"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Hunsel",
+"Kelpen-Oler",
+"Heel",
+"Thorn",
+"Baexem",
+"Ittervoort"
+],
+"burenkm": {
+"Hunsel": 3,
+"Kelpen-Oler": 3,
+"Heel": 3,
+"Thorn": 4,
+"Baexem": 4,
+"Ittervoort": 4
+},
+"nabij": "Eindhoven",
+"km": 39
+},
+{
+"naam": "Thorn",
+"slug": "thorn",
+"prov": "Limburg",
+"gem": "Maasgouw",
+"net": "0475",
+"lat": 51.1626,
+"lon": 5.8427,
+"n": 1,
+"wijken": [],
+"pc": [
+"6017"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ittervoort",
+"Wessem",
+"Neeritter",
+"Stevensweert",
+"Hunsel",
+"Grathem"
+],
+"burenkm": {
+"Ittervoort": 2,
+"Wessem": 3,
+"Neeritter": 3,
+"Stevensweert": 3,
+"Hunsel": 4,
+"Grathem": 4
+},
+"nabij": "Maastricht",
+"km": 36
+},
+{
+"naam": "Wessem",
+"slug": "wessem",
+"prov": "Limburg",
+"gem": "Maasgouw",
+"net": "0475",
+"lat": 51.1604,
+"lon": 5.8814,
+"n": 1,
+"wijken": [],
+"pc": [
+"6019"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Heel",
+"Maasbracht",
+"Thorn",
+"Stevensweert",
+"Grathem",
+"Beegden"
+],
+"burenkm": {
+"Heel": 2,
+"Maasbracht": 2,
+"Thorn": 3,
+"Stevensweert": 4,
+"Grathem": 4,
+"Beegden": 4
+},
+"nabij": "Maastricht",
+"km": 37
+},
+{
+"naam": "Maasbracht",
+"slug": "maasbracht",
+"prov": "Limburg",
+"gem": "Maasgouw",
+"net": "0475",
+"lat": 51.1404,
+"lon": 5.8886,
+"n": 1,
+"wijken": [],
+"pc": [
+"6051"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wessem",
+"Stevensweert",
+"Ohé en Laak",
+"Linne",
+"Thorn",
+"Heel"
+],
+"burenkm": {
+"Wessem": 2,
+"Stevensweert": 3,
+"Ohé en Laak": 4,
+"Linne": 4,
+"Thorn": 4,
+"Heel": 4
+},
+"nabij": "Maastricht",
+"km": 35
+},
+{
+"naam": "Linne",
+"slug": "linne",
+"prov": "Limburg",
+"gem": "Maasgouw",
+"net": "0475",
+"lat": 51.1554,
+"lon": 5.9406,
+"n": 1,
+"wijken": [],
+"pc": [
+"6067"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Herten",
+"Montfort",
+"Heel",
+"Maasbracht",
+"Beegden",
+"Wessem"
+],
+"burenkm": {
+"Herten": 3,
+"Montfort": 3,
+"Heel": 4,
+"Maasbracht": 4,
+"Beegden": 4,
+"Wessem": 4
+},
+"nabij": "Maastricht",
+"km": 38
+},
+{
+"naam": "Heel",
+"slug": "heel",
+"prov": "Limburg",
+"gem": "Maasgouw",
+"net": "0475",
+"lat": 51.1773,
+"lon": 5.8974,
+"n": 1,
+"wijken": [],
+"pc": [
+"6097"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Beegden",
+"Wessem",
+"Grathem",
+"Linne",
+"Maasbracht",
+"Thorn"
+],
+"burenkm": {
+"Beegden": 2,
+"Wessem": 2,
+"Grathem": 3,
+"Linne": 4,
+"Maasbracht": 4,
+"Thorn": 4
+},
+"nabij": "Maastricht",
+"km": 39
+},
+{
+"naam": "Beegden",
+"slug": "beegden",
+"prov": "Limburg",
+"gem": "Maasgouw",
+"net": "0475",
+"lat": 51.1896,
+"lon": 5.9178,
+"n": 1,
+"wijken": [],
+"pc": [
+"6099"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Heel",
+"Horn",
+"Herten",
+"Wessem",
+"Linne",
+"Grathem"
+],
+"burenkm": {
+"Heel": 2,
+"Horn": 3,
+"Herten": 3,
+"Wessem": 4,
+"Linne": 4,
+"Grathem": 4
+},
+"nabij": "Maastricht",
+"km": 41
+},
+{
+"naam": "Stevensweert",
+"slug": "stevensweert",
+"prov": "Limburg",
+"gem": "Maasgouw",
+"net": "0475",
+"lat": 51.1312,
+"lon": 5.8457,
+"n": 1,
+"wijken": [],
+"pc": [
+"6107"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ohé en Laak",
+"Maasbracht",
+"Thorn",
+"Wessem",
+"Echt",
+"Ittervoort"
+],
+"burenkm": {
+"Ohé en Laak": 2,
+"Maasbracht": 3,
+"Thorn": 3,
+"Wessem": 4,
+"Echt": 4,
+"Ittervoort": 5
+},
+"nabij": "Maastricht",
+"km": 33
+},
+{
+"naam": "Ohé en Laak",
+"slug": "ohe-en-laak",
+"prov": "Limburg",
+"gem": "Maasgouw",
+"net": "0475",
+"lat": 51.1167,
+"lon": 5.85,
+"n": 1,
+"wijken": [],
+"pc": [
+"6109"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Stevensweert",
+"Echt",
+"Maasbracht",
+"Roosteren",
+"Thorn",
+"Wessem"
+],
+"burenkm": {
+"Stevensweert": 2,
+"Echt": 3,
+"Maasbracht": 4,
+"Roosteren": 4,
+"Thorn": 5,
+"Wessem": 5
+},
+"nabij": "Maastricht",
+"km": 32
+},
+{
+"naam": "Herten",
+"slug": "herten",
+"prov": "Limburg",
+"gem": "Roermond",
+"net": "0475",
+"lat": 51.1813,
+"lon": 5.9624,
+"n": 1,
+"wijken": [],
+"pc": [
+"6049"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Roermond",
+"Beegden",
+"Linne",
+"Horn",
+"Sint Odiliënberg",
+"Heel"
+],
+"burenkm": {
+"Roermond": 3,
+"Beegden": 3,
+"Linne": 3,
+"Horn": 3,
+"Sint Odiliënberg": 4,
+"Heel": 5
+},
+"nabij": "Maastricht",
+"km": 41
+},
+{
+"naam": "Swalmen",
+"slug": "swalmen",
+"prov": "Limburg",
+"gem": "Roermond",
+"net": "0475",
+"lat": 51.2295,
+"lon": 6.0467,
+"n": 1,
+"wijken": [],
+"pc": [
+"6071"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Beesel",
+"Buggenum",
+"Neer",
+"Roermond",
+"Nunhem",
+"Haelen"
+],
+"burenkm": {
+"Beesel": 4,
+"Buggenum": 5,
+"Neer": 5,
+"Roermond": 5,
+"Nunhem": 6,
+"Haelen": 6
+},
+"nabij": "Eindhoven",
+"km": 47
+},
+{
+"naam": "Posterholt",
+"slug": "posterholt",
+"prov": "Limburg",
+"gem": "Roerdalen",
+"net": "0475",
+"lat": 51.1227,
+"lon": 6.0334,
+"n": 1,
+"wijken": [],
+"pc": [
+"6061"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Vlodrop",
+"Sint Odiliënberg",
+"Melick",
+"Herkenbosch",
+"Montfort",
+"Roermond"
+],
+"burenkm": {
+"Vlodrop": 3,
+"Sint Odiliënberg": 4,
+"Melick": 4,
+"Herkenbosch": 4,
+"Montfort": 6,
+"Roermond": 7
+},
+"nabij": "Maastricht",
+"km": 38
+},
+{
+"naam": "Vlodrop",
+"slug": "vlodrop",
+"prov": "Limburg",
+"gem": "Roerdalen",
+"net": "0475",
+"lat": 51.1331,
+"lon": 6.0758,
+"n": 1,
+"wijken": [],
+"pc": [
+"6063"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Herkenbosch",
+"Posterholt",
+"Melick",
+"Sint Odiliënberg",
+"Roermond",
+"Montfort"
+],
+"burenkm": {
+"Herkenbosch": 3,
+"Posterholt": 3,
+"Melick": 4,
+"Sint Odiliënberg": 6,
+"Roermond": 8,
+"Montfort": 9
+},
+"nabij": "Maastricht",
+"km": 41
+},
+{
+"naam": "Montfort",
+"slug": "montfort",
+"prov": "Limburg",
+"gem": "Roerdalen",
+"net": "0475",
+"lat": 51.126,
+"lon": 5.9476,
+"n": 1,
+"wijken": [],
+"pc": [
+"6065"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Linne",
+"Maasbracht",
+"Sint Odiliënberg",
+"Echt",
+"Wessem",
+"Posterholt"
+],
+"burenkm": {
+"Linne": 3,
+"Maasbracht": 4,
+"Sint Odiliënberg": 5,
+"Echt": 5,
+"Wessem": 6,
+"Posterholt": 6
+},
+"nabij": "Maastricht",
+"km": 35
+},
+{
+"naam": "Melick",
+"slug": "melick",
+"prov": "Limburg",
+"gem": "Roerdalen",
+"net": "0475",
+"lat": 51.1572,
+"lon": 6.0336,
+"n": 1,
+"wijken": [],
+"pc": [
+"6074"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Herkenbosch",
+"Sint Odiliënberg",
+"Roermond",
+"Posterholt",
+"Vlodrop",
+"Herten"
+],
+"burenkm": {
+"Herkenbosch": 2,
+"Sint Odiliënberg": 2,
+"Roermond": 4,
+"Posterholt": 4,
+"Vlodrop": 4,
+"Herten": 6
+},
+"nabij": "Maastricht",
+"km": 42
+},
+{
+"naam": "Herkenbosch",
+"slug": "herkenbosch",
+"prov": "Limburg",
+"gem": "Roerdalen",
+"net": "0475",
+"lat": 51.1564,
+"lon": 6.0585,
+"n": 1,
+"wijken": [],
+"pc": [
+"6075"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Melick",
+"Vlodrop",
+"Posterholt",
+"Sint Odiliënberg",
+"Roermond",
+"Herten"
+],
+"burenkm": {
+"Melick": 2,
+"Vlodrop": 3,
+"Posterholt": 4,
+"Sint Odiliënberg": 4,
+"Roermond": 5,
+"Herten": 7
+},
+"nabij": "Maastricht",
+"km": 42
+},
+{
+"naam": "Sint Odiliënberg",
+"slug": "sint-odilienberg",
+"prov": "Limburg",
+"gem": "Roerdalen",
+"net": "0475",
+"lat": 51.15,
+"lon": 6.0,
+"n": 1,
+"wijken": [],
+"pc": [
+"6077"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Melick",
+"Posterholt",
+"Herkenbosch",
+"Roermond",
+"Linne",
+"Herten"
+],
+"burenkm": {
+"Melick": 2,
+"Posterholt": 4,
+"Herkenbosch": 4,
+"Roermond": 4,
+"Linne": 4,
+"Herten": 4
+},
+"nabij": "Maastricht",
+"km": 40
+},
+{
+"naam": "Koningsbosch",
+"slug": "koningsbosch",
+"prov": "Limburg",
+"gem": "Echt-Susteren",
+"net": "0475",
+"lat": 51.0513,
+"lon": 5.9584,
+"n": 1,
+"wijken": [],
+"pc": [
+"6104"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nieuwstadt",
+"Susteren",
+"Echt",
+"Jabeek",
+"Montfort",
+"Bingelrade"
+],
+"burenkm": {
+"Nieuwstadt": 7,
+"Susteren": 8,
+"Echt": 8,
+"Jabeek": 8,
+"Montfort": 8,
+"Bingelrade": 9
+},
+"nabij": "Maastricht",
+"km": 29
+},
+{
+"naam": "Roosteren",
+"slug": "roosteren",
+"prov": "Limburg",
+"gem": "Echt-Susteren",
+"net": "046",
+"lat": 51.0828,
+"lon": 5.8159,
+"n": 1,
+"wijken": [],
+"pc": [
+"6116"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Susteren",
+"Holtum",
+"Ohé en Laak",
+"Buchten",
+"Echt",
+"Born"
+],
+"burenkm": {
+"Susteren": 3,
+"Holtum": 4,
+"Ohé en Laak": 4,
+"Buchten": 5,
+"Echt": 5,
+"Born": 5
+},
+"nabij": "Maastricht",
+"km": 27
+},
+{
+"naam": "Nieuwstadt",
+"slug": "nieuwstadt",
+"prov": "Limburg",
+"gem": "Echt-Susteren",
+"net": "046",
+"lat": 51.0368,
+"lon": 5.8618,
+"n": 1,
+"wijken": [],
+"pc": [
+"6118"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Holtum",
+"Susteren",
+"Limbricht",
+"Born",
+"Buchten",
+"Sittard"
+],
+"burenkm": {
+"Holtum": 3,
+"Susteren": 3,
+"Limbricht": 3,
+"Born": 4,
+"Buchten": 4,
+"Sittard": 4
+},
+"nabij": "Maastricht",
+"km": 24
+},
+{
+"naam": "Born",
+"slug": "born",
+"prov": "Limburg",
+"gem": "Sittard-Geleen",
+"net": "046",
+"lat": 51.034,
+"lon": 5.811,
+"n": 1,
+"wijken": [],
+"pc": [
+"6121"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Buchten",
+"Holtum",
+"Obbicht",
+"Grevenbicht",
+"Limbricht",
+"Nieuwstadt"
+],
+"burenkm": {
+"Buchten": 1,
+"Holtum": 2,
+"Obbicht": 2,
+"Grevenbicht": 3,
+"Limbricht": 3,
+"Nieuwstadt": 4
+},
+"nabij": "Maastricht",
+"km": 22
+},
+{
+"naam": "Buchten",
+"slug": "buchten",
+"prov": "Limburg",
+"gem": "Sittard-Geleen",
+"net": "046",
+"lat": 51.0404,
+"lon": 5.8104,
+"n": 1,
+"wijken": [],
+"pc": [
+"6122"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Born",
+"Holtum",
+"Obbicht",
+"Grevenbicht",
+"Limbricht",
+"Nieuwstadt"
+],
+"burenkm": {
+"Born": 1,
+"Holtum": 1,
+"Obbicht": 2,
+"Grevenbicht": 3,
+"Limbricht": 4,
+"Nieuwstadt": 4
+},
+"nabij": "Maastricht",
+"km": 23
+},
+{
+"naam": "Holtum",
+"slug": "holtum",
+"prov": "Limburg",
+"gem": "Sittard-Geleen",
+"net": "046",
+"lat": 51.0485,
+"lon": 5.824,
+"n": 1,
+"wijken": [],
+"pc": [
+"6123"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Buchten",
+"Born",
+"Susteren",
+"Nieuwstadt",
+"Grevenbicht",
+"Obbicht"
+],
+"burenkm": {
+"Buchten": 1,
+"Born": 2,
+"Susteren": 3,
+"Nieuwstadt": 3,
+"Grevenbicht": 4,
+"Obbicht": 4
+},
+"nabij": "Maastricht",
+"km": 24
+},
+{
+"naam": "Obbicht",
+"slug": "obbicht",
+"prov": "Limburg",
+"gem": "Sittard-Geleen",
+"net": "046",
+"lat": 51.028,
+"lon": 5.7812,
+"n": 1,
+"wijken": [],
+"pc": [
+"6125"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Grevenbicht",
+"Born",
+"Buchten",
+"Holtum",
+"Urmond",
+"Limbricht"
+],
+"burenkm": {
+"Grevenbicht": 1,
+"Born": 2,
+"Buchten": 2,
+"Holtum": 4,
+"Urmond": 4,
+"Limbricht": 4
+},
+"nabij": "Maastricht",
+"km": 21
+},
+{
+"naam": "Grevenbicht",
+"slug": "grevenbicht",
+"prov": "Limburg",
+"gem": "Sittard-Geleen",
+"net": "046",
+"lat": 51.0378,
+"lon": 5.774,
+"n": 1,
+"wijken": [],
+"pc": [
+"6127"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Obbicht",
+"Buchten",
+"Born",
+"Holtum",
+"Limbricht",
+"Urmond"
+],
+"burenkm": {
+"Obbicht": 1,
+"Buchten": 3,
+"Born": 3,
+"Holtum": 4,
+"Limbricht": 5,
+"Urmond": 5
+},
+"nabij": "Maastricht",
+"km": 22
+},
+{
+"naam": "Limbricht",
+"slug": "limbricht",
+"prov": "Limburg",
+"gem": "Sittard-Geleen",
+"net": "046",
+"lat": 51.0128,
+"lon": 5.8369,
+"n": 1,
+"wijken": [],
+"pc": [
+"6141"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Einighausen",
+"Sittard",
+"Born",
+"Nieuwstadt",
+"Buchten",
+"Holtum"
+],
+"burenkm": {
+"Einighausen": 1,
+"Sittard": 3,
+"Born": 3,
+"Nieuwstadt": 3,
+"Buchten": 4,
+"Holtum": 4
+},
+"nabij": "Maastricht",
+"km": 21
+},
+{
+"naam": "Einighausen",
+"slug": "einighausen",
+"prov": "Limburg",
+"gem": "Sittard-Geleen",
+"net": "046",
+"lat": 51.0022,
+"lon": 5.8266,
+"n": 1,
+"wijken": [],
+"pc": [
+"6142"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Limbricht",
+"Sittard",
+"Geleen",
+"Born",
+"Urmond",
+"Munstergeleen"
+],
+"burenkm": {
+"Limbricht": 1,
+"Sittard": 3,
+"Geleen": 3,
+"Born": 4,
+"Urmond": 4,
+"Munstergeleen": 4
+},
+"nabij": "Maastricht",
+"km": 19
+},
+{
+"naam": "Munstergeleen",
+"slug": "munstergeleen",
+"prov": "Limburg",
+"gem": "Sittard-Geleen",
+"net": "046",
+"lat": 50.9742,
+"lon": 5.864,
+"n": 1,
+"wijken": [],
+"pc": [
+"6151"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Puth",
+"Sittard",
+"Sweikhuizen",
+"Geleen",
+"Doenrade",
+"Schinnen"
+],
+"burenkm": {
+"Puth": 2,
+"Sittard": 3,
+"Sweikhuizen": 3,
+"Geleen": 3,
+"Doenrade": 3,
+"Schinnen": 4
+},
+"nabij": "Maastricht",
+"km": 18
+},
+{
+"naam": "Urmond",
+"slug": "urmond",
+"prov": "Limburg",
+"gem": "Stein",
+"net": "046",
+"lat": 50.9904,
+"lon": 5.7769,
+"n": 1,
+"wijken": [],
+"pc": [
+"6129"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Stein",
+"Geleen",
+"Einighausen",
+"Obbicht",
+"Elsloo",
+"Limbricht"
+],
+"burenkm": {
+"Stein": 3,
+"Geleen": 4,
+"Einighausen": 4,
+"Obbicht": 4,
+"Elsloo": 5,
+"Limbricht": 5
+},
+"nabij": "Maastricht",
+"km": 17
+},
+{
+"naam": "Elsloo",
+"slug": "elsloo",
+"prov": "Limburg",
+"gem": "Stein",
+"net": "046",
+"lat": 50.9485,
+"lon": 5.7697,
+"n": 1,
+"wijken": [],
+"pc": [
+"6181"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Beek",
+"Stein",
+"Geulle",
+"Urmond",
+"Geleen",
+"Ulestraten"
+],
+"burenkm": {
+"Beek": 2,
+"Stein": 2,
+"Geulle": 3,
+"Urmond": 5,
+"Geleen": 5,
+"Ulestraten": 5
+},
+"nabij": "Maastricht",
+"km": 12
+},
+{
+"naam": "Spaubeek",
+"slug": "spaubeek",
+"prov": "Limburg",
+"gem": "Beek",
+"net": "046",
+"lat": 50.9349,
+"lon": 5.8429,
+"n": 1,
+"wijken": [],
+"pc": [
+"6176"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Sweikhuizen",
+"Schinnen",
+"Puth",
+"Schimmert",
+"Beek",
+"Wijnandsrade"
+],
+"burenkm": {
+"Sweikhuizen": 2,
+"Schinnen": 3,
+"Puth": 3,
+"Schimmert": 3,
+"Beek": 3,
+"Wijnandsrade": 4
+},
+"nabij": "Maastricht",
+"km": 14
+},
+{
+"naam": "Ulestraten",
+"slug": "ulestraten",
+"prov": "Limburg",
+"gem": "Meerssen",
+"net": "043",
+"lat": 50.9052,
+"lon": 5.7807,
+"n": 1,
+"wijken": [],
+"pc": [
+"6235"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Geulle",
+"Meerssen",
+"Schimmert",
+"Bunde",
+"Beek",
+"Elsloo"
+],
+"burenkm": {
+"Geulle": 3,
+"Meerssen": 3,
+"Schimmert": 3,
+"Bunde": 4,
+"Beek": 4,
+"Elsloo": 5
+},
+"nabij": "Maastricht",
+"km": 9
+},
+{
+"naam": "Bunde",
+"slug": "bunde",
+"prov": "Limburg",
+"gem": "Meerssen",
+"net": "043",
+"lat": 50.895,
+"lon": 5.733,
+"n": 1,
+"wijken": [],
+"pc": [
+"6241"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Meerssen",
+"Geulle",
+"Ulestraten",
+"Berg en Terblijt",
+"Maastricht",
+"Bemelen"
+],
+"burenkm": {
+"Meerssen": 2,
+"Geulle": 3,
+"Ulestraten": 4,
+"Berg en Terblijt": 5,
+"Maastricht": 6,
+"Bemelen": 6
+},
+"nabij": "Maastricht",
+"km": 6
+},
+{
+"naam": "Geulle",
+"slug": "geulle",
+"prov": "Limburg",
+"gem": "Meerssen",
+"net": "043",
+"lat": 50.922,
+"lon": 5.7494,
+"n": 1,
+"wijken": [],
+"pc": [
+"6243"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ulestraten",
+"Bunde",
+"Elsloo",
+"Beek",
+"Meerssen",
+"Stein"
+],
+"burenkm": {
+"Ulestraten": 3,
+"Bunde": 3,
+"Elsloo": 3,
+"Beek": 4,
+"Meerssen": 4,
+"Stein": 5
+},
+"nabij": "Maastricht",
+"km": 9
+},
+{
+"naam": "Schimmert",
+"slug": "schimmert",
+"prov": "Limburg",
+"gem": "Beekdaelen",
+"net": "045",
+"lat": 50.9065,
+"lon": 5.8262,
+"n": 1,
+"wijken": [],
+"pc": [
+"6333"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Hulsberg",
+"Ulestraten",
+"Spaubeek",
+"Wijnandsrade",
+"Beek",
+"Valkenburg"
+],
+"burenkm": {
+"Hulsberg": 3,
+"Ulestraten": 3,
+"Spaubeek": 3,
+"Wijnandsrade": 4,
+"Beek": 4,
+"Valkenburg": 5
+},
+"nabij": "Maastricht",
+"km": 11
+},
+{
+"naam": "Hulsberg",
+"slug": "hulsberg",
+"prov": "Limburg",
+"gem": "Beekdaelen",
+"net": "045",
+"lat": 50.8899,
+"lon": 5.8578,
+"n": 1,
+"wijken": [],
+"pc": [
+"6336"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wijnandsrade",
+"Klimmen",
+"Schimmert",
+"Valkenburg",
+"Nuth",
+"Ransdaal"
+],
+"burenkm": {
+"Wijnandsrade": 2,
+"Klimmen": 3,
+"Schimmert": 3,
+"Valkenburg": 3,
+"Nuth": 3,
+"Ransdaal": 4
+},
+"nabij": "Maastricht",
+"km": 12
+},
+{
+"naam": "Nuth",
+"slug": "nuth",
+"prov": "Limburg",
+"gem": "Beekdaelen",
+"net": "045",
+"lat": 50.9114,
+"lon": 5.8926,
+"n": 1,
+"wijken": [],
+"pc": [
+"6361"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wijnandsrade",
+"Hoensbroek",
+"Hulsberg",
+"Schinnen",
+"Amstenrade",
+"Spaubeek"
+],
+"burenkm": {
+"Wijnandsrade": 1,
+"Hoensbroek": 2,
+"Hulsberg": 3,
+"Schinnen": 4,
+"Amstenrade": 4,
+"Spaubeek": 4
+},
+"nabij": "Maastricht",
+"km": 15
+},
+{
+"naam": "Wijnandsrade",
+"slug": "wijnandsrade",
+"prov": "Limburg",
+"gem": "Beekdaelen",
+"net": "045",
+"lat": 50.9054,
+"lon": 5.8836,
+"n": 1,
+"wijken": [],
+"pc": [
+"6363"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nuth",
+"Hulsberg",
+"Hoensbroek",
+"Klimmen",
+"Schimmert",
+"Schinnen"
+],
+"burenkm": {
+"Nuth": 1,
+"Hulsberg": 2,
+"Hoensbroek": 3,
+"Klimmen": 4,
+"Schimmert": 4,
+"Schinnen": 4
+},
+"nabij": "Maastricht",
+"km": 15
+},
+{
+"naam": "Merkelbeek",
+"slug": "merkelbeek",
+"prov": "Limburg",
+"gem": "Beekdaelen",
+"net": "046",
+"lat": 50.9539,
+"lon": 5.94,
+"n": 1,
+"wijken": [],
+"pc": [
+"6447"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Amstenrade",
+"Oirsbeek",
+"Bingelrade",
+"Brunssum",
+"Doenrade",
+"Jabeek"
+],
+"burenkm": {
+"Amstenrade": 2,
+"Oirsbeek": 2,
+"Bingelrade": 3,
+"Brunssum": 3,
+"Doenrade": 3,
+"Jabeek": 3
+},
+"nabij": "Maastricht",
+"km": 21
+},
+{
+"naam": "Schinveld",
+"slug": "schinveld",
+"prov": "Limburg",
+"gem": "Beekdaelen",
+"net": "045",
+"lat": 50.9675,
+"lon": 5.981,
+"n": 1,
+"wijken": [],
+"pc": [
+"6451"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Brunssum",
+"Jabeek",
+"Merkelbeek",
+"Bingelrade",
+"Amstenrade",
+"Doenrade"
+],
+"burenkm": {
+"Brunssum": 3,
+"Jabeek": 3,
+"Merkelbeek": 3,
+"Bingelrade": 4,
+"Amstenrade": 5,
+"Doenrade": 5
+},
+"nabij": "Maastricht",
+"km": 24
+},
+{
+"naam": "Jabeek",
+"slug": "jabeek",
+"prov": "Limburg",
+"gem": "Beekdaelen",
+"net": "046",
+"lat": 50.9812,
+"lon": 5.9409,
+"n": 1,
+"wijken": [],
+"pc": [
+"6454"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Bingelrade",
+"Doenrade",
+"Merkelbeek",
+"Schinveld",
+"Oirsbeek",
+"Amstenrade"
+],
+"burenkm": {
+"Bingelrade": 1,
+"Doenrade": 3,
+"Merkelbeek": 3,
+"Schinveld": 3,
+"Oirsbeek": 4,
+"Amstenrade": 5
+},
+"nabij": "Maastricht",
+"km": 23
+},
+{
+"naam": "Bingelrade",
+"slug": "bingelrade",
+"prov": "Limburg",
+"gem": "Beekdaelen",
+"net": "046",
+"lat": 50.9762,
+"lon": 5.9261,
+"n": 1,
+"wijken": [],
+"pc": [
+"6456"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Jabeek",
+"Doenrade",
+"Merkelbeek",
+"Oirsbeek",
+"Schinveld",
+"Amstenrade"
+],
+"burenkm": {
+"Jabeek": 1,
+"Doenrade": 2,
+"Merkelbeek": 3,
+"Oirsbeek": 3,
+"Schinveld": 4,
+"Amstenrade": 4
+},
+"nabij": "Maastricht",
+"km": 21
+},
+{
+"naam": "Puth",
+"slug": "puth",
+"prov": "Limburg",
+"gem": "Beekdaelen",
+"net": "046",
+"lat": 50.9554,
+"lon": 5.8705,
+"n": 1,
+"wijken": [],
+"pc": [
+"6155"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Schinnen",
+"Sweikhuizen",
+"Munstergeleen",
+"Oirsbeek",
+"Doenrade",
+"Spaubeek"
+],
+"burenkm": {
+"Schinnen": 1,
+"Sweikhuizen": 2,
+"Munstergeleen": 2,
+"Oirsbeek": 3,
+"Doenrade": 3,
+"Spaubeek": 3
+},
+"nabij": "Maastricht",
+"km": 17
+},
+{
+"naam": "Sweikhuizen",
+"slug": "sweikhuizen",
+"prov": "Limburg",
+"gem": "Beekdaelen",
+"net": "046",
+"lat": 50.9533,
+"lon": 5.8459,
+"n": 1,
+"wijken": [],
+"pc": [
+"6174"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Puth",
+"Spaubeek",
+"Schinnen",
+"Munstergeleen",
+"Geleen",
+"Beek"
+],
+"burenkm": {
+"Puth": 2,
+"Spaubeek": 2,
+"Schinnen": 3,
+"Munstergeleen": 3,
+"Geleen": 3,
+"Beek": 4
+},
+"nabij": "Maastricht",
+"km": 16
+},
+{
+"naam": "Schinnen",
+"slug": "schinnen",
+"prov": "Limburg",
+"gem": "Beekdaelen",
+"net": "046",
+"lat": 50.9436,
+"lon": 5.8794,
+"n": 1,
+"wijken": [],
+"pc": [
+"6365"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Puth",
+"Oirsbeek",
+"Sweikhuizen",
+"Spaubeek",
+"Amstenrade",
+"Doenrade"
+],
+"burenkm": {
+"Puth": 1,
+"Oirsbeek": 2,
+"Sweikhuizen": 3,
+"Spaubeek": 3,
+"Amstenrade": 3,
+"Doenrade": 3
+},
+"nabij": "Maastricht",
+"km": 17
+},
+{
+"naam": "Amstenrade",
+"slug": "amstenrade",
+"prov": "Limburg",
+"gem": "Beekdaelen",
+"net": "046",
+"lat": 50.9395,
+"lon": 5.9248,
+"n": 1,
+"wijken": [],
+"pc": [
+"6436"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Oirsbeek",
+"Merkelbeek",
+"Hoensbroek",
+"Schinnen",
+"Doenrade",
+"Brunssum"
+],
+"burenkm": {
+"Oirsbeek": 2,
+"Merkelbeek": 2,
+"Hoensbroek": 2,
+"Schinnen": 3,
+"Doenrade": 3,
+"Brunssum": 4
+},
+"nabij": "Maastricht",
+"km": 19
+},
+{
+"naam": "Oirsbeek",
+"slug": "oirsbeek",
+"prov": "Limburg",
+"gem": "Beekdaelen",
+"net": "046",
+"lat": 50.9501,
+"lon": 5.9079,
+"n": 1,
+"wijken": [],
+"pc": [
+"6438"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Amstenrade",
+"Doenrade",
+"Schinnen",
+"Merkelbeek",
+"Puth",
+"Bingelrade"
+],
+"burenkm": {
+"Amstenrade": 2,
+"Doenrade": 2,
+"Schinnen": 2,
+"Merkelbeek": 2,
+"Puth": 3,
+"Bingelrade": 3
+},
+"nabij": "Maastricht",
+"km": 19
+},
+{
+"naam": "Doenrade",
+"slug": "doenrade",
+"prov": "Limburg",
+"gem": "Beekdaelen",
+"net": "046",
+"lat": 50.9677,
+"lon": 5.9064,
+"n": 1,
+"wijken": [],
+"pc": [
+"6439"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Bingelrade",
+"Oirsbeek",
+"Merkelbeek",
+"Jabeek",
+"Puth",
+"Munstergeleen"
+],
+"burenkm": {
+"Bingelrade": 2,
+"Oirsbeek": 2,
+"Merkelbeek": 3,
+"Jabeek": 3,
+"Puth": 3,
+"Munstergeleen": 3
+},
+"nabij": "Maastricht",
+"km": 20
+},
+{
+"naam": "Eygelshoven",
+"slug": "eygelshoven",
+"prov": "Limburg",
+"gem": "Kerkrade",
+"net": "045",
+"lat": 50.892,
+"lon": 6.0591,
+"n": 1,
+"wijken": [],
+"pc": [
+"6471"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Landgraaf",
+"Kerkrade",
+"Heerlen",
+"Brunssum",
+"Simpelveld",
+"Bocholtz"
+],
+"burenkm": {
+"Landgraaf": 2,
+"Kerkrade": 3,
+"Heerlen": 6,
+"Brunssum": 8,
+"Simpelveld": 8,
+"Bocholtz": 9
+},
+"nabij": "Maastricht",
+"km": 26
+},
+{
+"naam": "Bocholtz",
+"slug": "bocholtz",
+"prov": "Limburg",
+"gem": "Simpelveld",
+"net": "045",
+"lat": 50.818,
+"lon": 6.0089,
+"n": 1,
+"wijken": [],
+"pc": [
+"6351"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Simpelveld",
+"Vijlen",
+"Vaals",
+"Eys",
+"Kerkrade",
+"Mechelen"
+],
+"burenkm": {
+"Simpelveld": 3,
+"Vijlen": 5,
+"Vaals": 5,
+"Eys": 5,
+"Kerkrade": 6,
+"Mechelen": 6
+},
+"nabij": "Maastricht",
+"km": 22
+},
+{
+"naam": "Voerendaal",
+"slug": "voerendaal",
+"prov": "Limburg",
+"gem": "Voerendaal",
+"net": "045",
+"lat": 50.8726,
+"lon": 5.9253,
+"n": 1,
+"wijken": [],
+"pc": [
+"6367"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Klimmen",
+"Ransdaal",
+"Heerlen",
+"Schin op Geul",
+"Wijnandsrade",
+"Nuth"
+],
+"burenkm": {
+"Klimmen": 3,
+"Ransdaal": 3,
+"Heerlen": 4,
+"Schin op Geul": 4,
+"Wijnandsrade": 5,
+"Nuth": 5
+},
+"nabij": "Maastricht",
+"km": 16
+},
+{
+"naam": "Klimmen",
+"slug": "klimmen",
+"prov": "Limburg",
+"gem": "Voerendaal",
+"net": "045",
+"lat": 50.8717,
+"lon": 5.8847,
+"n": 1,
+"wijken": [],
+"pc": [
+"6343"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ransdaal",
+"Schin op Geul",
+"Hulsberg",
+"Voerendaal",
+"Wijnandsrade",
+"Valkenburg"
+],
+"burenkm": {
+"Ransdaal": 1,
+"Schin op Geul": 2,
+"Hulsberg": 3,
+"Voerendaal": 3,
+"Wijnandsrade": 4,
+"Valkenburg": 4
+},
+"nabij": "Maastricht",
+"km": 14
+},
+{
+"naam": "Ransdaal",
+"slug": "ransdaal",
+"prov": "Limburg",
+"gem": "Voerendaal",
+"net": "043",
+"lat": 50.8601,
+"lon": 5.8888,
+"n": 2,
+"wijken": [],
+"pc": [
+"6311",
+"6312"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Schin op Geul",
+"Klimmen",
+"Voerendaal",
+"Wijlre",
+"Hulsberg",
+"Valkenburg"
+],
+"burenkm": {
+"Schin op Geul": 1,
+"Klimmen": 1,
+"Voerendaal": 3,
+"Wijlre": 3,
+"Hulsberg": 4,
+"Valkenburg": 4
+},
+"nabij": "Maastricht",
+"km": 14
+},
+{
+"naam": "Schin op Geul",
+"slug": "schin-op-geul",
+"prov": "Limburg",
+"gem": "Valkenburg aan de Geul",
+"net": "043",
+"lat": 50.8538,
+"lon": 5.8733,
+"n": 1,
+"wijken": [],
+"pc": [
+"6305"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ransdaal",
+"Klimmen",
+"Wijlre",
+"Valkenburg",
+"Hulsberg",
+"Voerendaal"
+],
+"burenkm": {
+"Ransdaal": 1,
+"Klimmen": 2,
+"Wijlre": 3,
+"Valkenburg": 3,
+"Hulsberg": 4,
+"Voerendaal": 4
+},
+"nabij": "Maastricht",
+"km": 13
+},
+{
+"naam": "Berg en Terblijt",
+"slug": "berg-en-terblijt",
+"prov": "Limburg",
+"gem": "Valkenburg aan de Geul",
+"net": "043",
+"lat": 50.8611,
+"lon": 5.7845,
+"n": 1,
+"wijken": [],
+"pc": [
+"6325"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Bemelen",
+"Valkenburg",
+"Meerssen",
+"Cadier en Keer",
+"Ulestraten",
+"Margraten"
+],
+"burenkm": {
+"Bemelen": 2,
+"Valkenburg": 3,
+"Meerssen": 3,
+"Cadier en Keer": 4,
+"Ulestraten": 5,
+"Margraten": 5
+},
+"nabij": "Maastricht",
+"km": 6
+},
+{
+"naam": "Gulpen",
+"slug": "gulpen",
+"prov": "Limburg",
+"gem": "Gulpen-Wittem",
+"net": "043",
+"lat": 50.8156,
+"lon": 5.8914,
+"n": 1,
+"wijken": [],
+"pc": [
+"6271"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wittem",
+"Wijlre",
+"Mechelen",
+"Eys",
+"Reijmerstok",
+"Schin op Geul"
+],
+"burenkm": {
+"Wittem": 1,
+"Wijlre": 2,
+"Mechelen": 3,
+"Eys": 3,
+"Reijmerstok": 4,
+"Schin op Geul": 4
+},
+"nabij": "Maastricht",
+"km": 14
+},
+{
+"naam": "Wijlre",
+"slug": "wijlre",
+"prov": "Limburg",
+"gem": "Gulpen-Wittem",
+"net": "043",
+"lat": 50.8329,
+"lon": 5.8943,
+"n": 1,
+"wijken": [],
+"pc": [
+"6321"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Gulpen",
+"Wittem",
+"Schin op Geul",
+"Eys",
+"Ransdaal",
+"Klimmen"
+],
+"burenkm": {
+"Gulpen": 2,
+"Wittem": 2,
+"Schin op Geul": 3,
+"Eys": 3,
+"Ransdaal": 3,
+"Klimmen": 4
+},
+"nabij": "Maastricht",
+"km": 14
+},
+{
+"naam": "Eys",
+"slug": "eys",
+"prov": "Limburg",
+"gem": "Gulpen-Wittem",
+"net": "043",
+"lat": 50.8258,
+"lon": 5.9349,
+"n": 1,
+"wijken": [],
+"pc": [
+"6287"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wittem",
+"Wijlre",
+"Gulpen",
+"Mechelen",
+"Simpelveld",
+"Vijlen"
+],
+"burenkm": {
+"Wittem": 2,
+"Wijlre": 3,
+"Gulpen": 3,
+"Mechelen": 3,
+"Simpelveld": 3,
+"Vijlen": 5
+},
+"nabij": "Maastricht",
+"km": 17
+},
+{
+"naam": "Wittem",
+"slug": "wittem",
+"prov": "Limburg",
+"gem": "Gulpen-Wittem",
+"net": "043",
+"lat": 50.8138,
+"lon": 5.9121,
+"n": 1,
+"wijken": [],
+"pc": [
+"6286"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Gulpen",
+"Eys",
+"Mechelen",
+"Wijlre",
+"Epen",
+"Vijlen"
+],
+"burenkm": {
+"Gulpen": 1,
+"Eys": 2,
+"Mechelen": 2,
+"Wijlre": 2,
+"Epen": 4,
+"Vijlen": 5
+},
+"nabij": "Maastricht",
+"km": 16
+},
+{
+"naam": "Mechelen",
+"slug": "mechelen",
+"prov": "Limburg",
+"gem": "Gulpen-Wittem",
+"net": "043",
+"lat": 50.7954,
+"lon": 5.9247,
+"n": 1,
+"wijken": [],
+"pc": [
+"6281"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wittem",
+"Epen",
+"Vijlen",
+"Gulpen",
+"Eys",
+"Wijlre"
+],
+"burenkm": {
+"Wittem": 2,
+"Epen": 2,
+"Vijlen": 3,
+"Gulpen": 3,
+"Eys": 3,
+"Wijlre": 5
+},
+"nabij": "Maastricht",
+"km": 17
+},
+{
+"naam": "Epen",
+"slug": "epen",
+"prov": "Limburg",
+"gem": "Gulpen-Wittem",
+"net": "043",
+"lat": 50.7748,
+"lon": 5.9137,
+"n": 1,
+"wijken": [],
+"pc": [
+"6285"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Mechelen",
+"Slenaken",
+"Vijlen",
+"Wittem",
+"Gulpen",
+"Eys"
+],
+"burenkm": {
+"Mechelen": 2,
+"Slenaken": 4,
+"Vijlen": 4,
+"Wittem": 4,
+"Gulpen": 5,
+"Eys": 6
+},
+"nabij": "Maastricht",
+"km": 18
+},
+{
+"naam": "Slenaken",
+"slug": "slenaken",
+"prov": "Limburg",
+"gem": "Gulpen-Wittem",
+"net": "043",
+"lat": 50.7687,
+"lon": 5.8613,
+"n": 1,
+"wijken": [],
+"pc": [
+"6277"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Noorbeek",
+"Epen",
+"Reijmerstok",
+"Banholt",
+"Mheer",
+"Mechelen"
+],
+"burenkm": {
+"Noorbeek": 3,
+"Epen": 4,
+"Reijmerstok": 4,
+"Banholt": 5,
+"Mheer": 5,
+"Mechelen": 5
+},
+"nabij": "Maastricht",
+"km": 15
+},
+{
+"naam": "Reijmerstok",
+"slug": "reijmerstok",
+"prov": "Limburg",
+"gem": "Gulpen-Wittem",
+"net": "043",
+"lat": 50.801,
+"lon": 5.8396,
+"n": 1,
+"wijken": [],
+"pc": [
+"6274"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Banholt",
+"Margraten",
+"Slenaken",
+"Gulpen",
+"Noorbeek",
+"Mheer"
+],
+"burenkm": {
+"Banholt": 2,
+"Margraten": 3,
+"Slenaken": 4,
+"Gulpen": 4,
+"Noorbeek": 4,
+"Mheer": 4
+},
+"nabij": "Maastricht",
+"km": 12
+},
+{
+"naam": "Vaals",
+"slug": "vaals",
+"prov": "Limburg",
+"gem": "Vaals",
+"net": "043",
+"lat": 50.7732,
+"lon": 6.0113,
+"n": 1,
+"wijken": [],
+"pc": [
+"6291"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Vijlen",
+"Bocholtz",
+"Mechelen",
+"Epen",
+"Simpelveld",
+"Eys"
+],
+"burenkm": {
+"Vijlen": 4,
+"Bocholtz": 5,
+"Mechelen": 7,
+"Epen": 7,
+"Simpelveld": 7,
+"Eys": 8
+},
+"nabij": "Maastricht",
+"km": 24
+},
+{
+"naam": "Vijlen",
+"slug": "vijlen",
+"prov": "Limburg",
+"gem": "Vaals",
+"net": "043",
+"lat": 50.7888,
+"lon": 5.9633,
+"n": 1,
+"wijken": [],
+"pc": [
+"6294"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Mechelen",
+"Vaals",
+"Epen",
+"Wittem",
+"Bocholtz",
+"Eys"
+],
+"burenkm": {
+"Mechelen": 3,
+"Vaals": 4,
+"Epen": 4,
+"Wittem": 5,
+"Bocholtz": 5,
+"Eys": 5
+},
+"nabij": "Maastricht",
+"km": 20
+},
+{
+"naam": "Margraten",
+"slug": "margraten",
+"prov": "Limburg",
+"gem": "Eijsden-Margraten",
+"net": "043",
+"lat": 50.8205,
+"lon": 5.821,
+"n": 1,
+"wijken": [],
+"pc": [
+"6269"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Reijmerstok",
+"Banholt",
+"Eckelrade",
+"Cadier en Keer",
+"Sint Geertruid",
+"Gulpen"
+],
+"burenkm": {
+"Reijmerstok": 3,
+"Banholt": 3,
+"Eckelrade": 4,
+"Cadier en Keer": 4,
+"Sint Geertruid": 5,
+"Gulpen": 5
+},
+"nabij": "Maastricht",
+"km": 10
+},
+{
+"naam": "Cadier en Keer",
+"slug": "cadier-en-keer",
+"prov": "Limburg",
+"gem": "Eijsden-Margraten",
+"net": "043",
+"lat": 50.8284,
+"lon": 5.7661,
+"n": 1,
+"wijken": [],
+"pc": [
+"6267"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Bemelen",
+"Eckelrade",
+"Gronsveld",
+"Sint Geertruid",
+"Berg en Terblijt",
+"Margraten"
+],
+"burenkm": {
+"Bemelen": 2,
+"Eckelrade": 3,
+"Gronsveld": 3,
+"Sint Geertruid": 4,
+"Berg en Terblijt": 4,
+"Margraten": 4
+},
+"nabij": "Maastricht",
+"km": 6
+},
+{
+"naam": "Bemelen",
+"slug": "bemelen",
+"prov": "Limburg",
+"gem": "Eijsden-Margraten",
+"net": "043",
+"lat": 50.847,
+"lon": 5.7638,
+"n": 1,
+"wijken": [],
+"pc": [
+"6268"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Cadier en Keer",
+"Berg en Terblijt",
+"Meerssen",
+"Eckelrade",
+"Gronsveld",
+"Maastricht"
+],
+"burenkm": {
+"Cadier en Keer": 2,
+"Berg en Terblijt": 2,
+"Meerssen": 4,
+"Eckelrade": 5,
+"Gronsveld": 5,
+"Maastricht": 5
+},
+"nabij": "Maastricht",
+"km": 5
+},
+{
+"naam": "Sint Geertruid",
+"slug": "sint-geertruid",
+"prov": "Limburg",
+"gem": "Eijsden-Margraten",
+"net": "043",
+"lat": 50.7957,
+"lon": 5.7654,
+"n": 1,
+"wijken": [],
+"pc": [
+"6265"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Eckelrade",
+"Mheer",
+"Gronsveld",
+"Banholt",
+"Cadier en Keer",
+"Noorbeek"
+],
+"burenkm": {
+"Eckelrade": 1,
+"Mheer": 3,
+"Gronsveld": 3,
+"Banholt": 3,
+"Cadier en Keer": 4,
+"Noorbeek": 4
+},
+"nabij": "Maastricht",
+"km": 8
+},
+{
+"naam": "Eckelrade",
+"slug": "eckelrade",
+"prov": "Limburg",
+"gem": "Eijsden-Margraten",
+"net": "043",
+"lat": 50.8059,
+"lon": 5.7715,
+"n": 2,
+"wijken": [],
+"pc": [
+"6251",
+"6252"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Sint Geertruid",
+"Cadier en Keer",
+"Gronsveld",
+"Banholt",
+"Mheer",
+"Margraten"
+],
+"burenkm": {
+"Sint Geertruid": 1,
+"Cadier en Keer": 3,
+"Gronsveld": 3,
+"Banholt": 3,
+"Mheer": 3,
+"Margraten": 4
+},
+"nabij": "Maastricht",
+"km": 7
+},
+{
+"naam": "Mheer",
+"slug": "mheer",
+"prov": "Limburg",
+"gem": "Eijsden-Margraten",
+"net": "043",
+"lat": 50.7785,
+"lon": 5.7927,
+"n": 1,
+"wijken": [],
+"pc": [
+"6261"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Noorbeek",
+"Banholt",
+"Sint Geertruid",
+"Eckelrade",
+"Reijmerstok",
+"Slenaken"
+],
+"burenkm": {
+"Noorbeek": 2,
+"Banholt": 2,
+"Sint Geertruid": 3,
+"Eckelrade": 3,
+"Reijmerstok": 4,
+"Slenaken": 5
+},
+"nabij": "Maastricht",
+"km": 11
+},
+{
+"naam": "Noorbeek",
+"slug": "noorbeek",
+"prov": "Limburg",
+"gem": "Eijsden-Margraten",
+"net": "043",
+"lat": 50.769,
+"lon": 5.8127,
+"n": 1,
+"wijken": [],
+"pc": [
+"6255"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Mheer",
+"Banholt",
+"Slenaken",
+"Reijmerstok",
+"Sint Geertruid",
+"Eckelrade"
+],
+"burenkm": {
+"Mheer": 2,
+"Banholt": 3,
+"Slenaken": 3,
+"Reijmerstok": 4,
+"Sint Geertruid": 4,
+"Eckelrade": 5
+},
+"nabij": "Maastricht",
+"km": 12
+},
+{
+"naam": "Banholt",
+"slug": "banholt",
+"prov": "Limburg",
+"gem": "Eijsden-Margraten",
+"net": "043",
+"lat": 50.7924,
+"lon": 5.8073,
+"n": 1,
+"wijken": [],
+"pc": [
+"6262"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Mheer",
+"Reijmerstok",
+"Noorbeek",
+"Eckelrade",
+"Sint Geertruid",
+"Margraten"
+],
+"burenkm": {
+"Mheer": 2,
+"Reijmerstok": 2,
+"Noorbeek": 3,
+"Eckelrade": 3,
+"Sint Geertruid": 3,
+"Margraten": 3
+},
+"nabij": "Maastricht",
+"km": 10
+},
+{
+"naam": "Eijsden",
+"slug": "eijsden",
+"prov": "Limburg",
+"gem": "Eijsden-Margraten",
+"net": "043",
+"lat": 50.7773,
+"lon": 5.7078,
+"n": 1,
+"wijken": [],
+"pc": [
+"6245"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Gronsveld",
+"Sint Geertruid",
+"Eckelrade",
+"Mheer",
+"Cadier en Keer",
+"Banholt"
+],
+"burenkm": {
+"Gronsveld": 4,
+"Sint Geertruid": 5,
+"Eckelrade": 5,
+"Mheer": 6,
+"Cadier en Keer": 7,
+"Banholt": 7
+},
+"nabij": "Maastricht",
+"km": 8
+},
+{
+"naam": "Gronsveld",
+"slug": "gronsveld",
+"prov": "Limburg",
+"gem": "Eijsden-Margraten",
+"net": "043",
+"lat": 50.8093,
+"lon": 5.7316,
+"n": 1,
+"wijken": [],
+"pc": [
+"6247"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Sint Geertruid",
+"Eckelrade",
+"Cadier en Keer",
+"Eijsden",
+"Bemelen",
+"Maastricht"
+],
+"burenkm": {
+"Sint Geertruid": 3,
+"Eckelrade": 3,
+"Cadier en Keer": 3,
+"Eijsden": 4,
+"Bemelen": 5,
+"Maastricht": 5
+},
+"nabij": "Maastricht",
+"km": 5
 }
 ]
