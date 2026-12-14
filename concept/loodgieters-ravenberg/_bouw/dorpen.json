@@ -3502,16 +3502,16 @@
 "Haarlo",
 "Eibergen",
 "Geesteren",
-"Borculo",
-"Rekken"
+"Hengevelde",
+"Borculo"
 ],
 "burenkm": {
 "Rietmolen": 2,
 "Haarlo": 4,
 "Eibergen": 5,
 "Geesteren": 7,
-"Borculo": 8,
-"Rekken": 8
+"Hengevelde": 7,
+"Borculo": 8
 },
 "nabij": "Enschede",
 "km": 20
@@ -3536,16 +3536,16 @@
 "Eibergen",
 "Haaksbergen",
 "Haarlo",
-"Rekken",
-"Geesteren"
+"Hengevelde",
+"Rekken"
 ],
 "burenkm": {
 "Neede": 2,
 "Eibergen": 6,
 "Haaksbergen": 6,
 "Haarlo": 6,
-"Rekken": 7,
-"Geesteren": 9
+"Hengevelde": 6,
+"Rekken": 7
 },
 "nabij": "Enschede",
 "km": 18
@@ -3673,7 +3673,7 @@
 "Haarlo",
 "Barchem",
 "Neede",
-"Lochem"
+"Diepenheim"
 ],
 "burenkm": {
 "Borculo": 3,
@@ -3681,7 +3681,7 @@
 "Haarlo": 5,
 "Barchem": 6,
 "Neede": 7,
-"Lochem": 7
+"Diepenheim": 7
 },
 "nabij": "Deventer",
 "km": 26
@@ -3703,19 +3703,19 @@
 "zin": "",
 "buren": [
 "Geesteren",
+"Diepenheim",
 "Borculo",
 "Lochem",
-"Barchem",
-"Haarlo",
-"Neede"
+"Markelo",
+"Barchem"
 ],
 "burenkm": {
 "Geesteren": 3,
+"Diepenheim": 4,
 "Borculo": 6,
 "Lochem": 7,
-"Barchem": 7,
-"Haarlo": 8,
-"Neede": 8
+"Markelo": 7,
+"Barchem": 7
 },
 "nabij": "Deventer",
 "km": 24
@@ -4930,17 +4930,17 @@
 "Epse",
 "Wilp",
 "Eefde",
+"Colmschate",
 "Deventer",
-"Empe",
-"Harfsen"
+"Empe"
 ],
 "burenkm": {
 "Epse": 3,
 "Wilp": 4,
 "Eefde": 5,
+"Colmschate": 5,
 "Deventer": 6,
-"Empe": 7,
-"Harfsen": 7
+"Empe": 7
 },
 "nabij": "Deventer",
 "km": 6
@@ -4962,19 +4962,19 @@
 "zin": "",
 "buren": [
 "Gorssel",
+"Colmschate",
 "Deventer",
 "Wilp",
 "Schalkhaar",
-"Twello",
-"Harfsen"
+"Bathmen"
 ],
 "burenkm": {
 "Gorssel": 3,
+"Colmschate": 3,
 "Deventer": 3,
 "Wilp": 4,
 "Schalkhaar": 5,
-"Twello": 7,
-"Harfsen": 7
+"Bathmen": 6
 },
 "nabij": "Deventer",
 "km": 3
@@ -4995,20 +4995,20 @@
 "dorpen": [],
 "zin": "",
 "buren": [
+"Bathmen",
 "Almen",
 "Eefde",
 "Gorssel",
 "Epse",
-"Warnsveld",
-"Deventer"
+"Colmschate"
 ],
 "burenkm": {
+"Bathmen": 5,
 "Almen": 5,
 "Eefde": 7,
 "Gorssel": 7,
 "Epse": 7,
-"Warnsveld": 9,
-"Deventer": 9
+"Colmschate": 7
 },
 "nabij": "Deventer",
 "km": 9
@@ -5781,16 +5781,16 @@
 "Epe",
 "Oene",
 "Nijbroek",
-"Terwolde",
-"Heerde"
+"Welsum",
+"Terwolde"
 ],
 "burenkm": {
 "Vaassen": 5,
 "Epe": 5,
 "Oene": 6,
 "Nijbroek": 6,
-"Terwolde": 9,
-"Heerde": 10
+"Welsum": 8,
+"Terwolde": 9
 },
 "nabij": "Apeldoorn",
 "km": 12
@@ -5811,20 +5811,20 @@
 "dorpen": [],
 "zin": "",
 "buren": [
+"Welsum",
+"Olst",
 "Veessen",
 "Heerde",
 "Epe",
-"Nijbroek",
-"Emst",
-"Terwolde"
+"Nijbroek"
 ],
 "burenkm": {
+"Welsum": 3,
+"Olst": 5,
 "Veessen": 5,
 "Heerde": 5,
 "Epe": 6,
-"Nijbroek": 6,
-"Emst": 6,
-"Terwolde": 8
+"Nijbroek": 6
 },
 "nabij": "Deventer",
 "km": 14
@@ -5882,17 +5882,17 @@
 "Veessen",
 "Wapenveld",
 "Oene",
+"Wijhe",
 "Epe",
-"Wezep",
-"Hattem"
+"Welsum"
 ],
 "burenkm": {
 "Veessen": 3,
 "Wapenveld": 5,
 "Oene": 5,
+"Wijhe": 6,
 "Epe": 7,
-"Wezep": 9,
-"Hattem": 9
+"Welsum": 7
 },
 "nabij": "Zwolle",
 "km": 14
@@ -5918,7 +5918,7 @@
 "Veessen",
 "Hattemerbroek",
 "Wezep",
-"Oene"
+"Wijhe"
 ],
 "burenkm": {
 "Heerde": 5,
@@ -5926,7 +5926,7 @@
 "Veessen": 6,
 "Hattemerbroek": 6,
 "Wezep": 6,
-"Oene": 10
+"Wijhe": 6
 },
 "nabij": "Zwolle",
 "km": 10
@@ -5948,19 +5948,19 @@
 "zin": "",
 "buren": [
 "Heerde",
+"Wijhe",
+"Welsum",
 "Oene",
-"Wapenveld",
-"Epe",
-"Nijbroek",
-"Diepenveen"
+"Olst",
+"Wapenveld"
 ],
 "burenkm": {
 "Heerde": 3,
+"Wijhe": 3,
+"Welsum": 5,
 "Oene": 5,
-"Wapenveld": 6,
-"Epe": 9,
-"Nijbroek": 10,
-"Diepenveen": 10
+"Olst": 5,
+"Wapenveld": 6
 },
 "nabij": "Deventer",
 "km": 16
@@ -6154,17 +6154,17 @@
 "Hattemerbroek",
 "Hattem",
 "Wapenveld",
+"Zalk",
 "Oldebroek",
-"Heerde",
-"Zwolle"
+"Wilsum"
 ],
 "burenkm": {
 "Hattemerbroek": 2,
 "Hattem": 4,
 "Wapenveld": 6,
+"Zalk": 6,
 "Oldebroek": 7,
-"Heerde": 9,
-"Zwolle": 9
+"Wilsum": 8
 },
 "nabij": "Zwolle",
 "km": 9
@@ -6187,18 +6187,18 @@
 "buren": [
 "Wezep",
 "Hattem",
+"Zalk",
 "Wapenveld",
-"Zwolle",
-"Oldebroek",
-"Heerde"
+"'s-Heerenbroek",
+"Zwolle"
 ],
 "burenkm": {
 "Wezep": 2,
 "Hattem": 2,
+"Zalk": 5,
 "Wapenveld": 6,
-"Zwolle": 7,
-"Oldebroek": 9,
-"Heerde": 9
+"'s-Heerenbroek": 7,
+"Zwolle": 7
 },
 "nabij": "Zwolle",
 "km": 7
@@ -6223,16 +6223,16 @@
 "Twello",
 "Gorssel",
 "Deventer",
-"Schalkhaar",
-"Empe"
+"Colmschate",
+"Schalkhaar"
 ],
 "burenkm": {
 "Epse": 4,
 "Twello": 4,
 "Gorssel": 4,
 "Deventer": 5,
-"Schalkhaar": 6,
-"Empe": 7
+"Colmschate": 6,
+"Schalkhaar": 6
 },
 "nabij": "Deventer",
 "km": 5
@@ -6290,17 +6290,17 @@
 "Nijbroek",
 "Diepenveen",
 "Twello",
-"Teuge",
-"Schalkhaar",
-"Deventer"
+"Welsum",
+"Olst",
+"Teuge"
 ],
 "burenkm": {
 "Nijbroek": 3,
 "Diepenveen": 3,
 "Twello": 5,
-"Teuge": 6,
-"Schalkhaar": 7,
-"Deventer": 7
+"Welsum": 6,
+"Olst": 6,
+"Teuge": 6
 },
 "nabij": "Deventer",
 "km": 7
@@ -6322,19 +6322,19 @@
 "zin": "",
 "buren": [
 "Terwolde",
+"Welsum",
 "Oene",
 "Diepenveen",
-"Teuge",
-"Emst",
-"Twello"
+"Olst",
+"Teuge"
 ],
 "burenkm": {
 "Terwolde": 3,
+"Welsum": 5,
 "Oene": 6,
 "Diepenveen": 6,
-"Teuge": 6,
-"Emst": 6,
-"Twello": 7
+"Olst": 6,
+"Teuge": 6
 },
 "nabij": "Deventer",
 "km": 10
@@ -20627,17 +20627,17 @@
 "Kraggenburg",
 "Nagele",
 "Marknesse",
+"Grafhorst",
 "Emmeloord",
-"Kampen",
-"Tollebeek"
+"Kampen"
 ],
 "burenkm": {
 "Kraggenburg": 6,
 "Nagele": 7,
 "Marknesse": 9,
+"Grafhorst": 10,
 "Emmeloord": 10,
-"Kampen": 10,
-"Tollebeek": 11
+"Kampen": 10
 },
 "nabij": "Zwolle",
 "km": 23
@@ -20798,16 +20798,16 @@
 "Bant",
 "Lemmer",
 "Espel",
-"Emmeloord",
-"Luttelgeest"
+"Kuinre",
+"Emmeloord"
 ],
 "burenkm": {
 "Creil": 5,
 "Bant": 6,
 "Lemmer": 7,
 "Espel": 10,
-"Emmeloord": 11,
-"Luttelgeest": 13
+"Kuinre": 10,
+"Emmeloord": 11
 },
 "nabij": "Lelystad",
 "km": 36
@@ -20831,17 +20831,17 @@
 "Rutten",
 "Emmeloord",
 "Creil",
+"Kuinre",
 "Luttelgeest",
-"Espel",
-"Marknesse"
+"Espel"
 ],
 "burenkm": {
 "Rutten": 6,
 "Emmeloord": 6,
 "Creil": 6,
+"Kuinre": 7,
 "Luttelgeest": 7,
-"Espel": 9,
-"Marknesse": 10
+"Espel": 9
 },
 "nabij": "Lelystad",
 "km": 34
@@ -20863,19 +20863,19 @@
 "zin": "",
 "buren": [
 "Marknesse",
+"Kuinre",
 "Bant",
+"Blokzijl",
 "Emmeloord",
-"Kraggenburg",
-"Ens",
-"Rutten"
+"Kalenberg"
 ],
 "burenkm": {
 "Marknesse": 4,
+"Kuinre": 5,
 "Bant": 7,
+"Blokzijl": 8,
 "Emmeloord": 8,
-"Kraggenburg": 10,
-"Ens": 12,
-"Rutten": 13
+"Kalenberg": 8
 },
 "nabij": "Zwolle",
 "km": 30
@@ -20898,18 +20898,18 @@
 "buren": [
 "Luttelgeest",
 "Kraggenburg",
+"Blokzijl",
 "Emmeloord",
-"Ens",
-"Bant",
-"Nagele"
+"Vollenhove",
+"Kuinre"
 ],
 "burenkm": {
 "Luttelgeest": 4,
 "Kraggenburg": 6,
+"Blokzijl": 7,
 "Emmeloord": 7,
-"Ens": 9,
-"Bant": 10,
-"Nagele": 12
+"Vollenhove": 8,
+"Kuinre": 9
 },
 "nabij": "Zwolle",
 "km": 27
@@ -20930,20 +20930,20 @@
 "dorpen": [],
 "zin": "",
 "buren": [
+"Vollenhove",
 "Ens",
 "Marknesse",
-"Luttelgeest",
-"Emmeloord",
-"Kampen",
-"Nagele"
+"Sint Jansklooster",
+"Blokzijl",
+"Grafhorst"
 ],
 "burenkm": {
+"Vollenhove": 4,
 "Ens": 6,
 "Marknesse": 6,
-"Luttelgeest": 10,
-"Emmeloord": 11,
-"Kampen": 11,
-"Nagele": 12
+"Sint Jansklooster": 7,
+"Blokzijl": 8,
+"Grafhorst": 9
 },
 "nabij": "Zwolle",
 "km": 21
@@ -24853,5 +24853,2935 @@
 },
 "nabij": "Utrecht",
 "km": 21
+},
+{
+"naam": "Aadorp",
+"slug": "aadorp",
+"prov": "Overijssel",
+"gem": "Almelo",
+"net": "0546",
+"lat": 52.3742,
+"lon": 6.6289,
+"n": 1,
+"wijken": [],
+"pc": [
+"7611"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Almelo",
+"Vriezenveen",
+"Wierden",
+"Hoge Hexel",
+"Harbrinkhoek",
+"Bornerbroek"
+],
+"burenkm": {
+"Almelo": 3,
+"Vriezenveen": 4,
+"Wierden": 5,
+"Hoge Hexel": 5,
+"Harbrinkhoek": 6,
+"Bornerbroek": 8
+},
+"nabij": "Enschede",
+"km": 25
+},
+{
+"naam": "Bornerbroek",
+"slug": "bornerbroek",
+"prov": "Overijssel",
+"gem": "Almelo",
+"net": "074",
+"lat": 52.3085,
+"lon": 6.6551,
+"n": 1,
+"wijken": [],
+"pc": [
+"7627"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Zenderen",
+"Enter",
+"Almelo",
+"Delden",
+"Borne",
+"Hertme"
+],
+"burenkm": {
+"Zenderen": 5,
+"Enter": 5,
+"Almelo": 6,
+"Delden": 7,
+"Borne": 7,
+"Hertme": 7
+},
+"nabij": "Enschede",
+"km": 19
+},
+{
+"naam": "Zenderen",
+"slug": "zenderen",
+"prov": "Overijssel",
+"gem": "Borne",
+"net": "074",
+"lat": 52.3232,
+"lon": 6.7258,
+"n": 1,
+"wijken": [],
+"pc": [
+"7625"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Hertme",
+"Borne",
+"Bornerbroek",
+"Saasveld",
+"Almelo",
+"Albergen"
+],
+"burenkm": {
+"Hertme": 2,
+"Borne": 3,
+"Bornerbroek": 5,
+"Saasveld": 6,
+"Almelo": 6,
+"Albergen": 6
+},
+"nabij": "Enschede",
+"km": 16
+},
+{
+"naam": "Hertme",
+"slug": "hertme",
+"prov": "Overijssel",
+"gem": "Borne",
+"net": "074",
+"lat": 52.3202,
+"lon": 6.7602,
+"n": 1,
+"wijken": [],
+"pc": [
+"7626"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Borne",
+"Zenderen",
+"Saasveld",
+"Albergen",
+"Hengelo",
+"Deurningen"
+],
+"burenkm": {
+"Borne": 2,
+"Zenderen": 2,
+"Saasveld": 3,
+"Albergen": 6,
+"Hengelo": 6,
+"Deurningen": 7
+},
+"nabij": "Enschede",
+"km": 14
+},
+{
+"naam": "Deurningen",
+"slug": "deurningen",
+"prov": "Overijssel",
+"gem": "Dinkelland",
+"net": "074",
+"lat": 52.3027,
+"lon": 6.8556,
+"n": 2,
+"wijken": [],
+"pc": [
+"7561",
+"7562"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Oldenzaal",
+"Saasveld",
+"Weerselo",
+"Hengelo",
+"Hertme",
+"Borne"
+],
+"burenkm": {
+"Oldenzaal": 5,
+"Saasveld": 5,
+"Weerselo": 5,
+"Hengelo": 6,
+"Hertme": 7,
+"Borne": 7
+},
+"nabij": "Enschede",
+"km": 10
+},
+{
+"naam": "Denekamp",
+"slug": "denekamp",
+"prov": "Overijssel",
+"gem": "Dinkelland",
+"net": "0541",
+"lat": 52.3754,
+"lon": 7.0062,
+"n": 1,
+"wijken": [],
+"pc": [
+"7591"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Tilligte",
+"De Lutte",
+"Ootmarsum",
+"Oldenzaal",
+"Weerselo",
+"Reutum"
+],
+"burenkm": {
+"Tilligte": 5,
+"De Lutte": 7,
+"Ootmarsum": 8,
+"Oldenzaal": 9,
+"Weerselo": 11,
+"Reutum": 11
+},
+"nabij": "Enschede",
+"km": 19
+},
+{
+"naam": "Weerselo",
+"slug": "weerselo",
+"prov": "Overijssel",
+"gem": "Dinkelland",
+"net": "0541",
+"lat": 52.3514,
+"lon": 6.8541,
+"n": 1,
+"wijken": [],
+"pc": [
+"7595"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Saasveld",
+"Reutum",
+"Fleringen",
+"Deurningen",
+"Oldenzaal",
+"Albergen"
+],
+"burenkm": {
+"Saasveld": 4,
+"Reutum": 4,
+"Fleringen": 5,
+"Deurningen": 5,
+"Oldenzaal": 7,
+"Albergen": 7
+},
+"nabij": "Enschede",
+"km": 15
+},
+{
+"naam": "Saasveld",
+"slug": "saasveld",
+"prov": "Overijssel",
+"gem": "Dinkelland",
+"net": "074",
+"lat": 52.3315,
+"lon": 6.8074,
+"n": 1,
+"wijken": [],
+"pc": [
+"7597"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Hertme",
+"Weerselo",
+"Deurningen",
+"Borne",
+"Fleringen",
+"Albergen"
+],
+"burenkm": {
+"Hertme": 3,
+"Weerselo": 4,
+"Deurningen": 5,
+"Borne": 5,
+"Fleringen": 5,
+"Albergen": 6
+},
+"nabij": "Enschede",
+"km": 14
+},
+{
+"naam": "Ootmarsum",
+"slug": "ootmarsum",
+"prov": "Overijssel",
+"gem": "Dinkelland",
+"net": "0541",
+"lat": 52.4076,
+"lon": 6.8973,
+"n": 1,
+"wijken": [],
+"pc": [
+"7631"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Tilligte",
+"Reutum",
+"Vasse",
+"Weerselo",
+"Fleringen",
+"Tubbergen"
+],
+"burenkm": {
+"Tilligte": 4,
+"Reutum": 4,
+"Vasse": 5,
+"Weerselo": 7,
+"Fleringen": 7,
+"Tubbergen": 8
+},
+"nabij": "Enschede",
+"km": 21
+},
+{
+"naam": "Tilligte",
+"slug": "tilligte",
+"prov": "Overijssel",
+"gem": "Dinkelland",
+"net": "0541",
+"lat": 52.4047,
+"lon": 6.9503,
+"n": 1,
+"wijken": [],
+"pc": [
+"7634"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ootmarsum",
+"Denekamp",
+"Reutum",
+"Vasse",
+"Weerselo",
+"Fleringen"
+],
+"burenkm": {
+"Ootmarsum": 4,
+"Denekamp": 5,
+"Reutum": 7,
+"Vasse": 9,
+"Weerselo": 9,
+"Fleringen": 10
+},
+"nabij": "Enschede",
+"km": 21
+},
+{
+"naam": "Markelo",
+"slug": "markelo",
+"prov": "Overijssel",
+"gem": "Hof van Twente",
+"net": "0547",
+"lat": 52.2319,
+"lon": 6.5001,
+"n": 1,
+"wijken": [],
+"pc": [
+"7475"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Diepenheim",
+"Goor",
+"Gelselaar",
+"Rijssen",
+"Holten",
+"Enter"
+],
+"burenkm": {
+"Diepenheim": 5,
+"Goor": 7,
+"Gelselaar": 7,
+"Rijssen": 7,
+"Holten": 8,
+"Enter": 9
+},
+"nabij": "Deventer",
+"km": 21
+},
+{
+"naam": "Diepenheim",
+"slug": "diepenheim",
+"prov": "Overijssel",
+"gem": "Hof van Twente",
+"net": "0547",
+"lat": 52.2006,
+"lon": 6.558,
+"n": 1,
+"wijken": [],
+"pc": [
+"7478"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Gelselaar",
+"Goor",
+"Markelo",
+"Hengevelde",
+"Geesteren",
+"Neede"
+],
+"burenkm": {
+"Gelselaar": 4,
+"Goor": 5,
+"Markelo": 5,
+"Hengevelde": 6,
+"Geesteren": 7,
+"Neede": 9
+},
+"nabij": "Enschede",
+"km": 23
+},
+{
+"naam": "Delden",
+"slug": "delden",
+"prov": "Overijssel",
+"gem": "Hof van Twente",
+"net": "074",
+"lat": 52.26,
+"lon": 6.7092,
+"n": 1,
+"wijken": [],
+"pc": [
+"7491"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Bentelo",
+"Borne",
+"Hengelo",
+"Bornerbroek",
+"Zenderen",
+"Hertme"
+],
+"burenkm": {
+"Bentelo": 4,
+"Borne": 6,
+"Hengelo": 6,
+"Bornerbroek": 7,
+"Zenderen": 7,
+"Hertme": 8
+},
+"nabij": "Enschede",
+"km": 13
+},
+{
+"naam": "Hengevelde",
+"slug": "hengevelde",
+"prov": "Overijssel",
+"gem": "Hof van Twente",
+"net": "0547",
+"lat": 52.1973,
+"lon": 6.6395,
+"n": 1,
+"wijken": [],
+"pc": [
+"7496"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Bentelo",
+"Diepenheim",
+"Goor",
+"Rietmolen",
+"Neede",
+"Haaksbergen"
+],
+"burenkm": {
+"Bentelo": 4,
+"Diepenheim": 6,
+"Goor": 6,
+"Rietmolen": 6,
+"Neede": 7,
+"Haaksbergen": 8
+},
+"nabij": "Enschede",
+"km": 17
+},
+{
+"naam": "Bentelo",
+"slug": "bentelo",
+"prov": "Overijssel",
+"gem": "Hof van Twente",
+"net": "0547",
+"lat": 52.2254,
+"lon": 6.6837,
+"n": 1,
+"wijken": [],
+"pc": [
+"7497"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Delden",
+"Hengevelde",
+"Goor",
+"Haaksbergen",
+"Hengelo",
+"Diepenheim"
+],
+"burenkm": {
+"Delden": 4,
+"Hengevelde": 4,
+"Goor": 6,
+"Haaksbergen": 8,
+"Hengelo": 9,
+"Diepenheim": 9
+},
+"nabij": "Enschede",
+"km": 14
+},
+{
+"naam": "Glane",
+"slug": "glane",
+"prov": "Overijssel",
+"gem": "Losser",
+"net": "053",
+"lat": 52.2338,
+"lon": 7.0033,
+"n": 1,
+"wijken": [],
+"pc": [
+"7585"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Overdinkel",
+"Losser",
+"Enschede",
+"De Lutte",
+"Oldenzaal",
+"Deurningen"
+],
+"burenkm": {
+"Overdinkel": 2,
+"Losser": 4,
+"Enschede": 8,
+"De Lutte": 9,
+"Oldenzaal": 10,
+"Deurningen": 13
+},
+"nabij": "Enschede",
+"km": 8
+},
+{
+"naam": "Overdinkel",
+"slug": "overdinkel",
+"prov": "Overijssel",
+"gem": "Losser",
+"net": "053",
+"lat": 52.2402,
+"lon": 7.0336,
+"n": 1,
+"wijken": [],
+"pc": [
+"7586"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Glane",
+"Losser",
+"De Lutte",
+"Enschede",
+"Oldenzaal",
+"Deurningen"
+],
+"burenkm": {
+"Glane": 2,
+"Losser": 4,
+"De Lutte": 9,
+"Enschede": 10,
+"Oldenzaal": 11,
+"Deurningen": 14
+},
+"nabij": "Enschede",
+"km": 10
+},
+{
+"naam": "De Lutte",
+"slug": "de-lutte",
+"prov": "Overijssel",
+"gem": "Losser",
+"net": "0541",
+"lat": 52.3149,
+"lon": 6.9874,
+"n": 1,
+"wijken": [],
+"pc": [
+"7587"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Oldenzaal",
+"Losser",
+"Denekamp",
+"Overdinkel",
+"Deurningen",
+"Glane"
+],
+"burenkm": {
+"Oldenzaal": 5,
+"Losser": 5,
+"Denekamp": 7,
+"Overdinkel": 9,
+"Deurningen": 9,
+"Glane": 9
+},
+"nabij": "Enschede",
+"km": 13
+},
+{
+"naam": "Holten",
+"slug": "holten",
+"prov": "Overijssel",
+"gem": "Rijssen-Holten",
+"net": "0548",
+"lat": 52.2827,
+"lon": 6.4223,
+"n": 1,
+"wijken": [],
+"pc": [
+"7451"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Rijssen",
+"Nieuw Heeten",
+"Okkenbroek",
+"Markelo",
+"Nijverdal",
+"Bathmen"
+],
+"burenkm": {
+"Rijssen": 5,
+"Nieuw Heeten": 6,
+"Okkenbroek": 7,
+"Markelo": 8,
+"Nijverdal": 9,
+"Bathmen": 10
+},
+"nabij": "Deventer",
+"km": 16
+},
+{
+"naam": "Tubbergen",
+"slug": "tubbergen",
+"prov": "Overijssel",
+"gem": "Tubbergen",
+"net": "0546",
+"lat": 52.4089,
+"lon": 6.7855,
+"n": 1,
+"wijken": [],
+"pc": [
+"7651"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Fleringen",
+"Albergen",
+"Vasse",
+"Reutum",
+"Harbrinkhoek",
+"Ootmarsum"
+],
+"burenkm": {
+"Fleringen": 3,
+"Albergen": 4,
+"Vasse": 4,
+"Reutum": 5,
+"Harbrinkhoek": 5,
+"Ootmarsum": 8
+},
+"nabij": "Enschede",
+"km": 22
+},
+{
+"naam": "Vasse",
+"slug": "vasse",
+"prov": "Overijssel",
+"gem": "Tubbergen",
+"net": "0541",
+"lat": 52.4348,
+"lon": 6.8313,
+"n": 1,
+"wijken": [],
+"pc": [
+"7661"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Tubbergen",
+"Reutum",
+"Ootmarsum",
+"Fleringen",
+"Albergen",
+"Tilligte"
+],
+"burenkm": {
+"Tubbergen": 4,
+"Reutum": 5,
+"Ootmarsum": 5,
+"Fleringen": 6,
+"Albergen": 8,
+"Tilligte": 9
+},
+"nabij": "Enschede",
+"km": 24
+},
+{
+"naam": "Albergen",
+"slug": "albergen",
+"prov": "Overijssel",
+"gem": "Tubbergen",
+"net": "0546",
+"lat": 52.3733,
+"lon": 6.7636,
+"n": 1,
+"wijken": [],
+"pc": [
+"7665"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Fleringen",
+"Harbrinkhoek",
+"Tubbergen",
+"Saasveld",
+"Hertme",
+"Reutum"
+],
+"burenkm": {
+"Fleringen": 3,
+"Harbrinkhoek": 3,
+"Tubbergen": 4,
+"Saasveld": 6,
+"Hertme": 6,
+"Reutum": 6
+},
+"nabij": "Enschede",
+"km": 19
+},
+{
+"naam": "Fleringen",
+"slug": "fleringen",
+"prov": "Overijssel",
+"gem": "Tubbergen",
+"net": "0546",
+"lat": 52.3806,
+"lon": 6.8048,
+"n": 1,
+"wijken": [],
+"pc": [
+"7666"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Albergen",
+"Reutum",
+"Tubbergen",
+"Weerselo",
+"Saasveld",
+"Harbrinkhoek"
+],
+"burenkm": {
+"Albergen": 3,
+"Reutum": 3,
+"Tubbergen": 3,
+"Weerselo": 5,
+"Saasveld": 5,
+"Harbrinkhoek": 6
+},
+"nabij": "Enschede",
+"km": 19
+},
+{
+"naam": "Reutum",
+"slug": "reutum",
+"prov": "Overijssel",
+"gem": "Tubbergen",
+"net": "0541",
+"lat": 52.3911,
+"lon": 6.8458,
+"n": 1,
+"wijken": [],
+"pc": [
+"7667"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Fleringen",
+"Ootmarsum",
+"Weerselo",
+"Tubbergen",
+"Vasse",
+"Albergen"
+],
+"burenkm": {
+"Fleringen": 3,
+"Ootmarsum": 4,
+"Weerselo": 4,
+"Tubbergen": 5,
+"Vasse": 5,
+"Albergen": 6
+},
+"nabij": "Enschede",
+"km": 20
+},
+{
+"naam": "Langeveen",
+"slug": "langeveen",
+"prov": "Overijssel",
+"gem": "Tubbergen",
+"net": "0546",
+"lat": 52.4688,
+"lon": 6.7123,
+"n": 1,
+"wijken": [],
+"pc": [
+"7679"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kloosterhaar",
+"Sibculo",
+"Westerhaar-Vriezenveensewijk",
+"Tubbergen",
+"Vasse",
+"Bergentheim"
+],
+"burenkm": {
+"Kloosterhaar": 4,
+"Sibculo": 5,
+"Westerhaar-Vriezenveensewijk": 6,
+"Tubbergen": 8,
+"Vasse": 9,
+"Bergentheim": 9
+},
+"nabij": "Enschede",
+"km": 30
+},
+{
+"naam": "Harbrinkhoek",
+"slug": "harbrinkhoek",
+"prov": "Overijssel",
+"gem": "Tubbergen",
+"net": "0546",
+"lat": 52.3851,
+"lon": 6.7206,
+"n": 1,
+"wijken": [],
+"pc": [
+"7615"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Albergen",
+"Almelo",
+"Tubbergen",
+"Fleringen",
+"Aadorp",
+"Zenderen"
+],
+"burenkm": {
+"Albergen": 3,
+"Almelo": 5,
+"Tubbergen": 5,
+"Fleringen": 6,
+"Aadorp": 6,
+"Zenderen": 7
+},
+"nabij": "Enschede",
+"km": 22
+},
+{
+"naam": "Vroomshoop",
+"slug": "vroomshoop",
+"prov": "Overijssel",
+"gem": "Twenterand",
+"net": "0546",
+"lat": 52.4568,
+"lon": 6.5658,
+"n": 1,
+"wijken": [],
+"pc": [
+"7681"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Daarlerveen",
+"Daarle",
+"Beerzerveld",
+"Westerhaar-Vriezenveensewijk",
+"Den Ham",
+"Sibculo"
+],
+"burenkm": {
+"Daarlerveen": 2,
+"Daarle": 3,
+"Beerzerveld": 4,
+"Westerhaar-Vriezenveensewijk": 5,
+"Den Ham": 5,
+"Sibculo": 6
+},
+"nabij": "Zwolle",
+"km": 32
+},
+{
+"naam": "Westerhaar-Vriezenveensewijk",
+"slug": "westerhaar-vriezenveensewijk",
+"prov": "Overijssel",
+"gem": "Twenterand",
+"net": "0546",
+"lat": 52.4475,
+"lon": 6.6341,
+"n": 1,
+"wijken": [],
+"pc": [
+"7676"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Sibculo",
+"Daarlerveen",
+"Vriezenveen",
+"Vroomshoop",
+"Langeveen",
+"Kloosterhaar"
+],
+"burenkm": {
+"Sibculo": 4,
+"Daarlerveen": 4,
+"Vriezenveen": 4,
+"Vroomshoop": 5,
+"Langeveen": 6,
+"Kloosterhaar": 6
+},
+"nabij": "Enschede",
+"km": 31
+},
+{
+"naam": "Den Ham",
+"slug": "den-ham",
+"prov": "Overijssel",
+"gem": "Twenterand",
+"net": "0546",
+"lat": 52.4644,
+"lon": 6.4943,
+"n": 1,
+"wijken": [],
+"pc": [
+"7683"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Daarle",
+"Vroomshoop",
+"Lemele",
+"Daarlerveen",
+"Beerzerveld",
+"Mariënberg"
+],
+"burenkm": {
+"Daarle": 4,
+"Vroomshoop": 5,
+"Lemele": 5,
+"Daarlerveen": 6,
+"Beerzerveld": 6,
+"Mariënberg": 8
+},
+"nabij": "Zwolle",
+"km": 27
+},
+{
+"naam": "Enter",
+"slug": "enter",
+"prov": "Overijssel",
+"gem": "Wierden",
+"net": "0547",
+"lat": 52.2948,
+"lon": 6.5781,
+"n": 1,
+"wijken": [],
+"pc": [
+"7468"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Bornerbroek",
+"Goor",
+"Rijssen",
+"Wierden",
+"Markelo",
+"Almelo"
+],
+"burenkm": {
+"Bornerbroek": 5,
+"Goor": 6,
+"Rijssen": 6,
+"Wierden": 6,
+"Markelo": 9,
+"Almelo": 9
+},
+"nabij": "Enschede",
+"km": 23
+},
+{
+"naam": "Hoge Hexel",
+"slug": "hoge-hexel",
+"prov": "Overijssel",
+"gem": "Wierden",
+"net": "0546",
+"lat": 52.3963,
+"lon": 6.5641,
+"n": 1,
+"wijken": [],
+"pc": [
+"7645"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Vriezenveen",
+"Daarle",
+"Wierden",
+"Aadorp",
+"Daarlerveen",
+"Vroomshoop"
+],
+"burenkm": {
+"Vriezenveen": 4,
+"Daarle": 5,
+"Wierden": 5,
+"Aadorp": 5,
+"Daarlerveen": 5,
+"Vroomshoop": 7
+},
+"nabij": "Deventer",
+"km": 30
+},
+{
+"naam": "Daarle",
+"slug": "daarle",
+"prov": "Overijssel",
+"gem": "Hellendoorn",
+"net": "0546",
+"lat": 52.4351,
+"lon": 6.5364,
+"n": 1,
+"wijken": [],
+"pc": [
+"7688"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Daarlerveen",
+"Vroomshoop",
+"Den Ham",
+"Hoge Hexel",
+"Vriezenveen",
+"Westerhaar-Vriezenveensewijk"
+],
+"burenkm": {
+"Daarlerveen": 3,
+"Vroomshoop": 3,
+"Den Ham": 4,
+"Hoge Hexel": 5,
+"Vriezenveen": 6,
+"Westerhaar-Vriezenveensewijk": 7
+},
+"nabij": "Zwolle",
+"km": 31
+},
+{
+"naam": "Daarlerveen",
+"slug": "daarlerveen",
+"prov": "Overijssel",
+"gem": "Hellendoorn",
+"net": "0546",
+"lat": 52.4428,
+"lon": 6.5771,
+"n": 1,
+"wijken": [],
+"pc": [
+"7687"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Vroomshoop",
+"Daarle",
+"Westerhaar-Vriezenveensewijk",
+"Vriezenveen",
+"Hoge Hexel",
+"Beerzerveld"
+],
+"burenkm": {
+"Vroomshoop": 2,
+"Daarle": 3,
+"Westerhaar-Vriezenveensewijk": 4,
+"Vriezenveen": 4,
+"Hoge Hexel": 5,
+"Beerzerveld": 6
+},
+"nabij": "Enschede",
+"km": 33
+},
+{
+"naam": "Colmschate",
+"slug": "colmschate",
+"prov": "Overijssel",
+"gem": "Deventer",
+"net": "0570",
+"lat": 52.2486,
+"lon": 6.2183,
+"n": 1,
+"wijken": [],
+"pc": [
+"7429"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Deventer",
+"Schalkhaar",
+"Epse",
+"Bathmen",
+"Lettele",
+"Gorssel"
+],
+"burenkm": {
+"Deventer": 2,
+"Schalkhaar": 3,
+"Epse": 3,
+"Bathmen": 5,
+"Lettele": 5,
+"Gorssel": 5
+},
+"nabij": "Deventer",
+"km": 2
+},
+{
+"naam": "Lettele",
+"slug": "lettele",
+"prov": "Overijssel",
+"gem": "Deventer",
+"net": "0570",
+"lat": 52.2765,
+"lon": 6.272,
+"n": 1,
+"wijken": [],
+"pc": [
+"7434"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Bathmen",
+"Okkenbroek",
+"Colmschate",
+"Schalkhaar",
+"Deventer",
+"Heeten"
+],
+"burenkm": {
+"Bathmen": 3,
+"Okkenbroek": 4,
+"Colmschate": 5,
+"Schalkhaar": 5,
+"Deventer": 6,
+"Heeten": 6
+},
+"nabij": "Deventer",
+"km": 6
+},
+{
+"naam": "Okkenbroek",
+"slug": "okkenbroek",
+"prov": "Overijssel",
+"gem": "Deventer",
+"net": "0570",
+"lat": 52.2984,
+"lon": 6.3205,
+"n": 1,
+"wijken": [],
+"pc": [
+"7435"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nieuw Heeten",
+"Lettele",
+"Heeten",
+"Bathmen",
+"Holten",
+"Wesepe"
+],
+"burenkm": {
+"Nieuw Heeten": 3,
+"Lettele": 4,
+"Heeten": 5,
+"Bathmen": 6,
+"Holten": 7,
+"Wesepe": 8
+},
+"nabij": "Deventer",
+"km": 10
+},
+{
+"naam": "Bathmen",
+"slug": "bathmen",
+"prov": "Overijssel",
+"gem": "Deventer",
+"net": "0570",
+"lat": 52.2503,
+"lon": 6.2861,
+"n": 1,
+"wijken": [],
+"pc": [
+"7437"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Lettele",
+"Colmschate",
+"Harfsen",
+"Okkenbroek",
+"Deventer",
+"Epse"
+],
+"burenkm": {
+"Lettele": 3,
+"Colmschate": 5,
+"Harfsen": 5,
+"Okkenbroek": 6,
+"Deventer": 6,
+"Epse": 6
+},
+"nabij": "Deventer",
+"km": 6
+},
+{
+"naam": "Nieuwleusen",
+"slug": "nieuwleusen",
+"prov": "Overijssel",
+"gem": "Dalfsen",
+"net": "0529",
+"lat": 52.5846,
+"lon": 6.2855,
+"n": 1,
+"wijken": [],
+"pc": [
+"7711"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Balkbrug",
+"Dalfsen",
+"Rouveen",
+"IJhorst",
+"Staphorst",
+"Vilsteren"
+],
+"burenkm": {
+"Balkbrug": 7,
+"Dalfsen": 8,
+"Rouveen": 8,
+"IJhorst": 8,
+"Staphorst": 9,
+"Vilsteren": 9
+},
+"nabij": "Zwolle",
+"km": 14
+},
+{
+"naam": "Lemelerveld",
+"slug": "lemelerveld",
+"prov": "Overijssel",
+"gem": "Dalfsen",
+"net": "0572",
+"lat": 52.4407,
+"lon": 6.331,
+"n": 4,
+"wijken": [],
+"pc": [
+"8151",
+"8152",
+"8153",
+"8154"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Luttenberg",
+"Raalte",
+"Lemele",
+"Mariënheem",
+"Heino",
+"Vilsteren"
+],
+"burenkm": {
+"Luttenberg": 5,
+"Raalte": 6,
+"Lemele": 6,
+"Mariënheem": 6,
+"Heino": 7,
+"Vilsteren": 8
+},
+"nabij": "Zwolle",
+"km": 18
+},
+{
+"naam": "Olst",
+"slug": "olst",
+"prov": "Overijssel",
+"gem": "Olst-Wijhe",
+"net": "0570",
+"lat": 52.3378,
+"lon": 6.1141,
+"n": 1,
+"wijken": [],
+"pc": [
+"8121"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Welsum",
+"Oene",
+"Veessen",
+"Diepenveen",
+"Wijhe",
+"Terwolde"
+],
+"burenkm": {
+"Welsum": 2,
+"Oene": 5,
+"Veessen": 5,
+"Diepenveen": 6,
+"Wijhe": 6,
+"Terwolde": 6
+},
+"nabij": "Deventer",
+"km": 11
+},
+{
+"naam": "Wesepe",
+"slug": "wesepe",
+"prov": "Overijssel",
+"gem": "Olst-Wijhe",
+"net": "0570",
+"lat": 52.3311,
+"lon": 6.2137,
+"n": 1,
+"wijken": [],
+"pc": [
+"8124"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Broekland",
+"Heeten",
+"Diepenveen",
+"Olst",
+"Schalkhaar",
+"Lettele"
+],
+"burenkm": {
+"Broekland": 4,
+"Heeten": 5,
+"Diepenveen": 6,
+"Olst": 7,
+"Schalkhaar": 7,
+"Lettele": 7
+},
+"nabij": "Deventer",
+"km": 9
+},
+{
+"naam": "Wijhe",
+"slug": "wijhe",
+"prov": "Overijssel",
+"gem": "Olst-Wijhe",
+"net": "0570",
+"lat": 52.388,
+"lon": 6.135,
+"n": 1,
+"wijken": [],
+"pc": [
+"8131"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Veessen",
+"Broekland",
+"Olst",
+"Heerde",
+"Wapenveld",
+"Welsum"
+],
+"burenkm": {
+"Veessen": 3,
+"Broekland": 5,
+"Olst": 6,
+"Heerde": 6,
+"Wapenveld": 6,
+"Welsum": 7
+},
+"nabij": "Zwolle",
+"km": 15
+},
+{
+"naam": "Welsum",
+"slug": "welsum",
+"prov": "Overijssel",
+"gem": "Olst-Wijhe",
+"net": "0570",
+"lat": 52.3361,
+"lon": 6.0902,
+"n": 1,
+"wijken": [],
+"pc": [
+"8196"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Olst",
+"Oene",
+"Veessen",
+"Nijbroek",
+"Terwolde",
+"Diepenveen"
+],
+"burenkm": {
+"Olst": 2,
+"Oene": 3,
+"Veessen": 5,
+"Nijbroek": 5,
+"Terwolde": 6,
+"Diepenveen": 6
+},
+"nabij": "Deventer",
+"km": 12
+},
+{
+"naam": "Luttenberg",
+"slug": "luttenberg",
+"prov": "Overijssel",
+"gem": "Raalte",
+"net": "0572",
+"lat": 52.4049,
+"lon": 6.3675,
+"n": 1,
+"wijken": [],
+"pc": [
+"8105"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Mariënheem",
+"Lemelerveld",
+"Hellendoorn",
+"Raalte",
+"Lemele",
+"Nijverdal"
+],
+"burenkm": {
+"Mariënheem": 4,
+"Lemelerveld": 5,
+"Hellendoorn": 6,
+"Raalte": 6,
+"Lemele": 6,
+"Nijverdal": 9
+},
+"nabij": "Deventer",
+"km": 21
+},
+{
+"naam": "Mariënheem",
+"slug": "marienheem",
+"prov": "Overijssel",
+"gem": "Raalte",
+"net": "0572",
+"lat": 52.3833,
+"lon": 6.3167,
+"n": 1,
+"wijken": [],
+"pc": [
+"8106"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Raalte",
+"Luttenberg",
+"Heeten",
+"Lemelerveld",
+"Nieuw Heeten",
+"Heino"
+],
+"burenkm": {
+"Raalte": 3,
+"Luttenberg": 4,
+"Heeten": 6,
+"Lemelerveld": 6,
+"Nieuw Heeten": 7,
+"Heino": 8
+},
+"nabij": "Deventer",
+"km": 17
+},
+{
+"naam": "Broekland",
+"slug": "broekland",
+"prov": "Overijssel",
+"gem": "Raalte",
+"net": "0570",
+"lat": 52.3617,
+"lon": 6.2,
+"n": 1,
+"wijken": [],
+"pc": [
+"8107"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wesepe",
+"Wijhe",
+"Olst",
+"Heeten",
+"Raalte",
+"Veessen"
+],
+"burenkm": {
+"Wesepe": 4,
+"Wijhe": 5,
+"Olst": 6,
+"Heeten": 6,
+"Raalte": 7,
+"Veessen": 8
+},
+"nabij": "Deventer",
+"km": 12
+},
+{
+"naam": "Heeten",
+"slug": "heeten",
+"prov": "Overijssel",
+"gem": "Raalte",
+"net": "0572",
+"lat": 52.3326,
+"lon": 6.2816,
+"n": 1,
+"wijken": [],
+"pc": [
+"8111"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wesepe",
+"Okkenbroek",
+"Nieuw Heeten",
+"Mariënheem",
+"Lettele",
+"Broekland"
+],
+"burenkm": {
+"Wesepe": 5,
+"Okkenbroek": 5,
+"Nieuw Heeten": 5,
+"Mariënheem": 6,
+"Lettele": 6,
+"Broekland": 6
+},
+"nabij": "Deventer",
+"km": 11
+},
+{
+"naam": "Nieuw Heeten",
+"slug": "nieuw-heeten",
+"prov": "Overijssel",
+"gem": "Raalte",
+"net": "0572",
+"lat": 52.3195,
+"lon": 6.3516,
+"n": 1,
+"wijken": [],
+"pc": [
+"8112"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Okkenbroek",
+"Heeten",
+"Holten",
+"Lettele",
+"Mariënheem",
+"Bathmen"
+],
+"burenkm": {
+"Okkenbroek": 3,
+"Heeten": 5,
+"Holten": 6,
+"Lettele": 7,
+"Mariënheem": 7,
+"Bathmen": 9
+},
+"nabij": "Deventer",
+"km": 13
+},
+{
+"naam": "Heino",
+"slug": "heino",
+"prov": "Overijssel",
+"gem": "Raalte",
+"net": "0572",
+"lat": 52.4339,
+"lon": 6.2329,
+"n": 1,
+"wijken": [],
+"pc": [
+"8141"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Raalte",
+"Lemelerveld",
+"Mariënheem",
+"Broekland",
+"Wijhe",
+"Dalfsen"
+],
+"burenkm": {
+"Raalte": 5,
+"Lemelerveld": 7,
+"Mariënheem": 8,
+"Broekland": 8,
+"Wijhe": 8,
+"Dalfsen": 10
+},
+"nabij": "Zwolle",
+"km": 13
+},
+{
+"naam": "IJsselmuiden",
+"slug": "ijsselmuiden",
+"prov": "Overijssel",
+"gem": "Kampen",
+"net": "038",
+"lat": 52.5653,
+"lon": 5.9326,
+"n": 1,
+"wijken": [],
+"pc": [
+"8271"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Grafhorst",
+"Kampen",
+"Wilsum",
+"'s-Heerenbroek",
+"Zalk",
+"Genemuiden"
+],
+"burenkm": {
+"Grafhorst": 2,
+"Kampen": 2,
+"Wilsum": 5,
+"'s-Heerenbroek": 6,
+"Zalk": 7,
+"Genemuiden": 10
+},
+"nabij": "Zwolle",
+"km": 13
+},
+{
+"naam": "Wilsum",
+"slug": "wilsum",
+"prov": "Overijssel",
+"gem": "Kampen",
+"net": "038",
+"lat": 52.5294,
+"lon": 5.9634,
+"n": 1,
+"wijken": [],
+"pc": [
+"8274"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Zalk",
+"'s-Heerenbroek",
+"IJsselmuiden",
+"Kampen",
+"Grafhorst",
+"Hattemerbroek"
+],
+"burenkm": {
+"Zalk": 3,
+"'s-Heerenbroek": 3,
+"IJsselmuiden": 5,
+"Kampen": 5,
+"Grafhorst": 6,
+"Hattemerbroek": 7
+},
+"nabij": "Zwolle",
+"km": 10
+},
+{
+"naam": "'s-Heerenbroek",
+"slug": "s-heerenbroek",
+"prov": "Overijssel",
+"gem": "Kampen",
+"net": "038",
+"lat": 52.5384,
+"lon": 6.0122,
+"n": 1,
+"wijken": [],
+"pc": [
+"8275"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Zalk",
+"Wilsum",
+"IJsselmuiden",
+"Zwolle",
+"Grafhorst",
+"Hattemerbroek"
+],
+"burenkm": {
+"Zalk": 2,
+"Wilsum": 3,
+"IJsselmuiden": 6,
+"Zwolle": 7,
+"Grafhorst": 7,
+"Hattemerbroek": 7
+},
+"nabij": "Zwolle",
+"km": 7
+},
+{
+"naam": "Zalk",
+"slug": "zalk",
+"prov": "Overijssel",
+"gem": "Kampen",
+"net": "038",
+"lat": 52.5206,
+"lon": 6.0088,
+"n": 1,
+"wijken": [],
+"pc": [
+"8276"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"'s-Heerenbroek",
+"Wilsum",
+"Hattemerbroek",
+"Hattem",
+"Zwolle",
+"Wezep"
+],
+"burenkm": {
+"'s-Heerenbroek": 2,
+"Wilsum": 3,
+"Hattemerbroek": 5,
+"Hattem": 6,
+"Zwolle": 6,
+"Wezep": 6
+},
+"nabij": "Zwolle",
+"km": 6
+},
+{
+"naam": "Grafhorst",
+"slug": "grafhorst",
+"prov": "Overijssel",
+"gem": "Kampen",
+"net": "038",
+"lat": 52.5806,
+"lon": 5.9338,
+"n": 1,
+"wijken": [],
+"pc": [
+"8277"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"IJsselmuiden",
+"Kampen",
+"Wilsum",
+"'s-Heerenbroek",
+"Zalk",
+"Genemuiden"
+],
+"burenkm": {
+"IJsselmuiden": 2,
+"Kampen": 3,
+"Wilsum": 6,
+"'s-Heerenbroek": 7,
+"Zalk": 8,
+"Genemuiden": 9
+},
+"nabij": "Zwolle",
+"km": 13
+},
+{
+"naam": "Hasselt",
+"slug": "hasselt",
+"prov": "Overijssel",
+"gem": "Zwartewaterland",
+"net": "038",
+"lat": 52.5945,
+"lon": 6.1005,
+"n": 1,
+"wijken": [],
+"pc": [
+"8061"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Genemuiden",
+"Zwartsluis",
+"Rouveen",
+"Staphorst",
+"Zwolle",
+"'s-Heerenbroek"
+],
+"burenkm": {
+"Genemuiden": 4,
+"Zwartsluis": 6,
+"Rouveen": 6,
+"Staphorst": 9,
+"Zwolle": 9,
+"'s-Heerenbroek": 9
+},
+"nabij": "Zwolle",
+"km": 9
+},
+{
+"naam": "Zwartsluis",
+"slug": "zwartsluis",
+"prov": "Overijssel",
+"gem": "Zwartewaterland",
+"net": "038",
+"lat": 52.6409,
+"lon": 6.0703,
+"n": 1,
+"wijken": [],
+"pc": [
+"8064"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Genemuiden",
+"Belt-Schutsloot",
+"Hasselt",
+"Sint Jansklooster",
+"Rouveen",
+"Wanneperveen"
+],
+"burenkm": {
+"Genemuiden": 3,
+"Belt-Schutsloot": 3,
+"Hasselt": 6,
+"Sint Jansklooster": 6,
+"Rouveen": 8,
+"Wanneperveen": 8
+},
+"nabij": "Zwolle",
+"km": 14
+},
+{
+"naam": "Genemuiden",
+"slug": "genemuiden",
+"prov": "Overijssel",
+"gem": "Zwartewaterland",
+"net": "038",
+"lat": 52.6191,
+"lon": 6.0524,
+"n": 1,
+"wijken": [],
+"pc": [
+"8281"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Zwartsluis",
+"Hasselt",
+"Belt-Schutsloot",
+"Sint Jansklooster",
+"Rouveen",
+"Vollenhove"
+],
+"burenkm": {
+"Zwartsluis": 3,
+"Hasselt": 4,
+"Belt-Schutsloot": 6,
+"Sint Jansklooster": 7,
+"Rouveen": 9,
+"Vollenhove": 9
+},
+"nabij": "Zwolle",
+"km": 12
+},
+{
+"naam": "Staphorst",
+"slug": "staphorst",
+"prov": "Overijssel",
+"gem": "Staphorst",
+"net": "0522",
+"lat": 52.6429,
+"lon": 6.1995,
+"n": 1,
+"wijken": [],
+"pc": [
+"7951"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Rouveen",
+"Meppel",
+"IJhorst",
+"Wanneperveen",
+"Hasselt",
+"Nieuwleusen"
+],
+"burenkm": {
+"Rouveen": 3,
+"Meppel": 6,
+"IJhorst": 7,
+"Wanneperveen": 8,
+"Hasselt": 9,
+"Nieuwleusen": 9
+},
+"nabij": "Zwolle",
+"km": 15
+},
+{
+"naam": "Rouveen",
+"slug": "rouveen",
+"prov": "Overijssel",
+"gem": "Staphorst",
+"net": "0522",
+"lat": 52.6158,
+"lon": 6.179,
+"n": 1,
+"wijken": [],
+"pc": [
+"7954"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Staphorst",
+"Hasselt",
+"Zwartsluis",
+"Nieuwleusen",
+"Genemuiden",
+"Meppel"
+],
+"burenkm": {
+"Staphorst": 3,
+"Hasselt": 6,
+"Zwartsluis": 8,
+"Nieuwleusen": 8,
+"Genemuiden": 9,
+"Meppel": 9
+},
+"nabij": "Zwolle",
+"km": 12
+},
+{
+"naam": "IJhorst",
+"slug": "ijhorst",
+"prov": "Overijssel",
+"gem": "Staphorst",
+"net": "0522",
+"lat": 52.6593,
+"lon": 6.2925,
+"n": 1,
+"wijken": [],
+"pc": [
+"7955"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Staphorst",
+"Meppel",
+"Nieuwleusen",
+"Rouveen",
+"Balkbrug",
+"Wanneperveen"
+],
+"burenkm": {
+"Staphorst": 7,
+"Meppel": 8,
+"Nieuwleusen": 8,
+"Rouveen": 9,
+"Balkbrug": 9,
+"Wanneperveen": 12
+},
+"nabij": "Zwolle",
+"km": 20
+},
+{
+"naam": "Bergentheim",
+"slug": "bergentheim",
+"prov": "Overijssel",
+"gem": "Hardenberg",
+"net": "0523",
+"lat": 52.5267,
+"lon": 6.6148,
+"n": 1,
+"wijken": [],
+"pc": [
+"7691"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Mariënberg",
+"Beerzerveld",
+"Kloosterhaar",
+"Sibculo",
+"Hardenberg",
+"Vroomshoop"
+],
+"burenkm": {
+"Mariënberg": 3,
+"Beerzerveld": 5,
+"Kloosterhaar": 5,
+"Sibculo": 5,
+"Hardenberg": 5,
+"Vroomshoop": 8
+},
+"nabij": "Zwolle",
+"km": 35
+},
+{
+"naam": "Mariënberg",
+"slug": "marienberg",
+"prov": "Overijssel",
+"gem": "Hardenberg",
+"net": "0523",
+"lat": 52.5167,
+"lon": 6.5667,
+"n": 1,
+"wijken": [],
+"pc": [
+"7692"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Beerzerveld",
+"Bergentheim",
+"Sibculo",
+"Vroomshoop",
+"Hardenberg",
+"Kloosterhaar"
+],
+"burenkm": {
+"Beerzerveld": 3,
+"Bergentheim": 3,
+"Sibculo": 6,
+"Vroomshoop": 7,
+"Hardenberg": 7,
+"Kloosterhaar": 7
+},
+"nabij": "Zwolle",
+"km": 31
+},
+{
+"naam": "Sibculo",
+"slug": "sibculo",
+"prov": "Overijssel",
+"gem": "Hardenberg",
+"net": "0523",
+"lat": 52.482,
+"lon": 6.6371,
+"n": 1,
+"wijken": [],
+"pc": [
+"7693"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kloosterhaar",
+"Westerhaar-Vriezenveensewijk",
+"Beerzerveld",
+"Bergentheim",
+"Langeveen",
+"Vroomshoop"
+],
+"burenkm": {
+"Kloosterhaar": 3,
+"Westerhaar-Vriezenveensewijk": 4,
+"Beerzerveld": 4,
+"Bergentheim": 5,
+"Langeveen": 5,
+"Vroomshoop": 6
+},
+"nabij": "Enschede",
+"km": 34
+},
+{
+"naam": "Kloosterhaar",
+"slug": "kloosterhaar",
+"prov": "Overijssel",
+"gem": "Hardenberg",
+"net": "0523",
+"lat": 52.4953,
+"lon": 6.6701,
+"n": 1,
+"wijken": [],
+"pc": [
+"7694"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Sibculo",
+"Langeveen",
+"Bergentheim",
+"Westerhaar-Vriezenveensewijk",
+"Beerzerveld",
+"Mariënberg"
+],
+"burenkm": {
+"Sibculo": 3,
+"Langeveen": 4,
+"Bergentheim": 5,
+"Westerhaar-Vriezenveensewijk": 6,
+"Beerzerveld": 6,
+"Mariënberg": 7
+},
+"nabij": "Enschede",
+"km": 34
+},
+{
+"naam": "Dedemsvaart",
+"slug": "dedemsvaart",
+"prov": "Overijssel",
+"gem": "Hardenberg",
+"net": "0523",
+"lat": 52.5949,
+"lon": 6.4757,
+"n": 2,
+"wijken": [],
+"pc": [
+"7701",
+"7702"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Balkbrug",
+"Slagharen",
+"Lutten",
+"Ommen",
+"Hardenberg",
+"Mariënberg"
+],
+"burenkm": {
+"Balkbrug": 6,
+"Slagharen": 7,
+"Lutten": 7,
+"Ommen": 8,
+"Hardenberg": 10,
+"Mariënberg": 11
+},
+"nabij": "Zwolle",
+"km": 27
+},
+{
+"naam": "Balkbrug",
+"slug": "balkbrug",
+"prov": "Overijssel",
+"gem": "Hardenberg",
+"net": "0523",
+"lat": 52.6005,
+"lon": 6.3912,
+"n": 1,
+"wijken": [],
+"pc": [
+"7707"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Dedemsvaart",
+"Nieuwleusen",
+"Ommen",
+"IJhorst",
+"Vilsteren",
+"Slagharen"
+],
+"burenkm": {
+"Dedemsvaart": 6,
+"Nieuwleusen": 7,
+"Ommen": 9,
+"IJhorst": 9,
+"Vilsteren": 10,
+"Slagharen": 12
+},
+"nabij": "Zwolle",
+"km": 22
+},
+{
+"naam": "Lutten",
+"slug": "lutten",
+"prov": "Overijssel",
+"gem": "Hardenberg",
+"net": "0523",
+"lat": 52.6111,
+"lon": 6.5736,
+"n": 1,
+"wijken": [],
+"pc": [
+"7775"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Slagharen",
+"De Krim",
+"Hardenberg",
+"Gramsbergen",
+"Dedemsvaart",
+"Bergentheim"
+],
+"burenkm": {
+"Slagharen": 2,
+"De Krim": 5,
+"Hardenberg": 5,
+"Gramsbergen": 7,
+"Dedemsvaart": 7,
+"Bergentheim": 10
+},
+"nabij": "Zwolle",
+"km": 33
+},
+{
+"naam": "Slagharen",
+"slug": "slagharen",
+"prov": "Overijssel",
+"gem": "Hardenberg",
+"net": "0523",
+"lat": 52.6269,
+"lon": 6.5571,
+"n": 1,
+"wijken": [],
+"pc": [
+"7776"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Lutten",
+"De Krim",
+"Dedemsvaart",
+"Hardenberg",
+"Gramsbergen",
+"Balkbrug"
+],
+"burenkm": {
+"Lutten": 2,
+"De Krim": 4,
+"Dedemsvaart": 7,
+"Hardenberg": 7,
+"Gramsbergen": 8,
+"Balkbrug": 12
+},
+"nabij": "Zwolle",
+"km": 33
+},
+{
+"naam": "De Krim",
+"slug": "de-krim",
+"prov": "Overijssel",
+"gem": "Hardenberg",
+"net": "0524",
+"lat": 52.647,
+"lon": 6.6132,
+"n": 2,
+"wijken": [],
+"pc": [
+"7781",
+"7782"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Slagharen",
+"Lutten",
+"Gramsbergen",
+"Coevorden",
+"Hardenberg",
+"Dedemsvaart"
+],
+"burenkm": {
+"Slagharen": 4,
+"Lutten": 5,
+"Gramsbergen": 6,
+"Coevorden": 8,
+"Hardenberg": 8,
+"Dedemsvaart": 11
+},
+"nabij": "Zwolle",
+"km": 37
+},
+{
+"naam": "Gramsbergen",
+"slug": "gramsbergen",
+"prov": "Overijssel",
+"gem": "Hardenberg",
+"net": "0524",
+"lat": 52.6113,
+"lon": 6.6741,
+"n": 1,
+"wijken": [],
+"pc": [
+"7783"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Hardenberg",
+"De Krim",
+"Coevorden",
+"Lutten",
+"Slagharen",
+"Bergentheim"
+],
+"burenkm": {
+"Hardenberg": 6,
+"De Krim": 6,
+"Coevorden": 6,
+"Lutten": 7,
+"Slagharen": 8,
+"Bergentheim": 10
+},
+"nabij": "Zwolle",
+"km": 40
+},
+{
+"naam": "Beerzerveld",
+"slug": "beerzerveld",
+"prov": "Overijssel",
+"gem": "Ommen",
+"net": "0523",
+"lat": 52.4932,
+"lon": 6.5751,
+"n": 1,
+"wijken": [],
+"pc": [
+"7685"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Mariënberg",
+"Vroomshoop",
+"Sibculo",
+"Bergentheim",
+"Daarlerveen",
+"Den Ham"
+],
+"burenkm": {
+"Mariënberg": 3,
+"Vroomshoop": 4,
+"Sibculo": 4,
+"Bergentheim": 5,
+"Daarlerveen": 6,
+"Den Ham": 6
+},
+"nabij": "Zwolle",
+"km": 32
+},
+{
+"naam": "Vilsteren",
+"slug": "vilsteren",
+"prov": "Overijssel",
+"gem": "Ommen",
+"net": "0529",
+"lat": 52.511,
+"lon": 6.3521,
+"n": 1,
+"wijken": [],
+"pc": [
+"7734"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ommen",
+"Dalfsen",
+"Lemele",
+"Lemelerveld",
+"Nieuwleusen",
+"Balkbrug"
+],
+"burenkm": {
+"Ommen": 5,
+"Dalfsen": 5,
+"Lemele": 8,
+"Lemelerveld": 8,
+"Nieuwleusen": 9,
+"Balkbrug": 10
+},
+"nabij": "Zwolle",
+"km": 17
+},
+{
+"naam": "Lemele",
+"slug": "lemele",
+"prov": "Overijssel",
+"gem": "Ommen",
+"net": "0572",
+"lat": 52.4541,
+"lon": 6.4163,
+"n": 1,
+"wijken": [],
+"pc": [
+"8148"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Den Ham",
+"Lemelerveld",
+"Luttenberg",
+"Vilsteren",
+"Hellendoorn",
+"Ommen"
+],
+"burenkm": {
+"Den Ham": 5,
+"Lemelerveld": 6,
+"Luttenberg": 6,
+"Vilsteren": 8,
+"Hellendoorn": 8,
+"Ommen": 8
+},
+"nabij": "Zwolle",
+"km": 22
+},
+{
+"naam": "Wanneperveen",
+"slug": "wanneperveen",
+"prov": "Overijssel",
+"gem": "Steenwijkerland",
+"net": "0522",
+"lat": 52.7038,
+"lon": 6.1235,
+"n": 1,
+"wijken": [],
+"pc": [
+"7946"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Meppel",
+"Giethoorn",
+"Belt-Schutsloot",
+"Zwartsluis",
+"Sint Jansklooster",
+"Staphorst"
+],
+"burenkm": {
+"Meppel": 5,
+"Giethoorn": 5,
+"Belt-Schutsloot": 5,
+"Zwartsluis": 8,
+"Sint Jansklooster": 8,
+"Staphorst": 8
+},
+"nabij": "Zwolle",
+"km": 21
+},
+{
+"naam": "Belt-Schutsloot",
+"slug": "belt-schutsloot",
+"prov": "Overijssel",
+"gem": "Steenwijkerland",
+"net": "038",
+"lat": 52.6711,
+"lon": 6.064,
+"n": 1,
+"wijken": [],
+"pc": [
+"8066"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Zwartsluis",
+"Sint Jansklooster",
+"Wanneperveen",
+"Genemuiden",
+"Vollenhove",
+"Giethoorn"
+],
+"burenkm": {
+"Zwartsluis": 3,
+"Sint Jansklooster": 4,
+"Wanneperveen": 5,
+"Genemuiden": 6,
+"Vollenhove": 7,
+"Giethoorn": 8
+},
+"nabij": "Zwolle",
+"km": 17
+},
+{
+"naam": "Vollenhove",
+"slug": "vollenhove",
+"prov": "Overijssel",
+"gem": "Steenwijkerland",
+"net": "0527",
+"lat": 52.6735,
+"lon": 5.9625,
+"n": 1,
+"wijken": [],
+"pc": [
+"8325"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Sint Jansklooster",
+"Kraggenburg",
+"Blokzijl",
+"Belt-Schutsloot",
+"Marknesse",
+"Zwartsluis"
+],
+"burenkm": {
+"Sint Jansklooster": 3,
+"Kraggenburg": 4,
+"Blokzijl": 6,
+"Belt-Schutsloot": 7,
+"Marknesse": 8,
+"Zwartsluis": 8
+},
+"nabij": "Zwolle",
+"km": 20
+},
+{
+"naam": "Sint Jansklooster",
+"slug": "sint-jansklooster",
+"prov": "Overijssel",
+"gem": "Steenwijkerland",
+"net": "0527",
+"lat": 52.6782,
+"lon": 6.0081,
+"n": 1,
+"wijken": [],
+"pc": [
+"8326"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Vollenhove",
+"Belt-Schutsloot",
+"Zwartsluis",
+"Blokzijl",
+"Genemuiden",
+"Kraggenburg"
+],
+"burenkm": {
+"Vollenhove": 3,
+"Belt-Schutsloot": 4,
+"Zwartsluis": 6,
+"Blokzijl": 6,
+"Genemuiden": 7,
+"Kraggenburg": 7
+},
+"nabij": "Zwolle",
+"km": 19
+},
+{
+"naam": "Tuk",
+"slug": "tuk",
+"prov": "Overijssel",
+"gem": "Steenwijkerland",
+"net": "0521",
+"lat": 52.7964,
+"lon": 6.0947,
+"n": 1,
+"wijken": [],
+"pc": [
+"8334"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Steenwijk",
+"Steenwijkerwold",
+"Willemsoord",
+"Giethoorn",
+"Oldemarkt",
+"Kalenberg"
+],
+"burenkm": {
+"Steenwijk": 2,
+"Steenwijkerwold": 2,
+"Willemsoord": 4,
+"Giethoorn": 6,
+"Oldemarkt": 8,
+"Kalenberg": 10
+},
+"nabij": "Zwolle",
+"km": 31
+},
+{
+"naam": "Willemsoord",
+"slug": "willemsoord",
+"prov": "Overijssel",
+"gem": "Steenwijkerland",
+"net": "0521",
+"lat": 52.8253,
+"lon": 6.0624,
+"n": 1,
+"wijken": [],
+"pc": [
+"8338"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Steenwijkerwold",
+"Tuk",
+"Steenwijk",
+"Oldemarkt",
+"Wolvega",
+"Kalenberg"
+],
+"burenkm": {
+"Steenwijkerwold": 2,
+"Tuk": 4,
+"Steenwijk": 6,
+"Oldemarkt": 6,
+"Wolvega": 6,
+"Kalenberg": 9
+},
+"nabij": "Zwolle",
+"km": 34
+},
+{
+"naam": "Steenwijkerwold",
+"slug": "steenwijkerwold",
+"prov": "Overijssel",
+"gem": "Steenwijkerland",
+"net": "0521",
+"lat": 52.8046,
+"lon": 6.0647,
+"n": 1,
+"wijken": [],
+"pc": [
+"8341"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Tuk",
+"Willemsoord",
+"Steenwijk",
+"Oldemarkt",
+"Giethoorn",
+"Kalenberg"
+],
+"burenkm": {
+"Tuk": 2,
+"Willemsoord": 2,
+"Steenwijk": 4,
+"Oldemarkt": 6,
+"Giethoorn": 7,
+"Kalenberg": 8
+},
+"nabij": "Zwolle",
+"km": 32
+},
+{
+"naam": "Giethoorn",
+"slug": "giethoorn",
+"prov": "Overijssel",
+"gem": "Steenwijkerland",
+"net": "0521",
+"lat": 52.7402,
+"lon": 6.078,
+"n": 1,
+"wijken": [],
+"pc": [
+"8355"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wanneperveen",
+"Tuk",
+"Steenwijk",
+"Steenwijkerwold",
+"Belt-Schutsloot",
+"Blokzijl"
+],
+"burenkm": {
+"Wanneperveen": 5,
+"Tuk": 6,
+"Steenwijk": 7,
+"Steenwijkerwold": 7,
+"Belt-Schutsloot": 8,
+"Blokzijl": 8
+},
+"nabij": "Zwolle",
+"km": 25
+},
+{
+"naam": "Blokzijl",
+"slug": "blokzijl",
+"prov": "Overijssel",
+"gem": "Steenwijkerland",
+"net": "0527",
+"lat": 52.726,
+"lon": 5.9621,
+"n": 1,
+"wijken": [],
+"pc": [
+"8356"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kalenberg",
+"Vollenhove",
+"Sint Jansklooster",
+"Marknesse",
+"Luttelgeest",
+"Giethoorn"
+],
+"burenkm": {
+"Kalenberg": 6,
+"Vollenhove": 6,
+"Sint Jansklooster": 6,
+"Marknesse": 7,
+"Luttelgeest": 8,
+"Giethoorn": 8
+},
+"nabij": "Zwolle",
+"km": 25
+},
+{
+"naam": "Kuinre",
+"slug": "kuinre",
+"prov": "Overijssel",
+"gem": "Steenwijkerland",
+"net": "0527",
+"lat": 52.7877,
+"lon": 5.8412,
+"n": 1,
+"wijken": [],
+"pc": [
+"8374"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Luttelgeest",
+"Ossenzijl",
+"Bant",
+"Kalenberg",
+"Marknesse",
+"Oldemarkt"
+],
+"burenkm": {
+"Luttelgeest": 5,
+"Ossenzijl": 6,
+"Bant": 7,
+"Kalenberg": 8,
+"Marknesse": 9,
+"Oldemarkt": 10
+},
+"nabij": "Zwolle",
+"km": 35
+},
+{
+"naam": "Oldemarkt",
+"slug": "oldemarkt",
+"prov": "Overijssel",
+"gem": "Steenwijkerland",
+"net": "0561",
+"lat": 52.8201,
+"lon": 5.9748,
+"n": 1,
+"wijken": [],
+"pc": [
+"8375"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ossenzijl",
+"Kalenberg",
+"Willemsoord",
+"Wolvega",
+"Steenwijkerwold",
+"Tuk"
+],
+"burenkm": {
+"Ossenzijl": 4,
+"Kalenberg": 5,
+"Willemsoord": 6,
+"Wolvega": 6,
+"Steenwijkerwold": 6,
+"Tuk": 8
+},
+"nabij": "Zwolle",
+"km": 35
+},
+{
+"naam": "Ossenzijl",
+"slug": "ossenzijl",
+"prov": "Overijssel",
+"gem": "Steenwijkerland",
+"net": "0561",
+"lat": 52.8088,
+"lon": 5.9211,
+"n": 1,
+"wijken": [],
+"pc": [
+"8376"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Oldemarkt",
+"Kalenberg",
+"Kuinre",
+"Luttelgeest",
+"Wolvega",
+"Blokzijl"
+],
+"burenkm": {
+"Oldemarkt": 4,
+"Kalenberg": 4,
+"Kuinre": 6,
+"Luttelgeest": 8,
+"Wolvega": 9,
+"Blokzijl": 10
+},
+"nabij": "Zwolle",
+"km": 35
+},
+{
+"naam": "Kalenberg",
+"slug": "kalenberg",
+"prov": "Overijssel",
+"gem": "Steenwijkerland",
+"net": "0561",
+"lat": 52.7763,
+"lon": 5.956,
+"n": 1,
+"wijken": [],
+"pc": [
+"8377"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ossenzijl",
+"Oldemarkt",
+"Blokzijl",
+"Luttelgeest",
+"Kuinre",
+"Steenwijkerwold"
+],
+"burenkm": {
+"Ossenzijl": 4,
+"Oldemarkt": 5,
+"Blokzijl": 6,
+"Luttelgeest": 8,
+"Kuinre": 8,
+"Steenwijkerwold": 8
+},
+"nabij": "Zwolle",
+"km": 30
 }
 ]

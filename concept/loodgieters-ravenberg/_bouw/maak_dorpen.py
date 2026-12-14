@@ -28,7 +28,7 @@ for p in nieuw:
 for p in nieuw:
     if p['naam'] == 'Weurt': p['gem'] = 'Beuningen'
     if p['naam'] == 'Ulvenhout': p['gem'] = 'Breda'   # postcode loopt door in Alphen-Chaam
-    p['gem'] = {'Hekendorp': 'Oudewater', 'Oud-Zuilen': 'Stichtse Vecht', 'Leimuiden': 'Kaag en Braassem'}.get(p['naam'], p['gem'])   # middelpunt van de postcode valt net in Nijmegen
+    p['gem'] = {'Hekendorp': 'Oudewater', 'Oud-Zuilen': 'Stichtse Vecht', 'Leimuiden': 'Kaag en Braassem', 'Kloosterhaar': 'Hardenberg'}.get(p['naam'], p['gem'])   # middelpunt van de postcode valt net in Nijmegen
 json.dump(nieuw, open(os.path.join(HIER, 'dorpen.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 print(len(nieuw), 'dorpen;', sorted({p['gem'] for p in nieuw}))
 for p in nieuw[:3]: print(json.dumps(p, ensure_ascii=False)[:300])
