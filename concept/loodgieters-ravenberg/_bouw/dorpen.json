@@ -2101,17 +2101,17 @@
 "Eck en Wiel",
 "Ingen",
 "Ommeren",
-"Zoelen",
-"Wijk bij Duurstede",
-"Ravenswaaij"
+"Amerongen",
+"Leersum",
+"Zoelen"
 ],
 "burenkm": {
 "Eck en Wiel": 3,
 "Ingen": 5,
 "Ommeren": 5,
-"Zoelen": 6,
-"Wijk bij Duurstede": 6,
-"Ravenswaaij": 7
+"Amerongen": 5,
+"Leersum": 6,
+"Zoelen": 6
 },
 "nabij": "Amersfoort",
 "km": 23
@@ -2135,17 +2135,17 @@
 "Ingen",
 "Maurik",
 "Ommeren",
+"Amerongen",
 "Lienden",
-"Echteld",
-"Zoelen"
+"Leersum"
 ],
 "burenkm": {
 "Ingen": 2,
 "Maurik": 3,
 "Ommeren": 4,
+"Amerongen": 4,
 "Lienden": 5,
-"Echteld": 7,
-"Zoelen": 7
+"Leersum": 5
 },
 "nabij": "Amersfoort",
 "km": 23
@@ -2170,16 +2170,16 @@
 "Eck en Wiel",
 "Lienden",
 "Maurik",
-"Echteld",
-"Rhenen"
+"Amerongen",
+"Echteld"
 ],
 "burenkm": {
 "Ommeren": 1,
 "Eck en Wiel": 2,
 "Lienden": 3,
 "Maurik": 5,
-"Echteld": 6,
-"Rhenen": 6
+"Amerongen": 5,
+"Echteld": 6
 },
 "nabij": "Amersfoort",
 "km": 24
@@ -2443,7 +2443,7 @@
 "Wijk bij Duurstede",
 "Beusichem",
 "Buren",
-"Erichem"
+"Cothen"
 ],
 "burenkm": {
 "Zoelmond": 2,
@@ -2451,7 +2451,7 @@
 "Wijk bij Duurstede": 3,
 "Beusichem": 3,
 "Buren": 5,
-"Erichem": 6
+"Cothen": 5
 },
 "nabij": "Utrecht",
 "km": 22
@@ -5340,7 +5340,7 @@
 "Stroe",
 "Putten",
 "Garderen",
-"Nijkerk"
+"Achterveld"
 ],
 "burenkm": {
 "Barneveld": 5,
@@ -5348,7 +5348,7 @@
 "Stroe": 6,
 "Putten": 6,
 "Garderen": 9,
-"Nijkerk": 9
+"Achterveld": 9
 },
 "nabij": "Amersfoort",
 "km": 15
@@ -5642,19 +5642,19 @@
 "zin": "",
 "buren": [
 "Ederveen",
+"Renswoude",
 "Ede",
 "Barneveld",
 "Wekerom",
-"Kootwijkerbroek",
-"Veenendaal"
+"Kootwijkerbroek"
 ],
 "burenkm": {
 "Ederveen": 4,
+"Renswoude": 6,
 "Ede": 6,
 "Barneveld": 6,
 "Wekerom": 7,
-"Kootwijkerbroek": 8,
-"Veenendaal": 8
+"Kootwijkerbroek": 8
 },
 "nabij": "Amersfoort",
 "km": 18
@@ -5675,20 +5675,20 @@
 "dorpen": [],
 "zin": "",
 "buren": [
+"Renswoude",
 "Lunteren",
 "Veenendaal",
 "Ede",
-"Scherpenzeel",
-"Barneveld",
-"Bennekom"
+"Overberg",
+"Scherpenzeel"
 ],
 "burenkm": {
+"Renswoude": 3,
 "Lunteren": 4,
 "Veenendaal": 5,
 "Ede": 6,
-"Scherpenzeel": 6,
-"Barneveld": 9,
-"Bennekom": 10
+"Overberg": 6,
+"Scherpenzeel": 6
 },
 "nabij": "Amersfoort",
 "km": 17
@@ -5982,19 +5982,19 @@
 "zin": "",
 "buren": [
 "Hoevelaken",
+"Hooglanderveen",
 "Nijkerk",
 "Amersfoort",
 "Hoogland",
-"Bunschoten-Spakenburg",
-"Leusden"
+"Achterveld"
 ],
 "burenkm": {
 "Hoevelaken": 3,
+"Hooglanderveen": 3,
 "Nijkerk": 3,
 "Amersfoort": 6,
 "Hoogland": 6,
-"Bunschoten-Spakenburg": 8,
-"Leusden": 9
+"Achterveld": 7
 },
 "nabij": "Amersfoort",
 "km": 6
@@ -6016,19 +6016,19 @@
 "zin": "",
 "buren": [
 "Nijkerkerveen",
+"Hooglanderveen",
+"Achterveld",
 "Amersfoort",
 "Nijkerk",
-"Hoogland",
-"Leusden",
-"Barneveld"
+"Hoogland"
 ],
 "burenkm": {
 "Nijkerkerveen": 3,
+"Hooglanderveen": 3,
+"Achterveld": 5,
 "Amersfoort": 5,
 "Nijkerk": 5,
-"Hoogland": 6,
-"Leusden": 6,
-"Barneveld": 9
+"Hoogland": 6
 },
 "nabij": "Amersfoort",
 "km": 5
@@ -18563,5 +18563,2389 @@
 },
 "nabij": "Maastricht",
 "km": 5
+},
+{
+"naam": "Abcoude",
+"slug": "abcoude",
+"prov": "Utrecht",
+"gem": "De Ronde Venen",
+"net": "0294",
+"lat": 52.2721,
+"lon": 4.9705,
+"n": 1,
+"wijken": [],
+"pc": [
+"1391"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Baambrugge",
+"Nigtevecht",
+"Vreeland",
+"Weesp",
+"Vinkeveen",
+"Duivendrecht"
+],
+"burenkm": {
+"Baambrugge": 3,
+"Nigtevecht": 4,
+"Vreeland": 6,
+"Weesp": 7,
+"Vinkeveen": 7,
+"Duivendrecht": 7
+},
+"nabij": "Amsterdam",
+"km": 13
+},
+{
+"naam": "Baambrugge",
+"slug": "baambrugge",
+"prov": "Utrecht",
+"gem": "De Ronde Venen",
+"net": "0294",
+"lat": 52.2462,
+"lon": 4.9886,
+"n": 1,
+"wijken": [],
+"pc": [
+"1396"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Abcoude",
+"Vreeland",
+"Nigtevecht",
+"Loenen aan de Vecht",
+"Vinkeveen",
+"Nieuwersluis"
+],
+"burenkm": {
+"Abcoude": 3,
+"Vreeland": 3,
+"Nigtevecht": 4,
+"Loenen aan de Vecht": 5,
+"Vinkeveen": 5,
+"Nieuwersluis": 6
+},
+"nabij": "Amsterdam",
+"km": 16
+},
+{
+"naam": "Hooglanderveen",
+"slug": "hooglanderveen",
+"prov": "Utrecht",
+"gem": "Amersfoort",
+"net": "033",
+"lat": 52.1894,
+"lon": 5.4284,
+"n": 1,
+"wijken": [],
+"pc": [
+"3829"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nijkerkerveen",
+"Hoevelaken",
+"Amersfoort",
+"Hoogland",
+"Nijkerk",
+"Bunschoten-Spakenburg"
+],
+"burenkm": {
+"Nijkerkerveen": 3,
+"Hoevelaken": 3,
+"Amersfoort": 3,
+"Hoogland": 4,
+"Nijkerk": 5,
+"Bunschoten-Spakenburg": 6
+},
+"nabij": "Amersfoort",
+"km": 3
+},
+{
+"naam": "Lage Vuursche",
+"slug": "lage-vuursche",
+"prov": "Utrecht",
+"gem": "Baarn",
+"net": "035",
+"lat": 52.1803,
+"lon": 5.2151,
+"n": 1,
+"wijken": [],
+"pc": [
+"3749"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Hollandsche Rading",
+"Maartensdijk",
+"Soest",
+"Den Dolder",
+"Baarn",
+"Bilthoven"
+],
+"burenkm": {
+"Hollandsche Rading": 2,
+"Maartensdijk": 4,
+"Soest": 5,
+"Den Dolder": 5,
+"Baarn": 5,
+"Bilthoven": 6
+},
+"nabij": "Amersfoort",
+"km": 12
+},
+{
+"naam": "Breukelen",
+"slug": "breukelen",
+"prov": "Utrecht",
+"gem": "Stichtse Vecht",
+"net": "0346",
+"lat": 52.171,
+"lon": 5.0013,
+"n": 1,
+"wijken": [],
+"pc": [
+"3621"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nieuwer-Ter-Aa",
+"Nieuwersluis",
+"Kockengen",
+"Loenen aan de Vecht",
+"Maarssen",
+"Haarzuilens"
+],
+"burenkm": {
+"Nieuwer-Ter-Aa": 3,
+"Nieuwersluis": 3,
+"Kockengen": 4,
+"Loenen aan de Vecht": 5,
+"Maarssen": 5,
+"Haarzuilens": 6
+},
+"nabij": "Utrecht",
+"km": 11
+},
+{
+"naam": "Nieuwer-Ter-Aa",
+"slug": "nieuwer-ter-aa",
+"prov": "Utrecht",
+"gem": "Stichtse Vecht",
+"net": "0294",
+"lat": 52.1909,
+"lon": 4.9819,
+"n": 1,
+"wijken": [],
+"pc": [
+"3626"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nieuwersluis",
+"Breukelen",
+"Loenen aan de Vecht",
+"Vinkeveen",
+"Kockengen",
+"Wilnis"
+],
+"burenkm": {
+"Nieuwersluis": 2,
+"Breukelen": 3,
+"Loenen aan de Vecht": 4,
+"Vinkeveen": 4,
+"Kockengen": 5,
+"Wilnis": 5
+},
+"nabij": "Utrecht",
+"km": 14
+},
+{
+"naam": "Kockengen",
+"slug": "kockengen",
+"prov": "Utrecht",
+"gem": "Stichtse Vecht",
+"net": "0346",
+"lat": 52.1483,
+"lon": 4.9506,
+"n": 1,
+"wijken": [],
+"pc": [
+"3628"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Breukelen",
+"Haarzuilens",
+"Nieuwer-Ter-Aa",
+"Kamerik",
+"Wilnis",
+"Maarssen"
+],
+"burenkm": {
+"Breukelen": 4,
+"Haarzuilens": 4,
+"Nieuwer-Ter-Aa": 5,
+"Kamerik": 6,
+"Wilnis": 6,
+"Maarssen": 6
+},
+"nabij": "Utrecht",
+"km": 12
+},
+{
+"naam": "Bunnik",
+"slug": "bunnik",
+"prov": "Utrecht",
+"gem": "Bunnik",
+"net": "030",
+"lat": 52.0665,
+"lon": 5.2008,
+"n": 1,
+"wijken": [],
+"pc": [
+"3981"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Odijk",
+"Zeist",
+"De Bilt",
+"Houten",
+"Werkhoven",
+"Driebergen-Rijsenburg"
+],
+"burenkm": {
+"Odijk": 3,
+"Zeist": 4,
+"De Bilt": 4,
+"Houten": 4,
+"Werkhoven": 6,
+"Driebergen-Rijsenburg": 6
+},
+"nabij": "Utrecht",
+"km": 7
+},
+{
+"naam": "Odijk",
+"slug": "odijk",
+"prov": "Utrecht",
+"gem": "Bunnik",
+"net": "030",
+"lat": 52.0521,
+"lon": 5.2356,
+"n": 1,
+"wijken": [],
+"pc": [
+"3984"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Bunnik",
+"Werkhoven",
+"Driebergen-Rijsenburg",
+"Zeist",
+"Houten",
+"'t Goy"
+],
+"burenkm": {
+"Bunnik": 3,
+"Werkhoven": 3,
+"Driebergen-Rijsenburg": 4,
+"Zeist": 4,
+"Houten": 5,
+"'t Goy": 6
+},
+"nabij": "Utrecht",
+"km": 10
+},
+{
+"naam": "Werkhoven",
+"slug": "werkhoven",
+"prov": "Utrecht",
+"gem": "Bunnik",
+"net": "0343",
+"lat": 52.0232,
+"lon": 5.2438,
+"n": 1,
+"wijken": [],
+"pc": [
+"3985"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"'t Goy",
+"Odijk",
+"Driebergen-Rijsenburg",
+"Schalkwijk",
+"Cothen",
+"Houten"
+],
+"burenkm": {
+"'t Goy": 3,
+"Odijk": 3,
+"Driebergen-Rijsenburg": 4,
+"Schalkwijk": 5,
+"Cothen": 5,
+"Houten": 5
+},
+"nabij": "Utrecht",
+"km": 12
+},
+{
+"naam": "Eemdijk",
+"slug": "eemdijk",
+"prov": "Utrecht",
+"gem": "Bunschoten",
+"net": "033",
+"lat": 52.2541,
+"lon": 5.3304,
+"n": 1,
+"wijken": [],
+"pc": [
+"3754"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Bunschoten-Spakenburg",
+"Eemnes",
+"Blaricum",
+"Baarn",
+"Huizen",
+"Laren"
+],
+"burenkm": {
+"Bunschoten-Spakenburg": 4,
+"Eemnes": 5,
+"Blaricum": 6,
+"Baarn": 6,
+"Huizen": 7,
+"Laren": 7
+},
+"nabij": "Amersfoort",
+"km": 10
+},
+{
+"naam": "Westbroek",
+"slug": "westbroek",
+"prov": "Utrecht",
+"gem": "De Bilt",
+"net": "0346",
+"lat": 52.1516,
+"lon": 5.128,
+"n": 1,
+"wijken": [],
+"pc": [
+"3615"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Maartensdijk",
+"Groenekan",
+"Oud-Zuilen",
+"Hollandsche Rading",
+"Bilthoven",
+"Maarssen"
+],
+"burenkm": {
+"Maartensdijk": 3,
+"Groenekan": 4,
+"Oud-Zuilen": 5,
+"Hollandsche Rading": 5,
+"Bilthoven": 6,
+"Maarssen": 6
+},
+"nabij": "Utrecht",
+"km": 7
+},
+{
+"naam": "Groenekan",
+"slug": "groenekan",
+"prov": "Utrecht",
+"gem": "De Bilt",
+"net": "0346",
+"lat": 52.1235,
+"lon": 5.1527,
+"n": 1,
+"wijken": [],
+"pc": [
+"3737"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"De Bilt",
+"Westbroek",
+"Bilthoven",
+"Maartensdijk",
+"Utrecht",
+"Oud-Zuilen"
+],
+"burenkm": {
+"De Bilt": 3,
+"Westbroek": 4,
+"Bilthoven": 4,
+"Maartensdijk": 4,
+"Utrecht": 5,
+"Oud-Zuilen": 6
+},
+"nabij": "Utrecht",
+"km": 5
+},
+{
+"naam": "Maartensdijk",
+"slug": "maartensdijk",
+"prov": "Utrecht",
+"gem": "De Bilt",
+"net": "0346",
+"lat": 52.1595,
+"lon": 5.167,
+"n": 1,
+"wijken": [],
+"pc": [
+"3738"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Hollandsche Rading",
+"Westbroek",
+"Lage Vuursche",
+"Bilthoven",
+"Groenekan",
+"Den Dolder"
+],
+"burenkm": {
+"Hollandsche Rading": 2,
+"Westbroek": 3,
+"Lage Vuursche": 4,
+"Bilthoven": 4,
+"Groenekan": 4,
+"Den Dolder": 6
+},
+"nabij": "Utrecht",
+"km": 8
+},
+{
+"naam": "Hollandsche Rading",
+"slug": "hollandsche-rading",
+"prov": "Utrecht",
+"gem": "De Bilt",
+"net": "035",
+"lat": 52.1771,
+"lon": 5.1854,
+"n": 1,
+"wijken": [],
+"pc": [
+"3739"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Lage Vuursche",
+"Maartensdijk",
+"Westbroek",
+"Bilthoven",
+"Hilversum",
+"Den Dolder"
+],
+"burenkm": {
+"Lage Vuursche": 2,
+"Maartensdijk": 2,
+"Westbroek": 5,
+"Bilthoven": 5,
+"Hilversum": 6,
+"Den Dolder": 6
+},
+"nabij": "Utrecht",
+"km": 11
+},
+{
+"naam": "Mijdrecht",
+"slug": "mijdrecht",
+"prov": "Utrecht",
+"gem": "De Ronde Venen",
+"net": "0297",
+"lat": 52.2076,
+"lon": 4.8544,
+"n": 3,
+"wijken": [],
+"pc": [
+"3641",
+"3642",
+"3643"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Waverveen",
+"Wilnis",
+"Uithoorn",
+"Vinkeveen",
+"Aalsmeer",
+"Nieuwer-Ter-Aa"
+],
+"burenkm": {
+"Waverveen": 3,
+"Wilnis": 4,
+"Uithoorn": 4,
+"Vinkeveen": 6,
+"Aalsmeer": 9,
+"Nieuwer-Ter-Aa": 9
+},
+"nabij": "Amsterdam",
+"km": 18
+},
+{
+"naam": "Vinkeveen",
+"slug": "vinkeveen",
+"prov": "Utrecht",
+"gem": "De Ronde Venen",
+"net": "0297",
+"lat": 52.2151,
+"lon": 4.9348,
+"n": 1,
+"wijken": [],
+"pc": [
+"3645"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Waverveen",
+"Wilnis",
+"Nieuwer-Ter-Aa",
+"Baambrugge",
+"Nieuwersluis",
+"Mijdrecht"
+],
+"burenkm": {
+"Waverveen": 3,
+"Wilnis": 3,
+"Nieuwer-Ter-Aa": 4,
+"Baambrugge": 5,
+"Nieuwersluis": 5,
+"Mijdrecht": 6
+},
+"nabij": "Amsterdam",
+"km": 18
+},
+{
+"naam": "Waverveen",
+"slug": "waverveen",
+"prov": "Utrecht",
+"gem": "De Ronde Venen",
+"net": "0297",
+"lat": 52.2211,
+"lon": 4.8988,
+"n": 1,
+"wijken": [],
+"pc": [
+"3646"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Vinkeveen",
+"Wilnis",
+"Mijdrecht",
+"Uithoorn",
+"Nieuwer-Ter-Aa",
+"Baambrugge"
+],
+"burenkm": {
+"Vinkeveen": 3,
+"Wilnis": 3,
+"Mijdrecht": 3,
+"Uithoorn": 6,
+"Nieuwer-Ter-Aa": 7,
+"Baambrugge": 7
+},
+"nabij": "Amsterdam",
+"km": 17
+},
+{
+"naam": "Wilnis",
+"slug": "wilnis",
+"prov": "Utrecht",
+"gem": "De Ronde Venen",
+"net": "0297",
+"lat": 52.1956,
+"lon": 4.9042,
+"n": 1,
+"wijken": [],
+"pc": [
+"3648"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Waverveen",
+"Vinkeveen",
+"Mijdrecht",
+"Nieuwer-Ter-Aa",
+"Kockengen",
+"Nieuwersluis"
+],
+"burenkm": {
+"Waverveen": 3,
+"Vinkeveen": 3,
+"Mijdrecht": 4,
+"Nieuwer-Ter-Aa": 5,
+"Kockengen": 6,
+"Nieuwersluis": 7
+},
+"nabij": "Utrecht",
+"km": 18
+},
+{
+"naam": "'t Goy",
+"slug": "t-goy",
+"prov": "Utrecht",
+"gem": "Houten",
+"net": "030",
+"lat": 52.0016,
+"lon": 5.2219,
+"n": 1,
+"wijken": [],
+"pc": [
+"3997"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Schalkwijk",
+"Werkhoven",
+"Houten",
+"Odijk",
+"Culemborg",
+"Cothen"
+],
+"burenkm": {
+"Schalkwijk": 2,
+"Werkhoven": 3,
+"Houten": 5,
+"Odijk": 6,
+"Culemborg": 6,
+"Cothen": 6
+},
+"nabij": "Utrecht",
+"km": 13
+},
+{
+"naam": "Schalkwijk",
+"slug": "schalkwijk",
+"prov": "Utrecht",
+"gem": "Houten",
+"net": "030",
+"lat": 51.9952,
+"lon": 5.1878,
+"n": 1,
+"wijken": [],
+"pc": [
+"3998"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"'t Goy",
+"Tull en 't Waal",
+"Everdingen",
+"Houten",
+"Hagestein",
+"Werkhoven"
+],
+"burenkm": {
+"'t Goy": 2,
+"Tull en 't Waal": 4,
+"Everdingen": 4,
+"Houten": 5,
+"Hagestein": 5,
+"Werkhoven": 5
+},
+"nabij": "Utrecht",
+"km": 12
+},
+{
+"naam": "Tull en 't Waal",
+"slug": "tull-en-t-waal",
+"prov": "Utrecht",
+"gem": "Houten",
+"net": "030",
+"lat": 52.0014,
+"lon": 5.1336,
+"n": 1,
+"wijken": [],
+"pc": [
+"3999"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Hagestein",
+"Schalkwijk",
+"Vianen",
+"Houten",
+"Everdingen",
+"Nieuwegein"
+],
+"burenkm": {
+"Hagestein": 2,
+"Schalkwijk": 4,
+"Vianen": 4,
+"Houten": 4,
+"Everdingen": 4,
+"Nieuwegein": 4
+},
+"nabij": "Utrecht",
+"km": 10
+},
+{
+"naam": "Achterveld",
+"slug": "achterveld",
+"prov": "Utrecht",
+"gem": "Leusden",
+"net": "03425",
+"lat": 52.1367,
+"lon": 5.4965,
+"n": 1,
+"wijken": [],
+"pc": [
+"3791"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Hoevelaken",
+"Leusden",
+"Barneveld",
+"Scherpenzeel",
+"Nijkerkerveen",
+"Renswoude"
+],
+"burenkm": {
+"Hoevelaken": 5,
+"Leusden": 5,
+"Barneveld": 6,
+"Scherpenzeel": 6,
+"Nijkerkerveen": 7,
+"Renswoude": 7
+},
+"nabij": "Amersfoort",
+"km": 8
+},
+{
+"naam": "Nigtevecht",
+"slug": "nigtevecht",
+"prov": "Utrecht",
+"gem": "Stichtse Vecht",
+"net": "0294",
+"lat": 52.2739,
+"lon": 5.0286,
+"n": 1,
+"wijken": [],
+"pc": [
+"1393"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Weesp",
+"Abcoude",
+"Baambrugge",
+"Vreeland",
+"Muiden",
+"Loenen aan de Vecht"
+],
+"burenkm": {
+"Weesp": 4,
+"Abcoude": 4,
+"Baambrugge": 4,
+"Vreeland": 5,
+"Muiden": 7,
+"Loenen aan de Vecht": 7
+},
+"nabij": "Amsterdam",
+"km": 15
+},
+{
+"naam": "Nieuwersluis",
+"slug": "nieuwersluis",
+"prov": "Utrecht",
+"gem": "Stichtse Vecht",
+"net": "0294",
+"lat": 52.1964,
+"lon": 5.0072,
+"n": 1,
+"wijken": [],
+"pc": [
+"3631"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nieuwer-Ter-Aa",
+"Loenen aan de Vecht",
+"Breukelen",
+"Vreeland",
+"Vinkeveen",
+"Baambrugge"
+],
+"burenkm": {
+"Nieuwer-Ter-Aa": 2,
+"Loenen aan de Vecht": 2,
+"Breukelen": 3,
+"Vreeland": 4,
+"Vinkeveen": 5,
+"Baambrugge": 6
+},
+"nabij": "Utrecht",
+"km": 13
+},
+{
+"naam": "Loenen aan de Vecht",
+"slug": "loenen-aan-de-vecht",
+"prov": "Utrecht",
+"gem": "Stichtse Vecht",
+"net": "0294",
+"lat": 52.211,
+"lon": 5.0232,
+"n": 1,
+"wijken": [],
+"pc": [
+"3632"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nieuwersluis",
+"Vreeland",
+"Nieuwer-Ter-Aa",
+"Baambrugge",
+"Breukelen",
+"Vinkeveen"
+],
+"burenkm": {
+"Nieuwersluis": 2,
+"Vreeland": 2,
+"Nieuwer-Ter-Aa": 4,
+"Baambrugge": 5,
+"Breukelen": 5,
+"Vinkeveen": 6
+},
+"nabij": "Utrecht",
+"km": 14
+},
+{
+"naam": "Vreeland",
+"slug": "vreeland",
+"prov": "Utrecht",
+"gem": "Stichtse Vecht",
+"net": "0294",
+"lat": 52.2304,
+"lon": 5.0284,
+"n": 1,
+"wijken": [],
+"pc": [
+"3633"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Loenen aan de Vecht",
+"Baambrugge",
+"Nieuwersluis",
+"Nigtevecht",
+"Nieuwer-Ter-Aa",
+"Abcoude"
+],
+"burenkm": {
+"Loenen aan de Vecht": 2,
+"Baambrugge": 3,
+"Nieuwersluis": 4,
+"Nigtevecht": 5,
+"Nieuwer-Ter-Aa": 5,
+"Abcoude": 6
+},
+"nabij": "Utrecht",
+"km": 16
+},
+{
+"naam": "Benschop",
+"slug": "benschop",
+"prov": "Utrecht",
+"gem": "Lopik",
+"net": "0348",
+"lat": 52.0074,
+"lon": 4.9804,
+"n": 1,
+"wijken": [],
+"pc": [
+"3405"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Montfoort",
+"IJsselstein",
+"Jaarsveld",
+"Lopik",
+"Linschoten",
+"Vianen"
+],
+"burenkm": {
+"Montfoort": 4,
+"IJsselstein": 4,
+"Jaarsveld": 4,
+"Lopik": 4,
+"Linschoten": 7,
+"Vianen": 8
+},
+"nabij": "Utrecht",
+"km": 13
+},
+{
+"naam": "Lopik",
+"slug": "lopik",
+"prov": "Utrecht",
+"gem": "Lopik",
+"net": "0348",
+"lat": 51.9749,
+"lon": 4.9451,
+"n": 1,
+"wijken": [],
+"pc": [
+"3411"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Jaarsveld",
+"Benschop",
+"Polsbroek",
+"Montfoort",
+"Schoonhoven",
+"Oudewater"
+],
+"burenkm": {
+"Jaarsveld": 2,
+"Benschop": 4,
+"Polsbroek": 6,
+"Montfoort": 7,
+"Schoonhoven": 7,
+"Oudewater": 8
+},
+"nabij": "Utrecht",
+"km": 17
+},
+{
+"naam": "Jaarsveld",
+"slug": "jaarsveld",
+"prov": "Utrecht",
+"gem": "Lopik",
+"net": "0348",
+"lat": 51.9695,
+"lon": 4.9775,
+"n": 1,
+"wijken": [],
+"pc": [
+"3413"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Lopik",
+"Benschop",
+"IJsselstein",
+"Vianen",
+"Montfoort",
+"Polsbroek"
+],
+"burenkm": {
+"Lopik": 2,
+"Benschop": 4,
+"IJsselstein": 7,
+"Vianen": 7,
+"Montfoort": 8,
+"Polsbroek": 9
+},
+"nabij": "Utrecht",
+"km": 16
+},
+{
+"naam": "Polsbroek",
+"slug": "polsbroek",
+"prov": "Utrecht",
+"gem": "Lopik",
+"net": "0182",
+"lat": 51.9765,
+"lon": 4.8509,
+"n": 1,
+"wijken": [],
+"pc": [
+"3415"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Schoonhoven",
+"Hekendorp",
+"Oudewater",
+"Lopik",
+"Jaarsveld",
+"Benschop"
+],
+"burenkm": {
+"Schoonhoven": 3,
+"Hekendorp": 5,
+"Oudewater": 5,
+"Lopik": 6,
+"Jaarsveld": 9,
+"Benschop": 10
+},
+"nabij": "Utrecht",
+"km": 22
+},
+{
+"naam": "Oud-Zuilen",
+"slug": "oud-zuilen",
+"prov": "Utrecht",
+"gem": "Stichtse Vecht",
+"net": "030",
+"lat": 52.128,
+"lon": 5.0703,
+"n": 1,
+"wijken": [],
+"pc": [
+"3611"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Maarssen",
+"Utrecht",
+"Westbroek",
+"Haarzuilens",
+"Vleuten",
+"Groenekan"
+],
+"burenkm": {
+"Maarssen": 2,
+"Utrecht": 5,
+"Westbroek": 5,
+"Haarzuilens": 5,
+"Vleuten": 5,
+"Groenekan": 6
+},
+"nabij": "Utrecht",
+"km": 5
+},
+{
+"naam": "Montfoort",
+"slug": "montfoort",
+"prov": "Utrecht",
+"gem": "Montfoort",
+"net": "0348",
+"lat": 52.0362,
+"lon": 4.9519,
+"n": 1,
+"wijken": [],
+"pc": [
+"3417"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Benschop",
+"Linschoten",
+"IJsselstein",
+"Harmelen",
+"Oudewater",
+"Lopik"
+],
+"burenkm": {
+"Benschop": 4,
+"Linschoten": 4,
+"IJsselstein": 6,
+"Harmelen": 6,
+"Oudewater": 6,
+"Lopik": 7
+},
+"nabij": "Utrecht",
+"km": 12
+},
+{
+"naam": "Linschoten",
+"slug": "linschoten",
+"prov": "Utrecht",
+"gem": "Montfoort",
+"net": "0348",
+"lat": 52.0613,
+"lon": 4.915,
+"n": 1,
+"wijken": [],
+"pc": [
+"3461"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Woerden",
+"Montfoort",
+"Harmelen",
+"Oudewater",
+"Kamerik",
+"Zegveld"
+],
+"burenkm": {
+"Woerden": 4,
+"Montfoort": 4,
+"Harmelen": 4,
+"Oudewater": 5,
+"Kamerik": 6,
+"Zegveld": 7
+},
+"nabij": "Utrecht",
+"km": 14
+},
+{
+"naam": "Oudewater",
+"slug": "oudewater",
+"prov": "Utrecht",
+"gem": "Oudewater",
+"net": "0348",
+"lat": 52.0242,
+"lon": 4.8684,
+"n": 1,
+"wijken": [],
+"pc": [
+"3421"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Hekendorp",
+"Linschoten",
+"Polsbroek",
+"Montfoort",
+"Woerden",
+"Lopik"
+],
+"burenkm": {
+"Hekendorp": 4,
+"Linschoten": 5,
+"Polsbroek": 5,
+"Montfoort": 6,
+"Woerden": 7,
+"Lopik": 8
+},
+"nabij": "Utrecht",
+"km": 18
+},
+{
+"naam": "Hekendorp",
+"slug": "hekendorp",
+"prov": "Utrecht",
+"gem": "Oudewater",
+"net": "0182",
+"lat": 52.015,
+"lon": 4.8101,
+"n": 1,
+"wijken": [],
+"pc": [
+"3467"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Oudewater",
+"Polsbroek",
+"Gouda",
+"Schoonhoven",
+"Linschoten",
+"Woerden"
+],
+"burenkm": {
+"Oudewater": 4,
+"Polsbroek": 5,
+"Gouda": 7,
+"Schoonhoven": 7,
+"Linschoten": 9,
+"Woerden": 10
+},
+"nabij": "Zoetermeer",
+"km": 22
+},
+{
+"naam": "Renswoude",
+"slug": "renswoude",
+"prov": "Utrecht",
+"gem": "Renswoude",
+"net": "0318",
+"lat": 52.0747,
+"lon": 5.5382,
+"n": 1,
+"wijken": [],
+"pc": [
+"3927"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ederveen",
+"Scherpenzeel",
+"Overberg",
+"Lunteren",
+"Veenendaal",
+"Achterveld"
+],
+"burenkm": {
+"Ederveen": 3,
+"Scherpenzeel": 3,
+"Overberg": 5,
+"Lunteren": 6,
+"Veenendaal": 6,
+"Achterveld": 7
+},
+"nabij": "Amersfoort",
+"km": 15
+},
+{
+"naam": "Soesterberg",
+"slug": "soesterberg",
+"prov": "Utrecht",
+"gem": "Soest",
+"net": "0346",
+"lat": 52.1211,
+"lon": 5.2853,
+"n": 1,
+"wijken": [],
+"pc": [
+"3769"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Huis ter Heide",
+"Bosch en Duin",
+"Den Dolder",
+"Zeist",
+"Austerlitz",
+"Bilthoven"
+],
+"burenkm": {
+"Huis ter Heide": 2,
+"Bosch en Duin": 3,
+"Den Dolder": 4,
+"Zeist": 5,
+"Austerlitz": 5,
+"Bilthoven": 6
+},
+"nabij": "Amersfoort",
+"km": 9
+},
+{
+"naam": "Vleuten",
+"slug": "vleuten",
+"prov": "Utrecht",
+"gem": "Utrecht",
+"net": "030",
+"lat": 52.1009,
+"lon": 5.0092,
+"n": 2,
+"wijken": [],
+"pc": [
+"3451",
+"3452"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Haarzuilens",
+"De Meern",
+"Harmelen",
+"Maarssen",
+"Oud-Zuilen",
+"Kockengen"
+],
+"burenkm": {
+"Haarzuilens": 2,
+"De Meern": 2,
+"Harmelen": 3,
+"Maarssen": 4,
+"Oud-Zuilen": 5,
+"Kockengen": 7
+},
+"nabij": "Utrecht",
+"km": 7
+},
+{
+"naam": "De Meern",
+"slug": "de-meern",
+"prov": "Utrecht",
+"gem": "Utrecht",
+"net": "030",
+"lat": 52.0804,
+"lon": 5.0236,
+"n": 2,
+"wijken": [],
+"pc": [
+"3453",
+"3454"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Vleuten",
+"Harmelen",
+"Haarzuilens",
+"Utrecht",
+"Oud-Zuilen",
+"Maarssen"
+],
+"burenkm": {
+"Vleuten": 2,
+"Harmelen": 4,
+"Haarzuilens": 5,
+"Utrecht": 6,
+"Oud-Zuilen": 6,
+"Maarssen": 6
+},
+"nabij": "Utrecht",
+"km": 6
+},
+{
+"naam": "Haarzuilens",
+"slug": "haarzuilens",
+"prov": "Utrecht",
+"gem": "Utrecht",
+"net": "030",
+"lat": 52.1211,
+"lon": 4.9981,
+"n": 1,
+"wijken": [],
+"pc": [
+"3455"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Vleuten",
+"Maarssen",
+"Harmelen",
+"Kockengen",
+"De Meern",
+"Oud-Zuilen"
+],
+"burenkm": {
+"Vleuten": 2,
+"Maarssen": 3,
+"Harmelen": 4,
+"Kockengen": 4,
+"De Meern": 5,
+"Oud-Zuilen": 5
+},
+"nabij": "Utrecht",
+"km": 8
+},
+{
+"naam": "Doorn",
+"slug": "doorn",
+"prov": "Utrecht",
+"gem": "Utrechtse Heuvelrug",
+"net": "0343",
+"lat": 52.0347,
+"lon": 5.3457,
+"n": 1,
+"wijken": [],
+"pc": [
+"3941"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Langbroek",
+"Maarn",
+"Driebergen-Rijsenburg",
+"Cothen",
+"Maarsbergen",
+"Austerlitz"
+],
+"burenkm": {
+"Langbroek": 3,
+"Maarn": 4,
+"Driebergen-Rijsenburg": 4,
+"Cothen": 5,
+"Maarsbergen": 5,
+"Austerlitz": 5
+},
+"nabij": "Amersfoort",
+"km": 15
+},
+{
+"naam": "Maarn",
+"slug": "maarn",
+"prov": "Utrecht",
+"gem": "Utrechtse Heuvelrug",
+"net": "0343",
+"lat": 52.0655,
+"lon": 5.3769,
+"n": 1,
+"wijken": [],
+"pc": [
+"3951"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Maarsbergen",
+"Woudenberg",
+"Doorn",
+"Austerlitz",
+"Driebergen-Rijsenburg",
+"Langbroek"
+],
+"burenkm": {
+"Maarsbergen": 2,
+"Woudenberg": 4,
+"Doorn": 4,
+"Austerlitz": 4,
+"Driebergen-Rijsenburg": 6,
+"Langbroek": 7
+},
+"nabij": "Amersfoort",
+"km": 12
+},
+{
+"naam": "Maarsbergen",
+"slug": "maarsbergen",
+"prov": "Utrecht",
+"gem": "Utrechtse Heuvelrug",
+"net": "0343",
+"lat": 52.0581,
+"lon": 5.4054,
+"n": 1,
+"wijken": [],
+"pc": [
+"3953"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Maarn",
+"Woudenberg",
+"Doorn",
+"Leersum",
+"Scherpenzeel",
+"Austerlitz"
+],
+"burenkm": {
+"Maarn": 2,
+"Woudenberg": 3,
+"Doorn": 5,
+"Leersum": 5,
+"Scherpenzeel": 6,
+"Austerlitz": 7
+},
+"nabij": "Amersfoort",
+"km": 12
+},
+{
+"naam": "Leersum",
+"slug": "leersum",
+"prov": "Utrecht",
+"gem": "Utrechtse Heuvelrug",
+"net": "0343",
+"lat": 52.0121,
+"lon": 5.4295,
+"n": 1,
+"wijken": [],
+"pc": [
+"3956"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Amerongen",
+"Eck en Wiel",
+"Maarsbergen",
+"Overberg",
+"Maurik",
+"Doorn"
+],
+"burenkm": {
+"Amerongen": 2,
+"Eck en Wiel": 5,
+"Maarsbergen": 5,
+"Overberg": 6,
+"Maurik": 6,
+"Doorn": 6
+},
+"nabij": "Amersfoort",
+"km": 18
+},
+{
+"naam": "Amerongen",
+"slug": "amerongen",
+"prov": "Utrecht",
+"gem": "Utrechtse Heuvelrug",
+"net": "0343",
+"lat": 52.0026,
+"lon": 5.4605,
+"n": 1,
+"wijken": [],
+"pc": [
+"3958"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Leersum",
+"Eck en Wiel",
+"Overberg",
+"Ingen",
+"Maurik",
+"Ommeren"
+],
+"burenkm": {
+"Leersum": 2,
+"Eck en Wiel": 4,
+"Overberg": 5,
+"Ingen": 5,
+"Maurik": 5,
+"Ommeren": 6
+},
+"nabij": "Amersfoort",
+"km": 19
+},
+{
+"naam": "Overberg",
+"slug": "overberg",
+"prov": "Utrecht",
+"gem": "Utrechtse Heuvelrug",
+"net": "0343",
+"lat": 52.0395,
+"lon": 5.4982,
+"n": 1,
+"wijken": [],
+"pc": [
+"3959"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Veenendaal",
+"Scherpenzeel",
+"Renswoude",
+"Amerongen",
+"Leersum",
+"Ederveen"
+],
+"burenkm": {
+"Veenendaal": 4,
+"Scherpenzeel": 4,
+"Renswoude": 5,
+"Amerongen": 5,
+"Leersum": 6,
+"Ederveen": 6
+},
+"nabij": "Amersfoort",
+"km": 16
+},
+{
+"naam": "Everdingen",
+"slug": "everdingen",
+"prov": "Utrecht",
+"gem": "Vijfheerenlanden",
+"net": "0347",
+"lat": 51.9652,
+"lon": 5.1557,
+"n": 1,
+"wijken": [],
+"pc": [
+"4121"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Zijderveld",
+"Hagestein",
+"Schalkwijk",
+"Tull en 't Waal",
+"Culemborg",
+"Vianen"
+],
+"burenkm": {
+"Zijderveld": 3,
+"Hagestein": 3,
+"Schalkwijk": 4,
+"Tull en 't Waal": 4,
+"Culemborg": 4,
+"Vianen": 5
+},
+"nabij": "Utrecht",
+"km": 15
+},
+{
+"naam": "Zijderveld",
+"slug": "zijderveld",
+"prov": "Utrecht",
+"gem": "Vijfheerenlanden",
+"net": "0345",
+"lat": 51.9434,
+"lon": 5.139,
+"n": 1,
+"wijken": [],
+"pc": [
+"4122"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Everdingen",
+"Hagestein",
+"Culemborg",
+"Vianen",
+"Tull en 't Waal",
+"Schalkwijk"
+],
+"burenkm": {
+"Everdingen": 3,
+"Hagestein": 4,
+"Culemborg": 5,
+"Vianen": 6,
+"Tull en 't Waal": 6,
+"Schalkwijk": 7
+},
+"nabij": "Utrecht",
+"km": 17
+},
+{
+"naam": "Hagestein",
+"slug": "hagestein",
+"prov": "Utrecht",
+"gem": "Vijfheerenlanden",
+"net": "0347",
+"lat": 51.9807,
+"lon": 5.1223,
+"n": 1,
+"wijken": [],
+"pc": [
+"4124"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Tull en 't Waal",
+"Vianen",
+"Everdingen",
+"Zijderveld",
+"Schalkwijk",
+"Nieuwegein"
+],
+"burenkm": {
+"Tull en 't Waal": 2,
+"Vianen": 3,
+"Everdingen": 3,
+"Zijderveld": 4,
+"Schalkwijk": 5,
+"Nieuwegein": 6
+},
+"nabij": "Utrecht",
+"km": 13
+},
+{
+"naam": "Cothen",
+"slug": "cothen",
+"prov": "Utrecht",
+"gem": "Wijk bij Duurstede",
+"net": "0343",
+"lat": 51.9982,
+"lon": 5.308,
+"n": 1,
+"wijken": [],
+"pc": [
+"3945"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Langbroek",
+"Wijk bij Duurstede",
+"Doorn",
+"Werkhoven",
+"Ravenswaaij",
+"Beusichem"
+],
+"burenkm": {
+"Langbroek": 2,
+"Wijk bij Duurstede": 3,
+"Doorn": 5,
+"Werkhoven": 5,
+"Ravenswaaij": 5,
+"Beusichem": 6
+},
+"nabij": "Utrecht",
+"km": 17
+},
+{
+"naam": "Langbroek",
+"slug": "langbroek",
+"prov": "Utrecht",
+"gem": "Wijk bij Duurstede",
+"net": "0343",
+"lat": 52.012,
+"lon": 5.3269,
+"n": 1,
+"wijken": [],
+"pc": [
+"3947"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Cothen",
+"Doorn",
+"Wijk bij Duurstede",
+"Driebergen-Rijsenburg",
+"Werkhoven",
+"Ravenswaaij"
+],
+"burenkm": {
+"Cothen": 2,
+"Doorn": 3,
+"Wijk bij Duurstede": 4,
+"Driebergen-Rijsenburg": 5,
+"Werkhoven": 6,
+"Ravenswaaij": 7
+},
+"nabij": "Utrecht",
+"km": 18
+},
+{
+"naam": "Kamerik",
+"slug": "kamerik",
+"prov": "Utrecht",
+"gem": "Woerden",
+"net": "0348",
+"lat": 52.1114,
+"lon": 4.8951,
+"n": 1,
+"wijken": [],
+"pc": [
+"3471"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Woerden",
+"Zegveld",
+"Harmelen",
+"Kockengen",
+"Linschoten",
+"Haarzuilens"
+],
+"burenkm": {
+"Woerden": 3,
+"Zegveld": 3,
+"Harmelen": 5,
+"Kockengen": 6,
+"Linschoten": 6,
+"Haarzuilens": 7
+},
+"nabij": "Utrecht",
+"km": 15
+},
+{
+"naam": "Zegveld",
+"slug": "zegveld",
+"prov": "Utrecht",
+"gem": "Woerden",
+"net": "0348",
+"lat": 52.1117,
+"lon": 4.844,
+"n": 1,
+"wijken": [],
+"pc": [
+"3474"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kamerik",
+"Woerden",
+"Linschoten",
+"Kockengen",
+"Harmelen",
+"Oudewater"
+],
+"burenkm": {
+"Kamerik": 3,
+"Woerden": 4,
+"Linschoten": 7,
+"Kockengen": 8,
+"Harmelen": 9,
+"Oudewater": 10
+},
+"nabij": "Utrecht",
+"km": 18
+},
+{
+"naam": "Harmelen",
+"slug": "harmelen",
+"prov": "Utrecht",
+"gem": "Woerden",
+"net": "0348",
+"lat": 52.0882,
+"lon": 4.9633,
+"n": 1,
+"wijken": [],
+"pc": [
+"3481"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Vleuten",
+"De Meern",
+"Haarzuilens",
+"Linschoten",
+"Woerden",
+"Kamerik"
+],
+"burenkm": {
+"Vleuten": 3,
+"De Meern": 4,
+"Haarzuilens": 4,
+"Linschoten": 4,
+"Woerden": 5,
+"Kamerik": 5
+},
+"nabij": "Utrecht",
+"km": 10
+},
+{
+"naam": "Woudenberg",
+"slug": "woudenberg",
+"prov": "Utrecht",
+"gem": "Woudenberg",
+"net": "033",
+"lat": 52.0822,
+"lon": 5.4266,
+"n": 1,
+"wijken": [],
+"pc": [
+"3931"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Maarsbergen",
+"Maarn",
+"Scherpenzeel",
+"Leusden",
+"Overberg",
+"Doorn"
+],
+"burenkm": {
+"Maarsbergen": 3,
+"Maarn": 4,
+"Scherpenzeel": 4,
+"Leusden": 4,
+"Overberg": 7,
+"Doorn": 8
+},
+"nabij": "Amersfoort",
+"km": 10
+},
+{
+"naam": "Austerlitz",
+"slug": "austerlitz",
+"prov": "Utrecht",
+"gem": "Zeist",
+"net": "0343",
+"lat": 52.0787,
+"lon": 5.3148,
+"n": 1,
+"wijken": [],
+"pc": [
+"3711"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Driebergen-Rijsenburg",
+"Maarn",
+"Soesterberg",
+"Zeist",
+"Doorn",
+"Huis ter Heide"
+],
+"burenkm": {
+"Driebergen-Rijsenburg": 4,
+"Maarn": 4,
+"Soesterberg": 5,
+"Zeist": 5,
+"Doorn": 5,
+"Huis ter Heide": 6
+},
+"nabij": "Amersfoort",
+"km": 11
+},
+{
+"naam": "Huis ter Heide",
+"slug": "huis-ter-heide",
+"prov": "Utrecht",
+"gem": "Zeist",
+"net": "030",
+"lat": 52.1119,
+"lon": 5.2539,
+"n": 1,
+"wijken": [],
+"pc": [
+"3712"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Bosch en Duin",
+"Soesterberg",
+"Zeist",
+"Den Dolder",
+"Bilthoven",
+"De Bilt"
+],
+"burenkm": {
+"Bosch en Duin": 1,
+"Soesterberg": 2,
+"Zeist": 3,
+"Den Dolder": 3,
+"Bilthoven": 4,
+"De Bilt": 5
+},
+"nabij": "Utrecht",
+"km": 10
+},
+{
+"naam": "Den Dolder",
+"slug": "den-dolder",
+"prov": "Utrecht",
+"gem": "Zeist",
+"net": "030",
+"lat": 52.1391,
+"lon": 5.2428,
+"n": 1,
+"wijken": [],
+"pc": [
+"3734"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Bosch en Duin",
+"Bilthoven",
+"Huis ter Heide",
+"Soesterberg",
+"Soest",
+"Lage Vuursche"
+],
+"burenkm": {
+"Bosch en Duin": 2,
+"Bilthoven": 3,
+"Huis ter Heide": 3,
+"Soesterberg": 4,
+"Soest": 5,
+"Lage Vuursche": 5
+},
+"nabij": "Utrecht",
+"km": 11
+},
+{
+"naam": "Bosch en Duin",
+"slug": "bosch-en-duin",
+"prov": "Utrecht",
+"gem": "Zeist",
+"net": "030",
+"lat": 52.123,
+"lon": 5.2421,
+"n": 1,
+"wijken": [],
+"pc": [
+"3735"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Huis ter Heide",
+"Den Dolder",
+"Bilthoven",
+"Soesterberg",
+"Zeist",
+"De Bilt"
+],
+"burenkm": {
+"Huis ter Heide": 1,
+"Den Dolder": 2,
+"Bilthoven": 3,
+"Soesterberg": 3,
+"Zeist": 4,
+"De Bilt": 5
+},
+"nabij": "Utrecht",
+"km": 10
+},
+{
+"naam": "Ens",
+"slug": "ens",
+"prov": "Flevoland",
+"gem": "Noordoostpolder",
+"net": "0527",
+"lat": 52.6366,
+"lon": 5.8271,
+"n": 1,
+"wijken": [],
+"pc": [
+"8307"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kraggenburg",
+"Nagele",
+"Marknesse",
+"Emmeloord",
+"Kampen",
+"Tollebeek"
+],
+"burenkm": {
+"Kraggenburg": 6,
+"Nagele": 7,
+"Marknesse": 9,
+"Emmeloord": 10,
+"Kampen": 10,
+"Tollebeek": 11
+},
+"nabij": "Zwolle",
+"km": 23
+},
+{
+"naam": "Nagele",
+"slug": "nagele",
+"prov": "Flevoland",
+"gem": "Noordoostpolder",
+"net": "0527",
+"lat": 52.6442,
+"lon": 5.7242,
+"n": 1,
+"wijken": [],
+"pc": [
+"8308"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Tollebeek",
+"Ens",
+"Urk",
+"Emmeloord",
+"Swifterbant",
+"Espel"
+],
+"burenkm": {
+"Tollebeek": 5,
+"Ens": 7,
+"Urk": 7,
+"Emmeloord": 8,
+"Swifterbant": 10,
+"Espel": 11
+},
+"nabij": "Lelystad",
+"km": 22
+},
+{
+"naam": "Tollebeek",
+"slug": "tollebeek",
+"prov": "Flevoland",
+"gem": "Noordoostpolder",
+"net": "0527",
+"lat": 52.6785,
+"lon": 5.6771,
+"n": 1,
+"wijken": [],
+"pc": [
+"8309"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Urk",
+"Nagele",
+"Espel",
+"Emmeloord",
+"Creil",
+"Bant"
+],
+"burenkm": {
+"Urk": 4,
+"Nagele": 5,
+"Espel": 6,
+"Emmeloord": 6,
+"Creil": 10,
+"Bant": 11
+},
+"nabij": "Lelystad",
+"km": 23
+},
+{
+"naam": "Espel",
+"slug": "espel",
+"prov": "Flevoland",
+"gem": "Noordoostpolder",
+"net": "0527",
+"lat": 52.7246,
+"lon": 5.642,
+"n": 1,
+"wijken": [],
+"pc": [
+"8311"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Creil",
+"Tollebeek",
+"Urk",
+"Emmeloord",
+"Bant",
+"Rutten"
+],
+"burenkm": {
+"Creil": 4,
+"Tollebeek": 6,
+"Urk": 7,
+"Emmeloord": 8,
+"Bant": 9,
+"Rutten": 10
+},
+"nabij": "Lelystad",
+"km": 26
+},
+{
+"naam": "Creil",
+"slug": "creil",
+"prov": "Flevoland",
+"gem": "Noordoostpolder",
+"net": "0527",
+"lat": 52.7632,
+"lon": 5.6585,
+"n": 1,
+"wijken": [],
+"pc": [
+"8312"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Espel",
+"Rutten",
+"Bant",
+"Emmeloord",
+"Tollebeek",
+"Urk"
+],
+"burenkm": {
+"Espel": 4,
+"Rutten": 5,
+"Bant": 6,
+"Emmeloord": 9,
+"Tollebeek": 10,
+"Urk": 11
+},
+"nabij": "Lelystad",
+"km": 31
+},
+{
+"naam": "Rutten",
+"slug": "rutten",
+"prov": "Flevoland",
+"gem": "Noordoostpolder",
+"net": "0527",
+"lat": 52.8063,
+"lon": 5.6973,
+"n": 1,
+"wijken": [],
+"pc": [
+"8313"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Creil",
+"Bant",
+"Lemmer",
+"Espel",
+"Emmeloord",
+"Luttelgeest"
+],
+"burenkm": {
+"Creil": 5,
+"Bant": 6,
+"Lemmer": 7,
+"Espel": 10,
+"Emmeloord": 11,
+"Luttelgeest": 13
+},
+"nabij": "Lelystad",
+"km": 36
+},
+{
+"naam": "Bant",
+"slug": "bant",
+"prov": "Flevoland",
+"gem": "Noordoostpolder",
+"net": "0527",
+"lat": 52.7668,
+"lon": 5.7499,
+"n": 1,
+"wijken": [],
+"pc": [
+"8314"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Rutten",
+"Emmeloord",
+"Creil",
+"Luttelgeest",
+"Espel",
+"Marknesse"
+],
+"burenkm": {
+"Rutten": 6,
+"Emmeloord": 6,
+"Creil": 6,
+"Luttelgeest": 7,
+"Espel": 9,
+"Marknesse": 10
+},
+"nabij": "Lelystad",
+"km": 34
+},
+{
+"naam": "Luttelgeest",
+"slug": "luttelgeest",
+"prov": "Flevoland",
+"gem": "Noordoostpolder",
+"net": "0527",
+"lat": 52.7452,
+"lon": 5.8533,
+"n": 1,
+"wijken": [],
+"pc": [
+"8315"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Marknesse",
+"Bant",
+"Emmeloord",
+"Kraggenburg",
+"Ens",
+"Rutten"
+],
+"burenkm": {
+"Marknesse": 4,
+"Bant": 7,
+"Emmeloord": 8,
+"Kraggenburg": 10,
+"Ens": 12,
+"Rutten": 13
+},
+"nabij": "Zwolle",
+"km": 30
+},
+{
+"naam": "Marknesse",
+"slug": "marknesse",
+"prov": "Flevoland",
+"gem": "Noordoostpolder",
+"net": "0527",
+"lat": 52.7116,
+"lon": 5.8646,
+"n": 1,
+"wijken": [],
+"pc": [
+"8316"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Luttelgeest",
+"Kraggenburg",
+"Emmeloord",
+"Ens",
+"Bant",
+"Nagele"
+],
+"burenkm": {
+"Luttelgeest": 4,
+"Kraggenburg": 6,
+"Emmeloord": 7,
+"Ens": 9,
+"Bant": 10,
+"Nagele": 12
+},
+"nabij": "Zwolle",
+"km": 27
+},
+{
+"naam": "Kraggenburg",
+"slug": "kraggenburg",
+"prov": "Flevoland",
+"gem": "Noordoostpolder",
+"net": "0527",
+"lat": 52.6625,
+"lon": 5.9,
+"n": 1,
+"wijken": [],
+"pc": [
+"8317"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ens",
+"Marknesse",
+"Luttelgeest",
+"Emmeloord",
+"Kampen",
+"Nagele"
+],
+"burenkm": {
+"Ens": 6,
+"Marknesse": 6,
+"Luttelgeest": 10,
+"Emmeloord": 11,
+"Kampen": 11,
+"Nagele": 12
+},
+"nabij": "Zwolle",
+"km": 21
 }
 ]
