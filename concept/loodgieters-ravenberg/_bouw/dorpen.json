@@ -18582,18 +18582,18 @@
 "buren": [
 "Baambrugge",
 "Nigtevecht",
+"Ouderkerk aan de Amstel",
+"Nederhorst den Berg",
 "Vreeland",
-"Weesp",
-"Vinkeveen",
-"Duivendrecht"
+"Weesp"
 ],
 "burenkm": {
 "Baambrugge": 3,
 "Nigtevecht": 4,
+"Ouderkerk aan de Amstel": 5,
+"Nederhorst den Berg": 5,
 "Vreeland": 6,
-"Weesp": 7,
-"Vinkeveen": 7,
-"Duivendrecht": 7
+"Weesp": 7
 },
 "nabij": "Amsterdam",
 "km": 13
@@ -18617,17 +18617,17 @@
 "Abcoude",
 "Vreeland",
 "Nigtevecht",
+"Nederhorst den Berg",
 "Loenen aan de Vecht",
-"Vinkeveen",
-"Nieuwersluis"
+"Vinkeveen"
 ],
 "burenkm": {
 "Abcoude": 3,
 "Vreeland": 3,
 "Nigtevecht": 4,
+"Nederhorst den Berg": 4,
 "Loenen aan de Vecht": 5,
-"Vinkeveen": 5,
-"Nieuwersluis": 6
+"Vinkeveen": 5
 },
 "nabij": "Amsterdam",
 "km": 16
@@ -19096,16 +19096,16 @@
 "Wilnis",
 "Uithoorn",
 "Noorden",
-"Vinkeveen",
-"Zevenhoven"
+"De Kwakel",
+"Vinkeveen"
 ],
 "burenkm": {
 "Waverveen": 3,
 "Wilnis": 4,
 "Uithoorn": 4,
 "Noorden": 5,
-"Vinkeveen": 6,
-"Zevenhoven": 6
+"De Kwakel": 5,
+"Vinkeveen": 6
 },
 "nabij": "Amsterdam",
 "km": 18
@@ -19364,20 +19364,20 @@
 "dorpen": [],
 "zin": "",
 "buren": [
+"Nederhorst den Berg",
 "Weesp",
 "Abcoude",
 "Baambrugge",
 "Vreeland",
-"Muiden",
-"Loenen aan de Vecht"
+"Ankeveen"
 ],
 "burenkm": {
+"Nederhorst den Berg": 2,
 "Weesp": 4,
 "Abcoude": 4,
 "Baambrugge": 4,
 "Vreeland": 5,
-"Muiden": 7,
-"Loenen aan de Vecht": 7
+"Ankeveen": 5
 },
 "nabij": "Amsterdam",
 "km": 15
@@ -19402,16 +19402,16 @@
 "Loenen aan de Vecht",
 "Breukelen",
 "Vreeland",
-"Vinkeveen",
-"Baambrugge"
+"Loosdrecht",
+"Vinkeveen"
 ],
 "burenkm": {
 "Nieuwer-Ter-Aa": 2,
 "Loenen aan de Vecht": 2,
 "Breukelen": 3,
 "Vreeland": 4,
-"Vinkeveen": 5,
-"Baambrugge": 6
+"Loosdrecht": 5,
+"Vinkeveen": 5
 },
 "nabij": "Utrecht",
 "km": 13
@@ -19434,18 +19434,18 @@
 "buren": [
 "Nieuwersluis",
 "Vreeland",
+"Loosdrecht",
 "Nieuwer-Ter-Aa",
 "Baambrugge",
-"Breukelen",
-"Vinkeveen"
+"Breukelen"
 ],
 "burenkm": {
 "Nieuwersluis": 2,
 "Vreeland": 2,
+"Loosdrecht": 3,
 "Nieuwer-Ter-Aa": 4,
 "Baambrugge": 5,
-"Breukelen": 5,
-"Vinkeveen": 6
+"Breukelen": 5
 },
 "nabij": "Utrecht",
 "km": 14
@@ -19467,19 +19467,19 @@
 "zin": "",
 "buren": [
 "Loenen aan de Vecht",
+"Loosdrecht",
 "Baambrugge",
+"Nederhorst den Berg",
 "Nieuwersluis",
-"Nigtevecht",
-"Nieuwer-Ter-Aa",
-"Abcoude"
+"Kortenhoef"
 ],
 "burenkm": {
 "Loenen aan de Vecht": 2,
+"Loosdrecht": 3,
 "Baambrugge": 3,
+"Nederhorst den Berg": 4,
 "Nieuwersluis": 4,
-"Nigtevecht": 5,
-"Nieuwer-Ter-Aa": 5,
-"Abcoude": 6
+"Kortenhoef": 4
 },
 "nabij": "Utrecht",
 "km": 16
@@ -22047,16 +22047,16 @@
 "Lisse",
 "Voorhout",
 "Sassenheim",
-"De Zilk",
-"Kaag"
+"Lisserbroek",
+"De Zilk"
 ],
 "burenkm": {
 "Noordwijk": 3,
 "Lisse": 4,
 "Voorhout": 4,
 "Sassenheim": 5,
-"De Zilk": 6,
-"Kaag": 7
+"Lisserbroek": 5,
+"De Zilk": 6
 },
 "nabij": "Leiden",
 "km": 11
@@ -22078,19 +22078,19 @@
 "zin": "",
 "buren": [
 "Hillegom",
+"Vogelenzang",
+"Bennebroek",
+"Lisserbroek",
 "Lisse",
-"Noordwijkerhout",
-"Heemstede",
-"Noordwijk",
-"Zandvoort"
+"Zwaanshoek"
 ],
 "burenkm": {
 "Hillegom": 3,
+"Vogelenzang": 3,
+"Bennebroek": 4,
+"Lisserbroek": 5,
 "Lisse": 5,
-"Noordwijkerhout": 6,
-"Heemstede": 7,
-"Noordwijk": 8,
-"Zandvoort": 9
+"Zwaanshoek": 5
 },
 "nabij": "Haarlem",
 "km": 11
@@ -22113,19 +22113,19 @@
 "zin": "",
 "buren": [
 "Aalsmeer",
+"Rijsenhout",
 "Badhoevedorp",
-"Hoofddorp",
-"Uithoorn",
-"Amstelveen",
-"Nieuwveen"
+"Kudelstaart",
+"De Kwakel",
+"Hoofddorp"
 ],
 "burenkm": {
 "Aalsmeer": 2,
+"Rijsenhout": 4,
 "Badhoevedorp": 5,
-"Hoofddorp": 6,
-"Uithoorn": 7,
-"Amstelveen": 7,
-"Nieuwveen": 10
+"Kudelstaart": 5,
+"De Kwakel": 6,
+"Hoofddorp": 6
 },
 "nabij": "Amsterdam",
 "km": 13
@@ -22218,16 +22218,16 @@
 "Rijnsaterwoude",
 "Rijpwetering",
 "Woubrugge",
-"Hoogmade",
-"Kaag"
+"Abbenes",
+"Hoogmade"
 ],
 "burenkm": {
 "Oude Wetering": 2,
 "Rijnsaterwoude": 3,
 "Rijpwetering": 3,
 "Woubrugge": 4,
-"Hoogmade": 5,
-"Kaag": 5
+"Abbenes": 4,
+"Hoogmade": 5
 },
 "nabij": "Leiden",
 "km": 11
@@ -22250,18 +22250,18 @@
 "buren": [
 "Roelofarendsveen",
 "Rijnsaterwoude",
+"Abbenes",
 "Rijpwetering",
 "Woubrugge",
-"Kaag",
-"Hoogmade"
+"Kaag"
 ],
 "burenkm": {
 "Roelofarendsveen": 2,
 "Rijnsaterwoude": 3,
+"Abbenes": 4,
 "Rijpwetering": 5,
 "Woubrugge": 5,
-"Kaag": 6,
-"Hoogmade": 7
+"Kaag": 6
 },
 "nabij": "Leiden",
 "km": 12
@@ -22286,16 +22286,16 @@
 "Kaag",
 "Roelofarendsveen",
 "Warmond",
-"Woubrugge",
-"Oude Wetering"
+"Abbenes",
+"Woubrugge"
 ],
 "burenkm": {
 "Hoogmade": 3,
 "Kaag": 3,
 "Roelofarendsveen": 3,
 "Warmond": 4,
-"Woubrugge": 5,
-"Oude Wetering": 5
+"Abbenes": 4,
+"Woubrugge": 5
 },
 "nabij": "Leiden",
 "km": 8
@@ -22351,19 +22351,19 @@
 "zin": "",
 "buren": [
 "Sassenheim",
+"Abbenes",
 "Warmond",
 "Rijpwetering",
 "Lisse",
-"Voorhout",
-"Roelofarendsveen"
+"Lisserbroek"
 ],
 "burenkm": {
 "Sassenheim": 3,
+"Abbenes": 3,
 "Warmond": 3,
 "Rijpwetering": 3,
 "Lisse": 5,
-"Voorhout": 5,
-"Roelofarendsveen": 5
+"Lisserbroek": 5
 },
 "nabij": "Leiden",
 "km": 8
@@ -22488,19 +22488,19 @@
 "zin": "",
 "buren": [
 "Zevenhoven",
+"Kudelstaart",
 "Ter Aar",
+"De Kwakel",
 "Nieuwkoop",
-"Rijnsaterwoude",
-"Uithoorn",
-"Aarlanderveen"
+"Rijnsaterwoude"
 ],
 "burenkm": {
 "Zevenhoven": 3,
+"Kudelstaart": 4,
 "Ter Aar": 5,
+"De Kwakel": 5,
 "Nieuwkoop": 6,
-"Rijnsaterwoude": 6,
-"Uithoorn": 6,
-"Aarlanderveen": 7
+"Rijnsaterwoude": 6
 },
 "nabij": "Leiden",
 "km": 19
@@ -27783,5 +27783,4046 @@
 },
 "nabij": "Zwolle",
 "km": 30
+},
+{
+"naam": "Bloemendaal",
+"slug": "bloemendaal",
+"prov": "Noord-Holland",
+"gem": "Bloemendaal",
+"net": "023",
+"lat": 52.4049,
+"lon": 4.6202,
+"n": 1,
+"wijken": [],
+"pc": [
+"2061"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Overveen",
+"Santpoort-Zuid",
+"Haarlem",
+"Santpoort-Noord",
+"Velserbroek",
+"Spaarndam"
+],
+"burenkm": {
+"Overveen": 2,
+"Santpoort-Zuid": 2,
+"Haarlem": 3,
+"Santpoort-Noord": 4,
+"Velserbroek": 4,
+"Spaarndam": 5
+},
+"nabij": "Haarlem",
+"km": 3
+},
+{
+"naam": "Overveen",
+"slug": "overveen",
+"prov": "Noord-Holland",
+"gem": "Bloemendaal",
+"net": "023",
+"lat": 52.3921,
+"lon": 4.6096,
+"n": 1,
+"wijken": [],
+"pc": [
+"2051"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Bloemendaal",
+"Haarlem",
+"Aerdenhout",
+"Santpoort-Zuid",
+"Zandvoort",
+"Heemstede"
+],
+"burenkm": {
+"Bloemendaal": 2,
+"Haarlem": 3,
+"Aerdenhout": 3,
+"Santpoort-Zuid": 4,
+"Zandvoort": 4,
+"Heemstede": 5
+},
+"nabij": "Haarlem",
+"km": 3
+},
+{
+"naam": "Aerdenhout",
+"slug": "aerdenhout",
+"prov": "Noord-Holland",
+"gem": "Bloemendaal",
+"net": "023",
+"lat": 52.3646,
+"lon": 4.5965,
+"n": 1,
+"wijken": [],
+"pc": [
+"2111"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Heemstede",
+"Zandvoort",
+"Overveen",
+"Haarlem",
+"Cruquius",
+"Bloemendaal"
+],
+"burenkm": {
+"Heemstede": 2,
+"Zandvoort": 3,
+"Overveen": 3,
+"Haarlem": 4,
+"Cruquius": 4,
+"Bloemendaal": 5
+},
+"nabij": "Haarlem",
+"km": 4
+},
+{
+"naam": "Vogelenzang",
+"slug": "vogelenzang",
+"prov": "Noord-Holland",
+"gem": "Bloemendaal",
+"net": "023",
+"lat": 52.3196,
+"lon": 4.5781,
+"n": 1,
+"wijken": [],
+"pc": [
+"2114"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Bennebroek",
+"Hillegom",
+"Zwaanshoek",
+"De Zilk",
+"Heemstede",
+"Cruquius"
+],
+"burenkm": {
+"Bennebroek": 1,
+"Hillegom": 2,
+"Zwaanshoek": 3,
+"De Zilk": 3,
+"Heemstede": 4,
+"Cruquius": 4
+},
+"nabij": "Haarlem",
+"km": 8
+},
+{
+"naam": "Bennebroek",
+"slug": "bennebroek",
+"prov": "Noord-Holland",
+"gem": "Bloemendaal",
+"net": "023",
+"lat": 52.321,
+"lon": 4.5997,
+"n": 1,
+"wijken": [],
+"pc": [
+"2121"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Vogelenzang",
+"Zwaanshoek",
+"Hillegom",
+"Cruquius",
+"Heemstede",
+"De Zilk"
+],
+"burenkm": {
+"Vogelenzang": 1,
+"Zwaanshoek": 2,
+"Hillegom": 3,
+"Cruquius": 3,
+"Heemstede": 3,
+"De Zilk": 4
+},
+"nabij": "Haarlem",
+"km": 8
+},
+{
+"naam": "Wijk aan Zee",
+"slug": "wijk-aan-zee",
+"prov": "Noord-Holland",
+"gem": "Beverwijk",
+"net": "0251",
+"lat": 52.4917,
+"lon": 4.5933,
+"n": 1,
+"wijken": [],
+"pc": [
+"1949"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Velsen-Noord",
+"IJmuiden",
+"Beverwijk",
+"Velsen-Zuid",
+"Heemskerk",
+"Driehuis"
+],
+"burenkm": {
+"Velsen-Noord": 4,
+"IJmuiden": 4,
+"Beverwijk": 5,
+"Velsen-Zuid": 5,
+"Heemskerk": 5,
+"Driehuis": 6
+},
+"nabij": "Haarlem",
+"km": 13
+},
+{
+"naam": "Velsen-Noord",
+"slug": "velsen-noord",
+"prov": "Noord-Holland",
+"gem": "Velsen",
+"net": "0251",
+"lat": 52.4727,
+"lon": 4.6392,
+"n": 1,
+"wijken": [],
+"pc": [
+"1951"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Velsen-Zuid",
+"Beverwijk",
+"Driehuis",
+"IJmuiden",
+"Wijk aan Zee",
+"Santpoort-Noord"
+],
+"burenkm": {
+"Velsen-Zuid": 2,
+"Beverwijk": 2,
+"Driehuis": 3,
+"IJmuiden": 3,
+"Wijk aan Zee": 4,
+"Santpoort-Noord": 5
+},
+"nabij": "Haarlem",
+"km": 10
+},
+{
+"naam": "Velsen-Zuid",
+"slug": "velsen-zuid",
+"prov": "Noord-Holland",
+"gem": "Velsen",
+"net": "0255",
+"lat": 52.4605,
+"lon": 4.6519,
+"n": 1,
+"wijken": [],
+"pc": [
+"1981"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Velsen-Noord",
+"Driehuis",
+"Beverwijk",
+"Velserbroek",
+"IJmuiden",
+"Santpoort-Noord"
+],
+"burenkm": {
+"Velsen-Noord": 2,
+"Driehuis": 2,
+"Beverwijk": 3,
+"Velserbroek": 3,
+"IJmuiden": 4,
+"Santpoort-Noord": 4
+},
+"nabij": "Haarlem",
+"km": 9
+},
+{
+"naam": "Driehuis",
+"slug": "driehuis",
+"prov": "Noord-Holland",
+"gem": "Velsen",
+"net": "0255",
+"lat": 52.447,
+"lon": 4.6363,
+"n": 1,
+"wijken": [],
+"pc": [
+"1985"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Velsen-Zuid",
+"Santpoort-Noord",
+"Velserbroek",
+"Santpoort-Zuid",
+"IJmuiden",
+"Velsen-Noord"
+],
+"burenkm": {
+"Velsen-Zuid": 2,
+"Santpoort-Noord": 2,
+"Velserbroek": 3,
+"Santpoort-Zuid": 3,
+"IJmuiden": 3,
+"Velsen-Noord": 3
+},
+"nabij": "Haarlem",
+"km": 7
+},
+{
+"naam": "Santpoort-Noord",
+"slug": "santpoort-noord",
+"prov": "Noord-Holland",
+"gem": "Velsen",
+"net": "023",
+"lat": 52.4369,
+"lon": 4.6082,
+"n": 1,
+"wijken": [],
+"pc": [
+"2071"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Driehuis",
+"IJmuiden",
+"Santpoort-Zuid",
+"Bloemendaal",
+"Velserbroek",
+"Velsen-Zuid"
+],
+"burenkm": {
+"Driehuis": 2,
+"IJmuiden": 2,
+"Santpoort-Zuid": 2,
+"Bloemendaal": 4,
+"Velserbroek": 4,
+"Velsen-Zuid": 4
+},
+"nabij": "Haarlem",
+"km": 6
+},
+{
+"naam": "Santpoort-Zuid",
+"slug": "santpoort-zuid",
+"prov": "Noord-Holland",
+"gem": "Velsen",
+"net": "023",
+"lat": 52.4225,
+"lon": 4.6356,
+"n": 1,
+"wijken": [],
+"pc": [
+"2082"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Bloemendaal",
+"Velserbroek",
+"Santpoort-Noord",
+"Driehuis",
+"Spaarndam",
+"Overveen"
+],
+"burenkm": {
+"Bloemendaal": 2,
+"Velserbroek": 2,
+"Santpoort-Noord": 2,
+"Driehuis": 3,
+"Spaarndam": 4,
+"Overveen": 4
+},
+"nabij": "Haarlem",
+"km": 4
+},
+{
+"naam": "Egmond aan Zee",
+"slug": "egmond-aan-zee",
+"prov": "Noord-Holland",
+"gem": "Bergen (NH.)",
+"net": "072",
+"lat": 52.6186,
+"lon": 4.6302,
+"n": 1,
+"wijken": [],
+"pc": [
+"1931"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Egmond aan Den Hoef",
+"Egmond-Binnen",
+"Bergen aan Zee",
+"Heiloo",
+"Limmen",
+"Bergen"
+],
+"burenkm": {
+"Egmond aan Den Hoef": 2,
+"Egmond-Binnen": 3,
+"Bergen aan Zee": 5,
+"Heiloo": 5,
+"Limmen": 7,
+"Bergen": 8
+},
+"nabij": "Alkmaar",
+"km": 8
+},
+{
+"naam": "Egmond aan Den Hoef",
+"slug": "egmond-aan-den-hoef",
+"prov": "Noord-Holland",
+"gem": "Bergen (NH.)",
+"net": "072",
+"lat": 52.621,
+"lon": 4.6531,
+"n": 1,
+"wijken": [],
+"pc": [
+"1934"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Egmond aan Zee",
+"Egmond-Binnen",
+"Heiloo",
+"Bergen aan Zee",
+"Limmen",
+"Bergen"
+],
+"burenkm": {
+"Egmond aan Zee": 2,
+"Egmond-Binnen": 3,
+"Heiloo": 4,
+"Bergen aan Zee": 5,
+"Limmen": 6,
+"Bergen": 6
+},
+"nabij": "Alkmaar",
+"km": 7
+},
+{
+"naam": "Egmond-Binnen",
+"slug": "egmond-binnen",
+"prov": "Noord-Holland",
+"gem": "Bergen (NH.)",
+"net": "072",
+"lat": 52.5938,
+"lon": 4.656,
+"n": 1,
+"wijken": [],
+"pc": [
+"1935"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Egmond aan Den Hoef",
+"Heiloo",
+"Egmond aan Zee",
+"Limmen",
+"Castricum",
+"Akersloot"
+],
+"burenkm": {
+"Egmond aan Den Hoef": 3,
+"Heiloo": 3,
+"Egmond aan Zee": 3,
+"Limmen": 4,
+"Castricum": 5,
+"Akersloot": 6
+},
+"nabij": "Alkmaar",
+"km": 8
+},
+{
+"naam": "Bergen aan Zee",
+"slug": "bergen-aan-zee",
+"prov": "Noord-Holland",
+"gem": "Bergen (NH.)",
+"net": "072",
+"lat": 52.661,
+"lon": 4.6318,
+"n": 1,
+"wijken": [],
+"pc": [
+"1865"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Egmond aan Den Hoef",
+"Egmond aan Zee",
+"Bergen",
+"Schoorl",
+"Groet",
+"Egmond-Binnen"
+],
+"burenkm": {
+"Egmond aan Den Hoef": 5,
+"Egmond aan Zee": 5,
+"Bergen": 5,
+"Schoorl": 7,
+"Groet": 7,
+"Egmond-Binnen": 8
+},
+"nabij": "Alkmaar",
+"km": 8
+},
+{
+"naam": "Groet",
+"slug": "groet",
+"prov": "Noord-Holland",
+"gem": "Bergen (NH.)",
+"net": "072",
+"lat": 52.722,
+"lon": 4.667,
+"n": 1,
+"wijken": [],
+"pc": [
+"1873"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Schoorl",
+"Petten",
+"Warmenhuizen",
+"Tuitjenhorn",
+"Bergen",
+"Bergen aan Zee"
+],
+"burenkm": {
+"Schoorl": 3,
+"Petten": 5,
+"Warmenhuizen": 5,
+"Tuitjenhorn": 6,
+"Bergen": 7,
+"Bergen aan Zee": 7
+},
+"nabij": "Alkmaar",
+"km": 11
+},
+{
+"naam": "Limmen",
+"slug": "limmen",
+"prov": "Noord-Holland",
+"gem": "Castricum",
+"net": "072",
+"lat": 52.5716,
+"lon": 4.6942,
+"n": 1,
+"wijken": [],
+"pc": [
+"1906"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Akersloot",
+"Heiloo",
+"Castricum",
+"Egmond-Binnen",
+"Uitgeest",
+"Egmond aan Den Hoef"
+],
+"burenkm": {
+"Akersloot": 3,
+"Heiloo": 3,
+"Castricum": 3,
+"Egmond-Binnen": 4,
+"Uitgeest": 5,
+"Egmond aan Den Hoef": 6
+},
+"nabij": "Alkmaar",
+"km": 8
+},
+{
+"naam": "Akersloot",
+"slug": "akersloot",
+"prov": "Noord-Holland",
+"gem": "Castricum",
+"net": "0251",
+"lat": 52.5609,
+"lon": 4.7338,
+"n": 1,
+"wijken": [],
+"pc": [
+"1921"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Limmen",
+"Uitgeest",
+"West-Graftdijk",
+"Heiloo",
+"Castricum",
+"Egmond-Binnen"
+],
+"burenkm": {
+"Limmen": 3,
+"Uitgeest": 4,
+"West-Graftdijk": 4,
+"Heiloo": 5,
+"Castricum": 5,
+"Egmond-Binnen": 6
+},
+"nabij": "Alkmaar",
+"km": 8
+},
+{
+"naam": "Uitgeest",
+"slug": "uitgeest",
+"prov": "Noord-Holland",
+"gem": "Uitgeest",
+"net": "0251",
+"lat": 52.5312,
+"lon": 4.712,
+"n": 1,
+"wijken": [],
+"pc": [
+"1911"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Akersloot",
+"Heemskerk",
+"Castricum",
+"Krommenie",
+"Limmen",
+"Beverwijk"
+],
+"burenkm": {
+"Akersloot": 4,
+"Heemskerk": 4,
+"Castricum": 4,
+"Krommenie": 5,
+"Limmen": 5,
+"Beverwijk": 6
+},
+"nabij": "Alkmaar",
+"km": 12
+},
+{
+"naam": "Huisduinen",
+"slug": "huisduinen",
+"prov": "Noord-Holland",
+"gem": "Den Helder",
+"net": "0223",
+"lat": 52.9531,
+"lon": 4.7257,
+"n": 1,
+"wijken": [],
+"pc": [
+"1789"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Den Helder",
+"Breezand",
+"Anna Paulowna",
+"Den Burg",
+"Oudeschild",
+"'t Zand"
+],
+"burenkm": {
+"Den Helder": 3,
+"Breezand": 9,
+"Anna Paulowna": 12,
+"Den Burg": 12,
+"Oudeschild": 13,
+"'t Zand": 13
+},
+"nabij": "Alkmaar",
+"km": 35
+},
+{
+"naam": "Callantsoog",
+"slug": "callantsoog",
+"prov": "Noord-Holland",
+"gem": "Schagen",
+"net": "0224",
+"lat": 52.8351,
+"lon": 4.6944,
+"n": 1,
+"wijken": [],
+"pc": [
+"1759"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"'t Zand",
+"Schagerbrug",
+"Sint Maartensbrug",
+"Sint Maarten",
+"Petten",
+"Anna Paulowna"
+],
+"burenkm": {
+"'t Zand": 4,
+"Schagerbrug": 6,
+"Sint Maartensbrug": 6,
+"Sint Maarten": 8,
+"Petten": 8,
+"Anna Paulowna": 9
+},
+"nabij": "Alkmaar",
+"km": 22
+},
+{
+"naam": "Petten",
+"slug": "petten",
+"prov": "Noord-Holland",
+"gem": "Schagen",
+"net": "0226",
+"lat": 52.7646,
+"lon": 4.6615,
+"n": 1,
+"wijken": [],
+"pc": [
+"1755"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Groet",
+"Sint Maartensbrug",
+"Sint Maarten",
+"Tuitjenhorn",
+"Warmenhuizen",
+"Schoorl"
+],
+"burenkm": {
+"Groet": 5,
+"Sint Maartensbrug": 5,
+"Sint Maarten": 6,
+"Tuitjenhorn": 7,
+"Warmenhuizen": 7,
+"Schoorl": 7
+},
+"nabij": "Alkmaar",
+"km": 15
+},
+{
+"naam": "'t Zand",
+"slug": "t-zand",
+"prov": "Noord-Holland",
+"gem": "Schagen",
+"net": "0224",
+"lat": 52.8367,
+"lon": 4.7564,
+"n": 1,
+"wijken": [],
+"pc": [
+"1756"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Schagerbrug",
+"Callantsoog",
+"Anna Paulowna",
+"Sint Maartensbrug",
+"Breezand",
+"Schagen"
+],
+"burenkm": {
+"Schagerbrug": 4,
+"Callantsoog": 4,
+"Anna Paulowna": 5,
+"Sint Maartensbrug": 6,
+"Breezand": 7,
+"Schagen": 7
+},
+"nabij": "Alkmaar",
+"km": 22
+},
+{
+"naam": "Schagerbrug",
+"slug": "schagerbrug",
+"prov": "Noord-Holland",
+"gem": "Schagen",
+"net": "0224",
+"lat": 52.8015,
+"lon": 4.7558,
+"n": 1,
+"wijken": [],
+"pc": [
+"1751"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Sint Maartensbrug",
+"Sint Maarten",
+"'t Zand",
+"Schagen",
+"Callantsoog",
+"Dirkshorn"
+],
+"burenkm": {
+"Sint Maartensbrug": 3,
+"Sint Maarten": 3,
+"'t Zand": 4,
+"Schagen": 4,
+"Callantsoog": 6,
+"Dirkshorn": 6
+},
+"nabij": "Alkmaar",
+"km": 18
+},
+{
+"naam": "Sint Maartensbrug",
+"slug": "sint-maartensbrug",
+"prov": "Noord-Holland",
+"gem": "Schagen",
+"net": "0224",
+"lat": 52.781,
+"lon": 4.7275,
+"n": 1,
+"wijken": [],
+"pc": [
+"1752"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Sint Maarten",
+"Schagerbrug",
+"Petten",
+"Tuitjenhorn",
+"Dirkshorn",
+"Schagen"
+],
+"burenkm": {
+"Sint Maarten": 1,
+"Schagerbrug": 3,
+"Petten": 5,
+"Tuitjenhorn": 5,
+"Dirkshorn": 5,
+"Schagen": 5
+},
+"nabij": "Alkmaar",
+"km": 16
+},
+{
+"naam": "Zwaag",
+"slug": "zwaag",
+"prov": "Noord-Holland",
+"gem": "Hoorn",
+"net": "0229",
+"lat": 52.6672,
+"lon": 5.0737,
+"n": 1,
+"wijken": [],
+"pc": [
+"1689"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Blokker",
+"Hoorn",
+"Oosterblokker",
+"Nibbixwoud",
+"Zwaagdijk",
+"Wognum"
+],
+"burenkm": {
+"Blokker": 1,
+"Hoorn": 3,
+"Oosterblokker": 3,
+"Nibbixwoud": 3,
+"Zwaagdijk": 4,
+"Wognum": 4
+},
+"nabij": "Alkmaar",
+"km": 22
+},
+{
+"naam": "Blokker",
+"slug": "blokker",
+"prov": "Noord-Holland",
+"gem": "Hoorn",
+"net": "0229",
+"lat": 52.6608,
+"lon": 5.0848,
+"n": 1,
+"wijken": [],
+"pc": [
+"1695"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Zwaag",
+"Hoorn",
+"Oosterblokker",
+"Schellinkhout",
+"Zwaagdijk",
+"Nibbixwoud"
+],
+"burenkm": {
+"Zwaag": 1,
+"Hoorn": 2,
+"Oosterblokker": 2,
+"Schellinkhout": 4,
+"Zwaagdijk": 4,
+"Nibbixwoud": 4
+},
+"nabij": "Alkmaar",
+"km": 23
+},
+{
+"naam": "Hoogkarspel",
+"slug": "hoogkarspel",
+"prov": "Noord-Holland",
+"gem": "Drechterland",
+"net": "0228",
+"lat": 52.6926,
+"lon": 5.1653,
+"n": 1,
+"wijken": [],
+"pc": [
+"1616"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Lutjebroek",
+"Zwaagdijk",
+"Grootebroek",
+"Oosterblokker",
+"Venhuizen",
+"Wervershoof"
+],
+"burenkm": {
+"Lutjebroek": 3,
+"Zwaagdijk": 4,
+"Grootebroek": 4,
+"Oosterblokker": 4,
+"Venhuizen": 4,
+"Wervershoof": 4
+},
+"nabij": "Alkmaar",
+"km": 29
+},
+{
+"naam": "Venhuizen",
+"slug": "venhuizen",
+"prov": "Noord-Holland",
+"gem": "Drechterland",
+"net": "0228",
+"lat": 52.6647,
+"lon": 5.2065,
+"n": 1,
+"wijken": [],
+"pc": [
+"1606"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Lutjebroek",
+"Grootebroek",
+"Hoogkarspel",
+"Wijdenes",
+"Bovenkarspel",
+"Oosterblokker"
+],
+"burenkm": {
+"Lutjebroek": 4,
+"Grootebroek": 4,
+"Hoogkarspel": 4,
+"Wijdenes": 5,
+"Bovenkarspel": 5,
+"Oosterblokker": 6
+},
+"nabij": "Lelystad",
+"km": 25
+},
+{
+"naam": "Wijdenes",
+"slug": "wijdenes",
+"prov": "Noord-Holland",
+"gem": "Drechterland",
+"net": "0229",
+"lat": 52.6365,
+"lon": 5.1578,
+"n": 1,
+"wijken": [],
+"pc": [
+"1608"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Schellinkhout",
+"Oosterblokker",
+"Venhuizen",
+"Blokker",
+"Hoorn",
+"Hoogkarspel"
+],
+"burenkm": {
+"Schellinkhout": 2,
+"Oosterblokker": 4,
+"Venhuizen": 5,
+"Blokker": 6,
+"Hoorn": 6,
+"Hoogkarspel": 6
+},
+"nabij": "Lelystad",
+"km": 26
+},
+{
+"naam": "Oosterblokker",
+"slug": "oosterblokker",
+"prov": "Noord-Holland",
+"gem": "Drechterland",
+"net": "0229",
+"lat": 52.6686,
+"lon": 5.1179,
+"n": 1,
+"wijken": [],
+"pc": [
+"1696"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Blokker",
+"Zwaagdijk",
+"Zwaag",
+"Schellinkhout",
+"Hoogkarspel",
+"Hoorn"
+],
+"burenkm": {
+"Blokker": 2,
+"Zwaagdijk": 3,
+"Zwaag": 3,
+"Schellinkhout": 4,
+"Hoogkarspel": 4,
+"Hoorn": 4
+},
+"nabij": "Alkmaar",
+"km": 25
+},
+{
+"naam": "Schellinkhout",
+"slug": "schellinkhout",
+"prov": "Noord-Holland",
+"gem": "Drechterland",
+"net": "0229",
+"lat": 52.6359,
+"lon": 5.1215,
+"n": 1,
+"wijken": [],
+"pc": [
+"1697"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wijdenes",
+"Oosterblokker",
+"Blokker",
+"Hoorn",
+"Zwaag",
+"Zwaagdijk"
+],
+"burenkm": {
+"Wijdenes": 2,
+"Oosterblokker": 4,
+"Blokker": 4,
+"Hoorn": 4,
+"Zwaag": 5,
+"Zwaagdijk": 6
+},
+"nabij": "Alkmaar",
+"km": 25
+},
+{
+"naam": "Bovenkarspel",
+"slug": "bovenkarspel",
+"prov": "Noord-Holland",
+"gem": "Stede Broec",
+"net": "0228",
+"lat": 52.6984,
+"lon": 5.2496,
+"n": 1,
+"wijken": [],
+"pc": [
+"1611"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Grootebroek",
+"Enkhuizen",
+"Lutjebroek",
+"Venhuizen",
+"Andijk",
+"Hoogkarspel"
+],
+"burenkm": {
+"Grootebroek": 2,
+"Enkhuizen": 2,
+"Lutjebroek": 3,
+"Venhuizen": 5,
+"Andijk": 6,
+"Hoogkarspel": 6
+},
+"nabij": "Lelystad",
+"km": 26
+},
+{
+"naam": "Lutjebroek",
+"slug": "lutjebroek",
+"prov": "Noord-Holland",
+"gem": "Stede Broec",
+"net": "0228",
+"lat": 52.6984,
+"lon": 5.2058,
+"n": 1,
+"wijken": [],
+"pc": [
+"1614"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Grootebroek",
+"Hoogkarspel",
+"Bovenkarspel",
+"Venhuizen",
+"Enkhuizen",
+"Wervershoof"
+],
+"burenkm": {
+"Grootebroek": 1,
+"Hoogkarspel": 3,
+"Bovenkarspel": 3,
+"Venhuizen": 4,
+"Enkhuizen": 5,
+"Wervershoof": 5
+},
+"nabij": "Lelystad",
+"km": 28
+},
+{
+"naam": "Andijk",
+"slug": "andijk",
+"prov": "Noord-Holland",
+"gem": "Medemblik",
+"net": "0228",
+"lat": 52.7455,
+"lon": 5.2209,
+"n": 1,
+"wijken": [],
+"pc": [
+"1619"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wervershoof",
+"Grootebroek",
+"Lutjebroek",
+"Enkhuizen",
+"Bovenkarspel",
+"Hoogkarspel"
+],
+"burenkm": {
+"Wervershoof": 5,
+"Grootebroek": 5,
+"Lutjebroek": 5,
+"Enkhuizen": 6,
+"Bovenkarspel": 6,
+"Hoogkarspel": 7
+},
+"nabij": "Lelystad",
+"km": 31
+},
+{
+"naam": "Wervershoof",
+"slug": "wervershoof",
+"prov": "Noord-Holland",
+"gem": "Medemblik",
+"net": "0228",
+"lat": 52.7309,
+"lon": 5.1522,
+"n": 1,
+"wijken": [],
+"pc": [
+"1693"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Hoogkarspel",
+"Andijk",
+"Medemblik",
+"Lutjebroek",
+"Zwaagdijk",
+"Midwoud"
+],
+"burenkm": {
+"Hoogkarspel": 4,
+"Andijk": 5,
+"Medemblik": 5,
+"Lutjebroek": 5,
+"Zwaagdijk": 5,
+"Midwoud": 6
+},
+"nabij": "Alkmaar",
+"km": 29
+},
+{
+"naam": "Zwaagdijk",
+"slug": "zwaagdijk",
+"prov": "Noord-Holland",
+"gem": "Medemblik",
+"net": "0228",
+"lat": 52.6932,
+"lon": 5.1075,
+"n": 6,
+"wijken": [],
+"pc": [
+"1681",
+"1682",
+"1683",
+"1684",
+"1685",
+"1686"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Oosterblokker",
+"Midwoud",
+"Nibbixwoud",
+"Zwaag",
+"Hoogkarspel",
+"Blokker"
+],
+"burenkm": {
+"Oosterblokker": 3,
+"Midwoud": 3,
+"Nibbixwoud": 3,
+"Zwaag": 4,
+"Hoogkarspel": 4,
+"Blokker": 4
+},
+"nabij": "Alkmaar",
+"km": 25
+},
+{
+"naam": "Wognum",
+"slug": "wognum",
+"prov": "Noord-Holland",
+"gem": "Medemblik",
+"net": "0229",
+"lat": 52.6818,
+"lon": 5.0228,
+"n": 1,
+"wijken": [],
+"pc": [
+"1687"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nibbixwoud",
+"Zwaag",
+"Midwoud",
+"Spanbroek",
+"Blokker",
+"Berkhout"
+],
+"burenkm": {
+"Nibbixwoud": 3,
+"Zwaag": 4,
+"Midwoud": 5,
+"Spanbroek": 5,
+"Blokker": 5,
+"Berkhout": 5
+},
+"nabij": "Alkmaar",
+"km": 19
+},
+{
+"naam": "Nibbixwoud",
+"slug": "nibbixwoud",
+"prov": "Noord-Holland",
+"gem": "Medemblik",
+"net": "0229",
+"lat": 52.6929,
+"lon": 5.0567,
+"n": 1,
+"wijken": [],
+"pc": [
+"1688"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Midwoud",
+"Wognum",
+"Zwaag",
+"Zwaagdijk",
+"Blokker",
+"Oosterblokker"
+],
+"burenkm": {
+"Midwoud": 2,
+"Wognum": 3,
+"Zwaag": 3,
+"Zwaagdijk": 3,
+"Blokker": 4,
+"Oosterblokker": 5
+},
+"nabij": "Alkmaar",
+"km": 22
+},
+{
+"naam": "Midwoud",
+"slug": "midwoud",
+"prov": "Noord-Holland",
+"gem": "Medemblik",
+"net": "0229",
+"lat": 52.7127,
+"lon": 5.0703,
+"n": 1,
+"wijken": [],
+"pc": [
+"1679"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nibbixwoud",
+"Zwaagdijk",
+"Twisk",
+"Abbekerk",
+"Wognum",
+"Zwaag"
+],
+"burenkm": {
+"Nibbixwoud": 2,
+"Zwaagdijk": 3,
+"Twisk": 3,
+"Abbekerk": 4,
+"Wognum": 5,
+"Zwaag": 5
+},
+"nabij": "Alkmaar",
+"km": 23
+},
+{
+"naam": "Abbekerk",
+"slug": "abbekerk",
+"prov": "Noord-Holland",
+"gem": "Medemblik",
+"net": "0229",
+"lat": 52.7317,
+"lon": 5.0171,
+"n": 1,
+"wijken": [],
+"pc": [
+"1657"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Twisk",
+"Midwoud",
+"Nibbixwoud",
+"Opperdoes",
+"Spanbroek",
+"Wognum"
+],
+"burenkm": {
+"Twisk": 3,
+"Midwoud": 4,
+"Nibbixwoud": 5,
+"Opperdoes": 5,
+"Spanbroek": 5,
+"Wognum": 6
+},
+"nabij": "Alkmaar",
+"km": 21
+},
+{
+"naam": "Opperdoes",
+"slug": "opperdoes",
+"prov": "Noord-Holland",
+"gem": "Medemblik",
+"net": "0227",
+"lat": 52.7603,
+"lon": 5.0765,
+"n": 1,
+"wijken": [],
+"pc": [
+"1674"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Medemblik",
+"Twisk",
+"Abbekerk",
+"Midwoud",
+"Wervershoof",
+"Nibbixwoud"
+],
+"burenkm": {
+"Medemblik": 2,
+"Twisk": 3,
+"Abbekerk": 5,
+"Midwoud": 5,
+"Wervershoof": 6,
+"Nibbixwoud": 8
+},
+"nabij": "Alkmaar",
+"km": 26
+},
+{
+"naam": "Twisk",
+"slug": "twisk",
+"prov": "Noord-Holland",
+"gem": "Medemblik",
+"net": "0227",
+"lat": 52.7414,
+"lon": 5.0563,
+"n": 1,
+"wijken": [],
+"pc": [
+"1676"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Opperdoes",
+"Abbekerk",
+"Midwoud",
+"Medemblik",
+"Nibbixwoud",
+"Zwaagdijk"
+],
+"burenkm": {
+"Opperdoes": 3,
+"Abbekerk": 3,
+"Midwoud": 3,
+"Medemblik": 4,
+"Nibbixwoud": 5,
+"Zwaagdijk": 6
+},
+"nabij": "Alkmaar",
+"km": 24
+},
+{
+"naam": "Spanbroek",
+"slug": "spanbroek",
+"prov": "Noord-Holland",
+"gem": "Opmeer",
+"net": "0226",
+"lat": 52.6984,
+"lon": 4.9587,
+"n": 1,
+"wijken": [],
+"pc": [
+"1715"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Opmeer",
+"Hoogwoud",
+"Obdam",
+"Wognum",
+"Spierdijk",
+"Abbekerk"
+],
+"burenkm": {
+"Opmeer": 1,
+"Hoogwoud": 3,
+"Obdam": 4,
+"Wognum": 5,
+"Spierdijk": 5,
+"Abbekerk": 5
+},
+"nabij": "Alkmaar",
+"km": 16
+},
+{
+"naam": "Opmeer",
+"slug": "opmeer",
+"prov": "Noord-Holland",
+"gem": "Opmeer",
+"net": "0226",
+"lat": 52.7054,
+"lon": 4.9427,
+"n": 1,
+"wijken": [],
+"pc": [
+"1716"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Spanbroek",
+"Hoogwoud",
+"Obdam",
+"Nieuwe Niedorp",
+"Spierdijk",
+"Abbekerk"
+],
+"burenkm": {
+"Spanbroek": 1,
+"Hoogwoud": 1,
+"Obdam": 4,
+"Nieuwe Niedorp": 5,
+"Spierdijk": 6,
+"Abbekerk": 6
+},
+"nabij": "Alkmaar",
+"km": 15
+},
+{
+"naam": "Hoogwoud",
+"slug": "hoogwoud",
+"prov": "Noord-Holland",
+"gem": "Opmeer",
+"net": "0226",
+"lat": 52.7165,
+"lon": 4.9345,
+"n": 1,
+"wijken": [],
+"pc": [
+"1718"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Opmeer",
+"Spanbroek",
+"Nieuwe Niedorp",
+"Winkel",
+"Obdam",
+"Abbekerk"
+],
+"burenkm": {
+"Opmeer": 1,
+"Spanbroek": 3,
+"Nieuwe Niedorp": 4,
+"Winkel": 5,
+"Obdam": 5,
+"Abbekerk": 6
+},
+"nabij": "Alkmaar",
+"km": 15
+},
+{
+"naam": "Avenhorn",
+"slug": "avenhorn",
+"prov": "Noord-Holland",
+"gem": "Koggenland",
+"net": "0229",
+"lat": 52.6195,
+"lon": 4.9527,
+"n": 1,
+"wijken": [],
+"pc": [
+"1633"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"De Goorn",
+"Beets",
+"Berkhout",
+"Spierdijk",
+"Ursem",
+"Schermerhorn"
+],
+"burenkm": {
+"De Goorn": 1,
+"Beets": 4,
+"Berkhout": 4,
+"Spierdijk": 4,
+"Ursem": 5,
+"Schermerhorn": 5
+},
+"nabij": "Alkmaar",
+"km": 14
+},
+{
+"naam": "De Goorn",
+"slug": "de-goorn",
+"prov": "Noord-Holland",
+"gem": "Koggenland",
+"net": "0229",
+"lat": 52.6275,
+"lon": 4.9449,
+"n": 1,
+"wijken": [],
+"pc": [
+"1648"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Avenhorn",
+"Spierdijk",
+"Berkhout",
+"Ursem",
+"Schermerhorn",
+"Beets"
+],
+"burenkm": {
+"Avenhorn": 1,
+"Spierdijk": 3,
+"Berkhout": 4,
+"Ursem": 4,
+"Schermerhorn": 5,
+"Beets": 5
+},
+"nabij": "Alkmaar",
+"km": 13
+},
+{
+"naam": "Berkhout",
+"slug": "berkhout",
+"prov": "Noord-Holland",
+"gem": "Koggenland",
+"net": "0229",
+"lat": 52.6404,
+"lon": 4.9985,
+"n": 1,
+"wijken": [],
+"pc": [
+"1647"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Avenhorn",
+"De Goorn",
+"Spierdijk",
+"Hoorn",
+"Wognum",
+"Zwaag"
+],
+"burenkm": {
+"Avenhorn": 4,
+"De Goorn": 4,
+"Spierdijk": 4,
+"Hoorn": 5,
+"Wognum": 5,
+"Zwaag": 6
+},
+"nabij": "Alkmaar",
+"km": 17
+},
+{
+"naam": "Spierdijk",
+"slug": "spierdijk",
+"prov": "Noord-Holland",
+"gem": "Koggenland",
+"net": "0229",
+"lat": 52.6538,
+"lon": 4.9429,
+"n": 3,
+"wijken": [],
+"pc": [
+"1641",
+"1642",
+"1643"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"De Goorn",
+"Obdam",
+"Avenhorn",
+"Hensbroek",
+"Berkhout",
+"Spanbroek"
+],
+"burenkm": {
+"De Goorn": 3,
+"Obdam": 3,
+"Avenhorn": 4,
+"Hensbroek": 4,
+"Berkhout": 4,
+"Spanbroek": 5
+},
+"nabij": "Alkmaar",
+"km": 13
+},
+{
+"naam": "Ursem",
+"slug": "ursem",
+"prov": "Noord-Holland",
+"gem": "Koggenland",
+"net": "072",
+"lat": 52.6245,
+"lon": 4.8837,
+"n": 2,
+"wijken": [],
+"pc": [
+"1645",
+"1646"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Schermerhorn",
+"Hensbroek",
+"De Goorn",
+"Stompetoren",
+"Avenhorn",
+"Spierdijk"
+],
+"burenkm": {
+"Schermerhorn": 3,
+"Hensbroek": 4,
+"De Goorn": 4,
+"Stompetoren": 4,
+"Avenhorn": 5,
+"Spierdijk": 5
+},
+"nabij": "Alkmaar",
+"km": 9
+},
+{
+"naam": "Hensbroek",
+"slug": "hensbroek",
+"prov": "Noord-Holland",
+"gem": "Koggenland",
+"net": "0226",
+"lat": 52.6582,
+"lon": 4.8848,
+"n": 1,
+"wijken": [],
+"pc": [
+"1711"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Obdam",
+"Heerhugowaard",
+"Ursem",
+"Spierdijk",
+"De Goorn",
+"Broek op Langedijk"
+],
+"burenkm": {
+"Obdam": 3,
+"Heerhugowaard": 3,
+"Ursem": 4,
+"Spierdijk": 4,
+"De Goorn": 5,
+"Broek op Langedijk": 5
+},
+"nabij": "Alkmaar",
+"km": 9
+},
+{
+"naam": "Obdam",
+"slug": "obdam",
+"prov": "Noord-Holland",
+"gem": "Koggenland",
+"net": "0226",
+"lat": 52.676,
+"lon": 4.9082,
+"n": 1,
+"wijken": [],
+"pc": [
+"1713"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Hensbroek",
+"Spierdijk",
+"Opmeer",
+"Spanbroek",
+"Heerhugowaard",
+"Hoogwoud"
+],
+"burenkm": {
+"Hensbroek": 3,
+"Spierdijk": 3,
+"Opmeer": 4,
+"Spanbroek": 4,
+"Heerhugowaard": 5,
+"Hoogwoud": 5
+},
+"nabij": "Alkmaar",
+"km": 11
+},
+{
+"naam": "Winkel",
+"slug": "winkel",
+"prov": "Noord-Holland",
+"gem": "Hollands Kroon",
+"net": "0224",
+"lat": 52.7547,
+"lon": 4.9024,
+"n": 1,
+"wijken": [],
+"pc": [
+"1731"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nieuwe Niedorp",
+"'t Veld",
+"Kolhorn",
+"Hoogwoud",
+"Barsingerhorn",
+"Waarland"
+],
+"burenkm": {
+"Nieuwe Niedorp": 2,
+"'t Veld": 4,
+"Kolhorn": 5,
+"Hoogwoud": 5,
+"Barsingerhorn": 5,
+"Waarland": 6
+},
+"nabij": "Alkmaar",
+"km": 17
+},
+{
+"naam": "Nieuwe Niedorp",
+"slug": "nieuwe-niedorp",
+"prov": "Noord-Holland",
+"gem": "Hollands Kroon",
+"net": "0226",
+"lat": 52.7378,
+"lon": 4.8913,
+"n": 1,
+"wijken": [],
+"pc": [
+"1733"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Winkel",
+"'t Veld",
+"Hoogwoud",
+"Waarland",
+"Opmeer",
+"Barsingerhorn"
+],
+"burenkm": {
+"Winkel": 2,
+"'t Veld": 2,
+"Hoogwoud": 4,
+"Waarland": 4,
+"Opmeer": 5,
+"Barsingerhorn": 6
+},
+"nabij": "Alkmaar",
+"km": 15
+},
+{
+"naam": "'t Veld",
+"slug": "t-veld",
+"prov": "Noord-Holland",
+"gem": "Hollands Kroon",
+"net": "0226",
+"lat": 52.7399,
+"lon": 4.8548,
+"n": 1,
+"wijken": [],
+"pc": [
+"1735"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Waarland",
+"Nieuwe Niedorp",
+"Winkel",
+"Oudkarspel",
+"Barsingerhorn",
+"Dirkshorn"
+],
+"burenkm": {
+"Waarland": 2,
+"Nieuwe Niedorp": 2,
+"Winkel": 4,
+"Oudkarspel": 5,
+"Barsingerhorn": 5,
+"Dirkshorn": 5
+},
+"nabij": "Alkmaar",
+"km": 13
+},
+{
+"naam": "Kolhorn",
+"slug": "kolhorn",
+"prov": "Noord-Holland",
+"gem": "Hollands Kroon",
+"net": "0224",
+"lat": 52.7948,
+"lon": 4.89,
+"n": 1,
+"wijken": [],
+"pc": [
+"1767"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Barsingerhorn",
+"Winkel",
+"Wieringerwaard",
+"Schagen",
+"Nieuwe Niedorp",
+"'t Veld"
+],
+"burenkm": {
+"Barsingerhorn": 3,
+"Winkel": 5,
+"Wieringerwaard": 5,
+"Schagen": 6,
+"Nieuwe Niedorp": 6,
+"'t Veld": 7
+},
+"nabij": "Alkmaar",
+"km": 20
+},
+{
+"naam": "Barsingerhorn",
+"slug": "barsingerhorn",
+"prov": "Noord-Holland",
+"gem": "Hollands Kroon",
+"net": "0224",
+"lat": 52.7853,
+"lon": 4.8451,
+"n": 1,
+"wijken": [],
+"pc": [
+"1768"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Schagen",
+"Kolhorn",
+"'t Veld",
+"Winkel",
+"Wieringerwaard",
+"Dirkshorn"
+],
+"burenkm": {
+"Schagen": 3,
+"Kolhorn": 3,
+"'t Veld": 5,
+"Winkel": 5,
+"Wieringerwaard": 6,
+"Dirkshorn": 6
+},
+"nabij": "Alkmaar",
+"km": 18
+},
+{
+"naam": "Tuitjenhorn",
+"slug": "tuitjenhorn",
+"prov": "Noord-Holland",
+"gem": "Schagen",
+"net": "0226",
+"lat": 52.7394,
+"lon": 4.7493,
+"n": 1,
+"wijken": [],
+"pc": [
+"1747"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Warmenhuizen",
+"Dirkshorn",
+"Sint Maarten",
+"Schoorl",
+"Sint Maartensbrug",
+"Oudkarspel"
+],
+"burenkm": {
+"Warmenhuizen": 2,
+"Dirkshorn": 2,
+"Sint Maarten": 4,
+"Schoorl": 5,
+"Sint Maartensbrug": 5,
+"Oudkarspel": 5
+},
+"nabij": "Alkmaar",
+"km": 11
+},
+{
+"naam": "Waarland",
+"slug": "waarland",
+"prov": "Noord-Holland",
+"gem": "Schagen",
+"net": "0226",
+"lat": 52.7259,
+"lon": 4.8336,
+"n": 1,
+"wijken": [],
+"pc": [
+"1738"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"'t Veld",
+"Oudkarspel",
+"Noord-Scharwoude",
+"Nieuwe Niedorp",
+"Dirkshorn",
+"Zuid-Scharwoude"
+],
+"burenkm": {
+"'t Veld": 2,
+"Oudkarspel": 3,
+"Noord-Scharwoude": 3,
+"Nieuwe Niedorp": 4,
+"Dirkshorn": 4,
+"Zuid-Scharwoude": 5
+},
+"nabij": "Alkmaar",
+"km": 11
+},
+{
+"naam": "Sint Maarten",
+"slug": "sint-maarten",
+"prov": "Noord-Holland",
+"gem": "Schagen",
+"net": "0224",
+"lat": 52.7727,
+"lon": 4.7448,
+"n": 1,
+"wijken": [],
+"pc": [
+"1744"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Sint Maartensbrug",
+"Schagerbrug",
+"Dirkshorn",
+"Tuitjenhorn",
+"Schagen",
+"Warmenhuizen"
+],
+"burenkm": {
+"Sint Maartensbrug": 1,
+"Schagerbrug": 3,
+"Dirkshorn": 3,
+"Tuitjenhorn": 4,
+"Schagen": 4,
+"Warmenhuizen": 6
+},
+"nabij": "Alkmaar",
+"km": 15
+},
+{
+"naam": "Dirkshorn",
+"slug": "dirkshorn",
+"prov": "Noord-Holland",
+"gem": "Schagen",
+"net": "0224",
+"lat": 52.7495,
+"lon": 4.7794,
+"n": 1,
+"wijken": [],
+"pc": [
+"1746"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Tuitjenhorn",
+"Sint Maarten",
+"Warmenhuizen",
+"Schagen",
+"Waarland",
+"Oudkarspel"
+],
+"burenkm": {
+"Tuitjenhorn": 2,
+"Sint Maarten": 3,
+"Warmenhuizen": 4,
+"Schagen": 4,
+"Waarland": 4,
+"Oudkarspel": 5
+},
+"nabij": "Alkmaar",
+"km": 13
+},
+{
+"naam": "Noord-Scharwoude",
+"slug": "noord-scharwoude",
+"prov": "Noord-Holland",
+"gem": "Dijk en Waard",
+"net": "0226",
+"lat": 52.6987,
+"lon": 4.8109,
+"n": 1,
+"wijken": [],
+"pc": [
+"1723"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Oudkarspel",
+"Zuid-Scharwoude",
+"Broek op Langedijk",
+"Waarland",
+"Koedijk",
+"Sint Pancras"
+],
+"burenkm": {
+"Oudkarspel": 1,
+"Zuid-Scharwoude": 2,
+"Broek op Langedijk": 2,
+"Waarland": 3,
+"Koedijk": 4,
+"Sint Pancras": 4
+},
+"nabij": "Alkmaar",
+"km": 8
+},
+{
+"naam": "Oudkarspel",
+"slug": "oudkarspel",
+"prov": "Noord-Holland",
+"gem": "Dijk en Waard",
+"net": "0226",
+"lat": 52.7096,
+"lon": 4.8077,
+"n": 1,
+"wijken": [],
+"pc": [
+"1724"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Noord-Scharwoude",
+"Zuid-Scharwoude",
+"Waarland",
+"Broek op Langedijk",
+"Koedijk",
+"'t Veld"
+],
+"burenkm": {
+"Noord-Scharwoude": 1,
+"Zuid-Scharwoude": 2,
+"Waarland": 3,
+"Broek op Langedijk": 4,
+"Koedijk": 5,
+"'t Veld": 5
+},
+"nabij": "Alkmaar",
+"km": 9
+},
+{
+"naam": "Oudorp",
+"slug": "oudorp",
+"prov": "Noord-Holland",
+"gem": "Alkmaar",
+"net": "072",
+"lat": 52.6304,
+"lon": 4.7737,
+"n": 1,
+"wijken": [],
+"pc": [
+"1829"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Alkmaar",
+"Stompetoren",
+"Sint Pancras",
+"Koedijk",
+"Broek op Langedijk",
+"Heiloo"
+],
+"burenkm": {
+"Alkmaar": 2,
+"Stompetoren": 4,
+"Sint Pancras": 4,
+"Koedijk": 6,
+"Broek op Langedijk": 6,
+"Heiloo": 6
+},
+"nabij": "Alkmaar",
+"km": 2
+},
+{
+"naam": "Koedijk",
+"slug": "koedijk",
+"prov": "Noord-Holland",
+"gem": "Alkmaar",
+"net": "072",
+"lat": 52.6817,
+"lon": 4.7588,
+"n": 2,
+"wijken": [],
+"pc": [
+"1831",
+"1832"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Zuid-Scharwoude",
+"Sint Pancras",
+"Broek op Langedijk",
+"Bergen",
+"Noord-Scharwoude",
+"Schoorl"
+],
+"burenkm": {
+"Zuid-Scharwoude": 3,
+"Sint Pancras": 3,
+"Broek op Langedijk": 4,
+"Bergen": 4,
+"Noord-Scharwoude": 4,
+"Schoorl": 4
+},
+"nabij": "Alkmaar",
+"km": 5
+},
+{
+"naam": "Anna Paulowna",
+"slug": "anna-paulowna",
+"prov": "Noord-Holland",
+"gem": "Hollands Kroon",
+"net": "0223",
+"lat": 52.8616,
+"lon": 4.8238,
+"n": 1,
+"wijken": [],
+"pc": [
+"1761"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Breezand",
+"Wieringerwaard",
+"'t Zand",
+"Schagerbrug",
+"Barsingerhorn",
+"Kolhorn"
+],
+"burenkm": {
+"Breezand": 3,
+"Wieringerwaard": 4,
+"'t Zand": 5,
+"Schagerbrug": 8,
+"Barsingerhorn": 9,
+"Kolhorn": 9
+},
+"nabij": "Alkmaar",
+"km": 25
+},
+{
+"naam": "Breezand",
+"slug": "breezand",
+"prov": "Noord-Holland",
+"gem": "Hollands Kroon",
+"net": "0223",
+"lat": 52.8885,
+"lon": 4.8058,
+"n": 1,
+"wijken": [],
+"pc": [
+"1764"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Anna Paulowna",
+"Den Helder",
+"'t Zand",
+"Wieringerwaard",
+"Huisduinen",
+"Callantsoog"
+],
+"burenkm": {
+"Anna Paulowna": 3,
+"Den Helder": 6,
+"'t Zand": 7,
+"Wieringerwaard": 7,
+"Huisduinen": 9,
+"Callantsoog": 10
+},
+"nabij": "Alkmaar",
+"km": 28
+},
+{
+"naam": "Wieringerwaard",
+"slug": "wieringerwaard",
+"prov": "Noord-Holland",
+"gem": "Hollands Kroon",
+"net": "0224",
+"lat": 52.8356,
+"lon": 4.8625,
+"n": 1,
+"wijken": [],
+"pc": [
+"1766"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Anna Paulowna",
+"Kolhorn",
+"Barsingerhorn",
+"Schagen",
+"Breezand",
+"'t Zand"
+],
+"burenkm": {
+"Anna Paulowna": 4,
+"Kolhorn": 5,
+"Barsingerhorn": 6,
+"Schagen": 7,
+"Breezand": 7,
+"'t Zand": 7
+},
+"nabij": "Alkmaar",
+"km": 23
+},
+{
+"naam": "Hippolytushoef",
+"slug": "hippolytushoef",
+"prov": "Noord-Holland",
+"gem": "Hollands Kroon",
+"net": "0227",
+"lat": 52.9076,
+"lon": 4.9629,
+"n": 1,
+"wijken": [],
+"pc": [
+"1777"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Den Oever",
+"Slootdorp",
+"Wieringerwerf",
+"Wieringerwaard",
+"Anna Paulowna",
+"Breezand"
+],
+"burenkm": {
+"Den Oever": 5,
+"Slootdorp": 7,
+"Wieringerwerf": 8,
+"Wieringerwaard": 10,
+"Anna Paulowna": 11,
+"Breezand": 11
+},
+"nabij": "Alkmaar",
+"km": 33
+},
+{
+"naam": "Den Oever",
+"slug": "den-oever",
+"prov": "Noord-Holland",
+"gem": "Hollands Kroon",
+"net": "0227",
+"lat": 52.9344,
+"lon": 5.0283,
+"n": 1,
+"wijken": [],
+"pc": [
+"1779"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Hippolytushoef",
+"Wieringerwerf",
+"Slootdorp",
+"Middenmeer"
+],
+"burenkm": {
+"Hippolytushoef": 5,
+"Wieringerwerf": 9,
+"Slootdorp": 11,
+"Middenmeer": 14
+},
+"nabij": "Alkmaar",
+"km": 38
+},
+{
+"naam": "Wieringerwerf",
+"slug": "wieringerwerf",
+"prov": "Noord-Holland",
+"gem": "Hollands Kroon",
+"net": "0227",
+"lat": 52.8502,
+"lon": 5.0241,
+"n": 1,
+"wijken": [],
+"pc": [
+"1771"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Slootdorp",
+"Middenmeer",
+"Hippolytushoef",
+"Den Oever",
+"Opperdoes",
+"Medemblik"
+],
+"burenkm": {
+"Slootdorp": 4,
+"Middenmeer": 5,
+"Hippolytushoef": 8,
+"Den Oever": 9,
+"Opperdoes": 11,
+"Medemblik": 11
+},
+"nabij": "Alkmaar",
+"km": 30
+},
+{
+"naam": "Slootdorp",
+"slug": "slootdorp",
+"prov": "Noord-Holland",
+"gem": "Hollands Kroon",
+"net": "0227",
+"lat": 52.8451,
+"lon": 4.9687,
+"n": 1,
+"wijken": [],
+"pc": [
+"1774"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wieringerwerf",
+"Middenmeer",
+"Hippolytushoef",
+"Wieringerwaard",
+"Kolhorn",
+"Anna Paulowna"
+],
+"burenkm": {
+"Wieringerwerf": 4,
+"Middenmeer": 4,
+"Hippolytushoef": 7,
+"Wieringerwaard": 7,
+"Kolhorn": 8,
+"Anna Paulowna": 10
+},
+"nabij": "Alkmaar",
+"km": 27
+},
+{
+"naam": "Middenmeer",
+"slug": "middenmeer",
+"prov": "Noord-Holland",
+"gem": "Hollands Kroon",
+"net": "0227",
+"lat": 52.8111,
+"lon": 4.9949,
+"n": 1,
+"wijken": [],
+"pc": [
+"1775"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Slootdorp",
+"Wieringerwerf",
+"Kolhorn",
+"Opperdoes",
+"Twisk",
+"Winkel"
+],
+"burenkm": {
+"Slootdorp": 4,
+"Wieringerwerf": 5,
+"Kolhorn": 7,
+"Opperdoes": 8,
+"Twisk": 9,
+"Winkel": 9
+},
+"nabij": "Alkmaar",
+"km": 25
+},
+{
+"naam": "Den Burg",
+"slug": "den-burg",
+"prov": "Noord-Holland",
+"gem": "Texel",
+"net": "0222",
+"lat": 53.0546,
+"lon": 4.7997,
+"n": 1,
+"wijken": [],
+"pc": [
+"1791"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Oudeschild",
+"De Koog",
+"Oosterend",
+"De Cocksdorp",
+"Huisduinen",
+"Den Helder"
+],
+"burenkm": {
+"Oudeschild": 4,
+"De Koog": 5,
+"Oosterend": 6,
+"De Cocksdorp": 12,
+"Huisduinen": 12,
+"Den Helder": 14
+},
+"nabij": "Alkmaar",
+"km": 47
+},
+{
+"naam": "Oudeschild",
+"slug": "oudeschild",
+"prov": "Noord-Holland",
+"gem": "Texel",
+"net": "0222",
+"lat": 53.039,
+"lon": 4.848,
+"n": 1,
+"wijken": [],
+"pc": [
+"1792"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Den Burg",
+"Oosterend",
+"De Koog",
+"Huisduinen",
+"De Cocksdorp",
+"Den Helder"
+],
+"burenkm": {
+"Den Burg": 4,
+"Oosterend": 6,
+"De Koog": 9,
+"Huisduinen": 13,
+"De Cocksdorp": 13,
+"Den Helder": 14
+},
+"nabij": "Alkmaar",
+"km": 45
+},
+{
+"naam": "Oosterend",
+"slug": "oosterend",
+"prov": "Noord-Holland",
+"gem": "Texel",
+"net": "0222",
+"lat": 53.0854,
+"lon": 4.8769,
+"n": 1,
+"wijken": [],
+"pc": [
+"1794"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Oudeschild",
+"Den Burg",
+"De Cocksdorp",
+"De Koog"
+],
+"burenkm": {
+"Oudeschild": 6,
+"Den Burg": 6,
+"De Cocksdorp": 8,
+"De Koog": 8
+},
+"nabij": "Alkmaar",
+"km": 51
+},
+{
+"naam": "De Cocksdorp",
+"slug": "de-cocksdorp",
+"prov": "Noord-Holland",
+"gem": "Texel",
+"net": "0222",
+"lat": 53.155,
+"lon": 4.8697,
+"n": 1,
+"wijken": [],
+"pc": [
+"1795"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Oosterend",
+"De Koog",
+"Den Burg",
+"Oudeschild"
+],
+"burenkm": {
+"Oosterend": 8,
+"De Koog": 10,
+"Den Burg": 12,
+"Oudeschild": 13
+},
+"nabij": "Alkmaar",
+"km": 58
+},
+{
+"naam": "De Koog",
+"slug": "de-koog",
+"prov": "Noord-Holland",
+"gem": "Texel",
+"net": "0222",
+"lat": 53.0962,
+"lon": 4.7618,
+"n": 1,
+"wijken": [],
+"pc": [
+"1796"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Den Burg",
+"Oosterend",
+"Oudeschild",
+"De Cocksdorp"
+],
+"burenkm": {
+"Den Burg": 5,
+"Oosterend": 8,
+"Oudeschild": 9,
+"De Cocksdorp": 10
+},
+"nabij": "Alkmaar",
+"km": 51
+},
+{
+"naam": "Monnickendam",
+"slug": "monnickendam",
+"prov": "Noord-Holland",
+"gem": "Waterland",
+"net": "0299",
+"lat": 52.4556,
+"lon": 5.0392,
+"n": 1,
+"wijken": [],
+"pc": [
+"1141"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Broek in Waterland",
+"Marken",
+"Volendam",
+"Ilpendam",
+"Edam",
+"Purmerend"
+],
+"burenkm": {
+"Broek in Waterland": 4,
+"Marken": 4,
+"Volendam": 5,
+"Ilpendam": 6,
+"Edam": 6,
+"Purmerend": 7
+},
+"nabij": "Amsterdam",
+"km": 14
+},
+{
+"naam": "Broek in Waterland",
+"slug": "broek-in-waterland",
+"prov": "Noord-Holland",
+"gem": "Waterland",
+"net": "020",
+"lat": 52.4358,
+"lon": 4.9913,
+"n": 1,
+"wijken": [],
+"pc": [
+"1151"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Monnickendam",
+"Ilpendam",
+"Landsmeer",
+"Oostzaan",
+"Purmerend",
+"Marken"
+],
+"burenkm": {
+"Monnickendam": 4,
+"Ilpendam": 4,
+"Landsmeer": 5,
+"Oostzaan": 8,
+"Purmerend": 8,
+"Marken": 8
+},
+"nabij": "Amsterdam",
+"km": 10
+},
+{
+"naam": "Marken",
+"slug": "marken",
+"prov": "Noord-Holland",
+"gem": "Waterland",
+"net": "0299",
+"lat": 52.459,
+"lon": 5.1032,
+"n": 1,
+"wijken": [],
+"pc": [
+"1156"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Monnickendam",
+"Volendam",
+"Edam",
+"Broek in Waterland",
+"Ilpendam",
+"Purmerend"
+],
+"burenkm": {
+"Monnickendam": 4,
+"Volendam": 5,
+"Edam": 7,
+"Broek in Waterland": 8,
+"Ilpendam": 10,
+"Purmerend": 10
+},
+"nabij": "Almere",
+"km": 13
+},
+{
+"naam": "Ilpendam",
+"slug": "ilpendam",
+"prov": "Noord-Holland",
+"gem": "Waterland",
+"net": "020",
+"lat": 52.4632,
+"lon": 4.9514,
+"n": 1,
+"wijken": [],
+"pc": [
+"1452"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Broek in Waterland",
+"Landsmeer",
+"Purmerend",
+"Oostzaan",
+"Zuidoostbeemster",
+"Monnickendam"
+],
+"burenkm": {
+"Broek in Waterland": 4,
+"Landsmeer": 5,
+"Purmerend": 5,
+"Oostzaan": 6,
+"Zuidoostbeemster": 6,
+"Monnickendam": 6
+},
+"nabij": "Amsterdam",
+"km": 11
+},
+{
+"naam": "Landsmeer",
+"slug": "landsmeer",
+"prov": "Noord-Holland",
+"gem": "Landsmeer",
+"net": "020",
+"lat": 52.4296,
+"lon": 4.9138,
+"n": 1,
+"wijken": [],
+"pc": [
+"1121"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Oostzaan",
+"Ilpendam",
+"Broek in Waterland",
+"Zaandam",
+"Amsterdam",
+"Koog aan de Zaan"
+],
+"burenkm": {
+"Oostzaan": 3,
+"Ilpendam": 5,
+"Broek in Waterland": 5,
+"Zaandam": 6,
+"Amsterdam": 7,
+"Koog aan de Zaan": 8
+},
+"nabij": "Amsterdam",
+"km": 7
+},
+{
+"naam": "Oostzaan",
+"slug": "oostzaan",
+"prov": "Noord-Holland",
+"gem": "Oostzaan",
+"net": "075",
+"lat": 52.4405,
+"lon": 4.8757,
+"n": 1,
+"wijken": [],
+"pc": [
+"1511"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Landsmeer",
+"Zaandam",
+"Koog aan de Zaan",
+"Ilpendam",
+"Zaandijk",
+"Westzaan"
+],
+"burenkm": {
+"Landsmeer": 3,
+"Zaandam": 3,
+"Koog aan de Zaan": 5,
+"Ilpendam": 6,
+"Zaandijk": 6,
+"Westzaan": 8
+},
+"nabij": "Amsterdam",
+"km": 8
+},
+{
+"naam": "Wormer",
+"slug": "wormer",
+"prov": "Noord-Holland",
+"gem": "Wormerland",
+"net": "075",
+"lat": 52.4987,
+"lon": 4.8125,
+"n": 1,
+"wijken": [],
+"pc": [
+"1531"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wormerveer",
+"Jisp",
+"Zaandijk",
+"Krommenie",
+"Koog aan de Zaan",
+"Westzaan"
+],
+"burenkm": {
+"Wormerveer": 1,
+"Jisp": 3,
+"Zaandijk": 3,
+"Krommenie": 3,
+"Koog aan de Zaan": 4,
+"Westzaan": 5
+},
+"nabij": "Amsterdam",
+"km": 15
+},
+{
+"naam": "Jisp",
+"slug": "jisp",
+"prov": "Noord-Holland",
+"gem": "Wormerland",
+"net": "075",
+"lat": 52.5078,
+"lon": 4.8483,
+"n": 1,
+"wijken": [],
+"pc": [
+"1546"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wormer",
+"Wormerveer",
+"Zaandijk",
+"De Rijp",
+"Krommenie",
+"Koog aan de Zaan"
+],
+"burenkm": {
+"Wormer": 3,
+"Wormerveer": 4,
+"Zaandijk": 5,
+"De Rijp": 5,
+"Krommenie": 6,
+"Koog aan de Zaan": 6
+},
+"nabij": "Amsterdam",
+"km": 15
+},
+{
+"naam": "Wormerveer",
+"slug": "wormerveer",
+"prov": "Noord-Holland",
+"gem": "Zaanstad",
+"net": "075",
+"lat": 52.4904,
+"lon": 4.7981,
+"n": 1,
+"wijken": [],
+"pc": [
+"1521"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wormer",
+"Zaandijk",
+"Krommenie",
+"Koog aan de Zaan",
+"Westzaan",
+"Assendelft"
+],
+"burenkm": {
+"Wormer": 1,
+"Zaandijk": 2,
+"Krommenie": 3,
+"Koog aan de Zaan": 3,
+"Westzaan": 3,
+"Assendelft": 4
+},
+"nabij": "Amsterdam",
+"km": 14
+},
+{
+"naam": "Westzaan",
+"slug": "westzaan",
+"prov": "Noord-Holland",
+"gem": "Zaanstad",
+"net": "075",
+"lat": 52.4642,
+"lon": 4.772,
+"n": 1,
+"wijken": [],
+"pc": [
+"1551"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Koog aan de Zaan",
+"Zaandijk",
+"Assendelft",
+"Wormerveer",
+"Krommenie",
+"Zaandam"
+],
+"burenkm": {
+"Koog aan de Zaan": 2,
+"Zaandijk": 2,
+"Assendelft": 3,
+"Wormerveer": 3,
+"Krommenie": 4,
+"Zaandam": 5
+},
+"nabij": "Haarlem",
+"km": 13
+},
+{
+"naam": "De Rijp",
+"slug": "de-rijp",
+"prov": "Noord-Holland",
+"gem": "Alkmaar",
+"net": "0299",
+"lat": 52.5564,
+"lon": 4.8468,
+"n": 1,
+"wijken": [],
+"pc": [
+"1483"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Graft",
+"Grootschermer",
+"West-Graftdijk",
+"Middenbeemster",
+"Jisp",
+"Schermerhorn"
+],
+"burenkm": {
+"Graft": 1,
+"Grootschermer": 3,
+"West-Graftdijk": 4,
+"Middenbeemster": 4,
+"Jisp": 5,
+"Schermerhorn": 6
+},
+"nabij": "Alkmaar",
+"km": 11
+},
+{
+"naam": "Graft",
+"slug": "graft",
+"prov": "Noord-Holland",
+"gem": "Alkmaar",
+"net": "0299",
+"lat": 52.5623,
+"lon": 4.832,
+"n": 1,
+"wijken": [],
+"pc": [
+"1484"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"De Rijp",
+"Grootschermer",
+"West-Graftdijk",
+"Middenbeemster",
+"Stompetoren",
+"Schermerhorn"
+],
+"burenkm": {
+"De Rijp": 1,
+"Grootschermer": 3,
+"West-Graftdijk": 3,
+"Middenbeemster": 6,
+"Stompetoren": 6,
+"Schermerhorn": 6
+},
+"nabij": "Alkmaar",
+"km": 10
+},
+{
+"naam": "West-Graftdijk",
+"slug": "west-graftdijk",
+"prov": "Noord-Holland",
+"gem": "Alkmaar",
+"net": "075",
+"lat": 52.5543,
+"lon": 4.795,
+"n": 1,
+"wijken": [],
+"pc": [
+"1486"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Graft",
+"De Rijp",
+"Akersloot",
+"Grootschermer",
+"Krommenie",
+"Uitgeest"
+],
+"burenkm": {
+"Graft": 3,
+"De Rijp": 4,
+"Akersloot": 4,
+"Grootschermer": 5,
+"Krommenie": 6,
+"Uitgeest": 6
+},
+"nabij": "Alkmaar",
+"km": 10
+},
+{
+"naam": "Middenbeemster",
+"slug": "middenbeemster",
+"prov": "Noord-Holland",
+"gem": "Purmerend",
+"net": "0299",
+"lat": 52.5481,
+"lon": 4.9109,
+"n": 1,
+"wijken": [],
+"pc": [
+"1462"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Zuidoostbeemster",
+"De Rijp",
+"Graft",
+"Grootschermer",
+"Schermerhorn",
+"Jisp"
+],
+"burenkm": {
+"Zuidoostbeemster": 4,
+"De Rijp": 4,
+"Graft": 6,
+"Grootschermer": 6,
+"Schermerhorn": 6,
+"Jisp": 6
+},
+"nabij": "Alkmaar",
+"km": 15
+},
+{
+"naam": "Zuidoostbeemster",
+"slug": "zuidoostbeemster",
+"prov": "Noord-Holland",
+"gem": "Purmerend",
+"net": "0299",
+"lat": 52.5152,
+"lon": 4.9421,
+"n": 1,
+"wijken": [],
+"pc": [
+"1461"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Purmerend",
+"Middenbeemster",
+"Ilpendam",
+"Jisp",
+"Edam",
+"Oosthuizen"
+],
+"burenkm": {
+"Purmerend": 2,
+"Middenbeemster": 4,
+"Ilpendam": 6,
+"Jisp": 6,
+"Edam": 7,
+"Oosthuizen": 8
+},
+"nabij": "Amsterdam",
+"km": 16
+},
+{
+"naam": "Schermerhorn",
+"slug": "schermerhorn",
+"prov": "Noord-Holland",
+"gem": "Alkmaar",
+"net": "072",
+"lat": 52.6006,
+"lon": 4.8898,
+"n": 1,
+"wijken": [],
+"pc": [
+"1636"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ursem",
+"Grootschermer",
+"Avenhorn",
+"De Goorn",
+"Stompetoren",
+"De Rijp"
+],
+"burenkm": {
+"Ursem": 3,
+"Grootschermer": 3,
+"Avenhorn": 5,
+"De Goorn": 5,
+"Stompetoren": 5,
+"De Rijp": 6
+},
+"nabij": "Alkmaar",
+"km": 10
+},
+{
+"naam": "Stompetoren",
+"slug": "stompetoren",
+"prov": "Noord-Holland",
+"gem": "Alkmaar",
+"net": "072",
+"lat": 52.6129,
+"lon": 4.8216,
+"n": 1,
+"wijken": [],
+"pc": [
+"1841"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Oudorp",
+"Grootschermer",
+"Ursem",
+"Schermerhorn",
+"Alkmaar",
+"Graft"
+],
+"burenkm": {
+"Oudorp": 4,
+"Grootschermer": 4,
+"Ursem": 4,
+"Schermerhorn": 5,
+"Alkmaar": 5,
+"Graft": 6
+},
+"nabij": "Alkmaar",
+"km": 5
+},
+{
+"naam": "Grootschermer",
+"slug": "grootschermer",
+"prov": "Noord-Holland",
+"gem": "Alkmaar",
+"net": "0299",
+"lat": 52.5822,
+"lon": 4.8499,
+"n": 1,
+"wijken": [],
+"pc": [
+"1843"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Graft",
+"De Rijp",
+"Schermerhorn",
+"Stompetoren",
+"West-Graftdijk",
+"Ursem"
+],
+"burenkm": {
+"Graft": 3,
+"De Rijp": 3,
+"Schermerhorn": 3,
+"Stompetoren": 4,
+"West-Graftdijk": 5,
+"Ursem": 5
+},
+"nabij": "Alkmaar",
+"km": 9
+},
+{
+"naam": "Oosthuizen",
+"slug": "oosthuizen",
+"prov": "Noord-Holland",
+"gem": "Edam-Volendam",
+"net": "0299",
+"lat": 52.574,
+"lon": 4.9976,
+"n": 1,
+"wijken": [],
+"pc": [
+"1474"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Beets",
+"Warder",
+"Avenhorn",
+"Middenbeemster",
+"De Goorn",
+"Berkhout"
+],
+"burenkm": {
+"Beets": 2,
+"Warder": 3,
+"Avenhorn": 6,
+"Middenbeemster": 7,
+"De Goorn": 7,
+"Berkhout": 7
+},
+"nabij": "Alkmaar",
+"km": 18
+},
+{
+"naam": "Warder",
+"slug": "warder",
+"prov": "Noord-Holland",
+"gem": "Edam-Volendam",
+"net": "0299",
+"lat": 52.5635,
+"lon": 5.0324,
+"n": 1,
+"wijken": [],
+"pc": [
+"1473"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Oosthuizen",
+"Beets",
+"Edam",
+"Volendam",
+"Purmerend",
+"Zuidoostbeemster"
+],
+"burenkm": {
+"Oosthuizen": 3,
+"Beets": 5,
+"Edam": 6,
+"Volendam": 7,
+"Purmerend": 8,
+"Zuidoostbeemster": 8
+},
+"nabij": "Alkmaar",
+"km": 21
+},
+{
+"naam": "Beets",
+"slug": "beets",
+"prov": "Noord-Holland",
+"gem": "Edam-Volendam",
+"net": "0299",
+"lat": 52.5887,
+"lon": 4.9787,
+"n": 1,
+"wijken": [],
+"pc": [
+"1475"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Oosthuizen",
+"Avenhorn",
+"Warder",
+"De Goorn",
+"Berkhout",
+"Schermerhorn"
+],
+"burenkm": {
+"Oosthuizen": 2,
+"Avenhorn": 4,
+"Warder": 5,
+"De Goorn": 5,
+"Berkhout": 6,
+"Schermerhorn": 6
+},
+"nabij": "Alkmaar",
+"km": 16
+},
+{
+"naam": "Kudelstaart",
+"slug": "kudelstaart",
+"prov": "Noord-Holland",
+"gem": "Aalsmeer",
+"net": "0297",
+"lat": 52.2384,
+"lon": 4.7519,
+"n": 1,
+"wijken": [],
+"pc": [
+"1433"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"De Kwakel",
+"Aalsmeer",
+"Rijsenhout",
+"Nieuwveen",
+"Uithoorn",
+"Leimuiden"
+],
+"burenkm": {
+"De Kwakel": 3,
+"Aalsmeer": 3,
+"Rijsenhout": 4,
+"Nieuwveen": 4,
+"Uithoorn": 5,
+"Leimuiden": 5
+},
+"nabij": "Amsterdam",
+"km": 17
+},
+{
+"naam": "De Kwakel",
+"slug": "de-kwakel",
+"prov": "Noord-Holland",
+"gem": "Uithoorn",
+"net": "0297",
+"lat": 52.2391,
+"lon": 4.794,
+"n": 1,
+"wijken": [],
+"pc": [
+"1424"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Uithoorn",
+"Kudelstaart",
+"Aalsmeer",
+"Nieuwveen",
+"Mijdrecht",
+"Leimuiden"
+],
+"burenkm": {
+"Uithoorn": 2,
+"Kudelstaart": 3,
+"Aalsmeer": 4,
+"Nieuwveen": 5,
+"Mijdrecht": 5,
+"Leimuiden": 6
+},
+"nabij": "Amsterdam",
+"km": 16
+},
+{
+"naam": "Ouderkerk aan de Amstel",
+"slug": "ouderkerk-aan-de-amstel",
+"prov": "Noord-Holland",
+"gem": "Ouder-Amstel",
+"net": "020",
+"lat": 52.2947,
+"lon": 4.9153,
+"n": 1,
+"wijken": [],
+"pc": [
+"1191"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Amstelveen",
+"Abcoude",
+"Duivendrecht",
+"Diemen",
+"Baambrugge",
+"Nigtevecht"
+],
+"burenkm": {
+"Amstelveen": 4,
+"Abcoude": 5,
+"Duivendrecht": 5,
+"Diemen": 7,
+"Baambrugge": 7,
+"Nigtevecht": 8
+},
+"nabij": "Amsterdam",
+"km": 9
+},
+{
+"naam": "Halfweg",
+"slug": "halfweg",
+"prov": "Noord-Holland",
+"gem": "Haarlemmermeer",
+"net": "020",
+"lat": 52.382,
+"lon": 4.7538,
+"n": 1,
+"wijken": [],
+"pc": [
+"1165"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Zwanenburg",
+"Spaarndam",
+"Badhoevedorp",
+"Vijfhuizen",
+"Haarlem",
+"Velserbroek"
+],
+"burenkm": {
+"Zwanenburg": 1,
+"Spaarndam": 6,
+"Badhoevedorp": 6,
+"Vijfhuizen": 6,
+"Haarlem": 7,
+"Velserbroek": 8
+},
+"nabij": "Haarlem",
+"km": 7
+},
+{
+"naam": "Spaarndam",
+"slug": "spaarndam",
+"prov": "Noord-Holland",
+"gem": "Haarlem",
+"net": "023",
+"lat": 52.4129,
+"lon": 4.686,
+"n": 1,
+"wijken": [],
+"pc": [
+"2064"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Velserbroek",
+"Santpoort-Zuid",
+"Haarlem",
+"Bloemendaal",
+"Zwanenburg",
+"Driehuis"
+],
+"burenkm": {
+"Velserbroek": 3,
+"Santpoort-Zuid": 4,
+"Haarlem": 4,
+"Bloemendaal": 5,
+"Zwanenburg": 5,
+"Driehuis": 5
+},
+"nabij": "Haarlem",
+"km": 4
+},
+{
+"naam": "Zwanenburg",
+"slug": "zwanenburg",
+"prov": "Noord-Holland",
+"gem": "Haarlemmermeer",
+"net": "020",
+"lat": 52.3809,
+"lon": 4.7381,
+"n": 1,
+"wijken": [],
+"pc": [
+"1161"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Halfweg",
+"Vijfhuizen",
+"Spaarndam",
+"Badhoevedorp",
+"Haarlem",
+"Velserbroek"
+],
+"burenkm": {
+"Halfweg": 1,
+"Vijfhuizen": 5,
+"Spaarndam": 5,
+"Badhoevedorp": 6,
+"Haarlem": 6,
+"Velserbroek": 8
+},
+"nabij": "Haarlem",
+"km": 6
+},
+{
+"naam": "Nieuw Vennep",
+"slug": "nieuw-vennep",
+"prov": "Noord-Holland",
+"gem": "Haarlemmermeer",
+"net": "0252",
+"lat": 52.2688,
+"lon": 4.6329,
+"n": 3,
+"wijken": [],
+"pc": [
+"2151",
+"2152",
+"2153"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Lisserbroek",
+"Hillegom",
+"Abbenes",
+"Zwaanshoek",
+"Hoofddorp",
+"Rijsenhout"
+],
+"burenkm": {
+"Lisserbroek": 4,
+"Hillegom": 5,
+"Abbenes": 5,
+"Zwaanshoek": 5,
+"Hoofddorp": 5,
+"Rijsenhout": 5
+},
+"nabij": "Haarlem",
+"km": 13
+},
+{
+"naam": "Rijsenhout",
+"slug": "rijsenhout",
+"prov": "Noord-Holland",
+"gem": "Haarlemmermeer",
+"net": "0297",
+"lat": 52.262,
+"lon": 4.7127,
+"n": 1,
+"wijken": [],
+"pc": [
+"1435"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Aalsmeer",
+"Kudelstaart",
+"Leimuiden",
+"Nieuw Vennep",
+"Hoofddorp",
+"De Kwakel"
+],
+"burenkm": {
+"Aalsmeer": 4,
+"Kudelstaart": 4,
+"Leimuiden": 4,
+"Nieuw Vennep": 5,
+"Hoofddorp": 6,
+"De Kwakel": 6
+},
+"nabij": "Haarlem",
+"km": 14
+},
+{
+"naam": "Zwaanshoek",
+"slug": "zwaanshoek",
+"prov": "Noord-Holland",
+"gem": "Haarlemmermeer",
+"net": "023",
+"lat": 52.3128,
+"lon": 4.6176,
+"n": 1,
+"wijken": [],
+"pc": [
+"2136"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Bennebroek",
+"Hillegom",
+"Vogelenzang",
+"Cruquius",
+"Heemstede",
+"Hoofddorp"
+],
+"burenkm": {
+"Bennebroek": 2,
+"Hillegom": 3,
+"Vogelenzang": 3,
+"Cruquius": 3,
+"Heemstede": 4,
+"Hoofddorp": 4
+},
+"nabij": "Haarlem",
+"km": 8
+},
+{
+"naam": "Vijfhuizen",
+"slug": "vijfhuizen",
+"prov": "Noord-Holland",
+"gem": "Haarlemmermeer",
+"net": "023",
+"lat": 52.3524,
+"lon": 4.6826,
+"n": 1,
+"wijken": [],
+"pc": [
+"2141"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Cruquius",
+"Haarlem",
+"Heemstede",
+"Zwanenburg",
+"Hoofddorp",
+"Halfweg"
+],
+"burenkm": {
+"Cruquius": 4,
+"Haarlem": 4,
+"Heemstede": 5,
+"Zwanenburg": 5,
+"Hoofddorp": 5,
+"Halfweg": 6
+},
+"nabij": "Haarlem",
+"km": 4
+},
+{
+"naam": "Cruquius",
+"slug": "cruquius",
+"prov": "Noord-Holland",
+"gem": "Haarlemmermeer",
+"net": "023",
+"lat": 52.336,
+"lon": 4.6348,
+"n": 1,
+"wijken": [],
+"pc": [
+"2142"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Heemstede",
+"Zwaanshoek",
+"Bennebroek",
+"Vijfhuizen",
+"Aerdenhout",
+"Hoofddorp"
+],
+"burenkm": {
+"Heemstede": 2,
+"Zwaanshoek": 3,
+"Bennebroek": 3,
+"Vijfhuizen": 4,
+"Aerdenhout": 4,
+"Hoofddorp": 4
+},
+"nabij": "Haarlem",
+"km": 5
+},
+{
+"naam": "Abbenes",
+"slug": "abbenes",
+"prov": "Noord-Holland",
+"gem": "Haarlemmermeer",
+"net": "0252",
+"lat": 52.2328,
+"lon": 4.5915,
+"n": 1,
+"wijken": [],
+"pc": [
+"2157"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kaag",
+"Lisserbroek",
+"Lisse",
+"Oude Wetering",
+"Roelofarendsveen",
+"Rijpwetering"
+],
+"burenkm": {
+"Kaag": 3,
+"Lisserbroek": 3,
+"Lisse": 4,
+"Oude Wetering": 4,
+"Roelofarendsveen": 4,
+"Rijpwetering": 4
+},
+"nabij": "Leiden",
+"km": 11
+},
+{
+"naam": "Lisserbroek",
+"slug": "lisserbroek",
+"prov": "Noord-Holland",
+"gem": "Haarlemmermeer",
+"net": "0252",
+"lat": 52.2605,
+"lon": 4.571,
+"n": 1,
+"wijken": [],
+"pc": [
+"2165"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Lisse",
+"Abbenes",
+"Nieuw Vennep",
+"Hillegom",
+"Kaag",
+"De Zilk"
+],
+"burenkm": {
+"Lisse": 1,
+"Abbenes": 3,
+"Nieuw Vennep": 4,
+"Hillegom": 5,
+"Kaag": 5,
+"De Zilk": 5
+},
+"nabij": "Leiden",
+"km": 13
+},
+{
+"naam": "Muiderberg",
+"slug": "muiderberg",
+"prov": "Noord-Holland",
+"gem": "Gooise Meren",
+"net": "0294",
+"lat": 52.3263,
+"lon": 5.1165,
+"n": 1,
+"wijken": [],
+"pc": [
+"1399"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Muiden",
+"Naarden",
+"Weesp",
+"Bussum",
+"Ankeveen",
+"Nigtevecht"
+],
+"burenkm": {
+"Muiden": 3,
+"Naarden": 4,
+"Weesp": 5,
+"Bussum": 7,
+"Ankeveen": 7,
+"Nigtevecht": 8
+},
+"nabij": "Almere",
+"km": 9
+},
+{
+"naam": "Loosdrecht",
+"slug": "loosdrecht",
+"prov": "Noord-Holland",
+"gem": "Wijdemeren",
+"net": "035",
+"lat": 52.2167,
+"lon": 5.0667,
+"n": 1,
+"wijken": [],
+"pc": [
+"1231"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kortenhoef",
+"Vreeland",
+"Loenen aan de Vecht",
+"Nieuwersluis",
+"'s-Graveland",
+"Nederhorst den Berg"
+],
+"burenkm": {
+"Kortenhoef": 2,
+"Vreeland": 3,
+"Loenen aan de Vecht": 3,
+"Nieuwersluis": 5,
+"'s-Graveland": 5,
+"Nederhorst den Berg": 5
+},
+"nabij": "Utrecht",
+"km": 14
+},
+{
+"naam": "Kortenhoef",
+"slug": "kortenhoef",
+"prov": "Noord-Holland",
+"gem": "Wijdemeren",
+"net": "035",
+"lat": 52.2299,
+"lon": 5.0916,
+"n": 1,
+"wijken": [],
+"pc": [
+"1241"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Loosdrecht",
+"'s-Graveland",
+"Ankeveen",
+"Vreeland",
+"Nederhorst den Berg",
+"Loenen aan de Vecht"
+],
+"burenkm": {
+"Loosdrecht": 2,
+"'s-Graveland": 3,
+"Ankeveen": 4,
+"Vreeland": 4,
+"Nederhorst den Berg": 5,
+"Loenen aan de Vecht": 5
+},
+"nabij": "Utrecht",
+"km": 15
+},
+{
+"naam": "'s-Graveland",
+"slug": "s-graveland",
+"prov": "Noord-Holland",
+"gem": "Wijdemeren",
+"net": "035",
+"lat": 52.2442,
+"lon": 5.1211,
+"n": 1,
+"wijken": [],
+"pc": [
+"1243"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kortenhoef",
+"Ankeveen",
+"Hilversum",
+"Bussum",
+"Loosdrecht",
+"Nederhorst den Berg"
+],
+"burenkm": {
+"Kortenhoef": 3,
+"Ankeveen": 3,
+"Hilversum": 4,
+"Bussum": 4,
+"Loosdrecht": 5,
+"Nederhorst den Berg": 5
+},
+"nabij": "Almere",
+"km": 16
+},
+{
+"naam": "Ankeveen",
+"slug": "ankeveen",
+"prov": "Noord-Holland",
+"gem": "Wijdemeren",
+"net": "035",
+"lat": 52.2642,
+"lon": 5.0983,
+"n": 1,
+"wijken": [],
+"pc": [
+"1244"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"'s-Graveland",
+"Nederhorst den Berg",
+"Kortenhoef",
+"Naarden",
+"Bussum",
+"Nigtevecht"
+],
+"burenkm": {
+"'s-Graveland": 3,
+"Nederhorst den Berg": 4,
+"Kortenhoef": 4,
+"Naarden": 5,
+"Bussum": 5,
+"Nigtevecht": 5
+},
+"nabij": "Almere",
+"km": 15
+},
+{
+"naam": "Nederhorst den Berg",
+"slug": "nederhorst-den-berg",
+"prov": "Noord-Holland",
+"gem": "Wijdemeren",
+"net": "0294",
+"lat": 52.2602,
+"lon": 5.045,
+"n": 1,
+"wijken": [],
+"pc": [
+"1394"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nigtevecht",
+"Vreeland",
+"Ankeveen",
+"Baambrugge",
+"Kortenhoef",
+"Weesp"
+],
+"burenkm": {
+"Nigtevecht": 2,
+"Vreeland": 4,
+"Ankeveen": 4,
+"Baambrugge": 4,
+"Kortenhoef": 5,
+"Weesp": 5
+},
+"nabij": "Amsterdam",
+"km": 17
 }
 ]
