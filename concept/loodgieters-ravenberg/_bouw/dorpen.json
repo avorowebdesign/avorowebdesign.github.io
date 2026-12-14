@@ -26815,17 +26815,17 @@
 "Rouveen",
 "Meppel",
 "IJhorst",
+"De Wijk",
 "Wanneperveen",
-"Hasselt",
-"Nieuwleusen"
+"Hasselt"
 ],
 "burenkm": {
 "Rouveen": 3,
 "Meppel": 6,
 "IJhorst": 7,
+"De Wijk": 7,
 "Wanneperveen": 8,
-"Hasselt": 9,
-"Nieuwleusen": 9
+"Hasselt": 9
 },
 "nabij": "Zwolle",
 "km": 15
@@ -26880,20 +26880,20 @@
 "dorpen": [],
 "zin": "",
 "buren": [
+"De Wijk",
+"Koekange",
 "Staphorst",
+"Ruinerwold",
 "Meppel",
-"Nieuwleusen",
-"Rouveen",
-"Balkbrug",
-"Wanneperveen"
+"Nieuwleusen"
 ],
 "burenkm": {
+"De Wijk": 2,
+"Koekange": 5,
 "Staphorst": 7,
+"Ruinerwold": 8,
 "Meppel": 8,
-"Nieuwleusen": 8,
-"Rouveen": 9,
-"Balkbrug": 9,
-"Wanneperveen": 12
+"Nieuwleusen": 8
 },
 "nabij": "Zwolle",
 "km": 20
@@ -27055,16 +27055,16 @@
 "Slagharen",
 "Lutten",
 "Ommen",
-"Hardenberg",
-"Mariënberg"
+"Zuidwolde",
+"Hardenberg"
 ],
 "burenkm": {
 "Balkbrug": 6,
 "Slagharen": 7,
 "Lutten": 7,
 "Ommen": 8,
-"Hardenberg": 10,
-"Mariënberg": 11
+"Zuidwolde": 9,
+"Hardenberg": 10
 },
 "nabij": "Zwolle",
 "km": 27
@@ -27087,18 +27087,18 @@
 "buren": [
 "Dedemsvaart",
 "Nieuwleusen",
+"Zuidwolde",
 "Ommen",
 "IJhorst",
-"Vilsteren",
-"Slagharen"
+"Vilsteren"
 ],
 "burenkm": {
 "Dedemsvaart": 6,
 "Nieuwleusen": 7,
+"Zuidwolde": 9,
 "Ommen": 9,
 "IJhorst": 9,
-"Vilsteren": 10,
-"Slagharen": 12
+"Vilsteren": 10
 },
 "nabij": "Zwolle",
 "km": 22
@@ -27124,7 +27124,7 @@
 "Hardenberg",
 "Gramsbergen",
 "Dedemsvaart",
-"Bergentheim"
+"Elim"
 ],
 "burenkm": {
 "Slagharen": 2,
@@ -27132,7 +27132,7 @@
 "Hardenberg": 5,
 "Gramsbergen": 7,
 "Dedemsvaart": 7,
-"Bergentheim": 10
+"Elim": 8
 },
 "nabij": "Zwolle",
 "km": 33
@@ -27155,18 +27155,18 @@
 "buren": [
 "Lutten",
 "De Krim",
+"Elim",
 "Dedemsvaart",
 "Hardenberg",
-"Gramsbergen",
-"Balkbrug"
+"Gramsbergen"
 ],
 "burenkm": {
 "Lutten": 2,
 "De Krim": 4,
+"Elim": 6,
 "Dedemsvaart": 7,
 "Hardenberg": 7,
-"Gramsbergen": 8,
-"Balkbrug": 12
+"Gramsbergen": 8
 },
 "nabij": "Zwolle",
 "km": 33
@@ -27189,19 +27189,19 @@
 "zin": "",
 "buren": [
 "Slagharen",
+"Elim",
+"Dalerpeel",
 "Lutten",
-"Gramsbergen",
-"Coevorden",
-"Hardenberg",
-"Dedemsvaart"
+"Nieuwlande",
+"Gramsbergen"
 ],
 "burenkm": {
 "Slagharen": 4,
+"Elim": 4,
+"Dalerpeel": 5,
 "Lutten": 5,
-"Gramsbergen": 6,
-"Coevorden": 8,
-"Hardenberg": 8,
-"Dedemsvaart": 11
+"Nieuwlande": 5,
+"Gramsbergen": 6
 },
 "nabij": "Zwolle",
 "km": 37
@@ -27226,16 +27226,16 @@
 "De Krim",
 "Coevorden",
 "Lutten",
-"Slagharen",
-"Bergentheim"
+"Dalerpeel",
+"Slagharen"
 ],
 "burenkm": {
 "Hardenberg": 6,
 "De Krim": 6,
 "Coevorden": 6,
 "Lutten": 7,
-"Slagharen": 8,
-"Bergentheim": 10
+"Dalerpeel": 8,
+"Slagharen": 8
 },
 "nabij": "Zwolle",
 "km": 40
@@ -27358,20 +27358,20 @@
 "dorpen": [],
 "zin": "",
 "buren": [
+"Nijeveen",
 "Meppel",
 "Giethoorn",
 "Belt-Schutsloot",
 "Zwartsluis",
-"Sint Jansklooster",
-"Staphorst"
+"Sint Jansklooster"
 ],
 "burenkm": {
+"Nijeveen": 4,
 "Meppel": 5,
 "Giethoorn": 5,
 "Belt-Schutsloot": 5,
 "Zwartsluis": 8,
-"Sint Jansklooster": 8,
-"Staphorst": 8
+"Sint Jansklooster": 8
 },
 "nabij": "Zwolle",
 "km": 21
@@ -27498,16 +27498,16 @@
 "Steenwijkerwold",
 "Willemsoord",
 "Giethoorn",
-"Oldemarkt",
-"Kalenberg"
+"Frederiksoord",
+"Wilhelminaoord"
 ],
 "burenkm": {
 "Steenwijk": 2,
 "Steenwijkerwold": 2,
 "Willemsoord": 4,
 "Giethoorn": 6,
-"Oldemarkt": 8,
-"Kalenberg": 10
+"Frederiksoord": 8,
+"Wilhelminaoord": 8
 },
 "nabij": "Zwolle",
 "km": 31
@@ -27533,7 +27533,7 @@
 "Steenwijk",
 "Oldemarkt",
 "Wolvega",
-"Kalenberg"
+"Wilhelminaoord"
 ],
 "burenkm": {
 "Steenwijkerwold": 2,
@@ -27541,7 +27541,7 @@
 "Steenwijk": 6,
 "Oldemarkt": 6,
 "Wolvega": 6,
-"Kalenberg": 9
+"Wilhelminaoord": 8
 },
 "nabij": "Zwolle",
 "km": 34
@@ -27597,19 +27597,19 @@
 "zin": "",
 "buren": [
 "Wanneperveen",
+"Nijeveen",
 "Tuk",
 "Steenwijk",
 "Steenwijkerwold",
-"Belt-Schutsloot",
-"Blokzijl"
+"Belt-Schutsloot"
 ],
 "burenkm": {
 "Wanneperveen": 5,
+"Nijeveen": 6,
 "Tuk": 6,
 "Steenwijk": 7,
 "Steenwijkerwold": 7,
-"Belt-Schutsloot": 8,
-"Blokzijl": 8
+"Belt-Schutsloot": 8
 },
 "nabij": "Zwolle",
 "km": 25
@@ -34514,5 +34514,3507 @@
 },
 "nabij": "Breda",
 "km": 58
+},
+{
+"naam": "Rolde",
+"slug": "rolde",
+"prov": "Drenthe",
+"gem": "Aa en Hunze",
+"net": "0592",
+"lat": 52.9872,
+"lon": 6.647,
+"n": 1,
+"wijken": [],
+"pc": [
+"9451"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Balloo",
+"Loon",
+"Grolloo",
+"Assen",
+"Eext",
+"Anloo"
+],
+"burenkm": {
+"Balloo": 1,
+"Loon": 4,
+"Grolloo": 6,
+"Assen": 6,
+"Eext": 7,
+"Anloo": 7
+},
+"nabij": "Groningen",
+"km": 27
+},
+{
+"naam": "Grolloo",
+"slug": "grolloo",
+"prov": "Drenthe",
+"gem": "Aa en Hunze",
+"net": "0592",
+"lat": 52.9347,
+"lon": 6.6726,
+"n": 1,
+"wijken": [],
+"pc": [
+"9444"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Schoonloo",
+"Rolde",
+"Elp",
+"Balloo",
+"Borger",
+"Drouwen"
+],
+"burenkm": {
+"Schoonloo": 4,
+"Rolde": 6,
+"Elp": 6,
+"Balloo": 7,
+"Borger": 8,
+"Drouwen": 9
+},
+"nabij": "Groningen",
+"km": 33
+},
+{
+"naam": "Balloo",
+"slug": "balloo",
+"prov": "Drenthe",
+"gem": "Aa en Hunze",
+"net": "0592",
+"lat": 52.9961,
+"lon": 6.6312,
+"n": 1,
+"wijken": [],
+"pc": [
+"9458"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Rolde",
+"Loon",
+"Assen",
+"Anloo",
+"Grolloo",
+"Eext"
+],
+"burenkm": {
+"Rolde": 1,
+"Loon": 2,
+"Assen": 5,
+"Anloo": 7,
+"Grolloo": 7,
+"Eext": 7
+},
+"nabij": "Groningen",
+"km": 26
+},
+{
+"naam": "Schoonloo",
+"slug": "schoonloo",
+"prov": "Drenthe",
+"gem": "Aa en Hunze",
+"net": "0592",
+"lat": 52.9056,
+"lon": 6.7004,
+"n": 1,
+"wijken": [],
+"pc": [
+"9443"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Grolloo",
+"Elp",
+"Borger",
+"Ees",
+"Orvelte",
+"Schoonoord"
+],
+"burenkm": {
+"Grolloo": 4,
+"Elp": 5,
+"Borger": 7,
+"Ees": 7,
+"Orvelte": 7,
+"Schoonoord": 8
+},
+"nabij": "Groningen",
+"km": 37
+},
+{
+"naam": "Loon",
+"slug": "loon",
+"prov": "Drenthe",
+"gem": "Assen",
+"net": "0592",
+"lat": 53.0129,
+"lon": 6.612,
+"n": 1,
+"wijken": [],
+"pc": [
+"9409"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Balloo",
+"Rolde",
+"Assen",
+"Zeijen",
+"Zeegse",
+"Anloo"
+],
+"burenkm": {
+"Balloo": 2,
+"Rolde": 4,
+"Assen": 4,
+"Zeijen": 6,
+"Zeegse": 7,
+"Anloo": 7
+},
+"nabij": "Groningen",
+"km": 24
+},
+{
+"naam": "Gieten",
+"slug": "gieten",
+"prov": "Drenthe",
+"gem": "Aa en Hunze",
+"net": "0592",
+"lat": 53.0053,
+"lon": 6.7634,
+"n": 1,
+"wijken": [],
+"pc": [
+"9461"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Eext",
+"Gasselte",
+"Gieterveen",
+"Eexterveen",
+"Gasselternijveen",
+"Anloo"
+],
+"burenkm": {
+"Eext": 2,
+"Gasselte": 4,
+"Gieterveen": 5,
+"Eexterveen": 6,
+"Gasselternijveen": 6,
+"Anloo": 6
+},
+"nabij": "Groningen",
+"km": 28
+},
+{
+"naam": "Gasselte",
+"slug": "gasselte",
+"prov": "Drenthe",
+"gem": "Aa en Hunze",
+"net": "0599",
+"lat": 52.9713,
+"lon": 6.7879,
+"n": 1,
+"wijken": [],
+"pc": [
+"9462"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Drouwen",
+"Gieten",
+"Gasselternijveen",
+"Borger",
+"Buinen",
+"Eext"
+],
+"burenkm": {
+"Drouwen": 2,
+"Gieten": 4,
+"Gasselternijveen": 4,
+"Borger": 5,
+"Buinen": 5,
+"Eext": 6
+},
+"nabij": "Groningen",
+"km": 32
+},
+{
+"naam": "Eext",
+"slug": "eext",
+"prov": "Drenthe",
+"gem": "Aa en Hunze",
+"net": "0592",
+"lat": 53.0178,
+"lon": 6.7358,
+"n": 1,
+"wijken": [],
+"pc": [
+"9463"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Gieten",
+"Anloo",
+"Annen",
+"Eexterveen",
+"Gasselte",
+"Gieterveen"
+],
+"burenkm": {
+"Gieten": 2,
+"Anloo": 4,
+"Annen": 5,
+"Eexterveen": 6,
+"Gasselte": 6,
+"Gieterveen": 7
+},
+"nabij": "Groningen",
+"km": 26
+},
+{
+"naam": "Anloo",
+"slug": "anloo",
+"prov": "Drenthe",
+"gem": "Aa en Hunze",
+"net": "0592",
+"lat": 53.043,
+"lon": 6.6981,
+"n": 1,
+"wijken": [],
+"pc": [
+"9467"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Annen",
+"Eext",
+"Zeegse",
+"Zuidlaren",
+"Gieten",
+"Loon"
+],
+"burenkm": {
+"Annen": 2,
+"Eext": 4,
+"Zeegse": 5,
+"Zuidlaren": 5,
+"Gieten": 6,
+"Loon": 7
+},
+"nabij": "Groningen",
+"km": 22
+},
+{
+"naam": "Annen",
+"slug": "annen",
+"prov": "Drenthe",
+"gem": "Aa en Hunze",
+"net": "0592",
+"lat": 53.0589,
+"lon": 6.7214,
+"n": 1,
+"wijken": [],
+"pc": [
+"9468"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Anloo",
+"Zuidlaren",
+"Eext",
+"Zeegse",
+"Zuidlaarderveen",
+"Eexterveen"
+],
+"burenkm": {
+"Anloo": 2,
+"Zuidlaren": 4,
+"Eext": 5,
+"Zeegse": 5,
+"Zuidlaarderveen": 5,
+"Eexterveen": 6
+},
+"nabij": "Groningen",
+"km": 21
+},
+{
+"naam": "Gieterveen",
+"slug": "gieterveen",
+"prov": "Drenthe",
+"gem": "Aa en Hunze",
+"net": "0599",
+"lat": 53.0253,
+"lon": 6.8359,
+"n": 1,
+"wijken": [],
+"pc": [
+"9511"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Eexterveen",
+"Gasselternijveen",
+"Gieten",
+"Annerveenschekanaal",
+"Eext",
+"Gasselte"
+],
+"burenkm": {
+"Eexterveen": 4,
+"Gasselternijveen": 4,
+"Gieten": 5,
+"Annerveenschekanaal": 6,
+"Eext": 7,
+"Gasselte": 7
+},
+"nabij": "Groningen",
+"km": 29
+},
+{
+"naam": "Gasselternijveen",
+"slug": "gasselternijveen",
+"prov": "Drenthe",
+"gem": "Aa en Hunze",
+"net": "0599",
+"lat": 52.9863,
+"lon": 6.846,
+"n": 1,
+"wijken": [],
+"pc": [
+"9514"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Gasselte",
+"Gieterveen",
+"Drouwen",
+"Gieten",
+"Buinen",
+"Nieuw-Buinen"
+],
+"burenkm": {
+"Gasselte": 4,
+"Gieterveen": 4,
+"Drouwen": 5,
+"Gieten": 6,
+"Buinen": 6,
+"Nieuw-Buinen": 7
+},
+"nabij": "Groningen",
+"km": 32
+},
+{
+"naam": "Annerveenschekanaal",
+"slug": "annerveenschekanaal",
+"prov": "Drenthe",
+"gem": "Aa en Hunze",
+"net": "0598",
+"lat": 53.0773,
+"lon": 6.8026,
+"n": 1,
+"wijken": [],
+"pc": [
+"9654"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Eexterveen",
+"Zuidlaarderveen",
+"Annen",
+"Veendam",
+"Gieterveen",
+"Zuidlaren"
+],
+"burenkm": {
+"Eexterveen": 3,
+"Zuidlaarderveen": 5,
+"Annen": 6,
+"Veendam": 6,
+"Gieterveen": 6,
+"Zuidlaren": 8
+},
+"nabij": "Groningen",
+"km": 23
+},
+{
+"naam": "Eexterveen",
+"slug": "eexterveen",
+"prov": "Drenthe",
+"gem": "Aa en Hunze",
+"net": "0598",
+"lat": 53.0523,
+"lon": 6.8041,
+"n": 1,
+"wijken": [],
+"pc": [
+"9658"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Annerveenschekanaal",
+"Gieterveen",
+"Annen",
+"Gieten",
+"Eext",
+"Zuidlaarderveen"
+],
+"burenkm": {
+"Annerveenschekanaal": 3,
+"Gieterveen": 4,
+"Annen": 6,
+"Gieten": 6,
+"Eext": 6,
+"Zuidlaarderveen": 7
+},
+"nabij": "Groningen",
+"km": 25
+},
+{
+"naam": "Vries",
+"slug": "vries",
+"prov": "Drenthe",
+"gem": "Tynaarlo",
+"net": "0592",
+"lat": 53.0767,
+"lon": 6.5783,
+"n": 1,
+"wijken": [],
+"pc": [
+"9481"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Tynaarlo",
+"Donderen",
+"Zeijen",
+"Yde",
+"Zeegse",
+"De Punt"
+],
+"burenkm": {
+"Tynaarlo": 2,
+"Donderen": 3,
+"Zeijen": 4,
+"Yde": 4,
+"Zeegse": 5,
+"De Punt": 5
+},
+"nabij": "Groningen",
+"km": 16
+},
+{
+"naam": "Tynaarlo",
+"slug": "tynaarlo",
+"prov": "Drenthe",
+"gem": "Tynaarlo",
+"net": "0592",
+"lat": 53.0784,
+"lon": 6.6145,
+"n": 1,
+"wijken": [],
+"pc": [
+"9482"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Zeegse",
+"Vries",
+"Yde",
+"De Punt",
+"Donderen",
+"Zuidlaren"
+],
+"burenkm": {
+"Zeegse": 2,
+"Vries": 2,
+"Yde": 4,
+"De Punt": 4,
+"Donderen": 5,
+"Zuidlaren": 5
+},
+"nabij": "Groningen",
+"km": 17
+},
+{
+"naam": "Zeegse",
+"slug": "zeegse",
+"prov": "Drenthe",
+"gem": "Tynaarlo",
+"net": "0592",
+"lat": 53.0687,
+"lon": 6.6455,
+"n": 1,
+"wijken": [],
+"pc": [
+"9483"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Tynaarlo",
+"Zuidlaren",
+"Anloo",
+"Vries",
+"Midlaren",
+"Annen"
+],
+"burenkm": {
+"Tynaarlo": 2,
+"Zuidlaren": 4,
+"Anloo": 5,
+"Vries": 5,
+"Midlaren": 5,
+"Annen": 5
+},
+"nabij": "Groningen",
+"km": 18
+},
+{
+"naam": "Zeijen",
+"slug": "zeijen",
+"prov": "Drenthe",
+"gem": "Tynaarlo",
+"net": "0592",
+"lat": 53.0473,
+"lon": 6.5465,
+"n": 1,
+"wijken": [],
+"pc": [
+"9491"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Vries",
+"Donderen",
+"Tynaarlo",
+"Loon",
+"Assen",
+"Norg"
+],
+"burenkm": {
+"Vries": 4,
+"Donderen": 5,
+"Tynaarlo": 6,
+"Loon": 6,
+"Assen": 6,
+"Norg": 6
+},
+"nabij": "Groningen",
+"km": 20
+},
+{
+"naam": "Yde",
+"slug": "yde",
+"prov": "Drenthe",
+"gem": "Tynaarlo",
+"net": "050",
+"lat": 53.1138,
+"lon": 6.5907,
+"n": 1,
+"wijken": [],
+"pc": [
+"9494"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"De Punt",
+"Eelde",
+"Donderen",
+"Paterswolde",
+"Vries",
+"Tynaarlo"
+],
+"burenkm": {
+"De Punt": 1,
+"Eelde": 3,
+"Donderen": 4,
+"Paterswolde": 4,
+"Vries": 4,
+"Tynaarlo": 4
+},
+"nabij": "Groningen",
+"km": 12
+},
+{
+"naam": "De Punt",
+"slug": "de-punt",
+"prov": "Drenthe",
+"gem": "Tynaarlo",
+"net": "050",
+"lat": 53.1169,
+"lon": 6.6039,
+"n": 1,
+"wijken": [],
+"pc": [
+"9493"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Yde",
+"Eelde",
+"Paterswolde",
+"Tynaarlo",
+"Donderen",
+"Vries"
+],
+"burenkm": {
+"Yde": 1,
+"Eelde": 3,
+"Paterswolde": 4,
+"Tynaarlo": 4,
+"Donderen": 5,
+"Vries": 5
+},
+"nabij": "Groningen",
+"km": 12
+},
+{
+"naam": "Donderen",
+"slug": "donderen",
+"prov": "Drenthe",
+"gem": "Tynaarlo",
+"net": "0592",
+"lat": 53.0956,
+"lon": 6.5462,
+"n": 1,
+"wijken": [],
+"pc": [
+"9497"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Vries",
+"Yde",
+"Eelde",
+"De Punt",
+"Tynaarlo",
+"Zeijen"
+],
+"burenkm": {
+"Vries": 3,
+"Yde": 4,
+"Eelde": 4,
+"De Punt": 5,
+"Tynaarlo": 5,
+"Zeijen": 5
+},
+"nabij": "Groningen",
+"km": 14
+},
+{
+"naam": "Paterswolde",
+"slug": "paterswolde",
+"prov": "Drenthe",
+"gem": "Tynaarlo",
+"net": "050",
+"lat": 53.1469,
+"lon": 6.5636,
+"n": 1,
+"wijken": [],
+"pc": [
+"9765"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Eelde",
+"Eelderwolde",
+"Yde",
+"De Punt",
+"Haren",
+"Peize"
+],
+"burenkm": {
+"Eelde": 2,
+"Eelderwolde": 4,
+"Yde": 4,
+"De Punt": 4,
+"Haren": 4,
+"Peize": 5
+},
+"nabij": "Groningen",
+"km": 9
+},
+{
+"naam": "Eelderwolde",
+"slug": "eelderwolde",
+"prov": "Drenthe",
+"gem": "Tynaarlo",
+"net": "050",
+"lat": 53.1787,
+"lon": 6.5426,
+"n": 1,
+"wijken": [],
+"pc": [
+"9766"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Paterswolde",
+"Haren",
+"Peize",
+"Roderwolde",
+"Eelde",
+"Groningen"
+],
+"burenkm": {
+"Paterswolde": 4,
+"Haren": 4,
+"Peize": 5,
+"Roderwolde": 5,
+"Eelde": 5,
+"Groningen": 5
+},
+"nabij": "Groningen",
+"km": 5
+},
+{
+"naam": "Midlaren",
+"slug": "midlaren",
+"prov": "Drenthe",
+"gem": "Tynaarlo",
+"net": "050",
+"lat": 53.1097,
+"lon": 6.6779,
+"n": 1,
+"wijken": [],
+"pc": [
+"9475"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Zuidlaren",
+"Zuidlaarderveen",
+"De Punt",
+"Zeegse",
+"Tynaarlo",
+"Yde"
+],
+"burenkm": {
+"Zuidlaren": 3,
+"Zuidlaarderveen": 5,
+"De Punt": 5,
+"Zeegse": 5,
+"Tynaarlo": 5,
+"Yde": 6
+},
+"nabij": "Groningen",
+"km": 15
+},
+{
+"naam": "Zuidlaarderveen",
+"slug": "zuidlaarderveen",
+"prov": "Drenthe",
+"gem": "Tynaarlo",
+"net": "0598",
+"lat": 53.1045,
+"lon": 6.7495,
+"n": 1,
+"wijken": [],
+"pc": [
+"9474"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Zuidlaren",
+"Annerveenschekanaal",
+"Midlaren",
+"Hoogezand",
+"Annen",
+"Eexterveen"
+],
+"burenkm": {
+"Zuidlaren": 4,
+"Annerveenschekanaal": 5,
+"Midlaren": 5,
+"Hoogezand": 5,
+"Annen": 5,
+"Eexterveen": 7
+},
+"nabij": "Groningen",
+"km": 18
+},
+{
+"naam": "Peize",
+"slug": "peize",
+"prov": "Drenthe",
+"gem": "Noordenveld",
+"net": "050",
+"lat": 53.1476,
+"lon": 6.4956,
+"n": 1,
+"wijken": [],
+"pc": [
+"9321"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Roderwolde",
+"Paterswolde",
+"Eelderwolde",
+"Eelde",
+"Roden",
+"Nietap"
+],
+"burenkm": {
+"Roderwolde": 3,
+"Paterswolde": 5,
+"Eelderwolde": 5,
+"Eelde": 5,
+"Roden": 5,
+"Nietap": 6
+},
+"nabij": "Groningen",
+"km": 10
+},
+{
+"naam": "Norg",
+"slug": "norg",
+"prov": "Drenthe",
+"gem": "Noordenveld",
+"net": "0592",
+"lat": 53.0654,
+"lon": 6.4616,
+"n": 1,
+"wijken": [],
+"pc": [
+"9331"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Langelo",
+"Een",
+"Veenhuizen",
+"Zeijen",
+"Donderen",
+"Vries"
+],
+"burenkm": {
+"Langelo": 3,
+"Een": 5,
+"Veenhuizen": 6,
+"Zeijen": 6,
+"Donderen": 7,
+"Vries": 8
+},
+"nabij": "Groningen",
+"km": 19
+},
+{
+"naam": "Veenhuizen",
+"slug": "veenhuizen",
+"prov": "Drenthe",
+"gem": "Noordenveld",
+"net": "0592",
+"lat": 53.0307,
+"lon": 6.394,
+"n": 1,
+"wijken": [],
+"pc": [
+"9341"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Een",
+"Norg",
+"Langelo",
+"Bovensmilde",
+"Smilde",
+"Zeijen"
+],
+"burenkm": {
+"Een": 5,
+"Norg": 6,
+"Langelo": 8,
+"Bovensmilde": 8,
+"Smilde": 10,
+"Zeijen": 10
+},
+"nabij": "Groningen",
+"km": 24
+},
+{
+"naam": "Een",
+"slug": "een",
+"prov": "Drenthe",
+"gem": "Noordenveld",
+"net": "0592",
+"lat": 53.0745,
+"lon": 6.393,
+"n": 1,
+"wijken": [],
+"pc": [
+"9342"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Langelo",
+"Norg",
+"Veenhuizen",
+"Nieuw-Roden",
+"Roden",
+"Nietap"
+],
+"burenkm": {
+"Langelo": 4,
+"Norg": 5,
+"Veenhuizen": 5,
+"Nieuw-Roden": 6,
+"Roden": 7,
+"Nietap": 9
+},
+"nabij": "Groningen",
+"km": 20
+},
+{
+"naam": "Langelo",
+"slug": "langelo",
+"prov": "Drenthe",
+"gem": "Noordenveld",
+"net": "0592",
+"lat": 53.0931,
+"lon": 6.445,
+"n": 1,
+"wijken": [],
+"pc": [
+"9333"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Norg",
+"Een",
+"Roden",
+"Nieuw-Roden",
+"Donderen",
+"Peize"
+],
+"burenkm": {
+"Norg": 3,
+"Een": 4,
+"Roden": 5,
+"Nieuw-Roden": 6,
+"Donderen": 7,
+"Peize": 7
+},
+"nabij": "Groningen",
+"km": 17
+},
+{
+"naam": "Roderwolde",
+"slug": "roderwolde",
+"prov": "Drenthe",
+"gem": "Noordenveld",
+"net": "050",
+"lat": 53.1686,
+"lon": 6.47,
+"n": 1,
+"wijken": [],
+"pc": [
+"9315"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Peize",
+"Nietap",
+"Eelderwolde",
+"Roden",
+"Leek",
+"Paterswolde"
+],
+"burenkm": {
+"Peize": 3,
+"Nietap": 5,
+"Eelderwolde": 5,
+"Roden": 5,
+"Leek": 5,
+"Paterswolde": 7
+},
+"nabij": "Groningen",
+"km": 9
+},
+{
+"naam": "Nieuw-Roden",
+"slug": "nieuw-roden",
+"prov": "Drenthe",
+"gem": "Noordenveld",
+"net": "050",
+"lat": 53.1282,
+"lon": 6.3794,
+"n": 1,
+"wijken": [],
+"pc": [
+"9311"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Roden",
+"Nietap",
+"Leek",
+"Langelo",
+"Een",
+"Roderwolde"
+],
+"burenkm": {
+"Roden": 3,
+"Nietap": 4,
+"Leek": 4,
+"Langelo": 6,
+"Een": 6,
+"Roderwolde": 8
+},
+"nabij": "Groningen",
+"km": 16
+},
+{
+"naam": "Nietap",
+"slug": "nietap",
+"prov": "Drenthe",
+"gem": "Noordenveld",
+"net": "0594",
+"lat": 53.1588,
+"lon": 6.4008,
+"n": 1,
+"wijken": [],
+"pc": [
+"9312"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Leek",
+"Roden",
+"Nieuw-Roden",
+"Roderwolde",
+"Peize",
+"Langelo"
+],
+"burenkm": {
+"Leek": 1,
+"Roden": 3,
+"Nieuw-Roden": 4,
+"Roderwolde": 5,
+"Peize": 6,
+"Langelo": 8
+},
+"nabij": "Groningen",
+"km": 13
+},
+{
+"naam": "Smilde",
+"slug": "smilde",
+"prov": "Drenthe",
+"gem": "Midden-Drenthe",
+"net": "0592",
+"lat": 52.9492,
+"lon": 6.4467,
+"n": 1,
+"wijken": [],
+"pc": [
+"9422"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Bovensmilde",
+"Hoogersmilde",
+"Hijken",
+"Hooghalen",
+"Assen",
+"Veenhuizen"
+],
+"burenkm": {
+"Bovensmilde": 4,
+"Hoogersmilde": 6,
+"Hijken": 7,
+"Hooghalen": 7,
+"Assen": 9,
+"Veenhuizen": 10
+},
+"nabij": "Groningen",
+"km": 32
+},
+{
+"naam": "Bovensmilde",
+"slug": "bovensmilde",
+"prov": "Drenthe",
+"gem": "Midden-Drenthe",
+"net": "0592",
+"lat": 52.9779,
+"lon": 6.4784,
+"n": 1,
+"wijken": [],
+"pc": [
+"9421"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Smilde",
+"Assen",
+"Hooghalen",
+"Veenhuizen",
+"Zeijen",
+"Hijken"
+],
+"burenkm": {
+"Smilde": 4,
+"Assen": 5,
+"Hooghalen": 8,
+"Veenhuizen": 8,
+"Zeijen": 9,
+"Hijken": 9
+},
+"nabij": "Groningen",
+"km": 28
+},
+{
+"naam": "Hoogersmilde",
+"slug": "hoogersmilde",
+"prov": "Drenthe",
+"gem": "Midden-Drenthe",
+"net": "0592",
+"lat": 52.9073,
+"lon": 6.3982,
+"n": 1,
+"wijken": [],
+"pc": [
+"9423"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Smilde",
+"Hijken",
+"Diever",
+"Dwingeloo",
+"Beilen",
+"Bovensmilde"
+],
+"burenkm": {
+"Smilde": 6,
+"Hijken": 7,
+"Diever": 8,
+"Dwingeloo": 8,
+"Beilen": 9,
+"Bovensmilde": 10
+},
+"nabij": "Groningen",
+"km": 37
+},
+{
+"naam": "Hooghalen",
+"slug": "hooghalen",
+"prov": "Drenthe",
+"gem": "Midden-Drenthe",
+"net": "0593",
+"lat": 52.921,
+"lon": 6.5399,
+"n": 1,
+"wijken": [],
+"pc": [
+"9414"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Hijken",
+"Smilde",
+"Beilen",
+"Bovensmilde",
+"Assen",
+"Elp"
+],
+"burenkm": {
+"Hijken": 4,
+"Smilde": 7,
+"Beilen": 7,
+"Bovensmilde": 8,
+"Assen": 8,
+"Elp": 8
+},
+"nabij": "Groningen",
+"km": 34
+},
+{
+"naam": "Hijken",
+"slug": "hijken",
+"prov": "Drenthe",
+"gem": "Midden-Drenthe",
+"net": "0593",
+"lat": 52.8955,
+"lon": 6.498,
+"n": 1,
+"wijken": [],
+"pc": [
+"9415"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Beilen",
+"Hooghalen",
+"Hoogersmilde",
+"Smilde",
+"Spier",
+"Westerbork"
+],
+"burenkm": {
+"Beilen": 4,
+"Hooghalen": 4,
+"Hoogersmilde": 7,
+"Smilde": 7,
+"Spier": 9,
+"Westerbork": 9
+},
+"nabij": "Groningen",
+"km": 37
+},
+{
+"naam": "Wijster",
+"slug": "wijster",
+"prov": "Drenthe",
+"gem": "Midden-Drenthe",
+"net": "0593",
+"lat": 52.8158,
+"lon": 6.5145,
+"n": 1,
+"wijken": [],
+"pc": [
+"9418"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Spier",
+"Beilen",
+"Pesse",
+"Westerbork",
+"Tiendeveen",
+"Hijken"
+],
+"burenkm": {
+"Spier": 3,
+"Beilen": 5,
+"Pesse": 6,
+"Westerbork": 7,
+"Tiendeveen": 8,
+"Hijken": 9
+},
+"nabij": "Zwolle",
+"km": 43
+},
+{
+"naam": "Spier",
+"slug": "spier",
+"prov": "Drenthe",
+"gem": "Midden-Drenthe",
+"net": "0593",
+"lat": 52.8202,
+"lon": 6.4692,
+"n": 1,
+"wijken": [],
+"pc": [
+"9417"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wijster",
+"Beilen",
+"Pesse",
+"Dwingeloo",
+"Hijken",
+"Fluitenberg"
+],
+"burenkm": {
+"Wijster": 3,
+"Beilen": 5,
+"Pesse": 5,
+"Dwingeloo": 7,
+"Hijken": 9,
+"Fluitenberg": 9
+},
+"nabij": "Zwolle",
+"km": 42
+},
+{
+"naam": "Westerbork",
+"slug": "westerbork",
+"prov": "Drenthe",
+"gem": "Midden-Drenthe",
+"net": "0593",
+"lat": 52.851,
+"lon": 6.6057,
+"n": 1,
+"wijken": [],
+"pc": [
+"9431"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Orvelte",
+"Elp",
+"Witteveen",
+"Beilen",
+"Wijster",
+"Hijken"
+],
+"burenkm": {
+"Orvelte": 4,
+"Elp": 4,
+"Witteveen": 6,
+"Beilen": 7,
+"Wijster": 7,
+"Hijken": 9
+},
+"nabij": "Groningen",
+"km": 42
+},
+{
+"naam": "Witteveen",
+"slug": "witteveen",
+"prov": "Drenthe",
+"gem": "Midden-Drenthe",
+"net": "0593",
+"lat": 52.8136,
+"lon": 6.6605,
+"n": 1,
+"wijken": [],
+"pc": [
+"9439"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Orvelte",
+"Aalden",
+"Zweeloo",
+"Westerbork",
+"Oosterhesselen",
+"Gees"
+],
+"burenkm": {
+"Orvelte": 3,
+"Aalden": 5,
+"Zweeloo": 5,
+"Westerbork": 6,
+"Oosterhesselen": 7,
+"Gees": 7
+},
+"nabij": "Groningen",
+"km": 46
+},
+{
+"naam": "Orvelte",
+"slug": "orvelte",
+"prov": "Drenthe",
+"gem": "Midden-Drenthe",
+"net": "0593",
+"lat": 52.8439,
+"lon": 6.6599,
+"n": 1,
+"wijken": [],
+"pc": [
+"9441"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Witteveen",
+"Westerbork",
+"Elp",
+"Schoonoord",
+"Aalden",
+"Zweeloo"
+],
+"burenkm": {
+"Witteveen": 3,
+"Westerbork": 4,
+"Elp": 4,
+"Schoonoord": 7,
+"Aalden": 7,
+"Zweeloo": 7
+},
+"nabij": "Groningen",
+"km": 43
+},
+{
+"naam": "Elp",
+"slug": "elp",
+"prov": "Drenthe",
+"gem": "Midden-Drenthe",
+"net": "0593",
+"lat": 52.8814,
+"lon": 6.6456,
+"n": 1,
+"wijken": [],
+"pc": [
+"9442"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Orvelte",
+"Westerbork",
+"Schoonloo",
+"Grolloo",
+"Witteveen",
+"Hooghalen"
+],
+"burenkm": {
+"Orvelte": 4,
+"Westerbork": 4,
+"Schoonloo": 5,
+"Grolloo": 6,
+"Witteveen": 8,
+"Hooghalen": 8
+},
+"nabij": "Groningen",
+"km": 39
+},
+{
+"naam": "Dwingeloo",
+"slug": "dwingeloo",
+"prov": "Drenthe",
+"gem": "Westerveld",
+"net": "0521",
+"lat": 52.8354,
+"lon": 6.3658,
+"n": 1,
+"wijken": [],
+"pc": [
+"7991"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Diever",
+"Ansen",
+"Spier",
+"Wapse",
+"Uffelte",
+"Ruinen"
+],
+"burenkm": {
+"Diever": 4,
+"Ansen": 6,
+"Spier": 7,
+"Wapse": 7,
+"Uffelte": 8,
+"Ruinen": 8
+},
+"nabij": "Zwolle",
+"km": 40
+},
+{
+"naam": "Diever",
+"slug": "diever",
+"prov": "Drenthe",
+"gem": "Westerveld",
+"net": "0521",
+"lat": 52.8547,
+"lon": 6.3177,
+"n": 1,
+"wijken": [],
+"pc": [
+"7981"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wapse",
+"Dwingeloo",
+"Wapserveen",
+"Vledder",
+"Uffelte",
+"Hoogersmilde"
+],
+"burenkm": {
+"Wapse": 4,
+"Dwingeloo": 4,
+"Wapserveen": 6,
+"Vledder": 7,
+"Uffelte": 8,
+"Hoogersmilde": 8
+},
+"nabij": "Zwolle",
+"km": 40
+},
+{
+"naam": "Wapse",
+"slug": "wapse",
+"prov": "Drenthe",
+"gem": "Westerveld",
+"net": "0521",
+"lat": 52.8576,
+"lon": 6.2655,
+"n": 1,
+"wijken": [],
+"pc": [
+"7983"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Diever",
+"Vledder",
+"Wapserveen",
+"Frederiksoord",
+"Wilhelminaoord",
+"Zorgvlied"
+],
+"burenkm": {
+"Diever": 4,
+"Vledder": 4,
+"Wapserveen": 4,
+"Frederiksoord": 6,
+"Wilhelminaoord": 7,
+"Zorgvlied": 7
+},
+"nabij": "Zwolle",
+"km": 39
+},
+{
+"naam": "Wapserveen",
+"slug": "wapserveen",
+"prov": "Drenthe",
+"gem": "Westerveld",
+"net": "0521",
+"lat": 52.8275,
+"lon": 6.2331,
+"n": 1,
+"wijken": [],
+"pc": [
+"8351"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Vledder",
+"Frederiksoord",
+"Wapse",
+"Uffelte",
+"Wilhelminaoord",
+"Havelte"
+],
+"burenkm": {
+"Vledder": 4,
+"Frederiksoord": 4,
+"Wapse": 4,
+"Uffelte": 5,
+"Wilhelminaoord": 6,
+"Havelte": 6
+},
+"nabij": "Zwolle",
+"km": 36
+},
+{
+"naam": "Havelte",
+"slug": "havelte",
+"prov": "Drenthe",
+"gem": "Westerveld",
+"net": "0521",
+"lat": 52.7713,
+"lon": 6.2359,
+"n": 1,
+"wijken": [],
+"pc": [
+"7971"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Uffelte",
+"Ruinerwold",
+"Wapserveen",
+"Nijeveen",
+"Ansen",
+"Steenwijk"
+],
+"burenkm": {
+"Uffelte": 4,
+"Ruinerwold": 5,
+"Wapserveen": 6,
+"Nijeveen": 7,
+"Ansen": 7,
+"Steenwijk": 8
+},
+"nabij": "Zwolle",
+"km": 30
+},
+{
+"naam": "Uffelte",
+"slug": "uffelte",
+"prov": "Drenthe",
+"gem": "Westerveld",
+"net": "0521",
+"lat": 52.7906,
+"lon": 6.2782,
+"n": 1,
+"wijken": [],
+"pc": [
+"7975"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Havelte",
+"Ansen",
+"Wapserveen",
+"Ruinen",
+"Wapse",
+"Diever"
+],
+"burenkm": {
+"Havelte": 4,
+"Ansen": 4,
+"Wapserveen": 5,
+"Ruinen": 6,
+"Wapse": 7,
+"Diever": 8
+},
+"nabij": "Zwolle",
+"km": 33
+},
+{
+"naam": "Vledder",
+"slug": "vledder",
+"prov": "Drenthe",
+"gem": "Westerveld",
+"net": "0521",
+"lat": 52.8574,
+"lon": 6.2104,
+"n": 1,
+"wijken": [],
+"pc": [
+"8381"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Frederiksoord",
+"Wilhelminaoord",
+"Wapserveen",
+"Wapse",
+"Diever",
+"Zorgvlied"
+],
+"burenkm": {
+"Frederiksoord": 2,
+"Wilhelminaoord": 3,
+"Wapserveen": 4,
+"Wapse": 4,
+"Diever": 7,
+"Zorgvlied": 8
+},
+"nabij": "Zwolle",
+"km": 39
+},
+{
+"naam": "Frederiksoord",
+"slug": "frederiksoord",
+"prov": "Drenthe",
+"gem": "Westerveld",
+"net": "0521",
+"lat": 52.8434,
+"lon": 6.1839,
+"n": 1,
+"wijken": [],
+"pc": [
+"8382"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wilhelminaoord",
+"Vledder",
+"Wapserveen",
+"Wapse",
+"Steenwijk",
+"Tuk"
+],
+"burenkm": {
+"Wilhelminaoord": 2,
+"Vledder": 2,
+"Wapserveen": 4,
+"Wapse": 6,
+"Steenwijk": 7,
+"Tuk": 8
+},
+"nabij": "Zwolle",
+"km": 37
+},
+{
+"naam": "Wilhelminaoord",
+"slug": "wilhelminaoord",
+"prov": "Drenthe",
+"gem": "Westerveld",
+"net": "0521",
+"lat": 52.8572,
+"lon": 6.1666,
+"n": 1,
+"wijken": [],
+"pc": [
+"8384"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Frederiksoord",
+"Vledder",
+"Wapserveen",
+"Wapse",
+"Steenwijk",
+"Willemsoord"
+],
+"burenkm": {
+"Frederiksoord": 2,
+"Vledder": 3,
+"Wapserveen": 6,
+"Wapse": 7,
+"Steenwijk": 8,
+"Willemsoord": 8
+},
+"nabij": "Zwolle",
+"km": 38
+},
+{
+"naam": "Zorgvlied",
+"slug": "zorgvlied",
+"prov": "Drenthe",
+"gem": "Westerveld",
+"net": "0521",
+"lat": 52.9216,
+"lon": 6.2538,
+"n": 1,
+"wijken": [],
+"pc": [
+"8437"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wapse",
+"Vledder",
+"Diever",
+"Wilhelminaoord",
+"Hoogersmilde",
+"Frederiksoord"
+],
+"burenkm": {
+"Wapse": 7,
+"Vledder": 8,
+"Diever": 9,
+"Wilhelminaoord": 9,
+"Hoogersmilde": 10,
+"Frederiksoord": 10
+},
+"nabij": "Groningen",
+"km": 40
+},
+{
+"naam": "Ruinen",
+"slug": "ruinen",
+"prov": "Drenthe",
+"gem": "De Wolden",
+"net": "0522",
+"lat": 52.7637,
+"lon": 6.3599,
+"n": 1,
+"wijken": [],
+"pc": [
+"7963"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ansen",
+"Pesse",
+"Uffelte",
+"Echten",
+"Fluitenberg",
+"Koekange"
+],
+"burenkm": {
+"Ansen": 3,
+"Pesse": 6,
+"Uffelte": 6,
+"Echten": 6,
+"Fluitenberg": 7,
+"Koekange": 8
+},
+"nabij": "Zwolle",
+"km": 32
+},
+{
+"naam": "Ansen",
+"slug": "ansen",
+"prov": "Drenthe",
+"gem": "De Wolden",
+"net": "0522",
+"lat": 52.7825,
+"lon": 6.3341,
+"n": 1,
+"wijken": [],
+"pc": [
+"7964"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ruinen",
+"Uffelte",
+"Dwingeloo",
+"Havelte",
+"Pesse",
+"Diever"
+],
+"burenkm": {
+"Ruinen": 3,
+"Uffelte": 4,
+"Dwingeloo": 6,
+"Havelte": 7,
+"Pesse": 8,
+"Diever": 8
+},
+"nabij": "Zwolle",
+"km": 33
+},
+{
+"naam": "Echten",
+"slug": "echten",
+"prov": "Drenthe",
+"gem": "De Wolden",
+"net": "0528",
+"lat": 52.7121,
+"lon": 6.3989,
+"n": 1,
+"wijken": [],
+"pc": [
+"7932"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Fluitenberg",
+"Zuidwolde",
+"Hoogeveen",
+"Koekange",
+"Ruinen",
+"Pesse"
+],
+"burenkm": {
+"Fluitenberg": 4,
+"Zuidwolde": 5,
+"Hoogeveen": 5,
+"Koekange": 6,
+"Ruinen": 6,
+"Pesse": 8
+},
+"nabij": "Zwolle",
+"km": 29
+},
+{
+"naam": "Ruinerwold",
+"slug": "ruinerwold",
+"prov": "Drenthe",
+"gem": "De Wolden",
+"net": "0522",
+"lat": 52.7224,
+"lon": 6.2478,
+"n": 1,
+"wijken": [],
+"pc": [
+"7961"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Meppel",
+"Koekange",
+"Havelte",
+"Nijeveen",
+"De Wijk",
+"IJhorst"
+],
+"burenkm": {
+"Meppel": 5,
+"Koekange": 5,
+"Havelte": 5,
+"Nijeveen": 6,
+"De Wijk": 6,
+"IJhorst": 8
+},
+"nabij": "Zwolle",
+"km": 25
+},
+{
+"naam": "Koekange",
+"slug": "koekange",
+"prov": "Drenthe",
+"gem": "De Wolden",
+"net": "0522",
+"lat": 52.7001,
+"lon": 6.3185,
+"n": 1,
+"wijken": [],
+"pc": [
+"7958"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"De Wijk",
+"IJhorst",
+"Ruinerwold",
+"Echten",
+"Ruinen",
+"Zuidwolde"
+],
+"burenkm": {
+"De Wijk": 3,
+"IJhorst": 5,
+"Ruinerwold": 5,
+"Echten": 6,
+"Ruinen": 8,
+"Zuidwolde": 8
+},
+"nabij": "Zwolle",
+"km": 25
+},
+{
+"naam": "De Wijk",
+"slug": "de-wijk",
+"prov": "Drenthe",
+"gem": "De Wolden",
+"net": "0522",
+"lat": 52.6743,
+"lon": 6.2922,
+"n": 1,
+"wijken": [],
+"pc": [
+"7957"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"IJhorst",
+"Koekange",
+"Ruinerwold",
+"Meppel",
+"Staphorst",
+"Echten"
+],
+"burenkm": {
+"IJhorst": 2,
+"Koekange": 3,
+"Ruinerwold": 6,
+"Meppel": 7,
+"Staphorst": 7,
+"Echten": 8
+},
+"nabij": "Zwolle",
+"km": 22
+},
+{
+"naam": "Zuidwolde",
+"slug": "zuidwolde",
+"prov": "Drenthe",
+"gem": "De Wolden",
+"net": "0528",
+"lat": 52.6743,
+"lon": 6.4259,
+"n": 1,
+"wijken": [],
+"pc": [
+"7921"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Echten",
+"Hoogeveen",
+"Fluitenberg",
+"Koekange",
+"Hollandscheveld",
+"Balkbrug"
+],
+"burenkm": {
+"Echten": 5,
+"Hoogeveen": 6,
+"Fluitenberg": 7,
+"Koekange": 8,
+"Hollandscheveld": 8,
+"Balkbrug": 9
+},
+"nabij": "Zwolle",
+"km": 28
+},
+{
+"naam": "Nijeveen",
+"slug": "nijeveen",
+"prov": "Drenthe",
+"gem": "Meppel",
+"net": "0522",
+"lat": 52.7317,
+"lon": 6.1636,
+"n": 1,
+"wijken": [],
+"pc": [
+"7948"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wanneperveen",
+"Meppel",
+"Ruinerwold",
+"Giethoorn",
+"Havelte",
+"Steenwijk"
+],
+"burenkm": {
+"Wanneperveen": 4,
+"Meppel": 4,
+"Ruinerwold": 6,
+"Giethoorn": 6,
+"Havelte": 7,
+"Steenwijk": 7
+},
+"nabij": "Zwolle",
+"km": 24
+},
+{
+"naam": "Pesse",
+"slug": "pesse",
+"prov": "Drenthe",
+"gem": "Hoogeveen",
+"net": "0528",
+"lat": 52.7722,
+"lon": 6.4502,
+"n": 1,
+"wijken": [],
+"pc": [
+"7933"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Fluitenberg",
+"Spier",
+"Hoogeveen",
+"Ruinen",
+"Wijster",
+"Tiendeveen"
+],
+"burenkm": {
+"Fluitenberg": 4,
+"Spier": 5,
+"Hoogeveen": 6,
+"Ruinen": 6,
+"Wijster": 6,
+"Tiendeveen": 7
+},
+"nabij": "Zwolle",
+"km": 37
+},
+{
+"naam": "Fluitenberg",
+"slug": "fluitenberg",
+"prov": "Drenthe",
+"gem": "Hoogeveen",
+"net": "0528",
+"lat": 52.736,
+"lon": 6.452,
+"n": 1,
+"wijken": [],
+"pc": [
+"7931"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Hoogeveen",
+"Pesse",
+"Echten",
+"Noordscheschut",
+"Tiendeveen",
+"Hollandscheveld"
+],
+"burenkm": {
+"Hoogeveen": 3,
+"Pesse": 4,
+"Echten": 4,
+"Noordscheschut": 6,
+"Tiendeveen": 6,
+"Hollandscheveld": 7
+},
+"nabij": "Zwolle",
+"km": 34
+},
+{
+"naam": "Tiendeveen",
+"slug": "tiendeveen",
+"prov": "Drenthe",
+"gem": "Hoogeveen",
+"net": "0528",
+"lat": 52.7467,
+"lon": 6.5437,
+"n": 1,
+"wijken": [],
+"pc": [
+"7936"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Noordscheschut",
+"Hollandscheveld",
+"Hoogeveen",
+"Fluitenberg",
+"Geesbrug",
+"Pesse"
+],
+"burenkm": {
+"Noordscheschut": 3,
+"Hollandscheveld": 5,
+"Hoogeveen": 5,
+"Fluitenberg": 6,
+"Geesbrug": 6,
+"Pesse": 7
+},
+"nabij": "Zwolle",
+"km": 39
+},
+{
+"naam": "Hollandscheveld",
+"slug": "hollandscheveld",
+"prov": "Drenthe",
+"gem": "Hoogeveen",
+"net": "0528",
+"lat": 52.7052,
+"lon": 6.5394,
+"n": 1,
+"wijken": [],
+"pc": [
+"7913"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Noordscheschut",
+"Elim",
+"Hoogeveen",
+"Tiendeveen",
+"Nieuwlande",
+"Fluitenberg"
+],
+"burenkm": {
+"Noordscheschut": 2,
+"Elim": 4,
+"Hoogeveen": 4,
+"Tiendeveen": 5,
+"Nieuwlande": 5,
+"Fluitenberg": 7
+},
+"nabij": "Zwolle",
+"km": 36
+},
+{
+"naam": "Noordscheschut",
+"slug": "noordscheschut",
+"prov": "Drenthe",
+"gem": "Hoogeveen",
+"net": "0528",
+"lat": 52.7238,
+"lon": 6.5356,
+"n": 1,
+"wijken": [],
+"pc": [
+"7914"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Hollandscheveld",
+"Tiendeveen",
+"Hoogeveen",
+"Elim",
+"Fluitenberg",
+"Nieuwlande"
+],
+"burenkm": {
+"Hollandscheveld": 2,
+"Tiendeveen": 3,
+"Hoogeveen": 4,
+"Elim": 6,
+"Fluitenberg": 6,
+"Nieuwlande": 6
+},
+"nabij": "Zwolle",
+"km": 37
+},
+{
+"naam": "Elim",
+"slug": "elim",
+"prov": "Drenthe",
+"gem": "Hoogeveen",
+"net": "0528",
+"lat": 52.6813,
+"lon": 6.5801,
+"n": 1,
+"wijken": [],
+"pc": [
+"7916"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nieuwlande",
+"Hollandscheveld",
+"De Krim",
+"Dalerpeel",
+"Noordscheschut",
+"Slagharen"
+],
+"burenkm": {
+"Nieuwlande": 3,
+"Hollandscheveld": 4,
+"De Krim": 4,
+"Dalerpeel": 5,
+"Noordscheschut": 6,
+"Slagharen": 6
+},
+"nabij": "Zwolle",
+"km": 37
+},
+{
+"naam": "Nieuwlande",
+"slug": "nieuwlande",
+"prov": "Drenthe",
+"gem": "Hoogeveen",
+"net": "0528",
+"lat": 52.6952,
+"lon": 6.6101,
+"n": 1,
+"wijken": [],
+"pc": [
+"7918"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Elim",
+"Dalerpeel",
+"Geesbrug",
+"Hollandscheveld",
+"De Krim",
+"Noordscheschut"
+],
+"burenkm": {
+"Elim": 3,
+"Dalerpeel": 4,
+"Geesbrug": 4,
+"Hollandscheveld": 5,
+"De Krim": 5,
+"Noordscheschut": 6
+},
+"nabij": "Zwolle",
+"km": 40
+},
+{
+"naam": "Borger",
+"slug": "borger",
+"prov": "Drenthe",
+"gem": "Borger-Odoorn",
+"net": "0599",
+"lat": 52.9296,
+"lon": 6.7926,
+"n": 1,
+"wijken": [],
+"pc": [
+"9531"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Drouwen",
+"Ees",
+"Buinen",
+"Gasselte",
+"Schoonloo",
+"Exloo"
+],
+"burenkm": {
+"Drouwen": 2,
+"Ees": 3,
+"Buinen": 3,
+"Gasselte": 5,
+"Schoonloo": 7,
+"Exloo": 7
+},
+"nabij": "Groningen",
+"km": 36
+},
+{
+"naam": "Buinen",
+"slug": "buinen",
+"prov": "Drenthe",
+"gem": "Borger-Odoorn",
+"net": "0599",
+"lat": 52.9318,
+"lon": 6.8356,
+"n": 1,
+"wijken": [],
+"pc": [
+"9528"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Borger",
+"Ees",
+"Drouwen",
+"Gasselte",
+"Exloo",
+"Gasselternijveen"
+],
+"burenkm": {
+"Borger": 3,
+"Ees": 3,
+"Drouwen": 3,
+"Gasselte": 5,
+"Exloo": 6,
+"Gasselternijveen": 6
+},
+"nabij": "Groningen",
+"km": 37
+},
+{
+"naam": "Drouwen",
+"slug": "drouwen",
+"prov": "Drenthe",
+"gem": "Borger-Odoorn",
+"net": "0599",
+"lat": 52.951,
+"lon": 6.7973,
+"n": 1,
+"wijken": [],
+"pc": [
+"9533"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Gasselte",
+"Borger",
+"Buinen",
+"Ees",
+"Gasselternijveen",
+"Gieten"
+],
+"burenkm": {
+"Gasselte": 2,
+"Borger": 2,
+"Buinen": 3,
+"Ees": 5,
+"Gasselternijveen": 5,
+"Gieten": 6
+},
+"nabij": "Groningen",
+"km": 34
+},
+{
+"naam": "Ees",
+"slug": "ees",
+"prov": "Drenthe",
+"gem": "Borger-Odoorn",
+"net": "0599",
+"lat": 52.9082,
+"lon": 6.8061,
+"n": 1,
+"wijken": [],
+"pc": [
+"9536"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Borger",
+"Buinen",
+"Drouwen",
+"Exloo",
+"Odoorn",
+"Schoonloo"
+],
+"burenkm": {
+"Borger": 3,
+"Buinen": 3,
+"Drouwen": 5,
+"Exloo": 5,
+"Odoorn": 7,
+"Schoonloo": 7
+},
+"nabij": "Groningen",
+"km": 39
+},
+{
+"naam": "Exloo",
+"slug": "exloo",
+"prov": "Drenthe",
+"gem": "Borger-Odoorn",
+"net": "0591",
+"lat": 52.8827,
+"lon": 6.8649,
+"n": 1,
+"wijken": [],
+"pc": [
+"7875"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Odoorn",
+"Valthe",
+"Ees",
+"Valthermond",
+"Buinen",
+"Klijndijk"
+],
+"burenkm": {
+"Odoorn": 4,
+"Valthe": 5,
+"Ees": 5,
+"Valthermond": 6,
+"Buinen": 6,
+"Klijndijk": 6
+},
+"nabij": "Groningen",
+"km": 43
+},
+{
+"naam": "Odoorn",
+"slug": "odoorn",
+"prov": "Drenthe",
+"gem": "Borger-Odoorn",
+"net": "0591",
+"lat": 52.8505,
+"lon": 6.847,
+"n": 1,
+"wijken": [],
+"pc": [
+"7873"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Klijndijk",
+"Valthe",
+"Exloo",
+"Schoonoord",
+"Ees",
+"Valthermond"
+],
+"burenkm": {
+"Klijndijk": 2,
+"Valthe": 3,
+"Exloo": 4,
+"Schoonoord": 6,
+"Ees": 7,
+"Valthermond": 7
+},
+"nabij": "Groningen",
+"km": 46
+},
+{
+"naam": "Valthe",
+"slug": "valthe",
+"prov": "Drenthe",
+"gem": "Borger-Odoorn",
+"net": "0591",
+"lat": 52.8454,
+"lon": 6.8942,
+"n": 1,
+"wijken": [],
+"pc": [
+"7872"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Klijndijk",
+"Odoorn",
+"Exloo",
+"Valthermond",
+"Nieuw-Weerdinge",
+"Emmen"
+],
+"burenkm": {
+"Klijndijk": 3,
+"Odoorn": 3,
+"Exloo": 5,
+"Valthermond": 5,
+"Nieuw-Weerdinge": 6,
+"Emmen": 8
+},
+"nabij": "Groningen",
+"km": 48
+},
+{
+"naam": "Klijndijk",
+"slug": "klijndijk",
+"prov": "Drenthe",
+"gem": "Borger-Odoorn",
+"net": "0591",
+"lat": 52.8305,
+"lon": 6.8579,
+"n": 1,
+"wijken": [],
+"pc": [
+"7871"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Odoorn",
+"Valthe",
+"Exloo",
+"Schoonoord",
+"Sleen",
+"Emmen"
+],
+"burenkm": {
+"Odoorn": 2,
+"Valthe": 3,
+"Exloo": 6,
+"Schoonoord": 7,
+"Sleen": 7,
+"Emmen": 7
+},
+"nabij": "Groningen",
+"km": 48
+},
+{
+"naam": "Valthermond",
+"slug": "valthermond",
+"prov": "Drenthe",
+"gem": "Borger-Odoorn",
+"net": "0599",
+"lat": 52.8752,
+"lon": 6.9486,
+"n": 1,
+"wijken": [],
+"pc": [
+"7876"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nieuw-Weerdinge",
+"Tweede Exloërmond",
+"Valthe",
+"Exloo",
+"Odoorn",
+"Roswinkel"
+],
+"burenkm": {
+"Nieuw-Weerdinge": 3,
+"Tweede Exloërmond": 5,
+"Valthe": 5,
+"Exloo": 6,
+"Odoorn": 7,
+"Roswinkel": 7
+},
+"nabij": "Groningen",
+"km": 46
+},
+{
+"naam": "Nieuw-Buinen",
+"slug": "nieuw-buinen",
+"prov": "Drenthe",
+"gem": "Borger-Odoorn",
+"net": "0599",
+"lat": 52.9546,
+"lon": 6.9294,
+"n": 1,
+"wijken": [],
+"pc": [
+"9521"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Eerste Exloërmond",
+"Tweede Exloërmond",
+"Stadskanaal",
+"Gasselternijveen",
+"Buinen",
+"Drouwen"
+],
+"burenkm": {
+"Eerste Exloërmond": 3,
+"Tweede Exloërmond": 5,
+"Stadskanaal": 5,
+"Gasselternijveen": 7,
+"Buinen": 7,
+"Drouwen": 9
+},
+"nabij": "Groningen",
+"km": 39
+},
+{
+"naam": "Eerste Exloërmond",
+"slug": "eerste-exloermond",
+"prov": "Drenthe",
+"gem": "Borger-Odoorn",
+"net": "0599",
+"lat": 52.95,
+"lon": 6.9667,
+"n": 1,
+"wijken": [],
+"pc": [
+"9573"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nieuw-Buinen",
+"Tweede Exloërmond",
+"Stadskanaal",
+"Valthermond",
+"Buinen",
+"Gasselternijveen"
+],
+"burenkm": {
+"Nieuw-Buinen": 3,
+"Tweede Exloërmond": 4,
+"Stadskanaal": 5,
+"Valthermond": 8,
+"Buinen": 9,
+"Gasselternijveen": 9
+},
+"nabij": "Groningen",
+"km": 41
+},
+{
+"naam": "Tweede Exloërmond",
+"slug": "tweede-exloermond",
+"prov": "Drenthe",
+"gem": "Borger-Odoorn",
+"net": "0599",
+"lat": 52.9167,
+"lon": 6.9667,
+"n": 1,
+"wijken": [],
+"pc": [
+"9571"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Eerste Exloërmond",
+"Valthermond",
+"Nieuw-Buinen",
+"Nieuw-Weerdinge",
+"Exloo",
+"Stadskanaal"
+],
+"burenkm": {
+"Eerste Exloërmond": 4,
+"Valthermond": 5,
+"Nieuw-Buinen": 5,
+"Nieuw-Weerdinge": 7,
+"Exloo": 8,
+"Stadskanaal": 9
+},
+"nabij": "Groningen",
+"km": 43
+},
+{
+"naam": "Schoonoord",
+"slug": "schoonoord",
+"prov": "Drenthe",
+"gem": "Coevorden",
+"net": "0591",
+"lat": 52.8463,
+"lon": 6.7568,
+"n": 1,
+"wijken": [],
+"pc": [
+"7848"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Zweeloo",
+"Odoorn",
+"Orvelte",
+"Aalden",
+"Klijndijk",
+"Witteveen"
+],
+"burenkm": {
+"Zweeloo": 6,
+"Odoorn": 6,
+"Orvelte": 7,
+"Aalden": 7,
+"Klijndijk": 7,
+"Witteveen": 7
+},
+"nabij": "Groningen",
+"km": 44
+},
+{
+"naam": "Sleen",
+"slug": "sleen",
+"prov": "Drenthe",
+"gem": "Coevorden",
+"net": "0591",
+"lat": 52.7757,
+"lon": 6.8024,
+"n": 1,
+"wijken": [],
+"pc": [
+"7841"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Erm",
+"Zweeloo",
+"Aalden",
+"Oosterhesselen",
+"Emmen",
+"Klijndijk"
+],
+"burenkm": {
+"Erm": 3,
+"Zweeloo": 5,
+"Aalden": 6,
+"Oosterhesselen": 6,
+"Emmen": 7,
+"Klijndijk": 7
+},
+"nabij": "Groningen",
+"km": 52
+},
+{
+"naam": "Erm",
+"slug": "erm",
+"prov": "Drenthe",
+"gem": "Coevorden",
+"net": "0591",
+"lat": 52.75,
+"lon": 6.8167,
+"n": 1,
+"wijken": [],
+"pc": [
+"7843"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Sleen",
+"Veenoord",
+"Nieuw-Amsterdam",
+"Emmen",
+"Oosterhesselen",
+"Dalen"
+],
+"burenkm": {
+"Sleen": 3,
+"Veenoord": 4,
+"Nieuw-Amsterdam": 5,
+"Emmen": 6,
+"Oosterhesselen": 7,
+"Dalen": 7
+},
+"nabij": "Zwolle",
+"km": 55
+},
+{
+"naam": "Zweeloo",
+"slug": "zweeloo",
+"prov": "Drenthe",
+"gem": "Coevorden",
+"net": "0591",
+"lat": 52.7944,
+"lon": 6.7307,
+"n": 1,
+"wijken": [],
+"pc": [
+"7851"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Aalden",
+"Oosterhesselen",
+"Witteveen",
+"Sleen",
+"Gees",
+"Schoonoord"
+],
+"burenkm": {
+"Aalden": 1,
+"Oosterhesselen": 4,
+"Witteveen": 5,
+"Sleen": 5,
+"Gees": 6,
+"Schoonoord": 6
+},
+"nabij": "Groningen",
+"km": 49
+},
+{
+"naam": "Aalden",
+"slug": "aalden",
+"prov": "Drenthe",
+"gem": "Coevorden",
+"net": "0591",
+"lat": 52.7918,
+"lon": 6.7176,
+"n": 1,
+"wijken": [],
+"pc": [
+"7854"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Zweeloo",
+"Oosterhesselen",
+"Witteveen",
+"Gees",
+"Sleen",
+"Schoonoord"
+],
+"burenkm": {
+"Zweeloo": 1,
+"Oosterhesselen": 4,
+"Witteveen": 5,
+"Gees": 5,
+"Sleen": 6,
+"Schoonoord": 7
+},
+"nabij": "Groningen",
+"km": 49
+},
+{
+"naam": "Oosterhesselen",
+"slug": "oosterhesselen",
+"prov": "Drenthe",
+"gem": "Coevorden",
+"net": "0524",
+"lat": 52.7576,
+"lon": 6.7173,
+"n": 1,
+"wijken": [],
+"pc": [
+"7861"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Gees",
+"Aalden",
+"Zweeloo",
+"Sleen",
+"Geesbrug",
+"Erm"
+],
+"burenkm": {
+"Gees": 2,
+"Aalden": 4,
+"Zweeloo": 4,
+"Sleen": 6,
+"Geesbrug": 7,
+"Erm": 7
+},
+"nabij": "Zwolle",
+"km": 49
+},
+{
+"naam": "Gees",
+"slug": "gees",
+"prov": "Drenthe",
+"gem": "Coevorden",
+"net": "0524",
+"lat": 52.7496,
+"lon": 6.6911,
+"n": 1,
+"wijken": [],
+"pc": [
+"7863"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Oosterhesselen",
+"Geesbrug",
+"Aalden",
+"Zweeloo",
+"Dalen",
+"Witteveen"
+],
+"burenkm": {
+"Oosterhesselen": 2,
+"Geesbrug": 5,
+"Aalden": 5,
+"Zweeloo": 6,
+"Dalen": 7,
+"Witteveen": 7
+},
+"nabij": "Zwolle",
+"km": 47
+},
+{
+"naam": "Geesbrug",
+"slug": "geesbrug",
+"prov": "Drenthe",
+"gem": "Coevorden",
+"net": "0524",
+"lat": 52.7271,
+"lon": 6.6343,
+"n": 1,
+"wijken": [],
+"pc": [
+"7917"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nieuwlande",
+"Gees",
+"Dalerpeel",
+"Elim",
+"Tiendeveen",
+"Oosterhesselen"
+],
+"burenkm": {
+"Nieuwlande": 4,
+"Gees": 5,
+"Dalerpeel": 6,
+"Elim": 6,
+"Tiendeveen": 6,
+"Oosterhesselen": 7
+},
+"nabij": "Zwolle",
+"km": 43
+},
+{
+"naam": "Dalen",
+"slug": "dalen",
+"prov": "Drenthe",
+"gem": "Coevorden",
+"net": "0524",
+"lat": 52.6994,
+"lon": 6.7568,
+"n": 1,
+"wijken": [],
+"pc": [
+"7751"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Coevorden",
+"Veenoord",
+"Dalerpeel",
+"Erm",
+"Oosterhesselen",
+"Gees"
+],
+"burenkm": {
+"Coevorden": 5,
+"Veenoord": 6,
+"Dalerpeel": 7,
+"Erm": 7,
+"Oosterhesselen": 7,
+"Gees": 7
+},
+"nabij": "Zwolle",
+"km": 49
+},
+{
+"naam": "Dalerpeel",
+"slug": "dalerpeel",
+"prov": "Drenthe",
+"gem": "Coevorden",
+"net": "0524",
+"lat": 52.6795,
+"lon": 6.6596,
+"n": 1,
+"wijken": [],
+"pc": [
+"7753"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nieuwlande",
+"De Krim",
+"Coevorden",
+"Elim",
+"Geesbrug",
+"Dalen"
+],
+"burenkm": {
+"Nieuwlande": 4,
+"De Krim": 5,
+"Coevorden": 5,
+"Elim": 5,
+"Geesbrug": 6,
+"Dalen": 7
+},
+"nabij": "Zwolle",
+"km": 42
+},
+{
+"naam": "Schoonebeek",
+"slug": "schoonebeek",
+"prov": "Drenthe",
+"gem": "Emmen",
+"net": "0524",
+"lat": 52.6626,
+"lon": 6.8838,
+"n": 1,
+"wijken": [],
+"pc": [
+"7761"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nieuw-Amsterdam",
+"Erica",
+"Veenoord",
+"Nieuw-Schoonebeek",
+"Weiteveen",
+"Dalen"
+],
+"burenkm": {
+"Nieuw-Amsterdam": 6,
+"Erica": 6,
+"Veenoord": 6,
+"Nieuw-Schoonebeek": 7,
+"Weiteveen": 8,
+"Dalen": 9
+},
+"nabij": "Enschede",
+"km": 49
+},
+{
+"naam": "Nieuw-Schoonebeek",
+"slug": "nieuw-schoonebeek",
+"prov": "Drenthe",
+"gem": "Emmen",
+"net": "0524",
+"lat": 52.6464,
+"lon": 6.9859,
+"n": 1,
+"wijken": [],
+"pc": [
+"7766"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Weiteveen",
+"Schoonebeek",
+"Erica",
+"Klazienaveen",
+"Zwartemeer",
+"Nieuw-Amsterdam"
+],
+"burenkm": {
+"Weiteveen": 3,
+"Schoonebeek": 7,
+"Erica": 8,
+"Klazienaveen": 9,
+"Zwartemeer": 9,
+"Nieuw-Amsterdam": 11
+},
+"nabij": "Enschede",
+"km": 48
+},
+{
+"naam": "Weiteveen",
+"slug": "weiteveen",
+"prov": "Drenthe",
+"gem": "Emmen",
+"net": "0524",
+"lat": 52.6714,
+"lon": 6.9989,
+"n": 1,
+"wijken": [],
+"pc": [
+"7765"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nieuw-Schoonebeek",
+"Zwartemeer",
+"Klazienaveen",
+"Erica",
+"Schoonebeek",
+"Nieuw-Dordrecht"
+],
+"burenkm": {
+"Nieuw-Schoonebeek": 3,
+"Zwartemeer": 6,
+"Klazienaveen": 6,
+"Erica": 6,
+"Schoonebeek": 8,
+"Nieuw-Dordrecht": 9
+},
+"nabij": "Enschede",
+"km": 51
+},
+{
+"naam": "Nieuw-Amsterdam",
+"slug": "nieuw-amsterdam",
+"prov": "Drenthe",
+"gem": "Emmen",
+"net": "0591",
+"lat": 52.7145,
+"lon": 6.8632,
+"n": 1,
+"wijken": [],
+"pc": [
+"7833"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Veenoord",
+"Erica",
+"Erm",
+"Schoonebeek",
+"Emmen",
+"Dalen"
+],
+"burenkm": {
+"Veenoord": 1,
+"Erica": 4,
+"Erm": 5,
+"Schoonebeek": 6,
+"Emmen": 7,
+"Dalen": 7
+},
+"nabij": "Enschede",
+"km": 55
+},
+{
+"naam": "Veenoord",
+"slug": "veenoord",
+"prov": "Drenthe",
+"gem": "Emmen",
+"net": "0591",
+"lat": 52.7145,
+"lon": 6.8455,
+"n": 1,
+"wijken": [],
+"pc": [
+"7844"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nieuw-Amsterdam",
+"Erm",
+"Erica",
+"Dalen",
+"Schoonebeek",
+"Sleen"
+],
+"burenkm": {
+"Nieuw-Amsterdam": 1,
+"Erm": 4,
+"Erica": 6,
+"Dalen": 6,
+"Schoonebeek": 6,
+"Sleen": 7
+},
+"nabij": "Zwolle",
+"km": 55
+},
+{
+"naam": "Erica",
+"slug": "erica",
+"prov": "Drenthe",
+"gem": "Emmen",
+"net": "0591",
+"lat": 52.7104,
+"lon": 6.9282,
+"n": 1,
+"wijken": [],
+"pc": [
+"7887"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Klazienaveen",
+"Nieuw-Amsterdam",
+"Nieuw-Dordrecht",
+"Veenoord",
+"Schoonebeek",
+"Weiteveen"
+],
+"burenkm": {
+"Klazienaveen": 4,
+"Nieuw-Amsterdam": 4,
+"Nieuw-Dordrecht": 5,
+"Veenoord": 6,
+"Schoonebeek": 6,
+"Weiteveen": 6
+},
+"nabij": "Enschede",
+"km": 55
+},
+{
+"naam": "Emmer-Compascuum",
+"slug": "emmer-compascuum",
+"prov": "Drenthe",
+"gem": "Emmen",
+"net": "0591",
+"lat": 52.8118,
+"lon": 7.0457,
+"n": 1,
+"wijken": [],
+"pc": [
+"7881"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Roswinkel",
+"Barger-Compascuum",
+"Nieuw-Weerdinge",
+"Nieuw-Dordrecht",
+"Valthermond",
+"Zwartemeer"
+],
+"burenkm": {
+"Roswinkel": 3,
+"Barger-Compascuum": 6,
+"Nieuw-Weerdinge": 6,
+"Nieuw-Dordrecht": 9,
+"Valthermond": 10,
+"Zwartemeer": 10
+},
+"nabij": "Groningen",
+"km": 56
+},
+{
+"naam": "Barger-Compascuum",
+"slug": "barger-compascuum",
+"prov": "Drenthe",
+"gem": "Emmen",
+"net": "0591",
+"lat": 52.7549,
+"lon": 7.0417,
+"n": 1,
+"wijken": [],
+"pc": [
+"7884"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Zwartemeer",
+"Klazienaveen",
+"Nieuw-Dordrecht",
+"Emmer-Compascuum",
+"Erica",
+"Roswinkel"
+],
+"burenkm": {
+"Zwartemeer": 4,
+"Klazienaveen": 5,
+"Nieuw-Dordrecht": 5,
+"Emmer-Compascuum": 6,
+"Erica": 9,
+"Roswinkel": 9
+},
+"nabij": "Enschede",
+"km": 61
+},
+{
+"naam": "Nieuw-Dordrecht",
+"slug": "nieuw-dordrecht",
+"prov": "Drenthe",
+"gem": "Emmen",
+"net": "0591",
+"lat": 52.7485,
+"lon": 6.9679,
+"n": 1,
+"wijken": [],
+"pc": [
+"7885"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Klazienaveen",
+"Emmen",
+"Erica",
+"Barger-Compascuum",
+"Zwartemeer",
+"Nieuw-Amsterdam"
+],
+"burenkm": {
+"Klazienaveen": 3,
+"Emmen": 5,
+"Erica": 5,
+"Barger-Compascuum": 5,
+"Zwartemeer": 6,
+"Nieuw-Amsterdam": 8
+},
+"nabij": "Enschede",
+"km": 59
+},
+{
+"naam": "Zwartemeer",
+"slug": "zwartemeer",
+"prov": "Drenthe",
+"gem": "Emmen",
+"net": "0591",
+"lat": 52.7202,
+"lon": 7.0417,
+"n": 1,
+"wijken": [],
+"pc": [
+"7894"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Barger-Compascuum",
+"Klazienaveen",
+"Nieuw-Dordrecht",
+"Weiteveen",
+"Erica",
+"Nieuw-Schoonebeek"
+],
+"burenkm": {
+"Barger-Compascuum": 4,
+"Klazienaveen": 4,
+"Nieuw-Dordrecht": 6,
+"Weiteveen": 6,
+"Erica": 8,
+"Nieuw-Schoonebeek": 9
+},
+"nabij": "Enschede",
+"km": 57
+},
+{
+"naam": "Nieuw-Weerdinge",
+"slug": "nieuw-weerdinge",
+"prov": "Drenthe",
+"gem": "Emmen",
+"net": "0591",
+"lat": 52.8567,
+"lon": 6.9875,
+"n": 1,
+"wijken": [],
+"pc": [
+"7831"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Valthermond",
+"Roswinkel",
+"Emmer-Compascuum",
+"Valthe",
+"Tweede Exloërmond",
+"Exloo"
+],
+"burenkm": {
+"Valthermond": 3,
+"Roswinkel": 4,
+"Emmer-Compascuum": 6,
+"Valthe": 6,
+"Tweede Exloërmond": 7,
+"Exloo": 9
+},
+"nabij": "Groningen",
+"km": 50
+},
+{
+"naam": "Roswinkel",
+"slug": "roswinkel",
+"prov": "Drenthe",
+"gem": "Emmen",
+"net": "0591",
+"lat": 52.8375,
+"lon": 7.0389,
+"n": 1,
+"wijken": [],
+"pc": [
+"7895"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Emmer-Compascuum",
+"Nieuw-Weerdinge",
+"Valthermond",
+"Barger-Compascuum",
+"Valthe",
+"Tweede Exloërmond"
+],
+"burenkm": {
+"Emmer-Compascuum": 3,
+"Nieuw-Weerdinge": 4,
+"Valthermond": 7,
+"Barger-Compascuum": 9,
+"Valthe": 10,
+"Tweede Exloërmond": 10
+},
+"nabij": "Groningen",
+"km": 53
 }
 ]
