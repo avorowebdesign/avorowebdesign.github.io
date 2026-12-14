@@ -20797,17 +20797,17 @@
 "Creil",
 "Bant",
 "Lemmer",
+"Oosterzee",
 "Espel",
-"Kuinre",
-"Emmeloord"
+"Kuinre"
 ],
 "burenkm": {
 "Creil": 5,
 "Bant": 6,
 "Lemmer": 7,
+"Oosterzee": 8,
 "Espel": 10,
-"Kuinre": 10,
-"Emmeloord": 11
+"Kuinre": 10
 },
 "nabij": "Lelystad",
 "km": 36
@@ -27497,17 +27497,17 @@
 "Steenwijk",
 "Steenwijkerwold",
 "Willemsoord",
+"De Blesse",
 "Giethoorn",
-"Frederiksoord",
-"Wilhelminaoord"
+"Steggerda"
 ],
 "burenkm": {
 "Steenwijk": 2,
 "Steenwijkerwold": 2,
 "Willemsoord": 4,
+"De Blesse": 6,
 "Giethoorn": 6,
-"Frederiksoord": 8,
-"Wilhelminaoord": 8
+"Steggerda": 7
 },
 "nabij": "Zwolle",
 "km": 31
@@ -27529,19 +27529,19 @@
 "zin": "",
 "buren": [
 "Steenwijkerwold",
+"De Blesse",
+"Steggerda",
 "Tuk",
 "Steenwijk",
-"Oldemarkt",
-"Wolvega",
-"Wilhelminaoord"
+"Oldemarkt"
 ],
 "burenkm": {
 "Steenwijkerwold": 2,
+"De Blesse": 2,
+"Steggerda": 4,
 "Tuk": 4,
 "Steenwijk": 6,
-"Oldemarkt": 6,
-"Wolvega": 6,
-"Wilhelminaoord": 8
+"Oldemarkt": 6
 },
 "nabij": "Zwolle",
 "km": 34
@@ -27565,17 +27565,17 @@
 "Tuk",
 "Willemsoord",
 "Steenwijk",
-"Oldemarkt",
-"Giethoorn",
-"Kalenberg"
+"De Blesse",
+"Steggerda",
+"Oldemarkt"
 ],
 "burenkm": {
 "Tuk": 2,
 "Willemsoord": 2,
 "Steenwijk": 4,
-"Oldemarkt": 6,
-"Giethoorn": 7,
-"Kalenberg": 8
+"De Blesse": 5,
+"Steggerda": 6,
+"Oldemarkt": 6
 },
 "nabij": "Zwolle",
 "km": 32
@@ -27667,17 +27667,17 @@
 "Luttelgeest",
 "Ossenzijl",
 "Bant",
+"Munnekeburen",
 "Kalenberg",
-"Marknesse",
-"Oldemarkt"
+"Marknesse"
 ],
 "burenkm": {
 "Luttelgeest": 5,
 "Ossenzijl": 6,
 "Bant": 7,
+"Munnekeburen": 8,
 "Kalenberg": 8,
-"Marknesse": 9,
-"Oldemarkt": 10
+"Marknesse": 9
 },
 "nabij": "Zwolle",
 "km": 35
@@ -27700,18 +27700,18 @@
 "buren": [
 "Ossenzijl",
 "Kalenberg",
+"De Blesse",
 "Willemsoord",
 "Wolvega",
-"Steenwijkerwold",
-"Tuk"
+"Steenwijkerwold"
 ],
 "burenkm": {
 "Ossenzijl": 4,
 "Kalenberg": 5,
+"De Blesse": 5,
 "Willemsoord": 6,
 "Wolvega": 6,
-"Steenwijkerwold": 6,
-"Tuk": 8
+"Steenwijkerwold": 6
 },
 "nabij": "Zwolle",
 "km": 35
@@ -27734,18 +27734,18 @@
 "buren": [
 "Oldemarkt",
 "Kalenberg",
+"Munnekeburen",
 "Kuinre",
 "Luttelgeest",
-"Wolvega",
-"Blokzijl"
+"De Blesse"
 ],
 "burenkm": {
 "Oldemarkt": 4,
 "Kalenberg": 4,
+"Munnekeburen": 5,
 "Kuinre": 6,
 "Luttelgeest": 8,
-"Wolvega": 9,
-"Blokzijl": 10
+"De Blesse": 9
 },
 "nabij": "Zwolle",
 "km": 35
@@ -30421,12 +30421,14 @@
 "buren": [
 "Oosterend",
 "De Koog",
+"Vlieland",
 "Den Burg",
 "Oudeschild"
 ],
 "burenkm": {
 "Oosterend": 8,
 "De Koog": 10,
+"Vlieland": 12,
 "Den Burg": 12,
 "Oudeschild": 13
 },
@@ -35450,19 +35452,19 @@
 "zin": "",
 "buren": [
 "Een",
+"Haulerwijk",
 "Norg",
+"Fochteloo",
 "Langelo",
-"Bovensmilde",
-"Smilde",
-"Zeijen"
+"Bovensmilde"
 ],
 "burenkm": {
 "Een": 5,
+"Haulerwijk": 6,
 "Norg": 6,
+"Fochteloo": 6,
 "Langelo": 8,
-"Bovensmilde": 8,
-"Smilde": 10,
-"Zeijen": 10
+"Bovensmilde": 8
 },
 "nabij": "Groningen",
 "km": 24
@@ -35484,19 +35486,19 @@
 "zin": "",
 "buren": [
 "Langelo",
+"Haulerwijk",
 "Norg",
 "Veenhuizen",
 "Nieuw-Roden",
-"Roden",
-"Nietap"
+"Roden"
 ],
 "burenkm": {
 "Langelo": 4,
+"Haulerwijk": 4,
 "Norg": 5,
 "Veenhuizen": 5,
 "Nieuw-Roden": 6,
-"Roden": 7,
-"Nietap": 9
+"Roden": 7
 },
 "nabij": "Groningen",
 "km": 20
@@ -35655,18 +35657,18 @@
 "buren": [
 "Bovensmilde",
 "Hoogersmilde",
+"Appelscha",
 "Hijken",
 "Hooghalen",
-"Assen",
-"Veenhuizen"
+"Fochteloo"
 ],
 "burenkm": {
 "Bovensmilde": 4,
 "Hoogersmilde": 6,
+"Appelscha": 6,
 "Hijken": 7,
 "Hooghalen": 7,
-"Assen": 9,
-"Veenhuizen": 10
+"Fochteloo": 8
 },
 "nabij": "Groningen",
 "km": 32
@@ -35691,16 +35693,16 @@
 "Assen",
 "Hooghalen",
 "Veenhuizen",
-"Zeijen",
-"Hijken"
+"Appelscha",
+"Zeijen"
 ],
 "burenkm": {
 "Smilde": 4,
 "Assen": 5,
 "Hooghalen": 8,
 "Veenhuizen": 8,
-"Zeijen": 9,
-"Hijken": 9
+"Appelscha": 9,
+"Zeijen": 9
 },
 "nabij": "Groningen",
 "km": 28
@@ -35722,19 +35724,19 @@
 "zin": "",
 "buren": [
 "Smilde",
+"Appelscha",
 "Hijken",
 "Diever",
 "Dwingeloo",
-"Beilen",
-"Bovensmilde"
+"Beilen"
 ],
 "burenkm": {
 "Smilde": 6,
+"Appelscha": 6,
 "Hijken": 7,
 "Diever": 8,
 "Dwingeloo": 8,
-"Beilen": 9,
-"Bovensmilde": 10
+"Beilen": 9
 },
 "nabij": "Groningen",
 "km": 37
@@ -36235,16 +36237,16 @@
 "Wilhelminaoord",
 "Wapserveen",
 "Wapse",
-"Diever",
-"Zorgvlied"
+"Boijl",
+"Diever"
 ],
 "burenkm": {
 "Frederiksoord": 2,
 "Wilhelminaoord": 3,
 "Wapserveen": 4,
 "Wapse": 4,
-"Diever": 7,
-"Zorgvlied": 8
+"Boijl": 6,
+"Diever": 7
 },
 "nabij": "Zwolle",
 "km": 39
@@ -36270,7 +36272,7 @@
 "Wapserveen",
 "Wapse",
 "Steenwijk",
-"Tuk"
+"Steggerda"
 ],
 "burenkm": {
 "Wilhelminaoord": 2,
@@ -36278,7 +36280,7 @@
 "Wapserveen": 4,
 "Wapse": 6,
 "Steenwijk": 7,
-"Tuk": 8
+"Steggerda": 7
 },
 "nabij": "Zwolle",
 "km": 37
@@ -36302,17 +36304,17 @@
 "Frederiksoord",
 "Vledder",
 "Wapserveen",
-"Wapse",
-"Steenwijk",
-"Willemsoord"
+"Steggerda",
+"Boijl",
+"Wapse"
 ],
 "burenkm": {
 "Frederiksoord": 2,
 "Vledder": 3,
 "Wapserveen": 6,
-"Wapse": 7,
-"Steenwijk": 8,
-"Willemsoord": 8
+"Steggerda": 6,
+"Boijl": 6,
+"Wapse": 7
 },
 "nabij": "Zwolle",
 "km": 38
@@ -36333,20 +36335,20 @@
 "dorpen": [],
 "zin": "",
 "buren": [
+"Boijl",
+"Makkinga",
 "Wapse",
+"Appelscha",
 "Vledder",
-"Diever",
-"Wilhelminaoord",
-"Hoogersmilde",
-"Frederiksoord"
+"Oldeberkoop"
 ],
 "burenkm": {
+"Boijl": 4,
+"Makkinga": 7,
 "Wapse": 7,
+"Appelscha": 8,
 "Vledder": 8,
-"Diever": 9,
-"Wilhelminaoord": 9,
-"Hoogersmilde": 10,
-"Frederiksoord": 10
+"Oldeberkoop": 8
 },
 "nabij": "Groningen",
 "km": 40
@@ -38816,19 +38818,19 @@
 "zin": "",
 "buren": [
 "Ulrum",
+"Munnekezijl",
 "Kommerzijl",
 "Leens",
 "Niehove",
-"Oldehove",
-"Wehe-Den Hoorn"
+"Oldehove"
 ],
 "burenkm": {
 "Ulrum": 3,
+"Munnekezijl": 4,
 "Kommerzijl": 5,
 "Leens": 6,
 "Niehove": 7,
-"Oldehove": 7,
-"Wehe-Den Hoorn": 8
+"Oldehove": 7
 },
 "nabij": "Groningen",
 "km": 22
@@ -38849,20 +38851,20 @@
 "dorpen": [],
 "zin": "",
 "buren": [
+"Anjum",
+"Paesens",
+"Moddergat",
+"Schiermonnikoog",
 "Ulrum",
-"Zoutkamp",
-"Kloosterburen",
-"Leens",
-"Kommerzijl",
-"Wehe-Den Hoorn"
+"Zoutkamp"
 ],
 "burenkm": {
+"Anjum": 7,
+"Paesens": 8,
+"Moddergat": 9,
+"Schiermonnikoog": 9,
 "Ulrum": 10,
-"Zoutkamp": 10,
-"Kloosterburen": 12,
-"Leens": 12,
-"Kommerzijl": 14,
-"Wehe-Den Hoorn": 15
+"Zoutkamp": 10
 },
 "nabij": "Groningen",
 "km": 31
@@ -40994,17 +40996,17 @@
 "Kommerzijl",
 "Lutjegast",
 "Niehove",
-"Oldekerk",
-"Noordhorn",
-"Grootegast"
+"Munnekezijl",
+"Burum",
+"Oldekerk"
 ],
 "burenkm": {
 "Kommerzijl": 4,
 "Lutjegast": 5,
 "Niehove": 5,
-"Oldekerk": 5,
-"Noordhorn": 6,
-"Grootegast": 6
+"Munnekezijl": 5,
+"Burum": 5,
+"Oldekerk": 5
 },
 "nabij": "Groningen",
 "km": 18
@@ -41027,19 +41029,19 @@
 "zin": "",
 "buren": [
 "Niehove",
+"Munnekezijl",
 "Grijpskerk",
 "Zoutkamp",
 "Oldehove",
-"Noordhorn",
-"Ulrum"
+"Noordhorn"
 ],
 "burenkm": {
 "Niehove": 3,
+"Munnekezijl": 3,
 "Grijpskerk": 4,
 "Zoutkamp": 5,
 "Oldehove": 5,
-"Noordhorn": 6,
-"Ulrum": 7
+"Noordhorn": 6
 },
 "nabij": "Groningen",
 "km": 18
@@ -41299,19 +41301,19 @@
 "zin": "",
 "buren": [
 "Marum",
+"Bakkeveen",
 "Nuis",
+"Ureterp",
 "Niebert",
-"Opende",
-"Nieuw-Roden",
-"Doezum"
+"Opende"
 ],
 "burenkm": {
 "Marum": 3,
+"Bakkeveen": 4,
 "Nuis": 5,
+"Ureterp": 6,
 "Niebert": 6,
-"Opende": 7,
-"Nieuw-Roden": 9,
-"Doezum": 9
+"Opende": 7
 },
 "nabij": "Groningen",
 "km": 24
@@ -41335,17 +41337,17 @@
 "Doezum",
 "Lutjegast",
 "Oldekerk",
+"Gerkesklooster",
 "Grijpskerk",
-"Opende",
-"Niebert"
+"Opende"
 ],
 "burenkm": {
 "Doezum": 2,
 "Lutjegast": 3,
 "Oldekerk": 4,
+"Gerkesklooster": 6,
 "Grijpskerk": 6,
-"Opende": 7,
-"Niebert": 7
+"Opende": 7
 },
 "nabij": "Groningen",
 "km": 19
@@ -41403,17 +41405,17 @@
 "Grootegast",
 "Lutjegast",
 "Opende",
-"Marum",
-"Oldekerk",
-"Nuis"
+"Gerkesklooster",
+"Surhuisterveen",
+"Marum"
 ],
 "burenkm": {
 "Grootegast": 2,
 "Lutjegast": 4,
 "Opende": 4,
-"Marum": 6,
-"Oldekerk": 6,
-"Nuis": 6
+"Gerkesklooster": 5,
+"Surhuisterveen": 6,
+"Marum": 6
 },
 "nabij": "Groningen",
 "km": 21
@@ -41434,20 +41436,20 @@
 "dorpen": [],
 "zin": "",
 "buren": [
+"Surhuisterveen",
+"Harkema",
 "Doezum",
+"Augustinusga",
 "Marum",
-"Grootegast",
-"De Wilp",
-"Nuis",
-"Lutjegast"
+"Drachtstercompagnie"
 ],
 "burenkm": {
+"Surhuisterveen": 3,
+"Harkema": 4,
 "Doezum": 4,
+"Augustinusga": 5,
 "Marum": 6,
-"Grootegast": 7,
-"De Wilp": 7,
-"Nuis": 7,
-"Lutjegast": 8
+"Drachtstercompagnie": 6
 },
 "nabij": "Groningen",
 "km": 25
@@ -41469,19 +41471,19 @@
 "zin": "",
 "buren": [
 "Grootegast",
+"Gerkesklooster",
 "Doezum",
 "Grijpskerk",
-"Oldekerk",
-"Opende",
-"Kommerzijl"
+"Burum",
+"Oldekerk"
 ],
 "burenkm": {
 "Grootegast": 3,
+"Gerkesklooster": 3,
 "Doezum": 4,
 "Grijpskerk": 5,
-"Oldekerk": 6,
-"Opende": 8,
-"Kommerzijl": 8
+"Burum": 5,
+"Oldekerk": 6
 },
 "nabij": "Groningen",
 "km": 21
@@ -41587,5 +41589,4681 @@
 },
 "nabij": "Groningen",
 "km": 13
+},
+{
+"naam": "Hollum",
+"slug": "hollum",
+"prov": "Friesland",
+"gem": "Ameland",
+"net": "0519",
+"lat": 53.4394,
+"lon": 5.6396,
+"n": 1,
+"wijken": [],
+"pc": [
+"9161"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ballum"
+],
+"burenkm": {
+"Ballum": 3
+},
+"nabij": "Leeuwarden",
+"km": 29
+},
+{
+"naam": "Ballum",
+"slug": "ballum",
+"prov": "Friesland",
+"gem": "Ameland",
+"net": "0519",
+"lat": 53.4441,
+"lon": 5.6861,
+"n": 1,
+"wijken": [],
+"pc": [
+"9162"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Hollum",
+"Ferwert"
+],
+"burenkm": {
+"Hollum": 3,
+"Ferwert": 15
+},
+"nabij": "Leeuwarden",
+"km": 28
+},
+{
+"naam": "West-Terschelling",
+"slug": "west-terschelling",
+"prov": "Friesland",
+"gem": "Terschelling",
+"net": "0562",
+"lat": 53.3627,
+"lon": 5.2169,
+"n": 1,
+"wijken": [],
+"pc": [
+"8881"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Midsland",
+"Formerum"
+],
+"burenkm": {
+"Midsland": 5,
+"Formerum": 7
+},
+"nabij": "Leeuwarden",
+"km": 43
+},
+{
+"naam": "Midsland",
+"slug": "midsland",
+"prov": "Friesland",
+"gem": "Terschelling",
+"net": "0562",
+"lat": 53.3826,
+"lon": 5.2874,
+"n": 1,
+"wijken": [],
+"pc": [
+"8891"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Formerum",
+"West-Terschelling"
+],
+"burenkm": {
+"Formerum": 2,
+"West-Terschelling": 5
+},
+"nabij": "Leeuwarden",
+"km": 40
+},
+{
+"naam": "Formerum",
+"slug": "formerum",
+"prov": "Friesland",
+"gem": "Terschelling",
+"net": "0562",
+"lat": 53.3899,
+"lon": 5.3099,
+"n": 1,
+"wijken": [],
+"pc": [
+"8894"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Midsland",
+"West-Terschelling"
+],
+"burenkm": {
+"Midsland": 2,
+"West-Terschelling": 7
+},
+"nabij": "Leeuwarden",
+"km": 39
+},
+{
+"naam": "Schiermonnikoog",
+"slug": "schiermonnikoog",
+"prov": "Friesland",
+"gem": "Schiermonnikoog",
+"net": "0519",
+"lat": 53.4786,
+"lon": 6.156,
+"n": 1,
+"wijken": [],
+"pc": [
+"9166"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Lauwersoog",
+"Moddergat",
+"Paesens",
+"Anjum",
+"Wierum",
+"Oosternijkerk"
+],
+"burenkm": {
+"Lauwersoog": 9,
+"Moddergat": 10,
+"Paesens": 10,
+"Anjum": 12,
+"Wierum": 13,
+"Oosternijkerk": 13
+},
+"nabij": "Leeuwarden",
+"km": 39
+},
+{
+"naam": "Vlieland",
+"slug": "vlieland",
+"prov": "Friesland",
+"gem": "Vlieland",
+"net": "0562",
+"lat": 53.2502,
+"lon": 4.9514,
+"n": 1,
+"wijken": [],
+"pc": [
+"8899"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"De Cocksdorp"
+],
+"burenkm": {
+"De Cocksdorp": 12
+},
+"nabij": "Leeuwarden",
+"km": 57
+},
+{
+"naam": "Holwerd",
+"slug": "holwerd",
+"prov": "Friesland",
+"gem": "Noardeast-Fryslân",
+"net": "0519",
+"lat": 53.3684,
+"lon": 5.9005,
+"n": 1,
+"wijken": [],
+"pc": [
+"9151"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Blije",
+"Ternaard",
+"Hegebeintum",
+"Ferwert",
+"Dokkum",
+"Marrum"
+],
+"burenkm": {
+"Blije": 3,
+"Ternaard": 5,
+"Hegebeintum": 5,
+"Ferwert": 6,
+"Dokkum": 8,
+"Marrum": 8
+},
+"nabij": "Leeuwarden",
+"km": 20
+},
+{
+"naam": "Ternaard",
+"slug": "ternaard",
+"prov": "Friesland",
+"gem": "Noardeast-Fryslân",
+"net": "0519",
+"lat": 53.3808,
+"lon": 5.9653,
+"n": 1,
+"wijken": [],
+"pc": [
+"9145"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wierum",
+"Holwerd",
+"Oosternijkerk",
+"Dokkum",
+"Metslawier",
+"Blije"
+],
+"burenkm": {
+"Wierum": 4,
+"Holwerd": 5,
+"Oosternijkerk": 6,
+"Dokkum": 7,
+"Metslawier": 7,
+"Blije": 8
+},
+"nabij": "Leeuwarden",
+"km": 23
+},
+{
+"naam": "Wierum",
+"slug": "wierum",
+"prov": "Friesland",
+"gem": "Noardeast-Fryslân",
+"net": "0519",
+"lat": 53.4014,
+"lon": 6.0159,
+"n": 1,
+"wijken": [],
+"pc": [
+"9141"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Oosternijkerk",
+"Ternaard",
+"Moddergat",
+"Paesens",
+"Metslawier",
+"Anjum"
+],
+"burenkm": {
+"Oosternijkerk": 4,
+"Ternaard": 4,
+"Moddergat": 4,
+"Paesens": 5,
+"Metslawier": 6,
+"Anjum": 8
+},
+"nabij": "Leeuwarden",
+"km": 26
+},
+{
+"naam": "Moddergat",
+"slug": "moddergat",
+"prov": "Friesland",
+"gem": "Noardeast-Fryslân",
+"net": "0519",
+"lat": 53.4031,
+"lon": 6.082,
+"n": 1,
+"wijken": [],
+"pc": [
+"9142"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Paesens",
+"Oosternijkerk",
+"Anjum",
+"Wierum",
+"Metslawier",
+"Ternaard"
+],
+"burenkm": {
+"Paesens": 0,
+"Oosternijkerk": 3,
+"Anjum": 4,
+"Wierum": 4,
+"Metslawier": 5,
+"Ternaard": 8
+},
+"nabij": "Leeuwarden",
+"km": 29
+},
+{
+"naam": "Paesens",
+"slug": "paesens",
+"prov": "Friesland",
+"gem": "Noardeast-Fryslân",
+"net": "0519",
+"lat": 53.4015,
+"lon": 6.085,
+"n": 1,
+"wijken": [],
+"pc": [
+"9136"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Moddergat",
+"Oosternijkerk",
+"Anjum",
+"Wierum",
+"Metslawier",
+"Ee"
+],
+"burenkm": {
+"Moddergat": 0,
+"Oosternijkerk": 3,
+"Anjum": 4,
+"Wierum": 5,
+"Metslawier": 5,
+"Ee": 8
+},
+"nabij": "Leeuwarden",
+"km": 29
+},
+{
+"naam": "Anjum",
+"slug": "anjum",
+"prov": "Friesland",
+"gem": "Noardeast-Fryslân",
+"net": "0519",
+"lat": 53.3744,
+"lon": 6.1267,
+"n": 1,
+"wijken": [],
+"pc": [
+"9133"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Paesens",
+"Metslawier",
+"Moddergat",
+"Oosternijkerk",
+"Ee",
+"Lauwersoog"
+],
+"burenkm": {
+"Paesens": 4,
+"Metslawier": 4,
+"Moddergat": 4,
+"Oosternijkerk": 5,
+"Ee": 5,
+"Lauwersoog": 7
+},
+"nabij": "Leeuwarden",
+"km": 29
+},
+{
+"naam": "Ee",
+"slug": "ee",
+"prov": "Friesland",
+"gem": "Noardeast-Fryslân",
+"net": "0519",
+"lat": 53.3304,
+"lon": 6.1008,
+"n": 1,
+"wijken": [],
+"pc": [
+"9131"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Metslawier",
+"Anjum",
+"Oosternijkerk",
+"Kollum",
+"Dokkum",
+"Kollumerzwaag"
+],
+"burenkm": {
+"Metslawier": 4,
+"Anjum": 5,
+"Oosternijkerk": 6,
+"Kollum": 6,
+"Dokkum": 7,
+"Kollumerzwaag": 8
+},
+"nabij": "Leeuwarden",
+"km": 24
+},
+{
+"naam": "Metslawier",
+"slug": "metslawier",
+"prov": "Friesland",
+"gem": "Noardeast-Fryslân",
+"net": "0519",
+"lat": 53.3607,
+"lon": 6.0666,
+"n": 1,
+"wijken": [],
+"pc": [
+"9123"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Oosternijkerk",
+"Ee",
+"Anjum",
+"Paesens",
+"Moddergat",
+"Wierum"
+],
+"burenkm": {
+"Oosternijkerk": 2,
+"Ee": 4,
+"Anjum": 4,
+"Paesens": 5,
+"Moddergat": 5,
+"Wierum": 6
+},
+"nabij": "Leeuwarden",
+"km": 25
+},
+{
+"naam": "Oosternijkerk",
+"slug": "oosternijkerk",
+"prov": "Friesland",
+"gem": "Noardeast-Fryslân",
+"net": "0519",
+"lat": 53.3792,
+"lon": 6.0535,
+"n": 1,
+"wijken": [],
+"pc": [
+"9137"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Metslawier",
+"Paesens",
+"Moddergat",
+"Wierum",
+"Anjum",
+"Ternaard"
+],
+"burenkm": {
+"Metslawier": 2,
+"Paesens": 3,
+"Moddergat": 3,
+"Wierum": 4,
+"Anjum": 5,
+"Ternaard": 6
+},
+"nabij": "Leeuwarden",
+"km": 26
+},
+{
+"naam": "Ferwert",
+"slug": "ferwert",
+"prov": "Friesland",
+"gem": "Noardeast-Fryslân",
+"net": "0518",
+"lat": 53.3378,
+"lon": 5.8244,
+"n": 1,
+"wijken": [],
+"pc": [
+"9172"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Hegebeintum",
+"Marrum",
+"Blije",
+"Hallum",
+"Burdaard",
+"Holwerd"
+],
+"burenkm": {
+"Hegebeintum": 2,
+"Marrum": 2,
+"Blije": 3,
+"Hallum": 5,
+"Burdaard": 6,
+"Holwerd": 6
+},
+"nabij": "Leeuwarden",
+"km": 15
+},
+{
+"naam": "Hegebeintum",
+"slug": "hegebeintum",
+"prov": "Friesland",
+"gem": "Noardeast-Fryslân",
+"net": "0518",
+"lat": 53.3369,
+"lon": 5.8503,
+"n": 1,
+"wijken": [],
+"pc": [
+"9173"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ferwert",
+"Blije",
+"Marrum",
+"Holwerd",
+"Burdaard",
+"Hallum"
+],
+"burenkm": {
+"Ferwert": 2,
+"Blije": 2,
+"Marrum": 4,
+"Holwerd": 5,
+"Burdaard": 5,
+"Hallum": 6
+},
+"nabij": "Leeuwarden",
+"km": 15
+},
+{
+"naam": "Blije",
+"slug": "blije",
+"prov": "Friesland",
+"gem": "Noardeast-Fryslân",
+"net": "0519",
+"lat": 53.3523,
+"lon": 5.8616,
+"n": 1,
+"wijken": [],
+"pc": [
+"9171"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Hegebeintum",
+"Ferwert",
+"Holwerd",
+"Marrum",
+"Burdaard",
+"Hallum"
+],
+"burenkm": {
+"Hegebeintum": 2,
+"Ferwert": 3,
+"Holwerd": 3,
+"Marrum": 5,
+"Burdaard": 7,
+"Hallum": 7
+},
+"nabij": "Leeuwarden",
+"km": 17
+},
+{
+"naam": "Marrum",
+"slug": "marrum",
+"prov": "Friesland",
+"gem": "Noardeast-Fryslân",
+"net": "0518",
+"lat": 53.3227,
+"lon": 5.8019,
+"n": 1,
+"wijken": [],
+"pc": [
+"9073"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ferwert",
+"Hallum",
+"Hegebeintum",
+"Blije",
+"Burdaard",
+"Stiens"
+],
+"burenkm": {
+"Ferwert": 2,
+"Hallum": 2,
+"Hegebeintum": 4,
+"Blije": 5,
+"Burdaard": 6,
+"Stiens": 7
+},
+"nabij": "Leeuwarden",
+"km": 13
+},
+{
+"naam": "Hallum",
+"slug": "hallum",
+"prov": "Friesland",
+"gem": "Noardeast-Fryslân",
+"net": "0518",
+"lat": 53.3051,
+"lon": 5.7844,
+"n": 1,
+"wijken": [],
+"pc": [
+"9074"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Marrum",
+"Ferwert",
+"Stiens",
+"Hegebeintum",
+"Britsum",
+"Vrouwenparochie"
+],
+"burenkm": {
+"Marrum": 2,
+"Ferwert": 5,
+"Stiens": 5,
+"Hegebeintum": 6,
+"Britsum": 6,
+"Vrouwenparochie": 6
+},
+"nabij": "Leeuwarden",
+"km": 12
+},
+{
+"naam": "Burdaard",
+"slug": "burdaard",
+"prov": "Friesland",
+"gem": "Noardeast-Fryslân",
+"net": "0519",
+"lat": 53.2945,
+"lon": 5.879,
+"n": 2,
+"wijken": [],
+"pc": [
+"9111",
+"9112"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Rinsumageast",
+"Oentsjerk",
+"Hegebeintum",
+"Gytsjerk",
+"Marrum",
+"Ferwert"
+],
+"burenkm": {
+"Rinsumageast": 5,
+"Oentsjerk": 5,
+"Hegebeintum": 5,
+"Gytsjerk": 6,
+"Marrum": 6,
+"Ferwert": 6
+},
+"nabij": "Leeuwarden",
+"km": 11
+},
+{
+"naam": "Stiens",
+"slug": "stiens",
+"prov": "Friesland",
+"gem": "Leeuwarden",
+"net": "058",
+"lat": 53.2644,
+"lon": 5.7523,
+"n": 1,
+"wijken": [],
+"pc": [
+"9051"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Britsum",
+"Vrouwenparochie",
+"Hallum",
+"Marsum",
+"Sint Annaparochie",
+"Berltsum"
+],
+"burenkm": {
+"Britsum": 3,
+"Vrouwenparochie": 4,
+"Hallum": 5,
+"Marsum": 6,
+"Sint Annaparochie": 6,
+"Berltsum": 7
+},
+"nabij": "Leeuwarden",
+"km": 8
+},
+{
+"naam": "Britsum",
+"slug": "britsum",
+"prov": "Friesland",
+"gem": "Leeuwarden",
+"net": "058",
+"lat": 53.2531,
+"lon": 5.7856,
+"n": 1,
+"wijken": [],
+"pc": [
+"9055"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Stiens",
+"Hallum",
+"Leeuwarden",
+"Marsum",
+"Vrouwenparochie",
+"Gytsjerk"
+],
+"burenkm": {
+"Stiens": 3,
+"Hallum": 6,
+"Leeuwarden": 6,
+"Marsum": 6,
+"Vrouwenparochie": 6,
+"Gytsjerk": 7
+},
+"nabij": "Leeuwarden",
+"km": 6
+},
+{
+"naam": "Sint Annaparochie",
+"slug": "sint-annaparochie",
+"prov": "Friesland",
+"gem": "Waadhoeke",
+"net": "0518",
+"lat": 53.2764,
+"lon": 5.6571,
+"n": 1,
+"wijken": [],
+"pc": [
+"9076"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Vrouwenparochie",
+"Sint Jacobiparochie",
+"Berltsum",
+"Minnertsga",
+"Stiens",
+"Menaam"
+],
+"burenkm": {
+"Vrouwenparochie": 3,
+"Sint Jacobiparochie": 3,
+"Berltsum": 4,
+"Minnertsga": 5,
+"Stiens": 6,
+"Menaam": 7
+},
+"nabij": "Leeuwarden",
+"km": 13
+},
+{
+"naam": "Sint Jacobiparochie",
+"slug": "sint-jacobiparochie",
+"prov": "Friesland",
+"gem": "Waadhoeke",
+"net": "0518",
+"lat": 53.2728,
+"lon": 5.6087,
+"n": 1,
+"wijken": [],
+"pc": [
+"9079"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Minnertsga",
+"Sint Annaparochie",
+"Berltsum",
+"Tzummarum",
+"Vrouwenparochie",
+"Menaam"
+],
+"burenkm": {
+"Minnertsga": 3,
+"Sint Annaparochie": 3,
+"Berltsum": 4,
+"Tzummarum": 6,
+"Vrouwenparochie": 6,
+"Menaam": 7
+},
+"nabij": "Leeuwarden",
+"km": 15
+},
+{
+"naam": "Vrouwenparochie",
+"slug": "vrouwenparochie",
+"prov": "Friesland",
+"gem": "Waadhoeke",
+"net": "0518",
+"lat": 53.28,
+"lon": 5.703,
+"n": 1,
+"wijken": [],
+"pc": [
+"9077"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Sint Annaparochie",
+"Stiens",
+"Berltsum",
+"Hallum",
+"Britsum",
+"Sint Jacobiparochie"
+],
+"burenkm": {
+"Sint Annaparochie": 3,
+"Stiens": 4,
+"Berltsum": 5,
+"Hallum": 6,
+"Britsum": 6,
+"Sint Jacobiparochie": 6
+},
+"nabij": "Leeuwarden",
+"km": 11
+},
+{
+"naam": "Minnertsga",
+"slug": "minnertsga",
+"prov": "Friesland",
+"gem": "Waadhoeke",
+"net": "0518",
+"lat": 53.2509,
+"lon": 5.598,
+"n": 1,
+"wijken": [],
+"pc": [
+"9047"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Sint Jacobiparochie",
+"Tzummarum",
+"Berltsum",
+"Sint Annaparochie",
+"Menaam",
+"Dronryp"
+],
+"burenkm": {
+"Sint Jacobiparochie": 3,
+"Tzummarum": 4,
+"Berltsum": 4,
+"Sint Annaparochie": 5,
+"Menaam": 6,
+"Dronryp": 7
+},
+"nabij": "Leeuwarden",
+"km": 15
+},
+{
+"naam": "Sexbierum",
+"slug": "sexbierum",
+"prov": "Friesland",
+"gem": "Waadhoeke",
+"net": "0517",
+"lat": 53.2173,
+"lon": 5.4844,
+"n": 1,
+"wijken": [],
+"pc": [
+"8855"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wijnaldum",
+"Midlum",
+"Tzummarum",
+"Franeker",
+"Harlingen",
+"Achlum"
+],
+"burenkm": {
+"Wijnaldum": 3,
+"Midlum": 4,
+"Tzummarum": 5,
+"Franeker": 5,
+"Harlingen": 6,
+"Achlum": 8
+},
+"nabij": "Leeuwarden",
+"km": 21
+},
+{
+"naam": "Tzummarum",
+"slug": "tzummarum",
+"prov": "Friesland",
+"gem": "Waadhoeke",
+"net": "0518",
+"lat": 53.2375,
+"lon": 5.5498,
+"n": 1,
+"wijken": [],
+"pc": [
+"8851"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Minnertsga",
+"Sexbierum",
+"Sint Jacobiparochie",
+"Franeker",
+"Berltsum",
+"Wijnaldum"
+],
+"burenkm": {
+"Minnertsga": 4,
+"Sexbierum": 5,
+"Sint Jacobiparochie": 6,
+"Franeker": 6,
+"Berltsum": 7,
+"Wijnaldum": 8
+},
+"nabij": "Leeuwarden",
+"km": 17
+},
+{
+"naam": "Wijnaldum",
+"slug": "wijnaldum",
+"prov": "Friesland",
+"gem": "Harlingen",
+"net": "0517",
+"lat": 53.1957,
+"lon": 5.4598,
+"n": 1,
+"wijken": [],
+"pc": [
+"8857"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Midlum",
+"Harlingen",
+"Sexbierum",
+"Achlum",
+"Franeker",
+"Kimswerd"
+],
+"burenkm": {
+"Midlum": 1,
+"Harlingen": 3,
+"Sexbierum": 3,
+"Achlum": 6,
+"Franeker": 6,
+"Kimswerd": 6
+},
+"nabij": "Leeuwarden",
+"km": 23
+},
+{
+"naam": "Midlum",
+"slug": "midlum",
+"prov": "Friesland",
+"gem": "Harlingen",
+"net": "0517",
+"lat": 53.1867,
+"lon": 5.4607,
+"n": 2,
+"wijken": [],
+"pc": [
+"8871",
+"8872"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wijnaldum",
+"Harlingen",
+"Sexbierum",
+"Achlum",
+"Kimswerd",
+"Franeker"
+],
+"burenkm": {
+"Wijnaldum": 1,
+"Harlingen": 2,
+"Sexbierum": 4,
+"Achlum": 5,
+"Kimswerd": 5,
+"Franeker": 5
+},
+"nabij": "Leeuwarden",
+"km": 23
+},
+{
+"naam": "Berltsum",
+"slug": "berltsum",
+"prov": "Friesland",
+"gem": "Waadhoeke",
+"net": "0518",
+"lat": 53.2445,
+"lon": 5.6533,
+"n": 1,
+"wijken": [],
+"pc": [
+"9041"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Menaam",
+"Sint Annaparochie",
+"Minnertsga",
+"Sint Jacobiparochie",
+"Vrouwenparochie",
+"Dronryp"
+],
+"burenkm": {
+"Menaam": 3,
+"Sint Annaparochie": 4,
+"Minnertsga": 4,
+"Sint Jacobiparochie": 4,
+"Vrouwenparochie": 5,
+"Dronryp": 5
+},
+"nabij": "Leeuwarden",
+"km": 11
+},
+{
+"naam": "Menaam",
+"slug": "menaam",
+"prov": "Friesland",
+"gem": "Waadhoeke",
+"net": "0518",
+"lat": 53.2179,
+"lon": 5.6618,
+"n": 1,
+"wijken": [],
+"pc": [
+"9036"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Dronryp",
+"Berltsum",
+"Marsum",
+"Deinum",
+"Minnertsga",
+"Sint Annaparochie"
+],
+"burenkm": {
+"Dronryp": 3,
+"Berltsum": 3,
+"Marsum": 4,
+"Deinum": 5,
+"Minnertsga": 6,
+"Sint Annaparochie": 7
+},
+"nabij": "Leeuwarden",
+"km": 10
+},
+{
+"naam": "Dronryp",
+"slug": "dronryp",
+"prov": "Friesland",
+"gem": "Waadhoeke",
+"net": "0517",
+"lat": 53.1966,
+"lon": 5.6449,
+"n": 1,
+"wijken": [],
+"pc": [
+"9035"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Menaam",
+"Berltsum",
+"Deinum",
+"Marsum",
+"Minnertsga",
+"Tzum"
+],
+"burenkm": {
+"Menaam": 3,
+"Berltsum": 5,
+"Deinum": 5,
+"Marsum": 6,
+"Minnertsga": 7,
+"Tzum": 7
+},
+"nabij": "Leeuwarden",
+"km": 11
+},
+{
+"naam": "Marsum",
+"slug": "marsum",
+"prov": "Friesland",
+"gem": "Waadhoeke",
+"net": "058",
+"lat": 53.2108,
+"lon": 5.7267,
+"n": 1,
+"wijken": [],
+"pc": [
+"9034"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Deinum",
+"Menaam",
+"Leeuwarden",
+"Dronryp",
+"Britsum",
+"Berltsum"
+],
+"burenkm": {
+"Deinum": 2,
+"Menaam": 4,
+"Leeuwarden": 5,
+"Dronryp": 6,
+"Britsum": 6,
+"Berltsum": 6
+},
+"nabij": "Leeuwarden",
+"km": 5
+},
+{
+"naam": "Deinum",
+"slug": "deinum",
+"prov": "Friesland",
+"gem": "Waadhoeke",
+"net": "058",
+"lat": 53.1918,
+"lon": 5.725,
+"n": 1,
+"wijken": [],
+"pc": [
+"9033"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Marsum",
+"Menaam",
+"Weidum",
+"Jorwert",
+"Leeuwarden",
+"Dronryp"
+],
+"burenkm": {
+"Marsum": 2,
+"Menaam": 5,
+"Weidum": 5,
+"Jorwert": 5,
+"Leeuwarden": 5,
+"Dronryp": 5
+},
+"nabij": "Leeuwarden",
+"km": 5
+},
+{
+"naam": "Tzum",
+"slug": "tzum",
+"prov": "Friesland",
+"gem": "Waadhoeke",
+"net": "0517",
+"lat": 53.1589,
+"lon": 5.5634,
+"n": 1,
+"wijken": [],
+"pc": [
+"8804"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Franeker",
+"Achlum",
+"Wommels",
+"Arum",
+"Dronryp",
+"Harlingen"
+],
+"burenkm": {
+"Franeker": 3,
+"Achlum": 5,
+"Wommels": 6,
+"Arum": 7,
+"Dronryp": 7,
+"Harlingen": 7
+},
+"nabij": "Leeuwarden",
+"km": 17
+},
+{
+"naam": "Achlum",
+"slug": "achlum",
+"prov": "Friesland",
+"gem": "Waadhoeke",
+"net": "0517",
+"lat": 53.148,
+"lon": 5.4847,
+"n": 1,
+"wijken": [],
+"pc": [
+"8806"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Arum",
+"Harlingen",
+"Kimswerd",
+"Midlum",
+"Pingjum",
+"Witmarsum"
+],
+"burenkm": {
+"Arum": 2,
+"Harlingen": 3,
+"Kimswerd": 3,
+"Midlum": 5,
+"Pingjum": 5,
+"Witmarsum": 5
+},
+"nabij": "Leeuwarden",
+"km": 22
+},
+{
+"naam": "Makkum",
+"slug": "makkum",
+"prov": "Friesland",
+"gem": "Súdwest-Fryslân",
+"net": "0515",
+"lat": 53.0561,
+"lon": 5.4032,
+"n": 1,
+"wijken": [],
+"pc": [
+"8754"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kornwerderzand",
+"Witmarsum",
+"Pingjum",
+"Bolsward",
+"Workum",
+"Blauwhuis"
+],
+"burenkm": {
+"Kornwerderzand": 5,
+"Witmarsum": 7,
+"Pingjum": 7,
+"Bolsward": 9,
+"Workum": 9,
+"Blauwhuis": 9
+},
+"nabij": "Leeuwarden",
+"km": 31
+},
+{
+"naam": "Kornwerderzand",
+"slug": "kornwerderzand",
+"prov": "Friesland",
+"gem": "Súdwest-Fryslân",
+"net": "0517",
+"lat": 53.0726,
+"lon": 5.3379,
+"n": 1,
+"wijken": [],
+"pc": [
+"8752"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Makkum",
+"Pingjum",
+"Witmarsum",
+"Kimswerd",
+"Arum",
+"Workum"
+],
+"burenkm": {
+"Makkum": 5,
+"Pingjum": 8,
+"Witmarsum": 9,
+"Kimswerd": 10,
+"Arum": 11,
+"Workum": 13
+},
+"nabij": "Leeuwarden",
+"km": 34
+},
+{
+"naam": "Witmarsum",
+"slug": "witmarsum",
+"prov": "Friesland",
+"gem": "Súdwest-Fryslân",
+"net": "0517",
+"lat": 53.1023,
+"lon": 5.4667,
+"n": 1,
+"wijken": [],
+"pc": [
+"8748"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Pingjum",
+"Arum",
+"Kimswerd",
+"Achlum",
+"Bolsward",
+"Makkum"
+],
+"burenkm": {
+"Pingjum": 2,
+"Arum": 3,
+"Kimswerd": 5,
+"Achlum": 5,
+"Bolsward": 6,
+"Makkum": 7
+},
+"nabij": "Leeuwarden",
+"km": 25
+},
+{
+"naam": "Pingjum",
+"slug": "pingjum",
+"prov": "Friesland",
+"gem": "Súdwest-Fryslân",
+"net": "0517",
+"lat": 53.1158,
+"lon": 5.4393,
+"n": 1,
+"wijken": [],
+"pc": [
+"8749"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Witmarsum",
+"Kimswerd",
+"Arum",
+"Achlum",
+"Harlingen",
+"Makkum"
+],
+"burenkm": {
+"Witmarsum": 2,
+"Kimswerd": 3,
+"Arum": 3,
+"Achlum": 5,
+"Harlingen": 6,
+"Makkum": 7
+},
+"nabij": "Leeuwarden",
+"km": 26
+},
+{
+"naam": "Arum",
+"slug": "arum",
+"prov": "Friesland",
+"gem": "Súdwest-Fryslân",
+"net": "0517",
+"lat": 53.1294,
+"lon": 5.4774,
+"n": 1,
+"wijken": [],
+"pc": [
+"8822"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Achlum",
+"Kimswerd",
+"Pingjum",
+"Witmarsum",
+"Harlingen",
+"Midlum"
+],
+"burenkm": {
+"Achlum": 2,
+"Kimswerd": 3,
+"Pingjum": 3,
+"Witmarsum": 3,
+"Harlingen": 5,
+"Midlum": 6
+},
+"nabij": "Leeuwarden",
+"km": 23
+},
+{
+"naam": "Kimswerd",
+"slug": "kimswerd",
+"prov": "Friesland",
+"gem": "Súdwest-Fryslân",
+"net": "0517",
+"lat": 53.1419,
+"lon": 5.4394,
+"n": 1,
+"wijken": [],
+"pc": [
+"8821"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Arum",
+"Pingjum",
+"Achlum",
+"Harlingen",
+"Witmarsum",
+"Midlum"
+],
+"burenkm": {
+"Arum": 3,
+"Pingjum": 3,
+"Achlum": 3,
+"Harlingen": 3,
+"Witmarsum": 5,
+"Midlum": 5
+},
+"nabij": "Leeuwarden",
+"km": 25
+},
+{
+"naam": "Workum",
+"slug": "workum",
+"prov": "Friesland",
+"gem": "Súdwest-Fryslân",
+"net": "0515",
+"lat": 52.9803,
+"lon": 5.4496,
+"n": 1,
+"wijken": [],
+"pc": [
+"8711"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Hindeloopen",
+"Gaastmeer",
+"Blauwhuis",
+"Koudum",
+"Makkum",
+"Molkwerum"
+],
+"burenkm": {
+"Hindeloopen": 5,
+"Gaastmeer": 7,
+"Blauwhuis": 7,
+"Koudum": 7,
+"Makkum": 9,
+"Molkwerum": 10
+},
+"nabij": "Leeuwarden",
+"km": 34
+},
+{
+"naam": "Hindeloopen",
+"slug": "hindeloopen",
+"prov": "Friesland",
+"gem": "Súdwest-Fryslân",
+"net": "0514",
+"lat": 52.9427,
+"lon": 5.4013,
+"n": 1,
+"wijken": [],
+"pc": [
+"8713"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Koudum",
+"Molkwerum",
+"Workum",
+"Stavoren",
+"Warns",
+"Bakhuizen"
+],
+"burenkm": {
+"Koudum": 4,
+"Molkwerum": 5,
+"Workum": 5,
+"Stavoren": 7,
+"Warns": 8,
+"Bakhuizen": 9
+},
+"nabij": "Leeuwarden",
+"km": 39
+},
+{
+"naam": "Stavoren",
+"slug": "stavoren",
+"prov": "Friesland",
+"gem": "Súdwest-Fryslân",
+"net": "0514",
+"lat": 52.8829,
+"lon": 5.3607,
+"n": 1,
+"wijken": [],
+"pc": [
+"8715"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Molkwerum",
+"Warns",
+"Bakhuizen",
+"Koudum",
+"Hindeloopen",
+"Rijs"
+],
+"burenkm": {
+"Molkwerum": 3,
+"Warns": 3,
+"Bakhuizen": 7,
+"Koudum": 7,
+"Hindeloopen": 7,
+"Rijs": 10
+},
+"nabij": "Lelystad",
+"km": 42
+},
+{
+"naam": "Molkwerum",
+"slug": "molkwerum",
+"prov": "Friesland",
+"gem": "Súdwest-Fryslân",
+"net": "0514",
+"lat": 52.9004,
+"lon": 5.3994,
+"n": 1,
+"wijken": [],
+"pc": [
+"8722"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Warns",
+"Stavoren",
+"Koudum",
+"Hindeloopen",
+"Bakhuizen",
+"Rijs"
+],
+"burenkm": {
+"Warns": 3,
+"Stavoren": 3,
+"Koudum": 4,
+"Hindeloopen": 5,
+"Bakhuizen": 5,
+"Rijs": 8
+},
+"nabij": "Leeuwarden",
+"km": 43
+},
+{
+"naam": "Warns",
+"slug": "warns",
+"prov": "Friesland",
+"gem": "Súdwest-Fryslân",
+"net": "0514",
+"lat": 52.8743,
+"lon": 5.4108,
+"n": 1,
+"wijken": [],
+"pc": [
+"8721"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Molkwerum",
+"Bakhuizen",
+"Stavoren",
+"Koudum",
+"Rijs",
+"Hindeloopen"
+],
+"burenkm": {
+"Molkwerum": 3,
+"Bakhuizen": 3,
+"Stavoren": 3,
+"Koudum": 5,
+"Rijs": 6,
+"Hindeloopen": 8
+},
+"nabij": "Lelystad",
+"km": 41
+},
+{
+"naam": "Koudum",
+"slug": "koudum",
+"prov": "Friesland",
+"gem": "Súdwest-Fryslân",
+"net": "0514",
+"lat": 52.9145,
+"lon": 5.4482,
+"n": 1,
+"wijken": [],
+"pc": [
+"8723"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Molkwerum",
+"Hindeloopen",
+"Bakhuizen",
+"Warns",
+"Rijs",
+"Stavoren"
+],
+"burenkm": {
+"Molkwerum": 4,
+"Hindeloopen": 4,
+"Bakhuizen": 5,
+"Warns": 5,
+"Rijs": 7,
+"Stavoren": 7
+},
+"nabij": "Leeuwarden",
+"km": 40
+},
+{
+"naam": "Sloten",
+"slug": "sloten",
+"prov": "Friesland",
+"gem": "De Fryske Marren",
+"net": "0514",
+"lat": 52.8945,
+"lon": 5.6457,
+"n": 1,
+"wijken": [],
+"pc": [
+"8556"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wijckel",
+"Lemmer",
+"Balk",
+"Woudsend",
+"Harich",
+"Sint Nicolaasga"
+],
+"burenkm": {
+"Wijckel": 2,
+"Lemmer": 4,
+"Balk": 4,
+"Woudsend": 5,
+"Harich": 6,
+"Sint Nicolaasga": 7
+},
+"nabij": "Leeuwarden",
+"km": 36
+},
+{
+"naam": "Balk",
+"slug": "balk",
+"prov": "Friesland",
+"gem": "De Fryske Marren",
+"net": "0514",
+"lat": 52.8972,
+"lon": 5.5799,
+"n": 1,
+"wijken": [],
+"pc": [
+"8561"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Harich",
+"Wijckel",
+"Sloten",
+"Woudsend",
+"Oudemirdum",
+"Rijs"
+],
+"burenkm": {
+"Harich": 1,
+"Wijckel": 3,
+"Sloten": 4,
+"Woudsend": 6,
+"Oudemirdum": 6,
+"Rijs": 7
+},
+"nabij": "Leeuwarden",
+"km": 37
+},
+{
+"naam": "Wijckel",
+"slug": "wijckel",
+"prov": "Friesland",
+"gem": "De Fryske Marren",
+"net": "0514",
+"lat": 52.889,
+"lon": 5.6248,
+"n": 1,
+"wijken": [],
+"pc": [
+"8563"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Sloten",
+"Balk",
+"Harich",
+"Lemmer",
+"Woudsend",
+"Oudemirdum"
+],
+"burenkm": {
+"Sloten": 2,
+"Balk": 3,
+"Harich": 4,
+"Lemmer": 5,
+"Woudsend": 6,
+"Oudemirdum": 8
+},
+"nabij": "Leeuwarden",
+"km": 37
+},
+{
+"naam": "Harich",
+"slug": "harich",
+"prov": "Friesland",
+"gem": "De Fryske Marren",
+"net": "0514",
+"lat": 52.9024,
+"lon": 5.5637,
+"n": 1,
+"wijken": [],
+"pc": [
+"8571"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Balk",
+"Wijckel",
+"Sloten",
+"Rijs",
+"Oudemirdum",
+"Woudsend"
+],
+"burenkm": {
+"Balk": 1,
+"Wijckel": 4,
+"Sloten": 6,
+"Rijs": 6,
+"Oudemirdum": 6,
+"Woudsend": 6
+},
+"nabij": "Leeuwarden",
+"km": 37
+},
+{
+"naam": "Oudemirdum",
+"slug": "oudemirdum",
+"prov": "Friesland",
+"gem": "De Fryske Marren",
+"net": "0514",
+"lat": 52.8494,
+"lon": 5.5332,
+"n": 1,
+"wijken": [],
+"pc": [
+"8567"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Rijs",
+"Bakhuizen",
+"Balk",
+"Harich",
+"Wijckel",
+"Warns"
+],
+"burenkm": {
+"Rijs": 3,
+"Bakhuizen": 6,
+"Balk": 6,
+"Harich": 6,
+"Wijckel": 8,
+"Warns": 9
+},
+"nabij": "Lelystad",
+"km": 38
+},
+{
+"naam": "Rijs",
+"slug": "rijs",
+"prov": "Friesland",
+"gem": "De Fryske Marren",
+"net": "0514",
+"lat": 52.8633,
+"lon": 5.4993,
+"n": 1,
+"wijken": [],
+"pc": [
+"8572"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Oudemirdum",
+"Bakhuizen",
+"Warns",
+"Harich",
+"Balk",
+"Koudum"
+],
+"burenkm": {
+"Oudemirdum": 3,
+"Bakhuizen": 3,
+"Warns": 6,
+"Harich": 6,
+"Balk": 7,
+"Koudum": 7
+},
+"nabij": "Lelystad",
+"km": 39
+},
+{
+"naam": "Bakhuizen",
+"slug": "bakhuizen",
+"prov": "Friesland",
+"gem": "De Fryske Marren",
+"net": "0514",
+"lat": 52.8686,
+"lon": 5.4551,
+"n": 1,
+"wijken": [],
+"pc": [
+"8574"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Rijs",
+"Warns",
+"Koudum",
+"Molkwerum",
+"Oudemirdum",
+"Stavoren"
+],
+"burenkm": {
+"Rijs": 3,
+"Warns": 3,
+"Koudum": 5,
+"Molkwerum": 5,
+"Oudemirdum": 6,
+"Stavoren": 7
+},
+"nabij": "Lelystad",
+"km": 40
+},
+{
+"naam": "Woudsend",
+"slug": "woudsend",
+"prov": "Friesland",
+"gem": "Súdwest-Fryslân",
+"net": "0514",
+"lat": 52.9428,
+"lon": 5.6287,
+"n": 1,
+"wijken": [],
+"pc": [
+"8551"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Heeg",
+"Sloten",
+"Wijckel",
+"Balk",
+"Gaastmeer",
+"Harich"
+],
+"burenkm": {
+"Heeg": 4,
+"Sloten": 5,
+"Wijckel": 6,
+"Balk": 6,
+"Gaastmeer": 6,
+"Harich": 6
+},
+"nabij": "Leeuwarden",
+"km": 31
+},
+{
+"naam": "Heeg",
+"slug": "heeg",
+"prov": "Friesland",
+"gem": "Súdwest-Fryslân",
+"net": "0515",
+"lat": 52.9716,
+"lon": 5.6052,
+"n": 1,
+"wijken": [],
+"pc": [
+"8621"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Woudsend",
+"Gaastmeer",
+"IJlst",
+"Blauwhuis",
+"Sneek",
+"Langweer"
+],
+"burenkm": {
+"Woudsend": 4,
+"Gaastmeer": 4,
+"IJlst": 5,
+"Blauwhuis": 7,
+"Sneek": 8,
+"Langweer": 8
+},
+"nabij": "Leeuwarden",
+"km": 29
+},
+{
+"naam": "Gaastmeer",
+"slug": "gaastmeer",
+"prov": "Friesland",
+"gem": "Súdwest-Fryslân",
+"net": "0515",
+"lat": 52.9645,
+"lon": 5.5434,
+"n": 1,
+"wijken": [],
+"pc": [
+"8611"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Heeg",
+"Woudsend",
+"Blauwhuis",
+"Workum",
+"Harich",
+"IJlst"
+],
+"burenkm": {
+"Heeg": 4,
+"Woudsend": 6,
+"Blauwhuis": 6,
+"Workum": 7,
+"Harich": 7,
+"IJlst": 7
+},
+"nabij": "Leeuwarden",
+"km": 32
+},
+{
+"naam": "IJlst",
+"slug": "ijlst",
+"prov": "Friesland",
+"gem": "Súdwest-Fryslân",
+"net": "0515",
+"lat": 53.0114,
+"lon": 5.6206,
+"n": 1,
+"wijken": [],
+"pc": [
+"8651"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"IJsbrechtum",
+"Sneek",
+"Heeg",
+"Blauwhuis",
+"Scharnegoutum",
+"Gaastmeer"
+],
+"burenkm": {
+"IJsbrechtum": 3,
+"Sneek": 4,
+"Heeg": 5,
+"Blauwhuis": 6,
+"Scharnegoutum": 7,
+"Gaastmeer": 7
+},
+"nabij": "Leeuwarden",
+"km": 24
+},
+{
+"naam": "Blauwhuis",
+"slug": "blauwhuis",
+"prov": "Friesland",
+"gem": "Súdwest-Fryslân",
+"net": "0515",
+"lat": 53.0225,
+"lon": 5.5322,
+"n": 1,
+"wijken": [],
+"pc": [
+"8615"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Bolsward",
+"IJlst",
+"Gaastmeer",
+"IJsbrechtum",
+"Workum",
+"Heeg"
+],
+"burenkm": {
+"Bolsward": 5,
+"IJlst": 6,
+"Gaastmeer": 6,
+"IJsbrechtum": 7,
+"Workum": 7,
+"Heeg": 7
+},
+"nabij": "Leeuwarden",
+"km": 27
+},
+{
+"naam": "Scharnegoutum",
+"slug": "scharnegoutum",
+"prov": "Friesland",
+"gem": "Súdwest-Fryslân",
+"net": "0515",
+"lat": 53.0643,
+"lon": 5.6802,
+"n": 1,
+"wijken": [],
+"pc": [
+"8629"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Sneek",
+"IJsbrechtum",
+"Easterein",
+"IJlst",
+"Terherne",
+"Mantgum"
+],
+"burenkm": {
+"Sneek": 4,
+"IJsbrechtum": 4,
+"Easterein": 5,
+"IJlst": 7,
+"Terherne": 7,
+"Mantgum": 8
+},
+"nabij": "Leeuwarden",
+"km": 17
+},
+{
+"naam": "IJsbrechtum",
+"slug": "ijsbrechtum",
+"prov": "Friesland",
+"gem": "Súdwest-Fryslân",
+"net": "0515",
+"lat": 53.042,
+"lon": 5.6326,
+"n": 1,
+"wijken": [],
+"pc": [
+"8633"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Sneek",
+"IJlst",
+"Scharnegoutum",
+"Easterein",
+"Blauwhuis",
+"Bolsward"
+],
+"burenkm": {
+"Sneek": 2,
+"IJlst": 3,
+"Scharnegoutum": 4,
+"Easterein": 6,
+"Blauwhuis": 7,
+"Bolsward": 7
+},
+"nabij": "Leeuwarden",
+"km": 21
+},
+{
+"naam": "Wommels",
+"slug": "wommels",
+"prov": "Friesland",
+"gem": "Súdwest-Fryslân",
+"net": "0515",
+"lat": 53.1082,
+"lon": 5.5873,
+"n": 1,
+"wijken": [],
+"pc": [
+"8731"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Easterein",
+"Tzum",
+"Bolsward",
+"Arum",
+"Scharnegoutum",
+"IJsbrechtum"
+],
+"burenkm": {
+"Easterein": 2,
+"Tzum": 6,
+"Bolsward": 6,
+"Arum": 8,
+"Scharnegoutum": 8,
+"IJsbrechtum": 8
+},
+"nabij": "Leeuwarden",
+"km": 18
+},
+{
+"naam": "Easterein",
+"slug": "easterein",
+"prov": "Friesland",
+"gem": "Súdwest-Fryslân",
+"net": "0515",
+"lat": 53.0973,
+"lon": 5.6189,
+"n": 1,
+"wijken": [],
+"pc": [
+"8734"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wommels",
+"Scharnegoutum",
+"IJsbrechtum",
+"Bolsward",
+"Mantgum",
+"Tzum"
+],
+"burenkm": {
+"Wommels": 2,
+"Scharnegoutum": 5,
+"IJsbrechtum": 6,
+"Bolsward": 7,
+"Mantgum": 8,
+"Tzum": 8
+},
+"nabij": "Leeuwarden",
+"km": 17
+},
+{
+"naam": "Mantgum",
+"slug": "mantgum",
+"prov": "Friesland",
+"gem": "Leeuwarden",
+"net": "058",
+"lat": 53.1291,
+"lon": 5.7206,
+"n": 1,
+"wijken": [],
+"pc": [
+"9022"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Jorwert",
+"Weidum",
+"Wytgaard",
+"Reduzum",
+"Deinum",
+"Jirnsum"
+],
+"burenkm": {
+"Jorwert": 2,
+"Weidum": 2,
+"Wytgaard": 4,
+"Reduzum": 5,
+"Deinum": 7,
+"Jirnsum": 7
+},
+"nabij": "Leeuwarden",
+"km": 10
+},
+{
+"naam": "Jorwert",
+"slug": "jorwert",
+"prov": "Friesland",
+"gem": "Leeuwarden",
+"net": "058",
+"lat": 53.1448,
+"lon": 5.7118,
+"n": 1,
+"wijken": [],
+"pc": [
+"9023"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Mantgum",
+"Weidum",
+"Wytgaard",
+"Deinum",
+"Reduzum",
+"Dronryp"
+],
+"burenkm": {
+"Mantgum": 2,
+"Weidum": 2,
+"Wytgaard": 5,
+"Deinum": 5,
+"Reduzum": 6,
+"Dronryp": 7
+},
+"nabij": "Leeuwarden",
+"km": 9
+},
+{
+"naam": "Weidum",
+"slug": "weidum",
+"prov": "Friesland",
+"gem": "Leeuwarden",
+"net": "058",
+"lat": 53.1461,
+"lon": 5.7439,
+"n": 1,
+"wijken": [],
+"pc": [
+"9024"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Jorwert",
+"Mantgum",
+"Wytgaard",
+"Reduzum",
+"Deinum",
+"Goutum"
+],
+"burenkm": {
+"Jorwert": 2,
+"Mantgum": 2,
+"Wytgaard": 3,
+"Reduzum": 4,
+"Deinum": 5,
+"Goutum": 6
+},
+"nabij": "Leeuwarden",
+"km": 7
+},
+{
+"naam": "Grou",
+"slug": "grou",
+"prov": "Friesland",
+"gem": "Leeuwarden",
+"net": "0566",
+"lat": 53.0949,
+"lon": 5.8389,
+"n": 1,
+"wijken": [],
+"pc": [
+"9001"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Jirnsum",
+"Reduzum",
+"Akkrum",
+"Wytgaard",
+"Aldeboarn",
+"Wergea"
+],
+"burenkm": {
+"Jirnsum": 3,
+"Reduzum": 4,
+"Akkrum": 5,
+"Wytgaard": 6,
+"Aldeboarn": 6,
+"Wergea": 6
+},
+"nabij": "Leeuwarden",
+"km": 12
+},
+{
+"naam": "Akkrum",
+"slug": "akkrum",
+"prov": "Friesland",
+"gem": "Heerenveen",
+"net": "0566",
+"lat": 53.0494,
+"lon": 5.8341,
+"n": 1,
+"wijken": [],
+"pc": [
+"8491"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Terherne",
+"Aldeboarn",
+"Jirnsum",
+"Grou",
+"Reduzum",
+"Joure"
+],
+"burenkm": {
+"Terherne": 4,
+"Aldeboarn": 4,
+"Jirnsum": 4,
+"Grou": 5,
+"Reduzum": 8,
+"Joure": 9
+},
+"nabij": "Leeuwarden",
+"km": 17
+},
+{
+"naam": "Terherne",
+"slug": "terherne",
+"prov": "Friesland",
+"gem": "De Fryske Marren",
+"net": "0566",
+"lat": 53.041,
+"lon": 5.7814,
+"n": 1,
+"wijken": [],
+"pc": [
+"8493"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Akkrum",
+"Jirnsum",
+"Grou",
+"Scharnegoutum",
+"Aldeboarn",
+"Sneek"
+],
+"burenkm": {
+"Akkrum": 4,
+"Jirnsum": 4,
+"Grou": 7,
+"Scharnegoutum": 7,
+"Aldeboarn": 7,
+"Sneek": 8
+},
+"nabij": "Leeuwarden",
+"km": 18
+},
+{
+"naam": "Aldeboarn",
+"slug": "aldeboarn",
+"prov": "Friesland",
+"gem": "Heerenveen",
+"net": "0566",
+"lat": 53.0481,
+"lon": 5.8925,
+"n": 1,
+"wijken": [],
+"pc": [
+"8495"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Akkrum",
+"Grou",
+"De Veenhoop",
+"Tijnje",
+"Terherne",
+"Jirnsum"
+],
+"burenkm": {
+"Akkrum": 4,
+"Grou": 6,
+"De Veenhoop": 7,
+"Tijnje": 7,
+"Terherne": 7,
+"Jirnsum": 8
+},
+"nabij": "Leeuwarden",
+"km": 18
+},
+{
+"naam": "Warten",
+"slug": "warten",
+"prov": "Friesland",
+"gem": "Leeuwarden",
+"net": "058",
+"lat": 53.15,
+"lon": 5.8982,
+"n": 1,
+"wijken": [],
+"pc": [
+"9003"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wergea",
+"Earnewâld",
+"Garyp",
+"De Veenhoop",
+"Goutum",
+"Grou"
+],
+"burenkm": {
+"Wergea": 3,
+"Earnewâld": 4,
+"Garyp": 5,
+"De Veenhoop": 7,
+"Goutum": 7,
+"Grou": 7
+},
+"nabij": "Leeuwarden",
+"km": 9
+},
+{
+"naam": "Wergea",
+"slug": "wergea",
+"prov": "Friesland",
+"gem": "Leeuwarden",
+"net": "058",
+"lat": 53.152,
+"lon": 5.8469,
+"n": 1,
+"wijken": [],
+"pc": [
+"9005"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Warten",
+"Goutum",
+"Wytgaard",
+"Reduzum",
+"Leeuwarden",
+"Grou"
+],
+"burenkm": {
+"Warten": 3,
+"Goutum": 4,
+"Wytgaard": 4,
+"Reduzum": 6,
+"Leeuwarden": 6,
+"Grou": 6
+},
+"nabij": "Leeuwarden",
+"km": 6
+},
+{
+"naam": "Reduzum",
+"slug": "reduzum",
+"prov": "Friesland",
+"gem": "Leeuwarden",
+"net": "0566",
+"lat": 53.117,
+"lon": 5.7854,
+"n": 1,
+"wijken": [],
+"pc": [
+"9008"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wytgaard",
+"Jirnsum",
+"Weidum",
+"Grou",
+"Mantgum",
+"Wergea"
+],
+"burenkm": {
+"Wytgaard": 3,
+"Jirnsum": 4,
+"Weidum": 4,
+"Grou": 4,
+"Mantgum": 5,
+"Wergea": 6
+},
+"nabij": "Leeuwarden",
+"km": 10
+},
+{
+"naam": "Jirnsum",
+"slug": "jirnsum",
+"prov": "Friesland",
+"gem": "Leeuwarden",
+"net": "0566",
+"lat": 53.0806,
+"lon": 5.7936,
+"n": 1,
+"wijken": [],
+"pc": [
+"9011"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Grou",
+"Reduzum",
+"Akkrum",
+"Terherne",
+"Wytgaard",
+"Mantgum"
+],
+"burenkm": {
+"Grou": 3,
+"Reduzum": 4,
+"Akkrum": 4,
+"Terherne": 4,
+"Wytgaard": 7,
+"Mantgum": 7
+},
+"nabij": "Leeuwarden",
+"km": 14
+},
+{
+"naam": "Goutum",
+"slug": "goutum",
+"prov": "Friesland",
+"gem": "Leeuwarden",
+"net": "058",
+"lat": 53.1784,
+"lon": 5.8069,
+"n": 1,
+"wijken": [],
+"pc": [
+"9084"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Leeuwarden",
+"Wergea",
+"Wytgaard",
+"Weidum",
+"Deinum",
+"Marsum"
+],
+"burenkm": {
+"Leeuwarden": 3,
+"Wergea": 4,
+"Wytgaard": 4,
+"Weidum": 6,
+"Deinum": 6,
+"Marsum": 6
+},
+"nabij": "Leeuwarden",
+"km": 3
+},
+{
+"naam": "Wytgaard",
+"slug": "wytgaard",
+"prov": "Friesland",
+"gem": "Leeuwarden",
+"net": "058",
+"lat": 53.1408,
+"lon": 5.7839,
+"n": 1,
+"wijken": [],
+"pc": [
+"9089"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Reduzum",
+"Weidum",
+"Wergea",
+"Mantgum",
+"Goutum",
+"Jorwert"
+],
+"burenkm": {
+"Reduzum": 3,
+"Weidum": 3,
+"Wergea": 4,
+"Mantgum": 4,
+"Goutum": 4,
+"Jorwert": 5
+},
+"nabij": "Leeuwarden",
+"km": 7
+},
+{
+"naam": "Buitenpost",
+"slug": "buitenpost",
+"prov": "Friesland",
+"gem": "Achtkarspelen",
+"net": "0511",
+"lat": 53.2525,
+"lon": 6.1504,
+"n": 1,
+"wijken": [],
+"pc": [
+"9285"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kollum",
+"Augustinusga",
+"Gerkesklooster",
+"Twijzel",
+"Kollumerzwaag",
+"Burum"
+],
+"burenkm": {
+"Kollum": 3,
+"Augustinusga": 4,
+"Gerkesklooster": 4,
+"Twijzel": 5,
+"Kollumerzwaag": 5,
+"Burum": 6
+},
+"nabij": "Leeuwarden",
+"km": 24
+},
+{
+"naam": "Surhuisterveen",
+"slug": "surhuisterveen",
+"prov": "Friesland",
+"gem": "Achtkarspelen",
+"net": "0512",
+"lat": 53.1873,
+"lon": 6.1643,
+"n": 1,
+"wijken": [],
+"pc": [
+"9231"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Harkema",
+"Opende",
+"Augustinusga",
+"Drogeham",
+"Kootstertille",
+"Doezum"
+],
+"burenkm": {
+"Harkema": 2,
+"Opende": 3,
+"Augustinusga": 3,
+"Drogeham": 4,
+"Kootstertille": 6,
+"Doezum": 6
+},
+"nabij": "Leeuwarden",
+"km": 24
+},
+{
+"naam": "Harkema",
+"slug": "harkema",
+"prov": "Friesland",
+"gem": "Achtkarspelen",
+"net": "0512",
+"lat": 53.1849,
+"lon": 6.1379,
+"n": 1,
+"wijken": [],
+"pc": [
+"9281"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Surhuisterveen",
+"Drogeham",
+"Augustinusga",
+"Opende",
+"Kootstertille",
+"Rottevalle"
+],
+"burenkm": {
+"Surhuisterveen": 2,
+"Drogeham": 3,
+"Augustinusga": 4,
+"Opende": 4,
+"Kootstertille": 4,
+"Rottevalle": 5
+},
+"nabij": "Leeuwarden",
+"km": 22
+},
+{
+"naam": "Twijzel",
+"slug": "twijzel",
+"prov": "Friesland",
+"gem": "Achtkarspelen",
+"net": "0511",
+"lat": 53.2333,
+"lon": 6.0906,
+"n": 1,
+"wijken": [],
+"pc": [
+"9286"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kootstertille",
+"Kollumerzwaag",
+"Drogeham",
+"De Westereen",
+"Buitenpost",
+"Augustinusga"
+],
+"burenkm": {
+"Kootstertille": 2,
+"Kollumerzwaag": 3,
+"Drogeham": 4,
+"De Westereen": 4,
+"Buitenpost": 5,
+"Augustinusga": 5
+},
+"nabij": "Leeuwarden",
+"km": 19
+},
+{
+"naam": "Kootstertille",
+"slug": "kootstertille",
+"prov": "Friesland",
+"gem": "Achtkarspelen",
+"net": "0512",
+"lat": 53.2118,
+"lon": 6.0923,
+"n": 1,
+"wijken": [],
+"pc": [
+"9288"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Drogeham",
+"Twijzel",
+"Harkema",
+"Eastermar",
+"Augustinusga",
+"Surhuisterveen"
+],
+"burenkm": {
+"Drogeham": 2,
+"Twijzel": 2,
+"Harkema": 4,
+"Eastermar": 5,
+"Augustinusga": 5,
+"Surhuisterveen": 6
+},
+"nabij": "Leeuwarden",
+"km": 19
+},
+{
+"naam": "Drogeham",
+"slug": "drogeham",
+"prov": "Friesland",
+"gem": "Achtkarspelen",
+"net": "0512",
+"lat": 53.202,
+"lon": 6.1111,
+"n": 1,
+"wijken": [],
+"pc": [
+"9289"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kootstertille",
+"Harkema",
+"Twijzel",
+"Augustinusga",
+"Surhuisterveen",
+"Eastermar"
+],
+"burenkm": {
+"Kootstertille": 2,
+"Harkema": 3,
+"Twijzel": 4,
+"Augustinusga": 4,
+"Surhuisterveen": 4,
+"Eastermar": 5
+},
+"nabij": "Leeuwarden",
+"km": 20
+},
+{
+"naam": "Augustinusga",
+"slug": "augustinusga",
+"prov": "Friesland",
+"gem": "Achtkarspelen",
+"net": "0512",
+"lat": 53.2182,
+"lon": 6.1609,
+"n": 1,
+"wijken": [],
+"pc": [
+"9284"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Surhuisterveen",
+"Drogeham",
+"Buitenpost",
+"Harkema",
+"Gerkesklooster",
+"Kootstertille"
+],
+"burenkm": {
+"Surhuisterveen": 3,
+"Drogeham": 4,
+"Buitenpost": 4,
+"Harkema": 4,
+"Gerkesklooster": 4,
+"Kootstertille": 5
+},
+"nabij": "Leeuwarden",
+"km": 24
+},
+{
+"naam": "Gerkesklooster",
+"slug": "gerkesklooster",
+"prov": "Friesland",
+"gem": "Achtkarspelen",
+"net": "0512",
+"lat": 53.2411,
+"lon": 6.2075,
+"n": 1,
+"wijken": [],
+"pc": [
+"9873"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Lutjegast",
+"Burum",
+"Buitenpost",
+"Augustinusga",
+"Doezum",
+"Grootegast"
+],
+"burenkm": {
+"Lutjegast": 3,
+"Burum": 4,
+"Buitenpost": 4,
+"Augustinusga": 4,
+"Doezum": 5,
+"Grootegast": 6
+},
+"nabij": "Groningen",
+"km": 24
+},
+{
+"naam": "Kollum",
+"slug": "kollum",
+"prov": "Friesland",
+"gem": "Noardeast-Fryslân",
+"net": "0511",
+"lat": 53.2801,
+"lon": 6.1477,
+"n": 1,
+"wijken": [],
+"pc": [
+"9291"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Buitenpost",
+"Kollumerzwaag",
+"Burum",
+"Gerkesklooster",
+"Ee",
+"Twijzel"
+],
+"burenkm": {
+"Buitenpost": 3,
+"Kollumerzwaag": 5,
+"Burum": 6,
+"Gerkesklooster": 6,
+"Ee": 6,
+"Twijzel": 6
+},
+"nabij": "Leeuwarden",
+"km": 24
+},
+{
+"naam": "Kollumerzwaag",
+"slug": "kollumerzwaag",
+"prov": "Friesland",
+"gem": "Noardeast-Fryslân",
+"net": "0511",
+"lat": 53.2625,
+"lon": 6.0761,
+"n": 1,
+"wijken": [],
+"pc": [
+"9298"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"De Westereen",
+"Twijzel",
+"Buitenpost",
+"Kollum",
+"Damwâld",
+"Kootstertille"
+],
+"burenkm": {
+"De Westereen": 3,
+"Twijzel": 3,
+"Buitenpost": 5,
+"Kollum": 5,
+"Damwâld": 6,
+"Kootstertille": 6
+},
+"nabij": "Leeuwarden",
+"km": 19
+},
+{
+"naam": "Burum",
+"slug": "burum",
+"prov": "Friesland",
+"gem": "Noardeast-Fryslân",
+"net": "0594",
+"lat": 53.2733,
+"lon": 6.2299,
+"n": 1,
+"wijken": [],
+"pc": [
+"9851"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Gerkesklooster",
+"Munnekezijl",
+"Lutjegast",
+"Grijpskerk",
+"Kollum",
+"Buitenpost"
+],
+"burenkm": {
+"Gerkesklooster": 4,
+"Munnekezijl": 4,
+"Lutjegast": 5,
+"Grijpskerk": 5,
+"Kollum": 6,
+"Buitenpost": 6
+},
+"nabij": "Groningen",
+"km": 23
+},
+{
+"naam": "Munnekezijl",
+"slug": "munnekezijl",
+"prov": "Friesland",
+"gem": "Noardeast-Fryslân",
+"net": "0594",
+"lat": 53.3039,
+"lon": 6.2715,
+"n": 1,
+"wijken": [],
+"pc": [
+"9853"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kommerzijl",
+"Zoutkamp",
+"Burum",
+"Grijpskerk",
+"Niehove",
+"Ulrum"
+],
+"burenkm": {
+"Kommerzijl": 3,
+"Zoutkamp": 4,
+"Burum": 4,
+"Grijpskerk": 5,
+"Niehove": 7,
+"Ulrum": 7
+},
+"nabij": "Groningen",
+"km": 22
+},
+{
+"naam": "Damwâld",
+"slug": "damwald",
+"prov": "Friesland",
+"gem": "Dantumadiel",
+"net": "0511",
+"lat": 53.2833,
+"lon": 6.0,
+"n": 1,
+"wijken": [],
+"pc": [
+"9104"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Rinsumageast",
+"De Westereen",
+"Dokkum",
+"Feanwâlden",
+"Kollumerzwaag",
+"Noardburgum"
+],
+"burenkm": {
+"Rinsumageast": 4,
+"De Westereen": 4,
+"Dokkum": 4,
+"Feanwâlden": 6,
+"Kollumerzwaag": 6,
+"Noardburgum": 6
+},
+"nabij": "Leeuwarden",
+"km": 16
+},
+{
+"naam": "Feanwâlden",
+"slug": "feanwalden",
+"prov": "Friesland",
+"gem": "Dantumadiel",
+"net": "0511",
+"lat": 53.2333,
+"lon": 6.0,
+"n": 1,
+"wijken": [],
+"pc": [
+"9269"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Noardburgum",
+"De Westereen",
+"Hurdegaryp",
+"Burgum",
+"Damwâld",
+"Kollumerzwaag"
+],
+"burenkm": {
+"Noardburgum": 1,
+"De Westereen": 3,
+"Hurdegaryp": 4,
+"Burgum": 4,
+"Damwâld": 6,
+"Kollumerzwaag": 6
+},
+"nabij": "Leeuwarden",
+"km": 14
+},
+{
+"naam": "De Westereen",
+"slug": "de-westereen",
+"prov": "Friesland",
+"gem": "Dantumadiel",
+"net": "0511",
+"lat": 53.2553,
+"lon": 6.0356,
+"n": 1,
+"wijken": [],
+"pc": [
+"9271"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kollumerzwaag",
+"Feanwâlden",
+"Damwâld",
+"Noardburgum",
+"Twijzel",
+"Kootstertille"
+],
+"burenkm": {
+"Kollumerzwaag": 3,
+"Feanwâlden": 3,
+"Damwâld": 4,
+"Noardburgum": 4,
+"Twijzel": 4,
+"Kootstertille": 6
+},
+"nabij": "Leeuwarden",
+"km": 17
+},
+{
+"naam": "Rinsumageast",
+"slug": "rinsumageast",
+"prov": "Friesland",
+"gem": "Dantumadiel",
+"net": "0511",
+"lat": 53.2973,
+"lon": 5.9499,
+"n": 1,
+"wijken": [],
+"pc": [
+"9105"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Damwâld",
+"Dokkum",
+"Burdaard",
+"Oentsjerk",
+"De Westereen",
+"Gytsjerk"
+],
+"burenkm": {
+"Damwâld": 4,
+"Dokkum": 4,
+"Burdaard": 5,
+"Oentsjerk": 6,
+"De Westereen": 7,
+"Gytsjerk": 7
+},
+"nabij": "Leeuwarden",
+"km": 14
+},
+{
+"naam": "Hurdegaryp",
+"slug": "hurdegaryp",
+"prov": "Friesland",
+"gem": "Tytsjerksteradiel",
+"net": "0511",
+"lat": 53.2149,
+"lon": 5.941,
+"n": 1,
+"wijken": [],
+"pc": [
+"9254"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Burgum",
+"Noardburgum",
+"Feanwâlden",
+"Gytsjerk",
+"Oentsjerk",
+"Garyp"
+],
+"burenkm": {
+"Burgum": 4,
+"Noardburgum": 4,
+"Feanwâlden": 4,
+"Gytsjerk": 4,
+"Oentsjerk": 5,
+"Garyp": 6
+},
+"nabij": "Leeuwarden",
+"km": 9
+},
+{
+"naam": "Gytsjerk",
+"slug": "gytsjerk",
+"prov": "Friesland",
+"gem": "Tytsjerksteradiel",
+"net": "058",
+"lat": 53.241,
+"lon": 5.8907,
+"n": 1,
+"wijken": [],
+"pc": [
+"9061"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Oentsjerk",
+"Hurdegaryp",
+"Burdaard",
+"Britsum",
+"Leeuwarden",
+"Feanwâlden"
+],
+"burenkm": {
+"Oentsjerk": 1,
+"Hurdegaryp": 4,
+"Burdaard": 6,
+"Britsum": 7,
+"Leeuwarden": 7,
+"Feanwâlden": 7
+},
+"nabij": "Leeuwarden",
+"km": 7
+},
+{
+"naam": "Oentsjerk",
+"slug": "oentsjerk",
+"prov": "Friesland",
+"gem": "Tytsjerksteradiel",
+"net": "058",
+"lat": 53.2534,
+"lon": 5.8988,
+"n": 1,
+"wijken": [],
+"pc": [
+"9062"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Gytsjerk",
+"Burdaard",
+"Hurdegaryp",
+"Rinsumageast",
+"Feanwâlden",
+"Damwâld"
+],
+"burenkm": {
+"Gytsjerk": 1,
+"Burdaard": 5,
+"Hurdegaryp": 5,
+"Rinsumageast": 6,
+"Feanwâlden": 7,
+"Damwâld": 8
+},
+"nabij": "Leeuwarden",
+"km": 9
+},
+{
+"naam": "Noardburgum",
+"slug": "noardburgum",
+"prov": "Friesland",
+"gem": "Tytsjerksteradiel",
+"net": "0511",
+"lat": 53.2252,
+"lon": 6.0034,
+"n": 1,
+"wijken": [],
+"pc": [
+"9257"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Feanwâlden",
+"Burgum",
+"De Westereen",
+"Hurdegaryp",
+"Twijzel",
+"Kootstertille"
+],
+"burenkm": {
+"Feanwâlden": 1,
+"Burgum": 4,
+"De Westereen": 4,
+"Hurdegaryp": 4,
+"Twijzel": 6,
+"Kootstertille": 6
+},
+"nabij": "Leeuwarden",
+"km": 14
+},
+{
+"naam": "Eastermar",
+"slug": "eastermar",
+"prov": "Friesland",
+"gem": "Tytsjerksteradiel",
+"net": "0512",
+"lat": 53.1769,
+"lon": 6.0573,
+"n": 1,
+"wijken": [],
+"pc": [
+"9261"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kootstertille",
+"Drogeham",
+"Rottevalle",
+"Opeinde",
+"Burgum",
+"Harkema"
+],
+"burenkm": {
+"Kootstertille": 5,
+"Drogeham": 5,
+"Rottevalle": 5,
+"Opeinde": 5,
+"Burgum": 5,
+"Harkema": 5
+},
+"nabij": "Leeuwarden",
+"km": 17
+},
+{
+"naam": "Garyp",
+"slug": "garyp",
+"prov": "Friesland",
+"gem": "Tytsjerksteradiel",
+"net": "0511",
+"lat": 53.1673,
+"lon": 5.9704,
+"n": 1,
+"wijken": [],
+"pc": [
+"9263"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Burgum",
+"Earnewâld",
+"Warten",
+"Hurdegaryp",
+"Eastermar",
+"Opeinde"
+],
+"burenkm": {
+"Burgum": 3,
+"Earnewâld": 4,
+"Warten": 5,
+"Hurdegaryp": 6,
+"Eastermar": 6,
+"Opeinde": 7
+},
+"nabij": "Leeuwarden",
+"km": 12
+},
+{
+"naam": "Earnewâld",
+"slug": "earnewald",
+"prov": "Friesland",
+"gem": "Tytsjerksteradiel",
+"net": "0511",
+"lat": 53.1312,
+"lon": 5.9421,
+"n": 1,
+"wijken": [],
+"pc": [
+"9264"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Warten",
+"De Veenhoop",
+"Garyp",
+"Wergea",
+"Opeinde",
+"Burgum"
+],
+"burenkm": {
+"Warten": 4,
+"De Veenhoop": 4,
+"Garyp": 4,
+"Wergea": 7,
+"Opeinde": 8,
+"Burgum": 8
+},
+"nabij": "Leeuwarden",
+"km": 12
+},
+{
+"naam": "Opeinde",
+"slug": "opeinde",
+"prov": "Friesland",
+"gem": "Smallingerland",
+"net": "0512",
+"lat": 53.1348,
+"lon": 6.0555,
+"n": 1,
+"wijken": [],
+"pc": [
+"9218"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Rottevalle",
+"Drachten",
+"Eastermar",
+"Drachtstercompagnie",
+"Boornbergum",
+"Garyp"
+],
+"burenkm": {
+"Rottevalle": 4,
+"Drachten": 4,
+"Eastermar": 5,
+"Drachtstercompagnie": 6,
+"Boornbergum": 6,
+"Garyp": 7
+},
+"nabij": "Leeuwarden",
+"km": 18
+},
+{
+"naam": "Rottevalle",
+"slug": "rottevalle",
+"prov": "Friesland",
+"gem": "Smallingerland",
+"net": "0512",
+"lat": 53.1461,
+"lon": 6.1052,
+"n": 1,
+"wijken": [],
+"pc": [
+"9221"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Drachtstercompagnie",
+"Opeinde",
+"Drachten",
+"Eastermar",
+"Harkema",
+"Surhuisterveen"
+],
+"burenkm": {
+"Drachtstercompagnie": 3,
+"Opeinde": 4,
+"Drachten": 5,
+"Eastermar": 5,
+"Harkema": 5,
+"Surhuisterveen": 6
+},
+"nabij": "Leeuwarden",
+"km": 21
+},
+{
+"naam": "Boornbergum",
+"slug": "boornbergum",
+"prov": "Friesland",
+"gem": "Smallingerland",
+"net": "0512",
+"lat": 53.0825,
+"lon": 6.044,
+"n": 1,
+"wijken": [],
+"pc": [
+"9212"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nij Beets",
+"Beetsterzwaag",
+"Drachten",
+"Opeinde",
+"De Veenhoop",
+"Tijnje"
+],
+"burenkm": {
+"Nij Beets": 3,
+"Beetsterzwaag": 3,
+"Drachten": 4,
+"Opeinde": 6,
+"De Veenhoop": 7,
+"Tijnje": 7
+},
+"nabij": "Leeuwarden",
+"km": 21
+},
+{
+"naam": "De Veenhoop",
+"slug": "de-veenhoop",
+"prov": "Friesland",
+"gem": "Smallingerland",
+"net": "0512",
+"lat": 53.098,
+"lon": 5.9501,
+"n": 1,
+"wijken": [],
+"pc": [
+"9215"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Earnewâld",
+"Nij Beets",
+"Boornbergum",
+"Warten",
+"Aldeboarn",
+"Grou"
+],
+"burenkm": {
+"Earnewâld": 4,
+"Nij Beets": 5,
+"Boornbergum": 7,
+"Warten": 7,
+"Aldeboarn": 7,
+"Grou": 7
+},
+"nabij": "Leeuwarden",
+"km": 15
+},
+{
+"naam": "Drachtstercompagnie",
+"slug": "drachtstercompagnie",
+"prov": "Friesland",
+"gem": "Smallingerland",
+"net": "0512",
+"lat": 53.1341,
+"lon": 6.1399,
+"n": 1,
+"wijken": [],
+"pc": [
+"9222"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Rottevalle",
+"Ureterp",
+"Drachten",
+"Opeinde",
+"Harkema",
+"Opende"
+],
+"burenkm": {
+"Rottevalle": 3,
+"Ureterp": 5,
+"Drachten": 5,
+"Opeinde": 6,
+"Harkema": 6,
+"Opende": 6
+},
+"nabij": "Leeuwarden",
+"km": 24
+},
+{
+"naam": "Gorredijk",
+"slug": "gorredijk",
+"prov": "Friesland",
+"gem": "Opsterland",
+"net": "0513",
+"lat": 53.0038,
+"lon": 6.0649,
+"n": 1,
+"wijken": [],
+"pc": [
+"8401"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Lippenhuizen",
+"Jubbega",
+"Tijnje",
+"Nieuwehorne",
+"Beetsterzwaag",
+"De Knipe"
+],
+"burenkm": {
+"Lippenhuizen": 2,
+"Jubbega": 4,
+"Tijnje": 6,
+"Nieuwehorne": 6,
+"Beetsterzwaag": 6,
+"De Knipe": 8
+},
+"nabij": "Leeuwarden",
+"km": 28
+},
+{
+"naam": "Beetsterzwaag",
+"slug": "beetsterzwaag",
+"prov": "Friesland",
+"gem": "Opsterland",
+"net": "0512",
+"lat": 53.0594,
+"lon": 6.0783,
+"n": 1,
+"wijken": [],
+"pc": [
+"9244"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Boornbergum",
+"Lippenhuizen",
+"Nij Beets",
+"Drachten",
+"Gorredijk",
+"Tijnje"
+],
+"burenkm": {
+"Boornbergum": 3,
+"Lippenhuizen": 5,
+"Nij Beets": 5,
+"Drachten": 5,
+"Gorredijk": 6,
+"Tijnje": 6
+},
+"nabij": "Leeuwarden",
+"km": 24
+},
+{
+"naam": "Bakkeveen",
+"slug": "bakkeveen",
+"prov": "Friesland",
+"gem": "Opsterland",
+"net": "0516",
+"lat": 53.0792,
+"lon": 6.2584,
+"n": 1,
+"wijken": [],
+"pc": [
+"9243"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"De Wilp",
+"Wijnjewoude",
+"Haulerwijk",
+"Ureterp",
+"Donkerbroek",
+"Marum"
+],
+"burenkm": {
+"De Wilp": 4,
+"Wijnjewoude": 4,
+"Haulerwijk": 5,
+"Ureterp": 6,
+"Donkerbroek": 7,
+"Marum": 7
+},
+"nabij": "Groningen",
+"km": 26
+},
+{
+"naam": "Ureterp",
+"slug": "ureterp",
+"prov": "Friesland",
+"gem": "Opsterland",
+"net": "0512",
+"lat": 53.0956,
+"lon": 6.1685,
+"n": 1,
+"wijken": [],
+"pc": [
+"9247"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Drachtstercompagnie",
+"Wijnjewoude",
+"Drachten",
+"De Wilp",
+"Bakkeveen",
+"Rottevalle"
+],
+"burenkm": {
+"Drachtstercompagnie": 5,
+"Wijnjewoude": 5,
+"Drachten": 6,
+"De Wilp": 6,
+"Bakkeveen": 6,
+"Rottevalle": 7
+},
+"nabij": "Leeuwarden",
+"km": 27
+},
+{
+"naam": "Wijnjewoude",
+"slug": "wijnjewoude",
+"prov": "Friesland",
+"gem": "Opsterland",
+"net": "0516",
+"lat": 53.0568,
+"lon": 6.2027,
+"n": 1,
+"wijken": [],
+"pc": [
+"9241"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Bakkeveen",
+"Ureterp",
+"Donkerbroek",
+"De Wilp",
+"Jubbega",
+"Beetsterzwaag"
+],
+"burenkm": {
+"Bakkeveen": 4,
+"Ureterp": 5,
+"Donkerbroek": 5,
+"De Wilp": 8,
+"Jubbega": 8,
+"Beetsterzwaag": 8
+},
+"nabij": "Groningen",
+"km": 31
+},
+{
+"naam": "Lippenhuizen",
+"slug": "lippenhuizen",
+"prov": "Friesland",
+"gem": "Opsterland",
+"net": "0513",
+"lat": 53.0174,
+"lon": 6.092,
+"n": 1,
+"wijken": [],
+"pc": [
+"8408"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Gorredijk",
+"Jubbega",
+"Beetsterzwaag",
+"Tijnje",
+"Boornbergum",
+"Nieuwehorne"
+],
+"burenkm": {
+"Gorredijk": 2,
+"Jubbega": 3,
+"Beetsterzwaag": 5,
+"Tijnje": 7,
+"Boornbergum": 8,
+"Nieuwehorne": 8
+},
+"nabij": "Leeuwarden",
+"km": 28
+},
+{
+"naam": "Tijnje",
+"slug": "tijnje",
+"prov": "Friesland",
+"gem": "Opsterland",
+"net": "0513",
+"lat": 53.0313,
+"lon": 5.9934,
+"n": 1,
+"wijken": [],
+"pc": [
+"8406"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nij Beets",
+"Gorredijk",
+"Beetsterzwaag",
+"Boornbergum",
+"Lippenhuizen",
+"Aldeboarn"
+],
+"burenkm": {
+"Nij Beets": 4,
+"Gorredijk": 6,
+"Beetsterzwaag": 6,
+"Boornbergum": 7,
+"Lippenhuizen": 7,
+"Aldeboarn": 7
+},
+"nabij": "Leeuwarden",
+"km": 23
+},
+{
+"naam": "Nij Beets",
+"slug": "nij-beets",
+"prov": "Friesland",
+"gem": "Opsterland",
+"net": "0512",
+"lat": 53.0703,
+"lon": 6.0032,
+"n": 1,
+"wijken": [],
+"pc": [
+"9245"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Boornbergum",
+"Tijnje",
+"De Veenhoop",
+"Beetsterzwaag",
+"Drachten",
+"Aldeboarn"
+],
+"burenkm": {
+"Boornbergum": 3,
+"Tijnje": 4,
+"De Veenhoop": 5,
+"Beetsterzwaag": 5,
+"Drachten": 7,
+"Aldeboarn": 8
+},
+"nabij": "Leeuwarden",
+"km": 20
+},
+{
+"naam": "Jubbega",
+"slug": "jubbega",
+"prov": "Friesland",
+"gem": "Heerenveen",
+"net": "0516",
+"lat": 53.0034,
+"lon": 6.1221,
+"n": 1,
+"wijken": [],
+"pc": [
+"8411"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Lippenhuizen",
+"Gorredijk",
+"Makkinga",
+"Beetsterzwaag",
+"Oldeberkoop",
+"Nieuwehorne"
+],
+"burenkm": {
+"Lippenhuizen": 3,
+"Gorredijk": 4,
+"Makkinga": 7,
+"Beetsterzwaag": 7,
+"Oldeberkoop": 7,
+"Nieuwehorne": 8
+},
+"nabij": "Leeuwarden",
+"km": 31
+},
+{
+"naam": "Nieuwehorne",
+"slug": "nieuwehorne",
+"prov": "Friesland",
+"gem": "Heerenveen",
+"net": "0513",
+"lat": 52.9483,
+"lon": 6.057,
+"n": 1,
+"wijken": [],
+"pc": [
+"8414"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Mildam",
+"Oldeberkoop",
+"Oudeschoot",
+"Gorredijk",
+"Oldeholtpade",
+"Oranjewoud"
+],
+"burenkm": {
+"Mildam": 4,
+"Oldeberkoop": 5,
+"Oudeschoot": 5,
+"Gorredijk": 6,
+"Oldeholtpade": 6,
+"Oranjewoud": 6
+},
+"nabij": "Leeuwarden",
+"km": 33
+},
+{
+"naam": "Oranjewoud",
+"slug": "oranjewoud",
+"prov": "Friesland",
+"gem": "Heerenveen",
+"net": "0513",
+"lat": 52.9504,
+"lon": 5.9634,
+"n": 1,
+"wijken": [],
+"pc": [
+"8453"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"De Knipe",
+"Oudeschoot",
+"Heerenveen",
+"Mildam",
+"Oudehaske",
+"Nieuwehorne"
+],
+"burenkm": {
+"De Knipe": 2,
+"Oudeschoot": 2,
+"Heerenveen": 2,
+"Mildam": 3,
+"Oudehaske": 6,
+"Nieuwehorne": 6
+},
+"nabij": "Leeuwarden",
+"km": 30
+},
+{
+"naam": "De Knipe",
+"slug": "de-knipe",
+"prov": "Friesland",
+"gem": "Heerenveen",
+"net": "0513",
+"lat": 52.9685,
+"lon": 5.9675,
+"n": 1,
+"wijken": [],
+"pc": [
+"8456"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Oranjewoud",
+"Heerenveen",
+"Oudeschoot",
+"Mildam",
+"Nieuwehorne",
+"Oudehaske"
+],
+"burenkm": {
+"Oranjewoud": 2,
+"Heerenveen": 3,
+"Oudeschoot": 4,
+"Mildam": 4,
+"Nieuwehorne": 6,
+"Oudehaske": 7
+},
+"nabij": "Leeuwarden",
+"km": 28
+},
+{
+"naam": "Oudeschoot",
+"slug": "oudeschoot",
+"prov": "Friesland",
+"gem": "Heerenveen",
+"net": "0513",
+"lat": 52.9332,
+"lon": 5.9799,
+"n": 1,
+"wijken": [],
+"pc": [
+"8451"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Mildam",
+"Oranjewoud",
+"De Knipe",
+"Heerenveen",
+"Nieuwehorne",
+"Oldeholtpade"
+],
+"burenkm": {
+"Mildam": 2,
+"Oranjewoud": 2,
+"De Knipe": 4,
+"Heerenveen": 4,
+"Nieuwehorne": 5,
+"Oldeholtpade": 6
+},
+"nabij": "Leeuwarden",
+"km": 32
+},
+{
+"naam": "Mildam",
+"slug": "mildam",
+"prov": "Friesland",
+"gem": "Heerenveen",
+"net": "0513",
+"lat": 52.9349,
+"lon": 6.003,
+"n": 1,
+"wijken": [],
+"pc": [
+"8454"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Oudeschoot",
+"Oranjewoud",
+"Nieuwehorne",
+"De Knipe",
+"Heerenveen",
+"Oldeholtpade"
+],
+"burenkm": {
+"Oudeschoot": 2,
+"Oranjewoud": 3,
+"Nieuwehorne": 4,
+"De Knipe": 4,
+"Heerenveen": 5,
+"Oldeholtpade": 6
+},
+"nabij": "Leeuwarden",
+"km": 33
+},
+{
+"naam": "Oudehaske",
+"slug": "oudehaske",
+"prov": "Friesland",
+"gem": "De Fryske Marren",
+"net": "0513",
+"lat": 52.9569,
+"lon": 5.8714,
+"n": 1,
+"wijken": [],
+"pc": [
+"8465"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Heerenveen",
+"Joure",
+"Oranjewoud",
+"Scharsterbrug",
+"De Knipe",
+"Oudeschoot"
+],
+"burenkm": {
+"Heerenveen": 4,
+"Joure": 6,
+"Oranjewoud": 6,
+"Scharsterbrug": 6,
+"De Knipe": 7,
+"Oudeschoot": 8
+},
+"nabij": "Leeuwarden",
+"km": 28
+},
+{
+"naam": "Sint Nicolaasga",
+"slug": "sint-nicolaasga",
+"prov": "Friesland",
+"gem": "De Fryske Marren",
+"net": "0513",
+"lat": 52.9243,
+"lon": 5.7406,
+"n": 1,
+"wijken": [],
+"pc": [
+"8521"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Scharsterbrug",
+"Langweer",
+"Joure",
+"Oosterzee",
+"Lemmer",
+"Sloten"
+],
+"burenkm": {
+"Scharsterbrug": 3,
+"Langweer": 4,
+"Joure": 6,
+"Oosterzee": 6,
+"Lemmer": 7,
+"Sloten": 7
+},
+"nabij": "Leeuwarden",
+"km": 31
+},
+{
+"naam": "Langweer",
+"slug": "langweer",
+"prov": "Friesland",
+"gem": "De Fryske Marren",
+"net": "0513",
+"lat": 52.9584,
+"lon": 5.7231,
+"n": 1,
+"wijken": [],
+"pc": [
+"8525"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Sint Nicolaasga",
+"Scharsterbrug",
+"Joure",
+"Woudsend",
+"Heeg",
+"Sloten"
+],
+"burenkm": {
+"Sint Nicolaasga": 4,
+"Scharsterbrug": 4,
+"Joure": 5,
+"Woudsend": 7,
+"Heeg": 8,
+"Sloten": 9
+},
+"nabij": "Leeuwarden",
+"km": 28
+},
+{
+"naam": "Scharsterbrug",
+"slug": "scharsterbrug",
+"prov": "Friesland",
+"gem": "De Fryske Marren",
+"net": "0513",
+"lat": 52.943,
+"lon": 5.7776,
+"n": 1,
+"wijken": [],
+"pc": [
+"8517"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Joure",
+"Sint Nicolaasga",
+"Langweer",
+"Oudehaske",
+"Oosterzee",
+"Echtenerbrug"
+],
+"burenkm": {
+"Joure": 3,
+"Sint Nicolaasga": 3,
+"Langweer": 4,
+"Oudehaske": 6,
+"Oosterzee": 8,
+"Echtenerbrug": 8
+},
+"nabij": "Leeuwarden",
+"km": 29
+},
+{
+"naam": "Oosterzee",
+"slug": "oosterzee",
+"prov": "Friesland",
+"gem": "De Fryske Marren",
+"net": "0514",
+"lat": 52.87,
+"lon": 5.7529,
+"n": 1,
+"wijken": [],
+"pc": [
+"8536"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Lemmer",
+"Echtenerbrug",
+"Sint Nicolaasga",
+"Sloten",
+"Rutten",
+"Scharsterbrug"
+],
+"burenkm": {
+"Lemmer": 4,
+"Echtenerbrug": 5,
+"Sint Nicolaasga": 6,
+"Sloten": 8,
+"Rutten": 8,
+"Scharsterbrug": 8
+},
+"nabij": "Leeuwarden",
+"km": 37
+},
+{
+"naam": "Echtenerbrug",
+"slug": "echtenerbrug",
+"prov": "Friesland",
+"gem": "De Fryske Marren",
+"net": "0514",
+"lat": 52.8734,
+"lon": 5.8223,
+"n": 1,
+"wijken": [],
+"pc": [
+"8539"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Oosterzee",
+"Munnekeburen",
+"Sint Nicolaasga",
+"Scharsterbrug",
+"Lemmer",
+"Kuinre"
+],
+"burenkm": {
+"Oosterzee": 5,
+"Munnekeburen": 5,
+"Sint Nicolaasga": 8,
+"Scharsterbrug": 8,
+"Lemmer": 9,
+"Kuinre": 10
+},
+"nabij": "Leeuwarden",
+"km": 37
+},
+{
+"naam": "Oldeberkoop",
+"slug": "oldeberkoop",
+"prov": "Friesland",
+"gem": "Ooststellingwerf",
+"net": "0516",
+"lat": 52.9386,
+"lon": 6.1307,
+"n": 1,
+"wijken": [],
+"pc": [
+"8421"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nieuwehorne",
+"Boijl",
+"Jubbega",
+"Makkinga",
+"Oldeholtpade",
+"Zorgvlied"
+],
+"burenkm": {
+"Nieuwehorne": 5,
+"Boijl": 6,
+"Jubbega": 7,
+"Makkinga": 7,
+"Oldeholtpade": 8,
+"Zorgvlied": 8
+},
+"nabij": "Leeuwarden",
+"km": 37
+},
+{
+"naam": "Makkinga",
+"slug": "makkinga",
+"prov": "Friesland",
+"gem": "Ooststellingwerf",
+"net": "0516",
+"lat": 52.9805,
+"lon": 6.2173,
+"n": 1,
+"wijken": [],
+"pc": [
+"8423"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Donkerbroek",
+"Jubbega",
+"Zorgvlied",
+"Oldeberkoop",
+"Boijl",
+"Fochteloo"
+],
+"burenkm": {
+"Donkerbroek": 4,
+"Jubbega": 7,
+"Zorgvlied": 7,
+"Oldeberkoop": 7,
+"Boijl": 8,
+"Fochteloo": 8
+},
+"nabij": "Groningen",
+"km": 36
+},
+{
+"naam": "Appelscha",
+"slug": "appelscha",
+"prov": "Friesland",
+"gem": "Ooststellingwerf",
+"net": "0516",
+"lat": 52.9524,
+"lon": 6.3563,
+"n": 1,
+"wijken": [],
+"pc": [
+"8426"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Fochteloo",
+"Hoogersmilde",
+"Smilde",
+"Zorgvlied",
+"Bovensmilde",
+"Veenhuizen"
+],
+"burenkm": {
+"Fochteloo": 4,
+"Hoogersmilde": 6,
+"Smilde": 6,
+"Zorgvlied": 8,
+"Bovensmilde": 9,
+"Veenhuizen": 9
+},
+"nabij": "Groningen",
+"km": 33
+},
+{
+"naam": "Haulerwijk",
+"slug": "haulerwijk",
+"prov": "Friesland",
+"gem": "Ooststellingwerf",
+"net": "0516",
+"lat": 53.0653,
+"lon": 6.3319,
+"n": 1,
+"wijken": [],
+"pc": [
+"8433"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Een",
+"Bakkeveen",
+"Veenhuizen",
+"Nieuw-Roden",
+"De Wilp",
+"Langelo"
+],
+"burenkm": {
+"Een": 4,
+"Bakkeveen": 5,
+"Veenhuizen": 6,
+"Nieuw-Roden": 8,
+"De Wilp": 8,
+"Langelo": 8
+},
+"nabij": "Groningen",
+"km": 24
+},
+{
+"naam": "Donkerbroek",
+"slug": "donkerbroek",
+"prov": "Friesland",
+"gem": "Ooststellingwerf",
+"net": "0516",
+"lat": 53.0173,
+"lon": 6.235,
+"n": 1,
+"wijken": [],
+"pc": [
+"8435"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Makkinga",
+"Wijnjewoude",
+"Bakkeveen",
+"Jubbega",
+"Fochteloo",
+"Haulerwijk"
+],
+"burenkm": {
+"Makkinga": 4,
+"Wijnjewoude": 5,
+"Bakkeveen": 7,
+"Jubbega": 8,
+"Fochteloo": 8,
+"Haulerwijk": 8
+},
+"nabij": "Groningen",
+"km": 32
+},
+{
+"naam": "Fochteloo",
+"slug": "fochteloo",
+"prov": "Friesland",
+"gem": "Ooststellingwerf",
+"net": "0516",
+"lat": 52.9856,
+"lon": 6.3385,
+"n": 1,
+"wijken": [],
+"pc": [
+"8428"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Appelscha",
+"Veenhuizen",
+"Donkerbroek",
+"Makkinga",
+"Smilde",
+"Haulerwijk"
+],
+"burenkm": {
+"Appelscha": 4,
+"Veenhuizen": 6,
+"Donkerbroek": 8,
+"Makkinga": 8,
+"Smilde": 8,
+"Haulerwijk": 9
+},
+"nabij": "Groningen",
+"km": 31
+},
+{
+"naam": "De Blesse",
+"slug": "de-blesse",
+"prov": "Friesland",
+"gem": "Weststellingwerf",
+"net": "0561",
+"lat": 52.8428,
+"lon": 6.0418,
+"n": 1,
+"wijken": [],
+"pc": [
+"8397"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Willemsoord",
+"Steggerda",
+"Wolvega",
+"Steenwijkerwold",
+"Oldemarkt",
+"Oldeholtpade"
+],
+"burenkm": {
+"Willemsoord": 2,
+"Steggerda": 3,
+"Wolvega": 4,
+"Steenwijkerwold": 5,
+"Oldemarkt": 5,
+"Oldeholtpade": 6
+},
+"nabij": "Zwolle",
+"km": 36
+},
+{
+"naam": "Steggerda",
+"slug": "steggerda",
+"prov": "Friesland",
+"gem": "Weststellingwerf",
+"net": "0561",
+"lat": 52.8567,
+"lon": 6.0751,
+"n": 1,
+"wijken": [],
+"pc": [
+"8395"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"De Blesse",
+"Willemsoord",
+"Oldeholtpade",
+"Wolvega",
+"Steenwijkerwold",
+"Wilhelminaoord"
+],
+"burenkm": {
+"De Blesse": 3,
+"Willemsoord": 4,
+"Oldeholtpade": 4,
+"Wolvega": 5,
+"Steenwijkerwold": 6,
+"Wilhelminaoord": 6
+},
+"nabij": "Zwolle",
+"km": 38
+},
+{
+"naam": "Oldeholtpade",
+"slug": "oldeholtpade",
+"prov": "Friesland",
+"gem": "Weststellingwerf",
+"net": "0561",
+"lat": 52.8928,
+"lon": 6.0479,
+"n": 1,
+"wijken": [],
+"pc": [
+"8474"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wolvega",
+"Steggerda",
+"Mildam",
+"De Blesse",
+"Nieuwehorne",
+"Oudeschoot"
+],
+"burenkm": {
+"Wolvega": 4,
+"Steggerda": 4,
+"Mildam": 6,
+"De Blesse": 6,
+"Nieuwehorne": 6,
+"Oudeschoot": 6
+},
+"nabij": "Leeuwarden",
+"km": 38
+},
+{
+"naam": "Boijl",
+"slug": "boijl",
+"prov": "Friesland",
+"gem": "Weststellingwerf",
+"net": "0561",
+"lat": 52.9101,
+"lon": 6.2007,
+"n": 1,
+"wijken": [],
+"pc": [
+"8392"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Zorgvlied",
+"Oldeberkoop",
+"Vledder",
+"Wilhelminaoord",
+"Wapse",
+"Frederiksoord"
+],
+"burenkm": {
+"Zorgvlied": 4,
+"Oldeberkoop": 6,
+"Vledder": 6,
+"Wilhelminaoord": 6,
+"Wapse": 7,
+"Frederiksoord": 8
+},
+"nabij": "Leeuwarden",
+"km": 42
+},
+{
+"naam": "Munnekeburen",
+"slug": "munnekeburen",
+"prov": "Friesland",
+"gem": "Weststellingwerf",
+"net": "0561",
+"lat": 52.8509,
+"lon": 5.888,
+"n": 1,
+"wijken": [],
+"pc": [
+"8485"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Echtenerbrug",
+"Ossenzijl",
+"Oldemarkt",
+"Kuinre",
+"Wolvega",
+"Oosterzee"
+],
+"burenkm": {
+"Echtenerbrug": 5,
+"Ossenzijl": 5,
+"Oldemarkt": 7,
+"Kuinre": 8,
+"Wolvega": 8,
+"Oosterzee": 9
+},
+"nabij": "Leeuwarden",
+"km": 39
 }
 ]

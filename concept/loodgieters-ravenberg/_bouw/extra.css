@@ -193,3 +193,6 @@ body:has(.artikel) .pkop h1{font-size:clamp(38px,9vw,68px)}
 .mobmenu details[open] summary::after{content:"\2212"}
 .mobmenu details ul{border-top:0}
 .mobmenu summary:focus-visible{outline:2px solid #fff;outline-offset:2px}
+
+/* lange plaatsnamen in de lijsten mogen afbreken, ook zonder eigen lettertype */
+.steden a{overflow-wrap:anywhere;min-width:0}
