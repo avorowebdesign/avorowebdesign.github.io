@@ -34874,17 +34874,17 @@
 "Eexterveen",
 "Gasselternijveen",
 "Gieten",
+"Wildervank",
 "Annerveenschekanaal",
-"Eext",
-"Gasselte"
+"Eext"
 ],
 "burenkm": {
 "Eexterveen": 4,
 "Gasselternijveen": 4,
 "Gieten": 5,
+"Wildervank": 6,
 "Annerveenschekanaal": 6,
-"Eext": 7,
-"Gasselte": 7
+"Eext": 7
 },
 "nabij": "Groningen",
 "km": 29
@@ -34940,19 +34940,19 @@
 "zin": "",
 "buren": [
 "Eexterveen",
+"Wildervank",
+"Kiel-Windeweer",
 "Zuidlaarderveen",
 "Annen",
-"Veendam",
-"Gieterveen",
-"Zuidlaren"
+"Veendam"
 ],
 "burenkm": {
 "Eexterveen": 3,
+"Wildervank": 4,
+"Kiel-Windeweer": 5,
 "Zuidlaarderveen": 5,
 "Annen": 6,
-"Veendam": 6,
-"Gieterveen": 6,
-"Zuidlaren": 8
+"Veendam": 6
 },
 "nabij": "Groningen",
 "km": 23
@@ -34975,18 +34975,18 @@
 "buren": [
 "Annerveenschekanaal",
 "Gieterveen",
+"Wildervank",
 "Annen",
 "Gieten",
-"Eext",
-"Zuidlaarderveen"
+"Eext"
 ],
 "burenkm": {
 "Annerveenschekanaal": 3,
 "Gieterveen": 4,
+"Wildervank": 4,
 "Annen": 6,
 "Gieten": 6,
-"Eext": 6,
-"Zuidlaarderveen": 7
+"Eext": 6
 },
 "nabij": "Groningen",
 "km": 25
@@ -35146,17 +35146,17 @@
 "De Punt",
 "Eelde",
 "Donderen",
+"Glimmen",
 "Paterswolde",
-"Vries",
-"Tynaarlo"
+"Vries"
 ],
 "burenkm": {
 "De Punt": 1,
 "Eelde": 3,
 "Donderen": 4,
+"Glimmen": 4,
 "Paterswolde": 4,
-"Vries": 4,
-"Tynaarlo": 4
+"Vries": 4
 },
 "nabij": "Groningen",
 "km": 12
@@ -35178,19 +35178,19 @@
 "zin": "",
 "buren": [
 "Yde",
+"Glimmen",
 "Eelde",
+"Noordlaren",
 "Paterswolde",
-"Tynaarlo",
-"Donderen",
-"Vries"
+"Tynaarlo"
 ],
 "burenkm": {
 "Yde": 1,
+"Glimmen": 3,
 "Eelde": 3,
+"Noordlaren": 4,
 "Paterswolde": 4,
-"Tynaarlo": 4,
-"Donderen": 5,
-"Vries": 5
+"Tynaarlo": 4
 },
 "nabij": "Groningen",
 "km": 12
@@ -35250,7 +35250,7 @@
 "Yde",
 "De Punt",
 "Haren",
-"Peize"
+"Glimmen"
 ],
 "burenkm": {
 "Eelde": 2,
@@ -35258,7 +35258,7 @@
 "Yde": 4,
 "De Punt": 4,
 "Haren": 4,
-"Peize": 5
+"Glimmen": 4
 },
 "nabij": "Groningen",
 "km": 9
@@ -35313,20 +35313,20 @@
 "dorpen": [],
 "zin": "",
 "buren": [
+"Noordlaren",
 "Zuidlaren",
+"Glimmen",
 "Zuidlaarderveen",
-"De Punt",
-"Zeegse",
-"Tynaarlo",
-"Yde"
+"Kropswolde",
+"De Punt"
 ],
 "burenkm": {
+"Noordlaren": 2,
 "Zuidlaren": 3,
+"Glimmen": 5,
 "Zuidlaarderveen": 5,
-"De Punt": 5,
-"Zeegse": 5,
-"Tynaarlo": 5,
-"Yde": 6
+"Kropswolde": 5,
+"De Punt": 5
 },
 "nabij": "Groningen",
 "km": 15
@@ -35347,20 +35347,20 @@
 "dorpen": [],
 "zin": "",
 "buren": [
+"Kiel-Windeweer",
 "Zuidlaren",
+"Kropswolde",
 "Annerveenschekanaal",
 "Midlaren",
-"Hoogezand",
-"Annen",
-"Eexterveen"
+"Hoogezand"
 ],
 "burenkm": {
+"Kiel-Windeweer": 2,
 "Zuidlaren": 4,
+"Kropswolde": 5,
 "Annerveenschekanaal": 5,
 "Midlaren": 5,
-"Hoogezand": 5,
-"Annen": 5,
-"Eexterveen": 7
+"Hoogezand": 5
 },
 "nabij": "Groningen",
 "km": 18
@@ -35556,7 +35556,7 @@
 "Eelderwolde",
 "Roden",
 "Leek",
-"Paterswolde"
+"Midwolde"
 ],
 "burenkm": {
 "Peize": 3,
@@ -35564,7 +35564,7 @@
 "Eelderwolde": 5,
 "Roden": 5,
 "Leek": 5,
-"Paterswolde": 7
+"Midwolde": 5
 },
 "nabij": "Groningen",
 "km": 9
@@ -35588,17 +35588,17 @@
 "Roden",
 "Nietap",
 "Leek",
-"Langelo",
-"Een",
-"Roderwolde"
+"Tolbert",
+"Niebert",
+"Nuis"
 ],
 "burenkm": {
 "Roden": 3,
 "Nietap": 4,
 "Leek": 4,
-"Langelo": 6,
-"Een": 6,
-"Roderwolde": 8
+"Tolbert": 5,
+"Niebert": 5,
+"Nuis": 6
 },
 "nabij": "Groningen",
 "km": 16
@@ -35620,19 +35620,19 @@
 "zin": "",
 "buren": [
 "Leek",
+"Midwolde",
 "Roden",
+"Tolbert",
 "Nieuw-Roden",
-"Roderwolde",
-"Peize",
-"Langelo"
+"Roderwolde"
 ],
 "burenkm": {
 "Leek": 1,
+"Midwolde": 2,
 "Roden": 3,
+"Tolbert": 3,
 "Nieuw-Roden": 4,
-"Roderwolde": 5,
-"Peize": 6,
-"Langelo": 8
+"Roderwolde": 5
 },
 "nabij": "Groningen",
 "km": 13
@@ -37187,16 +37187,16 @@
 "Tweede Exloërmond",
 "Stadskanaal",
 "Gasselternijveen",
-"Buinen",
-"Drouwen"
+"Musselkanaal",
+"Buinen"
 ],
 "burenkm": {
 "Eerste Exloërmond": 3,
 "Tweede Exloërmond": 5,
 "Stadskanaal": 5,
 "Gasselternijveen": 7,
-"Buinen": 7,
-"Drouwen": 9
+"Musselkanaal": 7,
+"Buinen": 7
 },
 "nabij": "Groningen",
 "km": 39
@@ -37219,18 +37219,18 @@
 "buren": [
 "Nieuw-Buinen",
 "Tweede Exloërmond",
+"Musselkanaal",
+"Mussel",
 "Stadskanaal",
-"Valthermond",
-"Buinen",
-"Gasselternijveen"
+"Ter Apelkanaal"
 ],
 "burenkm": {
 "Nieuw-Buinen": 3,
 "Tweede Exloërmond": 4,
+"Musselkanaal": 4,
+"Mussel": 5,
 "Stadskanaal": 5,
-"Valthermond": 8,
-"Buinen": 9,
-"Gasselternijveen": 9
+"Ter Apelkanaal": 8
 },
 "nabij": "Groningen",
 "km": 41
@@ -37251,20 +37251,20 @@
 "dorpen": [],
 "zin": "",
 "buren": [
+"Musselkanaal",
 "Eerste Exloërmond",
 "Valthermond",
 "Nieuw-Buinen",
-"Nieuw-Weerdinge",
-"Exloo",
-"Stadskanaal"
+"Ter Apelkanaal",
+"Mussel"
 ],
 "burenkm": {
+"Musselkanaal": 4,
 "Eerste Exloërmond": 4,
 "Valthermond": 5,
 "Nieuw-Buinen": 5,
-"Nieuw-Weerdinge": 7,
-"Exloo": 8,
-"Stadskanaal": 9
+"Ter Apelkanaal": 6,
+"Mussel": 7
 },
 "nabij": "Groningen",
 "km": 43
@@ -37832,17 +37832,17 @@
 "Roswinkel",
 "Barger-Compascuum",
 "Nieuw-Weerdinge",
+"Ter Apel",
 "Nieuw-Dordrecht",
-"Valthermond",
-"Zwartemeer"
+"Valthermond"
 ],
 "burenkm": {
 "Roswinkel": 3,
 "Barger-Compascuum": 6,
 "Nieuw-Weerdinge": 6,
+"Ter Apel": 7,
 "Nieuw-Dordrecht": 9,
-"Valthermond": 10,
-"Zwartemeer": 10
+"Valthermond": 10
 },
 "nabij": "Groningen",
 "km": 56
@@ -37967,18 +37967,18 @@
 "buren": [
 "Valthermond",
 "Roswinkel",
+"Ter Apel",
 "Emmer-Compascuum",
 "Valthe",
-"Tweede Exloërmond",
-"Exloo"
+"Ter Apelkanaal"
 ],
 "burenkm": {
 "Valthermond": 3,
 "Roswinkel": 4,
+"Ter Apel": 5,
 "Emmer-Compascuum": 6,
 "Valthe": 6,
-"Tweede Exloërmond": 7,
-"Exloo": 9
+"Ter Apelkanaal": 7
 },
 "nabij": "Groningen",
 "km": 50
@@ -38001,20 +38001,3591 @@
 "buren": [
 "Emmer-Compascuum",
 "Nieuw-Weerdinge",
+"Ter Apel",
+"Ter Apelkanaal",
 "Valthermond",
-"Barger-Compascuum",
-"Valthe",
-"Tweede Exloërmond"
+"Barger-Compascuum"
 ],
 "burenkm": {
 "Emmer-Compascuum": 3,
 "Nieuw-Weerdinge": 4,
+"Ter Apel": 5,
+"Ter Apelkanaal": 7,
 "Valthermond": 7,
-"Barger-Compascuum": 9,
-"Valthe": 10,
-"Tweede Exloërmond": 10
+"Barger-Compascuum": 9
 },
 "nabij": "Groningen",
 "km": 53
+},
+{
+"naam": "Bedum",
+"slug": "bedum",
+"prov": "Groningen",
+"gem": "Het Hogeland",
+"net": "050",
+"lat": 53.3017,
+"lon": 6.5998,
+"n": 1,
+"wijken": [],
+"pc": [
+"9781"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Onderdendam",
+"Sauwerd",
+"Thesinge",
+"Adorp",
+"Middelstum",
+"Winsum"
+],
+"burenkm": {
+"Onderdendam": 4,
+"Sauwerd": 5,
+"Thesinge": 5,
+"Adorp": 5,
+"Middelstum": 6,
+"Winsum": 6
+},
+"nabij": "Groningen",
+"km": 9
+},
+{
+"naam": "Onderdendam",
+"slug": "onderdendam",
+"prov": "Groningen",
+"gem": "Het Hogeland",
+"net": "050",
+"lat": 53.335,
+"lon": 6.5889,
+"n": 1,
+"wijken": [],
+"pc": [
+"9959"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Middelstum",
+"Bedum",
+"Winsum",
+"Kantens",
+"Huizinge",
+"Baflo"
+],
+"burenkm": {
+"Middelstum": 4,
+"Bedum": 4,
+"Winsum": 4,
+"Kantens": 5,
+"Huizinge": 6,
+"Baflo": 6
+},
+"nabij": "Groningen",
+"km": 12
+},
+{
+"naam": "Winsum",
+"slug": "winsum",
+"prov": "Groningen",
+"gem": "Het Hogeland",
+"net": "0595",
+"lat": 53.3296,
+"lon": 6.5252,
+"n": 1,
+"wijken": [],
+"pc": [
+"9951"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Garnwerd",
+"Baflo",
+"Sauwerd",
+"Onderdendam",
+"Eenrum",
+"Bedum"
+],
+"burenkm": {
+"Garnwerd": 4,
+"Baflo": 4,
+"Sauwerd": 4,
+"Onderdendam": 4,
+"Eenrum": 6,
+"Bedum": 6
+},
+"nabij": "Groningen",
+"km": 12
+},
+{
+"naam": "Sauwerd",
+"slug": "sauwerd",
+"prov": "Groningen",
+"gem": "Het Hogeland",
+"net": "050",
+"lat": 53.2943,
+"lon": 6.5328,
+"n": 1,
+"wijken": [],
+"pc": [
+"9771"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Adorp",
+"Garnwerd",
+"Winsum",
+"Bedum",
+"Onderdendam",
+"Aduard"
+],
+"burenkm": {
+"Adorp": 2,
+"Garnwerd": 3,
+"Winsum": 4,
+"Bedum": 5,
+"Onderdendam": 6,
+"Aduard": 6
+},
+"nabij": "Groningen",
+"km": 8
+},
+{
+"naam": "Adorp",
+"slug": "adorp",
+"prov": "Groningen",
+"gem": "Het Hogeland",
+"net": "050",
+"lat": 53.2746,
+"lon": 6.534,
+"n": 1,
+"wijken": [],
+"pc": [
+"9774"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Sauwerd",
+"Garnwerd",
+"Bedum",
+"Aduard",
+"Groningen",
+"Winsum"
+],
+"burenkm": {
+"Sauwerd": 2,
+"Garnwerd": 4,
+"Bedum": 5,
+"Aduard": 5,
+"Groningen": 6,
+"Winsum": 6
+},
+"nabij": "Groningen",
+"km": 6
+},
+{
+"naam": "Garnwerd",
+"slug": "garnwerd",
+"prov": "Groningen",
+"gem": "Westerkwartier",
+"net": "0594",
+"lat": 53.3041,
+"lon": 6.4927,
+"n": 1,
+"wijken": [],
+"pc": [
+"9893"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Sauwerd",
+"Winsum",
+"Ezinge",
+"Adorp",
+"Aduard",
+"Warfhuizen"
+],
+"burenkm": {
+"Sauwerd": 3,
+"Winsum": 4,
+"Ezinge": 4,
+"Adorp": 4,
+"Aduard": 6,
+"Warfhuizen": 6
+},
+"nabij": "Groningen",
+"km": 10
+},
+{
+"naam": "Ezinge",
+"slug": "ezinge",
+"prov": "Groningen",
+"gem": "Westerkwartier",
+"net": "0594",
+"lat": 53.311,
+"lon": 6.4398,
+"n": 1,
+"wijken": [],
+"pc": [
+"9891"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Oldehove",
+"Garnwerd",
+"Warfhuizen",
+"Niehove",
+"Wehe-Den Hoorn",
+"Winsum"
+],
+"burenkm": {
+"Oldehove": 3,
+"Garnwerd": 4,
+"Warfhuizen": 4,
+"Niehove": 5,
+"Wehe-Den Hoorn": 6,
+"Winsum": 6
+},
+"nabij": "Groningen",
+"km": 13
+},
+{
+"naam": "Baflo",
+"slug": "baflo",
+"prov": "Groningen",
+"gem": "Het Hogeland",
+"net": "0595",
+"lat": 53.3626,
+"lon": 6.5143,
+"n": 1,
+"wijken": [],
+"pc": [
+"9953"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Den Andel",
+"Eenrum",
+"Winsum",
+"Warffum",
+"Onderdendam",
+"Pieterburen"
+],
+"burenkm": {
+"Den Andel": 3,
+"Eenrum": 4,
+"Winsum": 4,
+"Warffum": 5,
+"Onderdendam": 6,
+"Pieterburen": 6
+},
+"nabij": "Groningen",
+"km": 16
+},
+{
+"naam": "Den Andel",
+"slug": "den-andel",
+"prov": "Groningen",
+"gem": "Het Hogeland",
+"net": "0595",
+"lat": 53.3929,
+"lon": 6.5088,
+"n": 1,
+"wijken": [],
+"pc": [
+"9956"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Warffum",
+"Baflo",
+"Pieterburen",
+"Eenrum",
+"Usquert",
+"Wehe-Den Hoorn"
+],
+"burenkm": {
+"Warffum": 3,
+"Baflo": 3,
+"Pieterburen": 4,
+"Eenrum": 4,
+"Usquert": 7,
+"Wehe-Den Hoorn": 7
+},
+"nabij": "Groningen",
+"km": 19
+},
+{
+"naam": "Warffum",
+"slug": "warffum",
+"prov": "Groningen",
+"gem": "Het Hogeland",
+"net": "0595",
+"lat": 53.3934,
+"lon": 6.5593,
+"n": 1,
+"wijken": [],
+"pc": [
+"9989"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Den Andel",
+"Usquert",
+"Baflo",
+"Kantens",
+"Onderdendam",
+"Uithuizen"
+],
+"burenkm": {
+"Den Andel": 3,
+"Usquert": 4,
+"Baflo": 5,
+"Kantens": 6,
+"Onderdendam": 7,
+"Uithuizen": 7
+},
+"nabij": "Groningen",
+"km": 19
+},
+{
+"naam": "Usquert",
+"slug": "usquert",
+"prov": "Groningen",
+"gem": "Het Hogeland",
+"net": "0595",
+"lat": 53.4034,
+"lon": 6.612,
+"n": 1,
+"wijken": [],
+"pc": [
+"9988"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Uithuizen",
+"Warffum",
+"Kantens",
+"Zandeweer",
+"Middelstum",
+"Den Andel"
+],
+"burenkm": {
+"Uithuizen": 3,
+"Warffum": 4,
+"Kantens": 4,
+"Zandeweer": 5,
+"Middelstum": 7,
+"Den Andel": 7
+},
+"nabij": "Groningen",
+"km": 20
+},
+{
+"naam": "Uithuizen",
+"slug": "uithuizen",
+"prov": "Groningen",
+"gem": "Het Hogeland",
+"net": "0595",
+"lat": 53.4062,
+"lon": 6.6628,
+"n": 1,
+"wijken": [],
+"pc": [
+"9981"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Zandeweer",
+"Usquert",
+"Uithuizermeeden",
+"Kantens",
+"Middelstum",
+"Huizinge"
+],
+"burenkm": {
+"Zandeweer": 2,
+"Usquert": 3,
+"Uithuizermeeden": 4,
+"Kantens": 5,
+"Middelstum": 7,
+"Huizinge": 7
+},
+"nabij": "Groningen",
+"km": 21
+},
+{
+"naam": "Uithuizermeeden",
+"slug": "uithuizermeeden",
+"prov": "Groningen",
+"gem": "Het Hogeland",
+"net": "0595",
+"lat": 53.4144,
+"lon": 6.7256,
+"n": 1,
+"wijken": [],
+"pc": [
+"9982"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Roodeschool",
+"Zandeweer",
+"Uithuizen",
+"'t Zandt",
+"Usquert",
+"Zeerijp"
+],
+"burenkm": {
+"Roodeschool": 3,
+"Zandeweer": 4,
+"Uithuizen": 4,
+"'t Zandt": 6,
+"Usquert": 8,
+"Zeerijp": 8
+},
+"nabij": "Groningen",
+"km": 24
+},
+{
+"naam": "Roodeschool",
+"slug": "roodeschool",
+"prov": "Groningen",
+"gem": "Het Hogeland",
+"net": "0595",
+"lat": 53.4202,
+"lon": 6.7642,
+"n": 1,
+"wijken": [],
+"pc": [
+"9983"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Uithuizermeeden",
+"'t Zandt",
+"Zandeweer",
+"Uithuizen",
+"Bierum",
+"Zeerijp"
+],
+"burenkm": {
+"Uithuizermeeden": 3,
+"'t Zandt": 6,
+"Zandeweer": 7,
+"Uithuizen": 7,
+"Bierum": 8,
+"Zeerijp": 8
+},
+"nabij": "Groningen",
+"km": 25
+},
+{
+"naam": "Kantens",
+"slug": "kantens",
+"prov": "Groningen",
+"gem": "Het Hogeland",
+"net": "0595",
+"lat": 53.3654,
+"lon": 6.6338,
+"n": 1,
+"wijken": [],
+"pc": [
+"9995"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Middelstum",
+"Huizinge",
+"Zandeweer",
+"Usquert",
+"Onderdendam",
+"Uithuizen"
+],
+"burenkm": {
+"Middelstum": 2,
+"Huizinge": 3,
+"Zandeweer": 4,
+"Usquert": 4,
+"Onderdendam": 5,
+"Uithuizen": 5
+},
+"nabij": "Groningen",
+"km": 16
+},
+{
+"naam": "Zandeweer",
+"slug": "zandeweer",
+"prov": "Groningen",
+"gem": "Het Hogeland",
+"net": "0595",
+"lat": 53.3875,
+"lon": 6.6811,
+"n": 1,
+"wijken": [],
+"pc": [
+"9997"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Uithuizen",
+"Kantens",
+"Uithuizermeeden",
+"Huizinge",
+"Usquert",
+"Middelstum"
+],
+"burenkm": {
+"Uithuizen": 2,
+"Kantens": 4,
+"Uithuizermeeden": 4,
+"Huizinge": 5,
+"Usquert": 5,
+"Middelstum": 5
+},
+"nabij": "Groningen",
+"km": 20
+},
+{
+"naam": "Leens",
+"slug": "leens",
+"prov": "Groningen",
+"gem": "Het Hogeland",
+"net": "0595",
+"lat": 53.3593,
+"lon": 6.3788,
+"n": 1,
+"wijken": [],
+"pc": [
+"9965"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wehe-Den Hoorn",
+"Ulrum",
+"Kloosterburen",
+"Warfhuizen",
+"Eenrum",
+"Zoutkamp"
+],
+"burenkm": {
+"Wehe-Den Hoorn": 3,
+"Ulrum": 3,
+"Kloosterburen": 3,
+"Warfhuizen": 4,
+"Eenrum": 5,
+"Zoutkamp": 6
+},
+"nabij": "Groningen",
+"km": 20
+},
+{
+"naam": "Ulrum",
+"slug": "ulrum",
+"prov": "Groningen",
+"gem": "Het Hogeland",
+"net": "0595",
+"lat": 53.3591,
+"lon": 6.3336,
+"n": 1,
+"wijken": [],
+"pc": [
+"9971"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Leens",
+"Zoutkamp",
+"Kloosterburen",
+"Wehe-Den Hoorn",
+"Warfhuizen",
+"Kommerzijl"
+],
+"burenkm": {
+"Leens": 3,
+"Zoutkamp": 3,
+"Kloosterburen": 5,
+"Wehe-Den Hoorn": 6,
+"Warfhuizen": 6,
+"Kommerzijl": 7
+},
+"nabij": "Groningen",
+"km": 22
+},
+{
+"naam": "Eenrum",
+"slug": "eenrum",
+"prov": "Groningen",
+"gem": "Het Hogeland",
+"net": "0595",
+"lat": 53.3647,
+"lon": 6.4611,
+"n": 1,
+"wijken": [],
+"pc": [
+"9967"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wehe-Den Hoorn",
+"Warfhuizen",
+"Baflo",
+"Pieterburen",
+"Den Andel",
+"Kloosterburen"
+],
+"burenkm": {
+"Wehe-Den Hoorn": 3,
+"Warfhuizen": 3,
+"Baflo": 4,
+"Pieterburen": 4,
+"Den Andel": 4,
+"Kloosterburen": 5
+},
+"nabij": "Groningen",
+"km": 17
+},
+{
+"naam": "Pieterburen",
+"slug": "pieterburen",
+"prov": "Groningen",
+"gem": "Het Hogeland",
+"net": "0595",
+"lat": 53.4007,
+"lon": 6.4539,
+"n": 1,
+"wijken": [],
+"pc": [
+"9968"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Den Andel",
+"Eenrum",
+"Kloosterburen",
+"Wehe-Den Hoorn",
+"Baflo",
+"Warfhuizen"
+],
+"burenkm": {
+"Den Andel": 4,
+"Eenrum": 4,
+"Kloosterburen": 4,
+"Wehe-Den Hoorn": 5,
+"Baflo": 6,
+"Warfhuizen": 7
+},
+"nabij": "Groningen",
+"km": 21
+},
+{
+"naam": "Kloosterburen",
+"slug": "kloosterburen",
+"prov": "Groningen",
+"gem": "Het Hogeland",
+"net": "0595",
+"lat": 53.3874,
+"lon": 6.3913,
+"n": 1,
+"wijken": [],
+"pc": [
+"9977"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Leens",
+"Wehe-Den Hoorn",
+"Pieterburen",
+"Ulrum",
+"Eenrum",
+"Warfhuizen"
+],
+"burenkm": {
+"Leens": 3,
+"Wehe-Den Hoorn": 3,
+"Pieterburen": 4,
+"Ulrum": 5,
+"Eenrum": 5,
+"Warfhuizen": 5
+},
+"nabij": "Groningen",
+"km": 22
+},
+{
+"naam": "Wehe-Den Hoorn",
+"slug": "wehe-den-hoorn",
+"prov": "Groningen",
+"gem": "Het Hogeland",
+"net": "0595",
+"lat": 53.3607,
+"lon": 6.4175,
+"n": 1,
+"wijken": [],
+"pc": [
+"9964"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Warfhuizen",
+"Leens",
+"Eenrum",
+"Kloosterburen",
+"Pieterburen",
+"Ulrum"
+],
+"burenkm": {
+"Warfhuizen": 2,
+"Leens": 3,
+"Eenrum": 3,
+"Kloosterburen": 3,
+"Pieterburen": 5,
+"Ulrum": 6
+},
+"nabij": "Groningen",
+"km": 18
+},
+{
+"naam": "Warfhuizen",
+"slug": "warfhuizen",
+"prov": "Groningen",
+"gem": "Het Hogeland",
+"net": "0595",
+"lat": 53.3425,
+"lon": 6.4256,
+"n": 1,
+"wijken": [],
+"pc": [
+"9963"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wehe-Den Hoorn",
+"Eenrum",
+"Leens",
+"Ezinge",
+"Oldehove",
+"Kloosterburen"
+],
+"burenkm": {
+"Wehe-Den Hoorn": 2,
+"Eenrum": 3,
+"Leens": 4,
+"Ezinge": 4,
+"Oldehove": 5,
+"Kloosterburen": 5
+},
+"nabij": "Groningen",
+"km": 16
+},
+{
+"naam": "Zoutkamp",
+"slug": "zoutkamp",
+"prov": "Groningen",
+"gem": "Het Hogeland",
+"net": "0595",
+"lat": 53.338,
+"lon": 6.3031,
+"n": 1,
+"wijken": [],
+"pc": [
+"9974"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ulrum",
+"Kommerzijl",
+"Leens",
+"Niehove",
+"Oldehove",
+"Wehe-Den Hoorn"
+],
+"burenkm": {
+"Ulrum": 3,
+"Kommerzijl": 5,
+"Leens": 6,
+"Niehove": 7,
+"Oldehove": 7,
+"Wehe-Den Hoorn": 8
+},
+"nabij": "Groningen",
+"km": 22
+},
+{
+"naam": "Lauwersoog",
+"slug": "lauwersoog",
+"prov": "Groningen",
+"gem": "Het Hogeland",
+"net": "0519",
+"lat": 53.4054,
+"lon": 6.212,
+"n": 1,
+"wijken": [],
+"pc": [
+"9976"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ulrum",
+"Zoutkamp",
+"Kloosterburen",
+"Leens",
+"Kommerzijl",
+"Wehe-Den Hoorn"
+],
+"burenkm": {
+"Ulrum": 10,
+"Zoutkamp": 10,
+"Kloosterburen": 12,
+"Leens": 12,
+"Kommerzijl": 14,
+"Wehe-Den Hoorn": 15
+},
+"nabij": "Groningen",
+"km": 31
+},
+{
+"naam": "Loppersum",
+"slug": "loppersum",
+"prov": "Groningen",
+"gem": "Eemsdelta",
+"net": "0596",
+"lat": 53.3322,
+"lon": 6.748,
+"n": 1,
+"wijken": [],
+"pc": [
+"9919"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Zeerijp",
+"Westeremden",
+"Garrelsweer",
+"Stedum",
+"Ten Post",
+"'t Zandt"
+],
+"burenkm": {
+"Zeerijp": 2,
+"Westeremden": 3,
+"Garrelsweer": 3,
+"Stedum": 4,
+"Ten Post": 4,
+"'t Zandt": 4
+},
+"nabij": "Groningen",
+"km": 17
+},
+{
+"naam": "Middelstum",
+"slug": "middelstum",
+"prov": "Groningen",
+"gem": "Eemsdelta",
+"net": "0595",
+"lat": 53.3471,
+"lon": 6.6416,
+"n": 1,
+"wijken": [],
+"pc": [
+"9991"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kantens",
+"Huizinge",
+"Onderdendam",
+"Stedum",
+"Westeremden",
+"Zandeweer"
+],
+"burenkm": {
+"Kantens": 2,
+"Huizinge": 2,
+"Onderdendam": 4,
+"Stedum": 4,
+"Westeremden": 5,
+"Zandeweer": 5
+},
+"nabij": "Groningen",
+"km": 15
+},
+{
+"naam": "Huizinge",
+"slug": "huizinge",
+"prov": "Groningen",
+"gem": "Eemsdelta",
+"net": "0595",
+"lat": 53.3452,
+"lon": 6.6736,
+"n": 1,
+"wijken": [],
+"pc": [
+"9992"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Middelstum",
+"Westeremden",
+"Stedum",
+"Kantens",
+"Zandeweer",
+"Loppersum"
+],
+"burenkm": {
+"Middelstum": 2,
+"Westeremden": 3,
+"Stedum": 3,
+"Kantens": 3,
+"Zandeweer": 5,
+"Loppersum": 5
+},
+"nabij": "Groningen",
+"km": 15
+},
+{
+"naam": "Westeremden",
+"slug": "westeremden",
+"prov": "Groningen",
+"gem": "Eemsdelta",
+"net": "0596",
+"lat": 53.3434,
+"lon": 6.7114,
+"n": 1,
+"wijken": [],
+"pc": [
+"9922"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Huizinge",
+"Stedum",
+"Loppersum",
+"Zeerijp",
+"Middelstum",
+"'t Zandt"
+],
+"burenkm": {
+"Huizinge": 3,
+"Stedum": 3,
+"Loppersum": 3,
+"Zeerijp": 3,
+"Middelstum": 5,
+"'t Zandt": 5
+},
+"nabij": "Groningen",
+"km": 16
+},
+{
+"naam": "Stedum",
+"slug": "stedum",
+"prov": "Groningen",
+"gem": "Eemsdelta",
+"net": "0596",
+"lat": 53.3223,
+"lon": 6.6933,
+"n": 1,
+"wijken": [],
+"pc": [
+"9921"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Westeremden",
+"Huizinge",
+"Ten Post",
+"Loppersum",
+"Middelstum",
+"Garrelsweer"
+],
+"burenkm": {
+"Westeremden": 3,
+"Huizinge": 3,
+"Ten Post": 4,
+"Loppersum": 4,
+"Middelstum": 4,
+"Garrelsweer": 5
+},
+"nabij": "Groningen",
+"km": 14
+},
+{
+"naam": "Zeerijp",
+"slug": "zeerijp",
+"prov": "Groningen",
+"gem": "Eemsdelta",
+"net": "0596",
+"lat": 53.348,
+"lon": 6.7622,
+"n": 1,
+"wijken": [],
+"pc": [
+"9914"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Loppersum",
+"'t Zandt",
+"Westeremden",
+"Garrelsweer",
+"Stedum",
+"Huizinge"
+],
+"burenkm": {
+"Loppersum": 2,
+"'t Zandt": 2,
+"Westeremden": 3,
+"Garrelsweer": 4,
+"Stedum": 5,
+"Huizinge": 6
+},
+"nabij": "Groningen",
+"km": 19
+},
+{
+"naam": "'t Zandt",
+"slug": "t-zandt",
+"prov": "Groningen",
+"gem": "Eemsdelta",
+"net": "0596",
+"lat": 53.3661,
+"lon": 6.7744,
+"n": 1,
+"wijken": [],
+"pc": [
+"9915"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Zeerijp",
+"Loppersum",
+"Westeremden",
+"Bierum",
+"Roodeschool",
+"Garrelsweer"
+],
+"burenkm": {
+"Zeerijp": 2,
+"Loppersum": 4,
+"Westeremden": 5,
+"Bierum": 6,
+"Roodeschool": 6,
+"Garrelsweer": 6
+},
+"nabij": "Groningen",
+"km": 21
+},
+{
+"naam": "Garrelsweer",
+"slug": "garrelsweer",
+"prov": "Groningen",
+"gem": "Eemsdelta",
+"net": "0596",
+"lat": 53.3111,
+"lon": 6.7696,
+"n": 1,
+"wijken": [],
+"pc": [
+"9918"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Loppersum",
+"Ten Post",
+"Overschild",
+"Zeerijp",
+"Woltersum",
+"Appingedam"
+],
+"burenkm": {
+"Loppersum": 3,
+"Ten Post": 3,
+"Overschild": 3,
+"Zeerijp": 4,
+"Woltersum": 5,
+"Appingedam": 5
+},
+"nabij": "Groningen",
+"km": 17
+},
+{
+"naam": "Ten Post",
+"slug": "ten-post",
+"prov": "Groningen",
+"gem": "Groningen",
+"net": "050",
+"lat": 53.2967,
+"lon": 6.7293,
+"n": 1,
+"wijken": [],
+"pc": [
+"9792"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Woltersum",
+"Garrelsweer",
+"Stedum",
+"Overschild",
+"Loppersum",
+"Westeremden"
+],
+"burenkm": {
+"Woltersum": 3,
+"Garrelsweer": 3,
+"Stedum": 4,
+"Overschild": 4,
+"Loppersum": 4,
+"Westeremden": 5
+},
+"nabij": "Groningen",
+"km": 13
+},
+{
+"naam": "Woltersum",
+"slug": "woltersum",
+"prov": "Groningen",
+"gem": "Groningen",
+"net": "050",
+"lat": 53.2708,
+"lon": 6.7315,
+"n": 1,
+"wijken": [],
+"pc": [
+"9795"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ten Post",
+"Overschild",
+"Garrelsweer",
+"Thesinge",
+"Garmerwolde",
+"Stedum"
+],
+"burenkm": {
+"Ten Post": 3,
+"Overschild": 4,
+"Garrelsweer": 5,
+"Thesinge": 5,
+"Garmerwolde": 6,
+"Stedum": 6
+},
+"nabij": "Groningen",
+"km": 12
+},
+{
+"naam": "Thesinge",
+"slug": "thesinge",
+"prov": "Groningen",
+"gem": "Groningen",
+"net": "050",
+"lat": 53.2681,
+"lon": 6.6512,
+"n": 1,
+"wijken": [],
+"pc": [
+"9797"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Garmerwolde",
+"Bedum",
+"Woltersum",
+"Ten Post",
+"Stedum",
+"Harkstede"
+],
+"burenkm": {
+"Garmerwolde": 2,
+"Bedum": 5,
+"Woltersum": 5,
+"Ten Post": 6,
+"Stedum": 7,
+"Harkstede": 7
+},
+"nabij": "Groningen",
+"km": 7
+},
+{
+"naam": "Garmerwolde",
+"slug": "garmerwolde",
+"prov": "Groningen",
+"gem": "Groningen",
+"net": "050",
+"lat": 53.2487,
+"lon": 6.6482,
+"n": 1,
+"wijken": [],
+"pc": [
+"9798"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Thesinge",
+"Harkstede",
+"Woltersum",
+"Groningen",
+"Bedum",
+"Ten Post"
+],
+"burenkm": {
+"Thesinge": 2,
+"Harkstede": 5,
+"Woltersum": 6,
+"Groningen": 6,
+"Bedum": 7,
+"Ten Post": 8
+},
+"nabij": "Groningen",
+"km": 6
+},
+{
+"naam": "Holwierde",
+"slug": "holwierde",
+"prov": "Groningen",
+"gem": "Eemsdelta",
+"net": "0596",
+"lat": 53.3582,
+"lon": 6.8716,
+"n": 1,
+"wijken": [],
+"pc": [
+"9905"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Bierum",
+"Delfzijl",
+"Appingedam",
+"Farmsum",
+"'t Zandt",
+"Zeerijp"
+],
+"burenkm": {
+"Bierum": 3,
+"Delfzijl": 4,
+"Appingedam": 5,
+"Farmsum": 5,
+"'t Zandt": 7,
+"Zeerijp": 7
+},
+"nabij": "Groningen",
+"km": 25
+},
+{
+"naam": "Bierum",
+"slug": "bierum",
+"prov": "Groningen",
+"gem": "Eemsdelta",
+"net": "0596",
+"lat": 53.3812,
+"lon": 6.86,
+"n": 1,
+"wijken": [],
+"pc": [
+"9906"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Holwierde",
+"'t Zandt",
+"Delfzijl",
+"Appingedam",
+"Zeerijp",
+"Roodeschool"
+],
+"burenkm": {
+"Holwierde": 3,
+"'t Zandt": 6,
+"Delfzijl": 6,
+"Appingedam": 7,
+"Zeerijp": 7,
+"Roodeschool": 8
+},
+"nabij": "Groningen",
+"km": 26
+},
+{
+"naam": "Farmsum",
+"slug": "farmsum",
+"prov": "Groningen",
+"gem": "Eemsdelta",
+"net": "0596",
+"lat": 53.323,
+"lon": 6.928,
+"n": 1,
+"wijken": [],
+"pc": [
+"9936"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Delfzijl",
+"Holwierde",
+"Appingedam",
+"Wagenborgen",
+"Termunterzijl",
+"Bierum"
+],
+"burenkm": {
+"Delfzijl": 2,
+"Holwierde": 5,
+"Appingedam": 5,
+"Wagenborgen": 7,
+"Termunterzijl": 7,
+"Bierum": 8
+},
+"nabij": "Groningen",
+"km": 26
+},
+{
+"naam": "Wagenborgen",
+"slug": "wagenborgen",
+"prov": "Groningen",
+"gem": "Eemsdelta",
+"net": "0596",
+"lat": 53.2562,
+"lon": 6.9306,
+"n": 1,
+"wijken": [],
+"pc": [
+"9945"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nieuwolda",
+"Siddeburen",
+"Woldendorp",
+"Farmsum",
+"Noordbroek",
+"Midwolda"
+],
+"burenkm": {
+"Nieuwolda": 3,
+"Siddeburen": 5,
+"Woldendorp": 7,
+"Farmsum": 7,
+"Noordbroek": 7,
+"Midwolda": 8
+},
+"nabij": "Groningen",
+"km": 24
+},
+{
+"naam": "Woldendorp",
+"slug": "woldendorp",
+"prov": "Groningen",
+"gem": "Eemsdelta",
+"net": "0596",
+"lat": 53.2732,
+"lon": 7.0298,
+"n": 1,
+"wijken": [],
+"pc": [
+"9946"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Termunten",
+"Termunterzijl",
+"Nieuwolda",
+"Wagenborgen",
+"Midwolda",
+"Farmsum"
+],
+"burenkm": {
+"Termunten": 3,
+"Termunterzijl": 3,
+"Nieuwolda": 5,
+"Wagenborgen": 7,
+"Midwolda": 8,
+"Farmsum": 9
+},
+"nabij": "Groningen",
+"km": 31
+},
+{
+"naam": "Termunten",
+"slug": "termunten",
+"prov": "Groningen",
+"gem": "Eemsdelta",
+"net": "0596",
+"lat": 53.2969,
+"lon": 7.0461,
+"n": 1,
+"wijken": [],
+"pc": [
+"9947"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Termunterzijl",
+"Woldendorp",
+"Nieuwolda",
+"Farmsum",
+"Wagenborgen",
+"Delfzijl"
+],
+"burenkm": {
+"Termunterzijl": 1,
+"Woldendorp": 3,
+"Nieuwolda": 7,
+"Farmsum": 8,
+"Wagenborgen": 9,
+"Delfzijl": 10
+},
+"nabij": "Groningen",
+"km": 33
+},
+{
+"naam": "Termunterzijl",
+"slug": "termunterzijl",
+"prov": "Groningen",
+"gem": "Eemsdelta",
+"net": "0596",
+"lat": 53.3,
+"lon": 7.0333,
+"n": 1,
+"wijken": [],
+"pc": [
+"9948"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Termunten",
+"Woldendorp",
+"Nieuwolda",
+"Farmsum",
+"Wagenborgen",
+"Delfzijl"
+],
+"burenkm": {
+"Termunten": 1,
+"Woldendorp": 3,
+"Nieuwolda": 7,
+"Farmsum": 7,
+"Wagenborgen": 8,
+"Delfzijl": 9
+},
+"nabij": "Groningen",
+"km": 32
+},
+{
+"naam": "Slochteren",
+"slug": "slochteren",
+"prov": "Groningen",
+"gem": "Midden-Groningen",
+"net": "0598",
+"lat": 53.2123,
+"lon": 6.8017,
+"n": 1,
+"wijken": [],
+"pc": [
+"9621"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Schildwolde",
+"Noordbroek",
+"Kolham",
+"Sappemeer",
+"Siddeburen",
+"Zuidbroek"
+],
+"burenkm": {
+"Schildwolde": 2,
+"Noordbroek": 5,
+"Kolham": 5,
+"Sappemeer": 5,
+"Siddeburen": 6,
+"Zuidbroek": 6
+},
+"nabij": "Groningen",
+"km": 16
+},
+{
+"naam": "Kolham",
+"slug": "kolham",
+"prov": "Groningen",
+"gem": "Midden-Groningen",
+"net": "0598",
+"lat": 53.1823,
+"lon": 6.7446,
+"n": 1,
+"wijken": [],
+"pc": [
+"9615"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Foxhol",
+"Hoogezand",
+"Sappemeer",
+"Westerbroek",
+"Kropswolde",
+"Harkstede"
+],
+"burenkm": {
+"Foxhol": 2,
+"Hoogezand": 4,
+"Sappemeer": 4,
+"Westerbroek": 4,
+"Kropswolde": 4,
+"Harkstede": 5
+},
+"nabij": "Groningen",
+"km": 13
+},
+{
+"naam": "Harkstede",
+"slug": "harkstede",
+"prov": "Groningen",
+"gem": "Midden-Groningen",
+"net": "050",
+"lat": 53.2139,
+"lon": 6.7004,
+"n": 1,
+"wijken": [],
+"pc": [
+"9617"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Westerbroek",
+"Kolham",
+"Foxhol",
+"Garmerwolde",
+"Woltersum",
+"Slochteren"
+],
+"burenkm": {
+"Westerbroek": 3,
+"Kolham": 5,
+"Foxhol": 5,
+"Garmerwolde": 5,
+"Woltersum": 7,
+"Slochteren": 7
+},
+"nabij": "Groningen",
+"km": 9
+},
+{
+"naam": "Schildwolde",
+"slug": "schildwolde",
+"prov": "Groningen",
+"gem": "Midden-Groningen",
+"net": "0598",
+"lat": 53.2317,
+"lon": 6.8151,
+"n": 1,
+"wijken": [],
+"pc": [
+"9626"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Slochteren",
+"Siddeburen",
+"Noordbroek",
+"Overschild",
+"Woltersum",
+"Kolham"
+],
+"burenkm": {
+"Slochteren": 2,
+"Siddeburen": 4,
+"Noordbroek": 5,
+"Overschild": 6,
+"Woltersum": 7,
+"Kolham": 7
+},
+"nabij": "Groningen",
+"km": 17
+},
+{
+"naam": "Siddeburen",
+"slug": "siddeburen",
+"prov": "Groningen",
+"gem": "Midden-Groningen",
+"net": "0598",
+"lat": 53.2476,
+"lon": 6.8643,
+"n": 1,
+"wijken": [],
+"pc": [
+"9628"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Schildwolde",
+"Wagenborgen",
+"Noordbroek",
+"Slochteren",
+"Overschild",
+"Nieuwolda"
+],
+"burenkm": {
+"Schildwolde": 4,
+"Wagenborgen": 5,
+"Noordbroek": 6,
+"Slochteren": 6,
+"Overschild": 7,
+"Nieuwolda": 7
+},
+"nabij": "Groningen",
+"km": 20
+},
+{
+"naam": "Overschild",
+"slug": "overschild",
+"prov": "Groningen",
+"gem": "Midden-Groningen",
+"net": "0596",
+"lat": 53.2821,
+"lon": 6.7853,
+"n": 1,
+"wijken": [],
+"pc": [
+"9625"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Garrelsweer",
+"Woltersum",
+"Ten Post",
+"Appingedam",
+"Schildwolde",
+"Loppersum"
+],
+"burenkm": {
+"Garrelsweer": 3,
+"Woltersum": 4,
+"Ten Post": 4,
+"Appingedam": 6,
+"Schildwolde": 6,
+"Loppersum": 6
+},
+"nabij": "Groningen",
+"km": 16
+},
+{
+"naam": "Sappemeer",
+"slug": "sappemeer",
+"prov": "Groningen",
+"gem": "Midden-Groningen",
+"net": "0598",
+"lat": 53.1648,
+"lon": 6.7941,
+"n": 1,
+"wijken": [],
+"pc": [
+"9611"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Hoogezand",
+"Kolham",
+"Zuidbroek",
+"Foxhol",
+"Kropswolde",
+"Slochteren"
+],
+"burenkm": {
+"Hoogezand": 3,
+"Kolham": 4,
+"Zuidbroek": 5,
+"Foxhol": 5,
+"Kropswolde": 5,
+"Slochteren": 5
+},
+"nabij": "Groningen",
+"km": 17
+},
+{
+"naam": "Foxhol",
+"slug": "foxhol",
+"prov": "Groningen",
+"gem": "Midden-Groningen",
+"net": "0598",
+"lat": 53.1687,
+"lon": 6.7186,
+"n": 1,
+"wijken": [],
+"pc": [
+"9607"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kolham",
+"Westerbroek",
+"Kropswolde",
+"Hoogezand",
+"Sappemeer",
+"Harkstede"
+],
+"burenkm": {
+"Kolham": 2,
+"Westerbroek": 3,
+"Kropswolde": 3,
+"Hoogezand": 3,
+"Sappemeer": 5,
+"Harkstede": 5
+},
+"nabij": "Groningen",
+"km": 12
+},
+{
+"naam": "Kropswolde",
+"slug": "kropswolde",
+"prov": "Groningen",
+"gem": "Midden-Groningen",
+"net": "0598",
+"lat": 53.1435,
+"lon": 6.7258,
+"n": 1,
+"wijken": [],
+"pc": [
+"9606"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Hoogezand",
+"Foxhol",
+"Kolham",
+"Kiel-Windeweer",
+"Zuidlaarderveen",
+"Noordlaren"
+],
+"burenkm": {
+"Hoogezand": 2,
+"Foxhol": 3,
+"Kolham": 4,
+"Kiel-Windeweer": 5,
+"Zuidlaarderveen": 5,
+"Noordlaren": 5
+},
+"nabij": "Groningen",
+"km": 14
+},
+{
+"naam": "Westerbroek",
+"slug": "westerbroek",
+"prov": "Groningen",
+"gem": "Midden-Groningen",
+"net": "050",
+"lat": 53.1841,
+"lon": 6.6867,
+"n": 1,
+"wijken": [],
+"pc": [
+"9608"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Foxhol",
+"Harkstede",
+"Kolham",
+"Onnen",
+"Kropswolde",
+"Haren"
+],
+"burenkm": {
+"Foxhol": 3,
+"Harkstede": 3,
+"Kolham": 4,
+"Onnen": 4,
+"Kropswolde": 5,
+"Haren": 5
+},
+"nabij": "Groningen",
+"km": 9
+},
+{
+"naam": "Kiel-Windeweer",
+"slug": "kiel-windeweer",
+"prov": "Groningen",
+"gem": "Midden-Groningen",
+"net": "0598",
+"lat": 53.1159,
+"lon": 6.777,
+"n": 1,
+"wijken": [],
+"pc": [
+"9605"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Zuidlaarderveen",
+"Hoogezand",
+"Kropswolde",
+"Annerveenschekanaal",
+"Sappemeer",
+"Muntendam"
+],
+"burenkm": {
+"Zuidlaarderveen": 2,
+"Hoogezand": 4,
+"Kropswolde": 5,
+"Annerveenschekanaal": 5,
+"Sappemeer": 6,
+"Muntendam": 6
+},
+"nabij": "Groningen",
+"km": 19
+},
+{
+"naam": "Noordbroek",
+"slug": "noordbroek",
+"prov": "Groningen",
+"gem": "Midden-Groningen",
+"net": "0598",
+"lat": 53.1983,
+"lon": 6.873,
+"n": 1,
+"wijken": [],
+"pc": [
+"9635"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Zuidbroek",
+"Slochteren",
+"Schildwolde",
+"Siddeburen",
+"Sappemeer",
+"Muntendam"
+],
+"burenkm": {
+"Zuidbroek": 3,
+"Slochteren": 5,
+"Schildwolde": 5,
+"Siddeburen": 6,
+"Sappemeer": 6,
+"Muntendam": 7
+},
+"nabij": "Groningen",
+"km": 21
+},
+{
+"naam": "Zuidbroek",
+"slug": "zuidbroek",
+"prov": "Groningen",
+"gem": "Midden-Groningen",
+"net": "0598",
+"lat": 53.1704,
+"lon": 6.8622,
+"n": 1,
+"wijken": [],
+"pc": [
+"9636"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Noordbroek",
+"Muntendam",
+"Sappemeer",
+"Meeden",
+"Slochteren",
+"Hoogezand"
+],
+"burenkm": {
+"Noordbroek": 3,
+"Muntendam": 4,
+"Sappemeer": 5,
+"Meeden": 6,
+"Slochteren": 6,
+"Hoogezand": 7
+},
+"nabij": "Groningen",
+"km": 21
+},
+{
+"naam": "Muntendam",
+"slug": "muntendam",
+"prov": "Groningen",
+"gem": "Midden-Groningen",
+"net": "0598",
+"lat": 53.1351,
+"lon": 6.8689,
+"n": 1,
+"wijken": [],
+"pc": [
+"9649"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Veendam",
+"Zuidbroek",
+"Meeden",
+"Sappemeer",
+"Kiel-Windeweer",
+"Wildervank"
+],
+"burenkm": {
+"Veendam": 3,
+"Zuidbroek": 4,
+"Meeden": 4,
+"Sappemeer": 6,
+"Kiel-Windeweer": 6,
+"Wildervank": 7
+},
+"nabij": "Groningen",
+"km": 22
+},
+{
+"naam": "Meeden",
+"slug": "meeden",
+"prov": "Groningen",
+"gem": "Midden-Groningen",
+"net": "0598",
+"lat": 53.1388,
+"lon": 6.9285,
+"n": 1,
+"wijken": [],
+"pc": [
+"9651"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Muntendam",
+"Westerlee",
+"Veendam",
+"Scheemda",
+"Zuidbroek",
+"Heiligerlee"
+],
+"burenkm": {
+"Muntendam": 4,
+"Westerlee": 5,
+"Veendam": 5,
+"Scheemda": 5,
+"Zuidbroek": 6,
+"Heiligerlee": 6
+},
+"nabij": "Groningen",
+"km": 26
+},
+{
+"naam": "Scheemda",
+"slug": "scheemda",
+"prov": "Groningen",
+"gem": "Oldambt",
+"net": "0597",
+"lat": 53.1764,
+"lon": 6.9724,
+"n": 1,
+"wijken": [],
+"pc": [
+"9679"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Westerlee",
+"Midwolda",
+"Heiligerlee",
+"Blauwestad",
+"Meeden",
+"Winschoten"
+],
+"burenkm": {
+"Westerlee": 3,
+"Midwolda": 3,
+"Heiligerlee": 4,
+"Blauwestad": 4,
+"Meeden": 5,
+"Winschoten": 6
+},
+"nabij": "Groningen",
+"km": 28
+},
+{
+"naam": "Heiligerlee",
+"slug": "heiligerlee",
+"prov": "Groningen",
+"gem": "Oldambt",
+"net": "0597",
+"lat": 53.155,
+"lon": 7.0119,
+"n": 1,
+"wijken": [],
+"pc": [
+"9677"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Westerlee",
+"Blauwestad",
+"Winschoten",
+"Scheemda",
+"Midwolda",
+"Oude Pekela"
+],
+"burenkm": {
+"Westerlee": 1,
+"Blauwestad": 2,
+"Winschoten": 2,
+"Scheemda": 4,
+"Midwolda": 5,
+"Oude Pekela": 6
+},
+"nabij": "Groningen",
+"km": 31
+},
+{
+"naam": "Westerlee",
+"slug": "westerlee",
+"prov": "Groningen",
+"gem": "Oldambt",
+"net": "0597",
+"lat": 53.1543,
+"lon": 6.9954,
+"n": 1,
+"wijken": [],
+"pc": [
+"9678"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Heiligerlee",
+"Scheemda",
+"Blauwestad",
+"Winschoten",
+"Meeden",
+"Midwolda"
+],
+"burenkm": {
+"Heiligerlee": 1,
+"Scheemda": 3,
+"Blauwestad": 3,
+"Winschoten": 3,
+"Meeden": 5,
+"Midwolda": 5
+},
+"nabij": "Groningen",
+"km": 30
+},
+{
+"naam": "Midwolda",
+"slug": "midwolda",
+"prov": "Groningen",
+"gem": "Oldambt",
+"net": "0597",
+"lat": 53.2013,
+"lon": 7.0027,
+"n": 1,
+"wijken": [],
+"pc": [
+"9681"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Scheemda",
+"Blauwestad",
+"Heiligerlee",
+"Nieuwolda",
+"Westerlee",
+"Finsterwolde"
+],
+"burenkm": {
+"Scheemda": 3,
+"Blauwestad": 4,
+"Heiligerlee": 5,
+"Nieuwolda": 5,
+"Westerlee": 5,
+"Finsterwolde": 6
+},
+"nabij": "Groningen",
+"km": 29
+},
+{
+"naam": "Finsterwolde",
+"slug": "finsterwolde",
+"prov": "Groningen",
+"gem": "Oldambt",
+"net": "0597",
+"lat": 53.198,
+"lon": 7.0854,
+"n": 1,
+"wijken": [],
+"pc": [
+"9684"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Beerta",
+"Blauwestad",
+"Midwolda",
+"Heiligerlee",
+"Winschoten",
+"Oudeschans"
+],
+"burenkm": {
+"Beerta": 3,
+"Blauwestad": 5,
+"Midwolda": 6,
+"Heiligerlee": 7,
+"Winschoten": 7,
+"Oudeschans": 8
+},
+"nabij": "Groningen",
+"km": 35
+},
+{
+"naam": "Blauwestad",
+"slug": "blauwestad",
+"prov": "Groningen",
+"gem": "Oldambt",
+"net": "0075",
+"lat": 53.1669,
+"lon": 7.0356,
+"n": 1,
+"wijken": [],
+"pc": [
+"9685"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Heiligerlee",
+"Westerlee",
+"Winschoten",
+"Beerta",
+"Scheemda",
+"Midwolda"
+],
+"burenkm": {
+"Heiligerlee": 2,
+"Westerlee": 3,
+"Winschoten": 3,
+"Beerta": 4,
+"Scheemda": 4,
+"Midwolda": 4
+},
+"nabij": "Groningen",
+"km": 32
+},
+{
+"naam": "Beerta",
+"slug": "beerta",
+"prov": "Groningen",
+"gem": "Oldambt",
+"net": "0597",
+"lat": 53.1745,
+"lon": 7.0971,
+"n": 1,
+"wijken": [],
+"pc": [
+"9686"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Finsterwolde",
+"Blauwestad",
+"Oudeschans",
+"Winschoten",
+"Heiligerlee",
+"Bad Nieuweschans"
+],
+"burenkm": {
+"Finsterwolde": 3,
+"Blauwestad": 4,
+"Oudeschans": 5,
+"Winschoten": 6,
+"Heiligerlee": 6,
+"Bad Nieuweschans": 7
+},
+"nabij": "Groningen",
+"km": 36
+},
+{
+"naam": "Bad Nieuweschans",
+"slug": "bad-nieuweschans",
+"prov": "Groningen",
+"gem": "Oldambt",
+"net": "0597",
+"lat": 53.1833,
+"lon": 7.2,
+"n": 1,
+"wijken": [],
+"pc": [
+"9693"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Oudeschans",
+"Beerta",
+"Finsterwolde",
+"Bellingwolde",
+"Blauwestad",
+"Blijham"
+],
+"burenkm": {
+"Oudeschans": 6,
+"Beerta": 7,
+"Finsterwolde": 8,
+"Bellingwolde": 8,
+"Blauwestad": 11,
+"Blijham": 12
+},
+"nabij": "Groningen",
+"km": 42
+},
+{
+"naam": "Nieuwolda",
+"slug": "nieuwolda",
+"prov": "Groningen",
+"gem": "Oldambt",
+"net": "0596",
+"lat": 53.2449,
+"lon": 6.9745,
+"n": 1,
+"wijken": [],
+"pc": [
+"9944"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wagenborgen",
+"Woldendorp",
+"Midwolda",
+"Termunterzijl",
+"Siddeburen",
+"Termunten"
+],
+"burenkm": {
+"Wagenborgen": 3,
+"Woldendorp": 5,
+"Midwolda": 5,
+"Termunterzijl": 7,
+"Siddeburen": 7,
+"Termunten": 7
+},
+"nabij": "Groningen",
+"km": 27
+},
+{
+"naam": "Bellingwolde",
+"slug": "bellingwolde",
+"prov": "Groningen",
+"gem": "Westerwolde",
+"net": "0597",
+"lat": 53.1109,
+"lon": 7.1786,
+"n": 1,
+"wijken": [],
+"pc": [
+"9695"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Oudeschans",
+"Vriescheloo",
+"Blijham",
+"Bad Nieuweschans",
+"Wedde",
+"Beerta"
+],
+"burenkm": {
+"Oudeschans": 4,
+"Vriescheloo": 6,
+"Blijham": 7,
+"Bad Nieuweschans": 8,
+"Wedde": 8,
+"Beerta": 9
+},
+"nabij": "Groningen",
+"km": 43
+},
+{
+"naam": "Oudeschans",
+"slug": "oudeschans",
+"prov": "Groningen",
+"gem": "Westerwolde",
+"net": "0597",
+"lat": 53.1385,
+"lon": 7.1407,
+"n": 1,
+"wijken": [],
+"pc": [
+"9696"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Bellingwolde",
+"Beerta",
+"Blijham",
+"Bad Nieuweschans",
+"Winschoten",
+"Finsterwolde"
+],
+"burenkm": {
+"Bellingwolde": 4,
+"Beerta": 5,
+"Blijham": 6,
+"Bad Nieuweschans": 6,
+"Winschoten": 7,
+"Finsterwolde": 8
+},
+"nabij": "Groningen",
+"km": 39
+},
+{
+"naam": "Blijham",
+"slug": "blijham",
+"prov": "Groningen",
+"gem": "Westerwolde",
+"net": "0597",
+"lat": 53.1069,
+"lon": 7.075,
+"n": 1,
+"wijken": [],
+"pc": [
+"9697"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wedde",
+"Winschoten",
+"Oude Pekela",
+"Vriescheloo",
+"Oudeschans",
+"Heiligerlee"
+],
+"burenkm": {
+"Wedde": 4,
+"Winschoten": 4,
+"Oude Pekela": 5,
+"Vriescheloo": 5,
+"Oudeschans": 6,
+"Heiligerlee": 7
+},
+"nabij": "Groningen",
+"km": 36
+},
+{
+"naam": "Wedde",
+"slug": "wedde",
+"prov": "Groningen",
+"gem": "Westerwolde",
+"net": "0597",
+"lat": 53.0697,
+"lon": 7.0748,
+"n": 1,
+"wijken": [],
+"pc": [
+"9698"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Vriescheloo",
+"Blijham",
+"Onstwedde",
+"Vlagtwedde",
+"Oude Pekela",
+"Winschoten"
+],
+"burenkm": {
+"Vriescheloo": 3,
+"Blijham": 4,
+"Onstwedde": 5,
+"Vlagtwedde": 5,
+"Oude Pekela": 6,
+"Winschoten": 8
+},
+"nabij": "Groningen",
+"km": 38
+},
+{
+"naam": "Vriescheloo",
+"slug": "vriescheloo",
+"prov": "Groningen",
+"gem": "Westerwolde",
+"net": "0597",
+"lat": 53.0707,
+"lon": 7.1148,
+"n": 1,
+"wijken": [],
+"pc": [
+"9699"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wedde",
+"Blijham",
+"Vlagtwedde",
+"Bellingwolde",
+"Onstwedde",
+"Oudeschans"
+],
+"burenkm": {
+"Wedde": 3,
+"Blijham": 5,
+"Vlagtwedde": 5,
+"Bellingwolde": 6,
+"Onstwedde": 7,
+"Oudeschans": 8
+},
+"nabij": "Groningen",
+"km": 40
+},
+{
+"naam": "Vlagtwedde",
+"slug": "vlagtwedde",
+"prov": "Groningen",
+"gem": "Westerwolde",
+"net": "0599",
+"lat": 53.027,
+"lon": 7.1108,
+"n": 1,
+"wijken": [],
+"pc": [
+"9541"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Onstwedde",
+"Vriescheloo",
+"Wedde",
+"Bourtange",
+"Mussel",
+"Blijham"
+],
+"burenkm": {
+"Onstwedde": 5,
+"Vriescheloo": 5,
+"Wedde": 5,
+"Bourtange": 6,
+"Mussel": 9,
+"Blijham": 9
+},
+"nabij": "Groningen",
+"km": 42
+},
+{
+"naam": "Bourtange",
+"slug": "bourtange",
+"prov": "Groningen",
+"gem": "Westerwolde",
+"net": "0599",
+"lat": 53.0067,
+"lon": 7.1923,
+"n": 1,
+"wijken": [],
+"pc": [
+"9545"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Vlagtwedde",
+"Sellingen",
+"Vriescheloo",
+"Wedde",
+"Onstwedde",
+"Bellingwolde"
+],
+"burenkm": {
+"Vlagtwedde": 6,
+"Sellingen": 7,
+"Vriescheloo": 9,
+"Wedde": 11,
+"Onstwedde": 11,
+"Bellingwolde": 12
+},
+"nabij": "Groningen",
+"km": 48
+},
+{
+"naam": "Sellingen",
+"slug": "sellingen",
+"prov": "Groningen",
+"gem": "Westerwolde",
+"net": "0599",
+"lat": 52.9458,
+"lon": 7.1456,
+"n": 1,
+"wijken": [],
+"pc": [
+"9551"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Mussel",
+"Bourtange",
+"Ter Apelkanaal",
+"Musselkanaal",
+"Vlagtwedde",
+"Ter Apel"
+],
+"burenkm": {
+"Mussel": 7,
+"Bourtange": 7,
+"Ter Apelkanaal": 8,
+"Musselkanaal": 9,
+"Vlagtwedde": 9,
+"Ter Apel": 10
+},
+"nabij": "Groningen",
+"km": 50
+},
+{
+"naam": "Ter Apel",
+"slug": "ter-apel",
+"prov": "Groningen",
+"gem": "Westerwolde",
+"net": "0599",
+"lat": 52.8772,
+"lon": 7.0592,
+"n": 1,
+"wijken": [],
+"pc": [
+"9561"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ter Apelkanaal",
+"Roswinkel",
+"Nieuw-Weerdinge",
+"Musselkanaal",
+"Emmer-Compascuum",
+"Valthermond"
+],
+"burenkm": {
+"Ter Apelkanaal": 3,
+"Roswinkel": 5,
+"Nieuw-Weerdinge": 5,
+"Musselkanaal": 6,
+"Emmer-Compascuum": 7,
+"Valthermond": 7
+},
+"nabij": "Groningen",
+"km": 51
+},
+{
+"naam": "Ter Apelkanaal",
+"slug": "ter-apelkanaal",
+"prov": "Groningen",
+"gem": "Westerwolde",
+"net": "0599",
+"lat": 52.9031,
+"lon": 7.049,
+"n": 1,
+"wijken": [],
+"pc": [
+"9563"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ter Apel",
+"Musselkanaal",
+"Tweede Exloërmond",
+"Mussel",
+"Nieuw-Weerdinge",
+"Roswinkel"
+],
+"burenkm": {
+"Ter Apel": 3,
+"Musselkanaal": 3,
+"Tweede Exloërmond": 6,
+"Mussel": 6,
+"Nieuw-Weerdinge": 7,
+"Roswinkel": 7
+},
+"nabij": "Groningen",
+"km": 48
+},
+{
+"naam": "Onstwedde",
+"slug": "onstwedde",
+"prov": "Groningen",
+"gem": "Stadskanaal",
+"net": "0599",
+"lat": 53.0329,
+"lon": 7.0404,
+"n": 1,
+"wijken": [],
+"pc": [
+"9591"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wedde",
+"Vlagtwedde",
+"Vriescheloo",
+"Stadskanaal",
+"Nieuwe Pekela",
+"Oude Pekela"
+],
+"burenkm": {
+"Wedde": 5,
+"Vlagtwedde": 5,
+"Vriescheloo": 7,
+"Stadskanaal": 7,
+"Nieuwe Pekela": 7,
+"Oude Pekela": 8
+},
+"nabij": "Groningen",
+"km": 38
+},
+{
+"naam": "Musselkanaal",
+"slug": "musselkanaal",
+"prov": "Groningen",
+"gem": "Stadskanaal",
+"net": "0599",
+"lat": 52.9269,
+"lon": 7.018,
+"n": 1,
+"wijken": [],
+"pc": [
+"9581"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ter Apelkanaal",
+"Mussel",
+"Tweede Exloërmond",
+"Eerste Exloërmond",
+"Ter Apel",
+"Nieuw-Buinen"
+],
+"burenkm": {
+"Ter Apelkanaal": 3,
+"Mussel": 4,
+"Tweede Exloërmond": 4,
+"Eerste Exloërmond": 4,
+"Ter Apel": 6,
+"Nieuw-Buinen": 7
+},
+"nabij": "Groningen",
+"km": 45
+},
+{
+"naam": "Mussel",
+"slug": "mussel",
+"prov": "Groningen",
+"gem": "Stadskanaal",
+"net": "0599",
+"lat": 52.9568,
+"lon": 7.0388,
+"n": 1,
+"wijken": [],
+"pc": [
+"9584"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Musselkanaal",
+"Eerste Exloërmond",
+"Ter Apelkanaal",
+"Tweede Exloërmond",
+"Stadskanaal",
+"Sellingen"
+],
+"burenkm": {
+"Musselkanaal": 4,
+"Eerste Exloërmond": 5,
+"Ter Apelkanaal": 6,
+"Tweede Exloërmond": 7,
+"Stadskanaal": 7,
+"Sellingen": 7
+},
+"nabij": "Groningen",
+"km": 43
+},
+{
+"naam": "Wildervank",
+"slug": "wildervank",
+"prov": "Groningen",
+"gem": "Veendam",
+"net": "0598",
+"lat": 53.0739,
+"lon": 6.8586,
+"n": 1,
+"wijken": [],
+"pc": [
+"9648"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Veendam",
+"Annerveenschekanaal",
+"Eexterveen",
+"Gieterveen",
+"Nieuwe Pekela",
+"Muntendam"
+],
+"burenkm": {
+"Veendam": 4,
+"Annerveenschekanaal": 4,
+"Eexterveen": 4,
+"Gieterveen": 6,
+"Nieuwe Pekela": 6,
+"Muntendam": 7
+},
+"nabij": "Groningen",
+"km": 26
+},
+{
+"naam": "Oude Pekela",
+"slug": "oude-pekela",
+"prov": "Groningen",
+"gem": "Pekela",
+"net": "0597",
+"lat": 53.1032,
+"lon": 7.0065,
+"n": 1,
+"wijken": [],
+"pc": [
+"9665"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Winschoten",
+"Blijham",
+"Westerlee",
+"Heiligerlee",
+"Nieuwe Pekela",
+"Wedde"
+],
+"burenkm": {
+"Winschoten": 4,
+"Blijham": 5,
+"Westerlee": 6,
+"Heiligerlee": 6,
+"Nieuwe Pekela": 6,
+"Wedde": 6
+},
+"nabij": "Groningen",
+"km": 32
+},
+{
+"naam": "Nieuwe Pekela",
+"slug": "nieuwe-pekela",
+"prov": "Groningen",
+"gem": "Pekela",
+"net": "0597",
+"lat": 53.0647,
+"lon": 6.9462,
+"n": 1,
+"wijken": [],
+"pc": [
+"9663"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Oude Pekela",
+"Wildervank",
+"Veendam",
+"Onstwedde",
+"Stadskanaal",
+"Meeden"
+],
+"burenkm": {
+"Oude Pekela": 6,
+"Wildervank": 6,
+"Veendam": 6,
+"Onstwedde": 7,
+"Stadskanaal": 8,
+"Meeden": 8
+},
+"nabij": "Groningen",
+"km": 31
+},
+{
+"naam": "Aduard",
+"slug": "aduard",
+"prov": "Groningen",
+"gem": "Westerkwartier",
+"net": "050",
+"lat": 53.2568,
+"lon": 6.4596,
+"n": 1,
+"wijken": [],
+"pc": [
+"9831"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Den Horn",
+"Zuidhorn",
+"Noordhorn",
+"Adorp",
+"Garnwerd",
+"Ezinge"
+],
+"burenkm": {
+"Den Horn": 3,
+"Zuidhorn": 4,
+"Noordhorn": 4,
+"Adorp": 5,
+"Garnwerd": 6,
+"Ezinge": 6
+},
+"nabij": "Groningen",
+"km": 8
+},
+{
+"naam": "Den Horn",
+"slug": "den-horn",
+"prov": "Groningen",
+"gem": "Westerkwartier",
+"net": "050",
+"lat": 53.2271,
+"lon": 6.4463,
+"n": 1,
+"wijken": [],
+"pc": [
+"9832"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Zuidhorn",
+"Aduard",
+"Noordhorn",
+"Midwolde",
+"Roderwolde",
+"Oldekerk"
+],
+"burenkm": {
+"Zuidhorn": 3,
+"Aduard": 3,
+"Noordhorn": 5,
+"Midwolde": 6,
+"Roderwolde": 7,
+"Oldekerk": 7
+},
+"nabij": "Groningen",
+"km": 8
+},
+{
+"naam": "Noordhorn",
+"slug": "noordhorn",
+"prov": "Groningen",
+"gem": "Westerkwartier",
+"net": "0594",
+"lat": 53.2609,
+"lon": 6.3953,
+"n": 1,
+"wijken": [],
+"pc": [
+"9804"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Zuidhorn",
+"Niehove",
+"Aduard",
+"Oldehove",
+"Den Horn",
+"Grijpskerk"
+],
+"burenkm": {
+"Zuidhorn": 2,
+"Niehove": 4,
+"Aduard": 4,
+"Oldehove": 5,
+"Den Horn": 5,
+"Grijpskerk": 6
+},
+"nabij": "Groningen",
+"km": 12
+},
+{
+"naam": "Grijpskerk",
+"slug": "grijpskerk",
+"prov": "Groningen",
+"gem": "Westerkwartier",
+"net": "0594",
+"lat": 53.2636,
+"lon": 6.3064,
+"n": 1,
+"wijken": [],
+"pc": [
+"9843"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kommerzijl",
+"Lutjegast",
+"Niehove",
+"Oldekerk",
+"Noordhorn",
+"Grootegast"
+],
+"burenkm": {
+"Kommerzijl": 4,
+"Lutjegast": 5,
+"Niehove": 5,
+"Oldekerk": 5,
+"Noordhorn": 6,
+"Grootegast": 6
+},
+"nabij": "Groningen",
+"km": 18
+},
+{
+"naam": "Kommerzijl",
+"slug": "kommerzijl",
+"prov": "Groningen",
+"gem": "Westerkwartier",
+"net": "0594",
+"lat": 53.2963,
+"lon": 6.3203,
+"n": 2,
+"wijken": [],
+"pc": [
+"9881",
+"9882"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Niehove",
+"Grijpskerk",
+"Zoutkamp",
+"Oldehove",
+"Noordhorn",
+"Ulrum"
+],
+"burenkm": {
+"Niehove": 3,
+"Grijpskerk": 4,
+"Zoutkamp": 5,
+"Oldehove": 5,
+"Noordhorn": 6,
+"Ulrum": 7
+},
+"nabij": "Groningen",
+"km": 18
+},
+{
+"naam": "Oldehove",
+"slug": "oldehove",
+"prov": "Groningen",
+"gem": "Westerkwartier",
+"net": "0594",
+"lat": 53.3038,
+"lon": 6.3963,
+"n": 1,
+"wijken": [],
+"pc": [
+"9883"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Niehove",
+"Ezinge",
+"Warfhuizen",
+"Noordhorn",
+"Kommerzijl",
+"Leens"
+],
+"burenkm": {
+"Niehove": 2,
+"Ezinge": 3,
+"Warfhuizen": 5,
+"Noordhorn": 5,
+"Kommerzijl": 5,
+"Leens": 6
+},
+"nabij": "Groningen",
+"km": 14
+},
+{
+"naam": "Niehove",
+"slug": "niehove",
+"prov": "Groningen",
+"gem": "Westerkwartier",
+"net": "0594",
+"lat": 53.29,
+"lon": 6.3667,
+"n": 1,
+"wijken": [],
+"pc": [
+"9884"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Oldehove",
+"Kommerzijl",
+"Noordhorn",
+"Grijpskerk",
+"Ezinge",
+"Zuidhorn"
+],
+"burenkm": {
+"Oldehove": 2,
+"Kommerzijl": 3,
+"Noordhorn": 4,
+"Grijpskerk": 5,
+"Ezinge": 5,
+"Zuidhorn": 6
+},
+"nabij": "Groningen",
+"km": 15
+},
+{
+"naam": "Tolbert",
+"slug": "tolbert",
+"prov": "Groningen",
+"gem": "Westerkwartier",
+"net": "0594",
+"lat": 53.1715,
+"lon": 6.3591,
+"n": 1,
+"wijken": [],
+"pc": [
+"9356"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Leek",
+"Midwolde",
+"Niebert",
+"Nietap",
+"Nuis",
+"Nieuw-Roden"
+],
+"burenkm": {
+"Leek": 2,
+"Midwolde": 2,
+"Niebert": 3,
+"Nietap": 3,
+"Nuis": 4,
+"Nieuw-Roden": 5
+},
+"nabij": "Groningen",
+"km": 15
+},
+{
+"naam": "Midwolde",
+"slug": "midwolde",
+"prov": "Groningen",
+"gem": "Westerkwartier",
+"net": "0594",
+"lat": 53.1805,
+"lon": 6.3922,
+"n": 1,
+"wijken": [],
+"pc": [
+"9355"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Leek",
+"Tolbert",
+"Nietap",
+"Roderwolde",
+"Roden",
+"Niebert"
+],
+"burenkm": {
+"Leek": 2,
+"Tolbert": 2,
+"Nietap": 2,
+"Roderwolde": 5,
+"Roden": 5,
+"Niebert": 5
+},
+"nabij": "Groningen",
+"km": 13
+},
+{
+"naam": "Marum",
+"slug": "marum",
+"prov": "Groningen",
+"gem": "Westerkwartier",
+"net": "0594",
+"lat": 53.1463,
+"lon": 6.2673,
+"n": 1,
+"wijken": [],
+"pc": [
+"9363"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nuis",
+"De Wilp",
+"Niebert",
+"Opende",
+"Doezum",
+"Tolbert"
+],
+"burenkm": {
+"Nuis": 2,
+"De Wilp": 3,
+"Niebert": 4,
+"Opende": 6,
+"Doezum": 6,
+"Tolbert": 7
+},
+"nabij": "Groningen",
+"km": 22
+},
+{
+"naam": "Nuis",
+"slug": "nuis",
+"prov": "Groningen",
+"gem": "Westerkwartier",
+"net": "0594",
+"lat": 53.1514,
+"lon": 6.3024,
+"n": 1,
+"wijken": [],
+"pc": [
+"9364"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Niebert",
+"Marum",
+"Tolbert",
+"De Wilp",
+"Nieuw-Roden",
+"Leek"
+],
+"burenkm": {
+"Niebert": 1,
+"Marum": 2,
+"Tolbert": 4,
+"De Wilp": 5,
+"Nieuw-Roden": 6,
+"Leek": 6
+},
+"nabij": "Groningen",
+"km": 19
+},
+{
+"naam": "Niebert",
+"slug": "niebert",
+"prov": "Groningen",
+"gem": "Westerkwartier",
+"net": "0594",
+"lat": 53.1577,
+"lon": 6.3206,
+"n": 1,
+"wijken": [],
+"pc": [
+"9365"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nuis",
+"Tolbert",
+"Marum",
+"Leek",
+"Nieuw-Roden",
+"Nietap"
+],
+"burenkm": {
+"Nuis": 1,
+"Tolbert": 3,
+"Marum": 4,
+"Leek": 5,
+"Nieuw-Roden": 5,
+"Nietap": 5
+},
+"nabij": "Groningen",
+"km": 18
+},
+{
+"naam": "De Wilp",
+"slug": "de-wilp",
+"prov": "Groningen",
+"gem": "Westerkwartier",
+"net": "0594",
+"lat": 53.1174,
+"lon": 6.2528,
+"n": 1,
+"wijken": [],
+"pc": [
+"9367"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Marum",
+"Nuis",
+"Niebert",
+"Opende",
+"Nieuw-Roden",
+"Doezum"
+],
+"burenkm": {
+"Marum": 3,
+"Nuis": 5,
+"Niebert": 6,
+"Opende": 7,
+"Nieuw-Roden": 9,
+"Doezum": 9
+},
+"nabij": "Groningen",
+"km": 24
+},
+{
+"naam": "Grootegast",
+"slug": "grootegast",
+"prov": "Groningen",
+"gem": "Westerkwartier",
+"net": "0594",
+"lat": 53.2111,
+"lon": 6.2746,
+"n": 1,
+"wijken": [],
+"pc": [
+"9861"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Doezum",
+"Lutjegast",
+"Oldekerk",
+"Grijpskerk",
+"Opende",
+"Niebert"
+],
+"burenkm": {
+"Doezum": 2,
+"Lutjegast": 3,
+"Oldekerk": 4,
+"Grijpskerk": 6,
+"Opende": 7,
+"Niebert": 7
+},
+"nabij": "Groningen",
+"km": 19
+},
+{
+"naam": "Oldekerk",
+"slug": "oldekerk",
+"prov": "Groningen",
+"gem": "Westerkwartier",
+"net": "0594",
+"lat": 53.2193,
+"lon": 6.3394,
+"n": 1,
+"wijken": [],
+"pc": [
+"9821"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Grootegast",
+"Zuidhorn",
+"Grijpskerk",
+"Tolbert",
+"Midwolde",
+"Lutjegast"
+],
+"burenkm": {
+"Grootegast": 4,
+"Zuidhorn": 5,
+"Grijpskerk": 5,
+"Tolbert": 5,
+"Midwolde": 6,
+"Lutjegast": 6
+},
+"nabij": "Groningen",
+"km": 15
+},
+{
+"naam": "Doezum",
+"slug": "doezum",
+"prov": "Groningen",
+"gem": "Westerkwartier",
+"net": "0594",
+"lat": 53.1999,
+"lon": 6.2485,
+"n": 1,
+"wijken": [],
+"pc": [
+"9863"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Grootegast",
+"Lutjegast",
+"Opende",
+"Marum",
+"Oldekerk",
+"Nuis"
+],
+"burenkm": {
+"Grootegast": 2,
+"Lutjegast": 4,
+"Opende": 4,
+"Marum": 6,
+"Oldekerk": 6,
+"Nuis": 6
+},
+"nabij": "Groningen",
+"km": 21
+},
+{
+"naam": "Opende",
+"slug": "opende",
+"prov": "Groningen",
+"gem": "Westerkwartier",
+"net": "0594",
+"lat": 53.1744,
+"lon": 6.1984,
+"n": 1,
+"wijken": [],
+"pc": [
+"9865"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Doezum",
+"Marum",
+"Grootegast",
+"De Wilp",
+"Nuis",
+"Lutjegast"
+],
+"burenkm": {
+"Doezum": 4,
+"Marum": 6,
+"Grootegast": 7,
+"De Wilp": 7,
+"Nuis": 7,
+"Lutjegast": 8
+},
+"nabij": "Groningen",
+"km": 25
+},
+{
+"naam": "Lutjegast",
+"slug": "lutjegast",
+"prov": "Groningen",
+"gem": "Westerkwartier",
+"net": "0594",
+"lat": 53.2347,
+"lon": 6.2575,
+"n": 1,
+"wijken": [],
+"pc": [
+"9866"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Grootegast",
+"Doezum",
+"Grijpskerk",
+"Oldekerk",
+"Opende",
+"Kommerzijl"
+],
+"burenkm": {
+"Grootegast": 3,
+"Doezum": 4,
+"Grijpskerk": 5,
+"Oldekerk": 6,
+"Opende": 8,
+"Kommerzijl": 8
+},
+"nabij": "Groningen",
+"km": 21
+},
+{
+"naam": "Glimmen",
+"slug": "glimmen",
+"prov": "Groningen",
+"gem": "Groningen",
+"net": "050",
+"lat": 53.1407,
+"lon": 6.6285,
+"n": 1,
+"wijken": [],
+"pc": [
+"9756"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Onnen",
+"De Punt",
+"Noordlaren",
+"Yde",
+"Haren",
+"Eelde"
+],
+"burenkm": {
+"Onnen": 2,
+"De Punt": 3,
+"Noordlaren": 3,
+"Yde": 4,
+"Haren": 4,
+"Eelde": 4
+},
+"nabij": "Groningen",
+"km": 10
+},
+{
+"naam": "Onnen",
+"slug": "onnen",
+"prov": "Groningen",
+"gem": "Groningen",
+"net": "050",
+"lat": 53.1548,
+"lon": 6.6435,
+"n": 1,
+"wijken": [],
+"pc": [
+"9755"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Glimmen",
+"Haren",
+"Noordlaren",
+"Westerbroek",
+"De Punt",
+"Foxhol"
+],
+"burenkm": {
+"Glimmen": 2,
+"Haren": 3,
+"Noordlaren": 4,
+"Westerbroek": 4,
+"De Punt": 5,
+"Foxhol": 5
+},
+"nabij": "Groningen",
+"km": 9
+},
+{
+"naam": "Noordlaren",
+"slug": "noordlaren",
+"prov": "Groningen",
+"gem": "Groningen",
+"net": "050",
+"lat": 53.121,
+"lon": 6.6655,
+"n": 1,
+"wijken": [],
+"pc": [
+"9479"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Midlaren",
+"Glimmen",
+"Onnen",
+"Zuidlaren",
+"De Punt",
+"Kropswolde"
+],
+"burenkm": {
+"Midlaren": 2,
+"Glimmen": 3,
+"Onnen": 4,
+"Zuidlaren": 4,
+"De Punt": 4,
+"Kropswolde": 5
+},
+"nabij": "Groningen",
+"km": 13
 }
 ]
