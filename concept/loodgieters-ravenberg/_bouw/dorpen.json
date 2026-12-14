@@ -12831,20 +12831,20 @@
 "dorpen": [],
 "zin": "",
 "buren": [
+"Oud-Vossemeer",
+"Sint Philipsland",
 "Lepelstraat",
-"Steenbergen",
-"Halsteren",
-"Oude-Tonge",
-"Dinteloord",
-"Bergen op Zoom"
+"Tholen",
+"Poortvliet",
+"Steenbergen"
 ],
 "burenkm": {
+"Oud-Vossemeer": 3,
+"Sint Philipsland": 5,
 "Lepelstraat": 6,
-"Steenbergen": 7,
-"Halsteren": 8,
-"Oude-Tonge": 11,
-"Dinteloord": 12,
-"Bergen op Zoom": 13
+"Tholen": 6,
+"Poortvliet": 7,
+"Steenbergen": 7
 },
 "nabij": "Breda",
 "km": 38
@@ -12900,19 +12900,19 @@
 "zin": "",
 "buren": [
 "Lepelstraat",
+"Tholen",
 "Bergen op Zoom",
+"Oud-Vossemeer",
 "Steenbergen",
-"Nieuw-Vossemeer",
-"Wouw",
-"Kruisland"
+"Nieuw-Vossemeer"
 ],
 "burenkm": {
 "Lepelstraat": 2,
+"Tholen": 4,
 "Bergen op Zoom": 5,
+"Oud-Vossemeer": 7,
 "Steenbergen": 7,
-"Nieuw-Vossemeer": 8,
-"Wouw": 8,
-"Kruisland": 11
+"Nieuw-Vossemeer": 8
 },
 "nabij": "Breda",
 "km": 35
@@ -12934,19 +12934,19 @@
 "zin": "",
 "buren": [
 "Halsteren",
+"Tholen",
 "Steenbergen",
+"Oud-Vossemeer",
 "Nieuw-Vossemeer",
-"Bergen op Zoom",
-"Wouw",
-"Kruisland"
+"Bergen op Zoom"
 ],
 "burenkm": {
 "Halsteren": 2,
+"Tholen": 5,
 "Steenbergen": 5,
+"Oud-Vossemeer": 6,
 "Nieuw-Vossemeer": 6,
-"Bergen op Zoom": 7,
-"Wouw": 8,
-"Kruisland": 9
+"Bergen op Zoom": 7
 },
 "nabij": "Breda",
 "km": 34
@@ -12972,7 +12972,7 @@
 "Huijbergen",
 "Bergen op Zoom",
 "Putte",
-"Nispen"
+"Rilland"
 ],
 "burenkm": {
 "Woensdrecht": 1,
@@ -12980,7 +12980,7 @@
 "Huijbergen": 4,
 "Bergen op Zoom": 7,
 "Putte": 9,
-"Nispen": 11
+"Rilland": 10
 },
 "nabij": "Breda",
 "km": 36
@@ -13005,16 +13005,16 @@
 "Ossendrecht",
 "Huijbergen",
 "Bergen op Zoom",
-"Putte",
-"Halsteren"
+"Rilland",
+"Putte"
 ],
 "burenkm": {
 "Hoogerheide": 1,
 "Ossendrecht": 4,
 "Huijbergen": 5,
 "Bergen op Zoom": 7,
-"Putte": 10,
-"Halsteren": 11
+"Rilland": 9,
+"Putte": 10
 },
 "nabij": "Breda",
 "km": 36
@@ -13075,7 +13075,7 @@
 "Huijbergen",
 "Putte",
 "Bergen op Zoom",
-"Nispen"
+"Rilland"
 ],
 "burenkm": {
 "Hoogerheide": 3,
@@ -13083,7 +13083,7 @@
 "Huijbergen": 5,
 "Putte": 6,
 "Bergen op Zoom": 10,
-"Nispen": 13
+"Rilland": 11
 },
 "nabij": "Breda",
 "km": 36
@@ -24223,19 +24223,19 @@
 "zin": "",
 "buren": [
 "Dirksland",
+"Bruinisse",
 "Nieuwe-Tonge",
 "Sommelsdijk",
 "Melissant",
-"Middelharnis",
-"Oude-Tonge"
+"Middelharnis"
 ],
 "burenkm": {
 "Dirksland": 4,
+"Bruinisse": 5,
 "Nieuwe-Tonge": 5,
 "Sommelsdijk": 6,
 "Melissant": 7,
-"Middelharnis": 7,
-"Oude-Tonge": 9
+"Middelharnis": 7
 },
 "nabij": "Rotterdam",
 "km": 36
@@ -24295,7 +24295,7 @@
 "Melissant",
 "Rockanje",
 "Dirksland",
-"Hellevoetsluis"
+"Brouwershaven"
 ],
 "burenkm": {
 "Ouddorp": 3,
@@ -24303,7 +24303,7 @@
 "Melissant": 8,
 "Rockanje": 9,
 "Dirksland": 11,
-"Hellevoetsluis": 12
+"Brouwershaven": 11
 },
 "nabij": "Delft",
 "km": 33
@@ -24326,18 +24326,18 @@
 "buren": [
 "Goedereede",
 "Stellendam",
+"Brouwershaven",
+"Scharendijke",
 "Melissant",
-"Rockanje",
-"Dirksland",
-"Renesse"
+"Zonnemaire"
 ],
 "burenkm": {
 "Goedereede": 3,
 "Stellendam": 6,
+"Brouwershaven": 9,
+"Scharendijke": 10,
 "Melissant": 10,
-"Rockanje": 12,
-"Dirksland": 13,
-"Renesse": 14
+"Zonnemaire": 11
 },
 "nabij": "Delft",
 "km": 36
@@ -31824,5 +31824,2695 @@
 },
 "nabij": "Amsterdam",
 "km": 17
+},
+{
+"naam": "Veere",
+"slug": "veere",
+"prov": "Zeeland",
+"gem": "Veere",
+"net": "0118",
+"lat": 51.5483,
+"lon": 3.666,
+"n": 1,
+"wijken": [],
+"pc": [
+"4351"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kamperland",
+"Vrouwenpolder",
+"Arnemuiden",
+"Middelburg",
+"Wissenkerke",
+"Nieuw en Sint Joosland"
+],
+"burenkm": {
+"Kamperland": 4,
+"Vrouwenpolder": 5,
+"Arnemuiden": 5,
+"Middelburg": 6,
+"Wissenkerke": 7,
+"Nieuw en Sint Joosland": 7
+},
+"nabij": "Delft",
+"km": 69
+},
+{
+"naam": "Vrouwenpolder",
+"slug": "vrouwenpolder",
+"prov": "Zeeland",
+"gem": "Veere",
+"net": "0118",
+"lat": 51.5773,
+"lon": 3.6187,
+"n": 1,
+"wijken": [],
+"pc": [
+"4354"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Veere",
+"Oostkapelle",
+"Kamperland",
+"Grijpskerke",
+"Aagtekerke",
+"Domburg"
+],
+"burenkm": {
+"Veere": 5,
+"Oostkapelle": 5,
+"Kamperland": 6,
+"Grijpskerke": 6,
+"Aagtekerke": 8,
+"Domburg": 8
+},
+"nabij": "Delft",
+"km": 69
+},
+{
+"naam": "Oostkapelle",
+"slug": "oostkapelle",
+"prov": "Zeeland",
+"gem": "Veere",
+"net": "0118",
+"lat": 51.5671,
+"lon": 3.5526,
+"n": 1,
+"wijken": [],
+"pc": [
+"4356"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Aagtekerke",
+"Domburg",
+"Grijpskerke",
+"Vrouwenpolder",
+"Meliskerke",
+"Biggekerke"
+],
+"burenkm": {
+"Aagtekerke": 4,
+"Domburg": 4,
+"Grijpskerke": 4,
+"Vrouwenpolder": 5,
+"Meliskerke": 7,
+"Biggekerke": 8
+},
+"nabij": "Delft",
+"km": 73
+},
+{
+"naam": "Westkapelle",
+"slug": "westkapelle",
+"prov": "Zeeland",
+"gem": "Veere",
+"net": "0118",
+"lat": 51.5239,
+"lon": 3.4463,
+"n": 2,
+"wijken": [],
+"pc": [
+"4360",
+"4361"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Zoutelande",
+"Meliskerke",
+"Aagtekerke",
+"Domburg",
+"Biggekerke",
+"Grijpskerke"
+],
+"burenkm": {
+"Zoutelande": 4,
+"Meliskerke": 5,
+"Aagtekerke": 5,
+"Domburg": 6,
+"Biggekerke": 6,
+"Grijpskerke": 8
+},
+"nabij": "Delft",
+"km": 82
+},
+{
+"naam": "Aagtekerke",
+"slug": "aagtekerke",
+"prov": "Zeeland",
+"gem": "Veere",
+"net": "0118",
+"lat": 51.5466,
+"lon": 3.5119,
+"n": 1,
+"wijken": [],
+"pc": [
+"4363"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Domburg",
+"Meliskerke",
+"Oostkapelle",
+"Grijpskerke",
+"Westkapelle",
+"Zoutelande"
+],
+"burenkm": {
+"Domburg": 2,
+"Meliskerke": 4,
+"Oostkapelle": 4,
+"Grijpskerke": 4,
+"Westkapelle": 5,
+"Zoutelande": 5
+},
+"nabij": "Delft",
+"km": 77
+},
+{
+"naam": "Grijpskerke",
+"slug": "grijpskerke",
+"prov": "Zeeland",
+"gem": "Veere",
+"net": "0118",
+"lat": 51.5337,
+"lon": 3.5624,
+"n": 1,
+"wijken": [],
+"pc": [
+"4364"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Oostkapelle",
+"Aagtekerke",
+"Meliskerke",
+"Biggekerke",
+"Middelburg",
+"Domburg"
+],
+"burenkm": {
+"Oostkapelle": 4,
+"Aagtekerke": 4,
+"Meliskerke": 4,
+"Biggekerke": 5,
+"Middelburg": 5,
+"Domburg": 5
+},
+"nabij": "Delft",
+"km": 75
+},
+{
+"naam": "Meliskerke",
+"slug": "meliskerke",
+"prov": "Zeeland",
+"gem": "Veere",
+"net": "0118",
+"lat": 51.5141,
+"lon": 3.5098,
+"n": 1,
+"wijken": [],
+"pc": [
+"4365"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Biggekerke",
+"Zoutelande",
+"Aagtekerke",
+"Grijpskerke",
+"Westkapelle",
+"Koudekerke"
+],
+"burenkm": {
+"Biggekerke": 2,
+"Zoutelande": 2,
+"Aagtekerke": 4,
+"Grijpskerke": 4,
+"Westkapelle": 5,
+"Koudekerke": 5
+},
+"nabij": "Delft",
+"km": 80
+},
+{
+"naam": "Koudekerke",
+"slug": "koudekerke",
+"prov": "Zeeland",
+"gem": "Veere",
+"net": "0118",
+"lat": 51.4824,
+"lon": 3.5544,
+"n": 1,
+"wijken": [],
+"pc": [
+"4371"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Biggekerke",
+"Vlissingen",
+"Oost-Souburg",
+"Meliskerke",
+"Middelburg",
+"Zoutelande"
+],
+"burenkm": {
+"Biggekerke": 3,
+"Vlissingen": 3,
+"Oost-Souburg": 4,
+"Meliskerke": 5,
+"Middelburg": 5,
+"Zoutelande": 5
+},
+"nabij": "Delft",
+"km": 80
+},
+{
+"naam": "Biggekerke",
+"slug": "biggekerke",
+"prov": "Zeeland",
+"gem": "Veere",
+"net": "0118",
+"lat": 51.4997,
+"lon": 3.5244,
+"n": 1,
+"wijken": [],
+"pc": [
+"4373"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Meliskerke",
+"Zoutelande",
+"Koudekerke",
+"Grijpskerke",
+"Aagtekerke",
+"Vlissingen"
+],
+"burenkm": {
+"Meliskerke": 2,
+"Zoutelande": 3,
+"Koudekerke": 3,
+"Grijpskerke": 5,
+"Aagtekerke": 5,
+"Vlissingen": 6
+},
+"nabij": "Delft",
+"km": 80
+},
+{
+"naam": "Zoutelande",
+"slug": "zoutelande",
+"prov": "Zeeland",
+"gem": "Veere",
+"net": "0118",
+"lat": 51.5023,
+"lon": 3.4867,
+"n": 1,
+"wijken": [],
+"pc": [
+"4374"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Meliskerke",
+"Biggekerke",
+"Westkapelle",
+"Koudekerke",
+"Aagtekerke",
+"Grijpskerke"
+],
+"burenkm": {
+"Meliskerke": 2,
+"Biggekerke": 3,
+"Westkapelle": 4,
+"Koudekerke": 5,
+"Aagtekerke": 5,
+"Grijpskerke": 6
+},
+"nabij": "Delft",
+"km": 82
+},
+{
+"naam": "Arnemuiden",
+"slug": "arnemuiden",
+"prov": "Zeeland",
+"gem": "Middelburg",
+"net": "0118",
+"lat": 51.5011,
+"lon": 3.6759,
+"n": 1,
+"wijken": [],
+"pc": [
+"4341"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nieuw en Sint Joosland",
+"Middelburg",
+"Lewedorp",
+"Veere",
+"Nieuwdorp",
+"Oost-Souburg"
+],
+"burenkm": {
+"Nieuw en Sint Joosland": 2,
+"Middelburg": 4,
+"Lewedorp": 5,
+"Veere": 5,
+"Nieuwdorp": 6,
+"Oost-Souburg": 6
+},
+"nabij": "Rotterdam",
+"km": 73
+},
+{
+"naam": "Nieuw en Sint Joosland",
+"slug": "nieuw-en-sint-joosland",
+"prov": "Zeeland",
+"gem": "Middelburg",
+"net": "0118",
+"lat": 51.4835,
+"lon": 3.6584,
+"n": 1,
+"wijken": [],
+"pc": [
+"4339"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Arnemuiden",
+"Middelburg",
+"Oost-Souburg",
+"Nieuwdorp",
+"Vlissingen",
+"Lewedorp"
+],
+"burenkm": {
+"Arnemuiden": 2,
+"Middelburg": 3,
+"Oost-Souburg": 4,
+"Nieuwdorp": 6,
+"Vlissingen": 6,
+"Lewedorp": 6
+},
+"nabij": "Rotterdam",
+"km": 75
+},
+{
+"naam": "Oost-Souburg",
+"slug": "oost-souburg",
+"prov": "Zeeland",
+"gem": "Vlissingen",
+"net": "0118",
+"lat": 51.468,
+"lon": 3.6056,
+"n": 1,
+"wijken": [],
+"pc": [
+"4388"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Vlissingen",
+"Middelburg",
+"Koudekerke",
+"Nieuw en Sint Joosland",
+"Arnemuiden",
+"Biggekerke"
+],
+"burenkm": {
+"Vlissingen": 2,
+"Middelburg": 4,
+"Koudekerke": 4,
+"Nieuw en Sint Joosland": 4,
+"Arnemuiden": 6,
+"Biggekerke": 7
+},
+"nabij": "Delft",
+"km": 79
+},
+{
+"naam": "Kloetinge",
+"slug": "kloetinge",
+"prov": "Zeeland",
+"gem": "Goes",
+"net": "0113",
+"lat": 51.4948,
+"lon": 3.9266,
+"n": 2,
+"wijken": [],
+"pc": [
+"4481",
+"4482"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kapelle",
+"Goes",
+"'s-Gravenpolder",
+"'s-Heer-Hendrikskinderen",
+"Wemeldinge",
+"Nisse"
+],
+"burenkm": {
+"Kapelle": 2,
+"Goes": 3,
+"'s-Gravenpolder": 4,
+"'s-Heer-Hendrikskinderen": 5,
+"Wemeldinge": 5,
+"Nisse": 7
+},
+"nabij": "Breda",
+"km": 59
+},
+{
+"naam": "Wolphaartsdijk",
+"slug": "wolphaartsdijk",
+"prov": "Zeeland",
+"gem": "Goes",
+"net": "0113",
+"lat": 51.53,
+"lon": 3.8218,
+"n": 1,
+"wijken": [],
+"pc": [
+"4471"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kortgene",
+"'s-Heer-Hendrikskinderen",
+"'s-Heer-Arendskerke",
+"Goes",
+"Lewedorp",
+"Heinkenszand"
+],
+"burenkm": {
+"Kortgene": 3,
+"'s-Heer-Hendrikskinderen": 4,
+"'s-Heer-Arendskerke": 4,
+"Goes": 6,
+"Lewedorp": 6,
+"Heinkenszand": 6
+},
+"nabij": "Rotterdam",
+"km": 63
+},
+{
+"naam": "'s-Heer-Arendskerke",
+"slug": "s-heer-arendskerke",
+"prov": "Zeeland",
+"gem": "Goes",
+"net": "0113",
+"lat": 51.4916,
+"lon": 3.8232,
+"n": 1,
+"wijken": [],
+"pc": [
+"4458"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Heinkenszand",
+"'s-Heer-Hendrikskinderen",
+"Wolphaartsdijk",
+"Nisse",
+"Lewedorp",
+"Goes"
+],
+"burenkm": {
+"Heinkenszand": 2,
+"'s-Heer-Hendrikskinderen": 3,
+"Wolphaartsdijk": 4,
+"Nisse": 4,
+"Lewedorp": 5,
+"Goes": 5
+},
+"nabij": "Rotterdam",
+"km": 66
+},
+{
+"naam": "'s-Heer-Hendrikskinderen",
+"slug": "s-heer-hendrikskinderen",
+"prov": "Zeeland",
+"gem": "Goes",
+"net": "0113",
+"lat": 51.5023,
+"lon": 3.8614,
+"n": 1,
+"wijken": [],
+"pc": [
+"4472"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Goes",
+"'s-Heer-Arendskerke",
+"Wolphaartsdijk",
+"Heinkenszand",
+"Kloetinge",
+"Nisse"
+],
+"burenkm": {
+"Goes": 3,
+"'s-Heer-Arendskerke": 3,
+"Wolphaartsdijk": 4,
+"Heinkenszand": 5,
+"Kloetinge": 5,
+"Nisse": 5
+},
+"nabij": "Rotterdam",
+"km": 63
+},
+{
+"naam": "Kapelle",
+"slug": "kapelle",
+"prov": "Zeeland",
+"gem": "Kapelle",
+"net": "0113",
+"lat": 51.4856,
+"lon": 3.9584,
+"n": 2,
+"wijken": [],
+"pc": [
+"4420",
+"4421"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kloetinge",
+"Wemeldinge",
+"'s-Gravenpolder",
+"Goes",
+"Hansweert",
+"Yerseke"
+],
+"burenkm": {
+"Kloetinge": 2,
+"Wemeldinge": 4,
+"'s-Gravenpolder": 5,
+"Goes": 5,
+"Hansweert": 5,
+"Yerseke": 6
+},
+"nabij": "Breda",
+"km": 57
+},
+{
+"naam": "Wemeldinge",
+"slug": "wemeldinge",
+"prov": "Zeeland",
+"gem": "Kapelle",
+"net": "0113",
+"lat": 51.5168,
+"lon": 3.9965,
+"n": 1,
+"wijken": [],
+"pc": [
+"4424"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kapelle",
+"Yerseke",
+"Kloetinge",
+"Sint Maartensdijk",
+"Goes",
+"Hansweert"
+],
+"burenkm": {
+"Kapelle": 4,
+"Yerseke": 4,
+"Kloetinge": 5,
+"Sint Maartensdijk": 7,
+"Goes": 7,
+"Hansweert": 8
+},
+"nabij": "Breda",
+"km": 54
+},
+{
+"naam": "Heinkenszand",
+"slug": "heinkenszand",
+"prov": "Zeeland",
+"gem": "Borsele",
+"net": "0113",
+"lat": 51.4732,
+"lon": 3.8145,
+"n": 1,
+"wijken": [],
+"pc": [
+"4451"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"'s-Heer-Arendskerke",
+"Nisse",
+"'s-Heerenhoek",
+"'s-Heer-Hendrikskinderen",
+"Ovezande",
+"Lewedorp"
+],
+"burenkm": {
+"'s-Heer-Arendskerke": 2,
+"Nisse": 3,
+"'s-Heerenhoek": 4,
+"'s-Heer-Hendrikskinderen": 5,
+"Ovezande": 5,
+"Lewedorp": 5
+},
+"nabij": "Breda",
+"km": 67
+},
+{
+"naam": "'s-Heerenhoek",
+"slug": "s-heerenhoek",
+"prov": "Zeeland",
+"gem": "Borsele",
+"net": "0113",
+"lat": 51.453,
+"lon": 3.7698,
+"n": 1,
+"wijken": [],
+"pc": [
+"4453"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nieuwdorp",
+"Heinkenszand",
+"Borssele",
+"Ovezande",
+"Lewedorp",
+"'s-Heer-Arendskerke"
+],
+"burenkm": {
+"Nieuwdorp": 3,
+"Heinkenszand": 4,
+"Borssele": 4,
+"Ovezande": 4,
+"Lewedorp": 5,
+"'s-Heer-Arendskerke": 6
+},
+"nabij": "Breda",
+"km": 71
+},
+{
+"naam": "Lewedorp",
+"slug": "lewedorp",
+"prov": "Zeeland",
+"gem": "Borsele",
+"net": "0113",
+"lat": 51.4951,
+"lon": 3.7502,
+"n": 1,
+"wijken": [],
+"pc": [
+"4456"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nieuwdorp",
+"'s-Heerenhoek",
+"'s-Heer-Arendskerke",
+"Heinkenszand",
+"Arnemuiden",
+"Wolphaartsdijk"
+],
+"burenkm": {
+"Nieuwdorp": 3,
+"'s-Heerenhoek": 5,
+"'s-Heer-Arendskerke": 5,
+"Heinkenszand": 5,
+"Arnemuiden": 5,
+"Wolphaartsdijk": 6
+},
+"nabij": "Rotterdam",
+"km": 69
+},
+{
+"naam": "Nieuwdorp",
+"slug": "nieuwdorp",
+"prov": "Zeeland",
+"gem": "Borsele",
+"net": "0113",
+"lat": 51.4705,
+"lon": 3.7403,
+"n": 1,
+"wijken": [],
+"pc": [
+"4455"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Lewedorp",
+"'s-Heerenhoek",
+"Borssele",
+"Heinkenszand",
+"Arnemuiden",
+"Nieuw en Sint Joosland"
+],
+"burenkm": {
+"Lewedorp": 3,
+"'s-Heerenhoek": 3,
+"Borssele": 5,
+"Heinkenszand": 5,
+"Arnemuiden": 6,
+"Nieuw en Sint Joosland": 6
+},
+"nabij": "Rotterdam",
+"km": 72
+},
+{
+"naam": "Borssele",
+"slug": "borssele",
+"prov": "Zeeland",
+"gem": "Borsele",
+"net": "0113",
+"lat": 51.4257,
+"lon": 3.7337,
+"n": 1,
+"wijken": [],
+"pc": [
+"4454"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"'s-Heerenhoek",
+"Nieuwdorp",
+"Ovezande",
+"Ellewoutsdijk",
+"Heinkenszand",
+"Lewedorp"
+],
+"burenkm": {
+"'s-Heerenhoek": 4,
+"Nieuwdorp": 5,
+"Ovezande": 6,
+"Ellewoutsdijk": 7,
+"Heinkenszand": 8,
+"Lewedorp": 8
+},
+"nabij": "Breda",
+"km": 74
+},
+{
+"naam": "'s-Gravenpolder",
+"slug": "s-gravenpolder",
+"prov": "Zeeland",
+"gem": "Borsele",
+"net": "0113",
+"lat": 51.4601,
+"lon": 3.9037,
+"n": 1,
+"wijken": [],
+"pc": [
+"4431"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kwadendamme",
+"Nisse",
+"Hoedekenskerke",
+"Kloetinge",
+"Kapelle",
+"Goes"
+],
+"burenkm": {
+"Kwadendamme": 3,
+"Nisse": 4,
+"Hoedekenskerke": 4,
+"Kloetinge": 4,
+"Kapelle": 5,
+"Goes": 5
+},
+"nabij": "Breda",
+"km": 61
+},
+{
+"naam": "Hoedekenskerke",
+"slug": "hoedekenskerke",
+"prov": "Zeeland",
+"gem": "Borsele",
+"net": "0113",
+"lat": 51.4246,
+"lon": 3.9131,
+"n": 1,
+"wijken": [],
+"pc": [
+"4433"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kwadendamme",
+"'s-Gravenpolder",
+"Nisse",
+"Ovezande",
+"Hansweert",
+"Kapelle"
+],
+"burenkm": {
+"Kwadendamme": 3,
+"'s-Gravenpolder": 4,
+"Nisse": 5,
+"Ovezande": 6,
+"Hansweert": 7,
+"Kapelle": 7
+},
+"nabij": "Breda",
+"km": 62
+},
+{
+"naam": "Kwadendamme",
+"slug": "kwadendamme",
+"prov": "Zeeland",
+"gem": "Borsele",
+"net": "0113",
+"lat": 51.4333,
+"lon": 3.8776,
+"n": 1,
+"wijken": [],
+"pc": [
+"4434"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Hoedekenskerke",
+"Nisse",
+"'s-Gravenpolder",
+"Ovezande",
+"Heinkenszand",
+"Ellewoutsdijk"
+],
+"burenkm": {
+"Hoedekenskerke": 3,
+"Nisse": 3,
+"'s-Gravenpolder": 3,
+"Ovezande": 4,
+"Heinkenszand": 6,
+"Ellewoutsdijk": 7
+},
+"nabij": "Breda",
+"km": 64
+},
+{
+"naam": "Ovezande",
+"slug": "ovezande",
+"prov": "Zeeland",
+"gem": "Borsele",
+"net": "0113",
+"lat": 51.4298,
+"lon": 3.8217,
+"n": 1,
+"wijken": [],
+"pc": [
+"4441"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nisse",
+"Kwadendamme",
+"'s-Heerenhoek",
+"Ellewoutsdijk",
+"Heinkenszand",
+"Borssele"
+],
+"burenkm": {
+"Nisse": 4,
+"Kwadendamme": 4,
+"'s-Heerenhoek": 4,
+"Ellewoutsdijk": 5,
+"Heinkenszand": 5,
+"Borssele": 6
+},
+"nabij": "Breda",
+"km": 68
+},
+{
+"naam": "Nisse",
+"slug": "nisse",
+"prov": "Zeeland",
+"gem": "Borsele",
+"net": "0113",
+"lat": 51.4557,
+"lon": 3.8518,
+"n": 1,
+"wijken": [],
+"pc": [
+"4443"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kwadendamme",
+"Heinkenszand",
+"Ovezande",
+"'s-Gravenpolder",
+"'s-Heer-Arendskerke",
+"'s-Heer-Hendrikskinderen"
+],
+"burenkm": {
+"Kwadendamme": 3,
+"Heinkenszand": 3,
+"Ovezande": 4,
+"'s-Gravenpolder": 4,
+"'s-Heer-Arendskerke": 4,
+"'s-Heer-Hendrikskinderen": 5
+},
+"nabij": "Breda",
+"km": 65
+},
+{
+"naam": "Ellewoutsdijk",
+"slug": "ellewoutsdijk",
+"prov": "Zeeland",
+"gem": "Borsele",
+"net": "0113",
+"lat": 51.3892,
+"lon": 3.816,
+"n": 1,
+"wijken": [],
+"pc": [
+"4437"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ovezande",
+"Kwadendamme",
+"Borssele",
+"Terneuzen",
+"'s-Heerenhoek",
+"Nisse"
+],
+"burenkm": {
+"Ovezande": 5,
+"Kwadendamme": 7,
+"Borssele": 7,
+"Terneuzen": 8,
+"'s-Heerenhoek": 8,
+"Nisse": 8
+},
+"nabij": "Breda",
+"km": 69
+},
+{
+"naam": "Kruiningen",
+"slug": "kruiningen",
+"prov": "Zeeland",
+"gem": "Reimerswaal",
+"net": "0113",
+"lat": 51.4489,
+"lon": 4.0341,
+"n": 1,
+"wijken": [],
+"pc": [
+"4416"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Hansweert",
+"Yerseke",
+"Krabbendijke",
+"Kapelle",
+"Wemeldinge",
+"Hoedekenskerke"
+],
+"burenkm": {
+"Hansweert": 2,
+"Yerseke": 5,
+"Krabbendijke": 6,
+"Kapelle": 7,
+"Wemeldinge": 8,
+"Hoedekenskerke": 9
+},
+"nabij": "Breda",
+"km": 53
+},
+{
+"naam": "Krabbendijke",
+"slug": "krabbendijke",
+"prov": "Zeeland",
+"gem": "Reimerswaal",
+"net": "0113",
+"lat": 51.4308,
+"lon": 4.1121,
+"n": 1,
+"wijken": [],
+"pc": [
+"4413"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Rilland",
+"Kruiningen",
+"Hansweert",
+"Yerseke",
+"Kloosterzande",
+"Graauw"
+],
+"burenkm": {
+"Rilland": 5,
+"Kruiningen": 6,
+"Hansweert": 8,
+"Yerseke": 8,
+"Kloosterzande": 10,
+"Graauw": 11
+},
+"nabij": "Breda",
+"km": 48
+},
+{
+"naam": "Rilland",
+"slug": "rilland",
+"prov": "Zeeland",
+"gem": "Reimerswaal",
+"net": "0113",
+"lat": 51.4169,
+"lon": 4.1808,
+"n": 1,
+"wijken": [],
+"pc": [
+"4411"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Krabbendijke",
+"Woensdrecht",
+"Hoogerheide",
+"Kruiningen",
+"Ossendrecht",
+"Graauw"
+],
+"burenkm": {
+"Krabbendijke": 5,
+"Woensdrecht": 9,
+"Hoogerheide": 10,
+"Kruiningen": 11,
+"Ossendrecht": 11,
+"Graauw": 11
+},
+"nabij": "Breda",
+"km": 45
+},
+{
+"naam": "Hansweert",
+"slug": "hansweert",
+"prov": "Zeeland",
+"gem": "Reimerswaal",
+"net": "0113",
+"lat": 51.4491,
+"lon": 4.0044,
+"n": 1,
+"wijken": [],
+"pc": [
+"4417"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kruiningen",
+"Kapelle",
+"Yerseke",
+"Hoedekenskerke",
+"'s-Gravenpolder",
+"Kloetinge"
+],
+"burenkm": {
+"Kruiningen": 2,
+"Kapelle": 5,
+"Yerseke": 6,
+"Hoedekenskerke": 7,
+"'s-Gravenpolder": 7,
+"Kloetinge": 7
+},
+"nabij": "Breda",
+"km": 55
+},
+{
+"naam": "Kortgene",
+"slug": "kortgene",
+"prov": "Zeeland",
+"gem": "Noord-Beveland",
+"net": "0113",
+"lat": 51.5578,
+"lon": 3.8031,
+"n": 1,
+"wijken": [],
+"pc": [
+"4484"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wolphaartsdijk",
+"Wissenkerke",
+"Colijnsplaat",
+"Kamperland",
+"'s-Heer-Hendrikskinderen",
+"'s-Heer-Arendskerke"
+],
+"burenkm": {
+"Wolphaartsdijk": 3,
+"Wissenkerke": 5,
+"Colijnsplaat": 6,
+"Kamperland": 7,
+"'s-Heer-Hendrikskinderen": 7,
+"'s-Heer-Arendskerke": 7
+},
+"nabij": "Rotterdam",
+"km": 62
+},
+{
+"naam": "Colijnsplaat",
+"slug": "colijnsplaat",
+"prov": "Zeeland",
+"gem": "Noord-Beveland",
+"net": "0113",
+"lat": 51.5993,
+"lon": 3.85,
+"n": 1,
+"wijken": [],
+"pc": [
+"4486"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kortgene",
+"Zierikzee",
+"Wissenkerke",
+"Wolphaartsdijk",
+"Ouwerkerk",
+"Goes"
+],
+"burenkm": {
+"Kortgene": 6,
+"Zierikzee": 7,
+"Wissenkerke": 7,
+"Wolphaartsdijk": 8,
+"Ouwerkerk": 10,
+"Goes": 11
+},
+"nabij": "Rotterdam",
+"km": 56
+},
+{
+"naam": "Wissenkerke",
+"slug": "wissenkerke",
+"prov": "Zeeland",
+"gem": "Noord-Beveland",
+"net": "0113",
+"lat": 51.5851,
+"lon": 3.7457,
+"n": 1,
+"wijken": [],
+"pc": [
+"4491"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Kamperland",
+"Kortgene",
+"Veere",
+"Colijnsplaat",
+"Wolphaartsdijk",
+"Vrouwenpolder"
+],
+"burenkm": {
+"Kamperland": 3,
+"Kortgene": 5,
+"Veere": 7,
+"Colijnsplaat": 7,
+"Wolphaartsdijk": 8,
+"Vrouwenpolder": 9
+},
+"nabij": "Delft",
+"km": 62
+},
+{
+"naam": "Kamperland",
+"slug": "kamperland",
+"prov": "Zeeland",
+"gem": "Noord-Beveland",
+"net": "0113",
+"lat": 51.5707,
+"lon": 3.7023,
+"n": 1,
+"wijken": [],
+"pc": [
+"4493"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Wissenkerke",
+"Veere",
+"Vrouwenpolder",
+"Kortgene",
+"Arnemuiden",
+"Lewedorp"
+],
+"burenkm": {
+"Wissenkerke": 3,
+"Veere": 4,
+"Vrouwenpolder": 6,
+"Kortgene": 7,
+"Arnemuiden": 8,
+"Lewedorp": 9
+},
+"nabij": "Delft",
+"km": 66
+},
+{
+"naam": "Ouwerkerk",
+"slug": "ouwerkerk",
+"prov": "Zeeland",
+"gem": "Schouwen-Duiveland",
+"net": "0111",
+"lat": 51.626,
+"lon": 3.9834,
+"n": 1,
+"wijken": [],
+"pc": [
+"4305"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nieuwerkerk",
+"Oosterland",
+"Stavenisse",
+"Zierikzee",
+"Dreischor",
+"Bruinisse"
+],
+"burenkm": {
+"Nieuwerkerk": 3,
+"Oosterland": 5,
+"Stavenisse": 5,
+"Zierikzee": 5,
+"Dreischor": 7,
+"Bruinisse": 9
+},
+"nabij": "Rotterdam",
+"km": 47
+},
+{
+"naam": "Nieuwerkerk",
+"slug": "nieuwerkerk",
+"prov": "Zeeland",
+"gem": "Schouwen-Duiveland",
+"net": "0111",
+"lat": 51.6496,
+"lon": 4.0005,
+"n": 1,
+"wijken": [],
+"pc": [
+"4306"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Oosterland",
+"Ouwerkerk",
+"Dreischor",
+"Zierikzee",
+"Bruinisse",
+"Stavenisse"
+],
+"burenkm": {
+"Oosterland": 3,
+"Ouwerkerk": 3,
+"Dreischor": 5,
+"Zierikzee": 6,
+"Bruinisse": 7,
+"Stavenisse": 7
+},
+"nabij": "Rotterdam",
+"km": 45
+},
+{
+"naam": "Oosterland",
+"slug": "oosterland",
+"prov": "Zeeland",
+"gem": "Schouwen-Duiveland",
+"net": "0111",
+"lat": 51.6501,
+"lon": 4.0375,
+"n": 1,
+"wijken": [],
+"pc": [
+"4307"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nieuwerkerk",
+"Bruinisse",
+"Ouwerkerk",
+"Dreischor",
+"Sint Annaland",
+"Stavenisse"
+],
+"burenkm": {
+"Nieuwerkerk": 3,
+"Bruinisse": 4,
+"Ouwerkerk": 5,
+"Dreischor": 6,
+"Sint Annaland": 7,
+"Stavenisse": 7
+},
+"nabij": "Rotterdam",
+"km": 43
+},
+{
+"naam": "Bruinisse",
+"slug": "bruinisse",
+"prov": "Zeeland",
+"gem": "Schouwen-Duiveland",
+"net": "0111",
+"lat": 51.6629,
+"lon": 4.0948,
+"n": 1,
+"wijken": [],
+"pc": [
+"4311"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Oosterland",
+"Herkingen",
+"Nieuwerkerk",
+"Sint Annaland",
+"Sint Philipsland",
+"Nieuwe-Tonge"
+],
+"burenkm": {
+"Oosterland": 4,
+"Herkingen": 5,
+"Nieuwerkerk": 7,
+"Sint Annaland": 7,
+"Sint Philipsland": 7,
+"Nieuwe-Tonge": 7
+},
+"nabij": "Rotterdam",
+"km": 39
+},
+{
+"naam": "Dreischor",
+"slug": "dreischor",
+"prov": "Zeeland",
+"gem": "Schouwen-Duiveland",
+"net": "0111",
+"lat": 51.6893,
+"lon": 3.9832,
+"n": 1,
+"wijken": [],
+"pc": [
+"4315"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Zonnemaire",
+"Nieuwerkerk",
+"Oosterland",
+"Zierikzee",
+"Brouwershaven",
+"Ouwerkerk"
+],
+"burenkm": {
+"Zonnemaire": 3,
+"Nieuwerkerk": 5,
+"Oosterland": 6,
+"Zierikzee": 6,
+"Brouwershaven": 6,
+"Ouwerkerk": 7
+},
+"nabij": "Rotterdam",
+"km": 43
+},
+{
+"naam": "Zonnemaire",
+"slug": "zonnemaire",
+"prov": "Zeeland",
+"gem": "Schouwen-Duiveland",
+"net": "0111",
+"lat": 51.7131,
+"lon": 3.9518,
+"n": 1,
+"wijken": [],
+"pc": [
+"4316"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Brouwershaven",
+"Dreischor",
+"Zierikzee",
+"Scharendijke",
+"Nieuwerkerk",
+"Oosterland"
+],
+"burenkm": {
+"Brouwershaven": 3,
+"Dreischor": 3,
+"Zierikzee": 7,
+"Scharendijke": 8,
+"Nieuwerkerk": 8,
+"Oosterland": 9
+},
+"nabij": "Delft",
+"km": 42
+},
+{
+"naam": "Brouwershaven",
+"slug": "brouwershaven",
+"prov": "Zeeland",
+"gem": "Schouwen-Duiveland",
+"net": "0111",
+"lat": 51.7254,
+"lon": 3.9122,
+"n": 1,
+"wijken": [],
+"pc": [
+"4318"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Zonnemaire",
+"Scharendijke",
+"Dreischor",
+"Zierikzee",
+"Ouddorp",
+"Renesse"
+],
+"burenkm": {
+"Zonnemaire": 3,
+"Scharendijke": 5,
+"Dreischor": 6,
+"Zierikzee": 9,
+"Ouddorp": 9,
+"Renesse": 10
+},
+"nabij": "Delft",
+"km": 43
+},
+{
+"naam": "Scharendijke",
+"slug": "scharendijke",
+"prov": "Zeeland",
+"gem": "Schouwen-Duiveland",
+"net": "0111",
+"lat": 51.7357,
+"lon": 3.8447,
+"n": 1,
+"wijken": [],
+"pc": [
+"4322"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Brouwershaven",
+"Renesse",
+"Zonnemaire",
+"Burgh-Haamstede",
+"Ouddorp",
+"Dreischor"
+],
+"burenkm": {
+"Brouwershaven": 5,
+"Renesse": 5,
+"Zonnemaire": 8,
+"Burgh-Haamstede": 8,
+"Ouddorp": 10,
+"Dreischor": 11
+},
+"nabij": "Delft",
+"km": 46
+},
+{
+"naam": "Burgh-Haamstede",
+"slug": "burgh-haamstede",
+"prov": "Zeeland",
+"gem": "Schouwen-Duiveland",
+"net": "0111",
+"lat": 51.6958,
+"lon": 3.7433,
+"n": 1,
+"wijken": [],
+"pc": [
+"4328"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Renesse",
+"Scharendijke",
+"Brouwershaven",
+"Wissenkerke",
+"Colijnsplaat",
+"Zierikzee"
+],
+"burenkm": {
+"Renesse": 4,
+"Scharendijke": 8,
+"Brouwershaven": 12,
+"Wissenkerke": 12,
+"Colijnsplaat": 13,
+"Zierikzee": 13
+},
+"nabij": "Delft",
+"km": 54
+},
+{
+"naam": "Sint Philipsland",
+"slug": "sint-philipsland",
+"prov": "Zeeland",
+"gem": "Tholen",
+"net": "0167",
+"lat": 51.6168,
+"lon": 4.168,
+"n": 1,
+"wijken": [],
+"pc": [
+"4675"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nieuw-Vossemeer",
+"Sint Annaland",
+"Oud-Vossemeer",
+"Bruinisse",
+"Poortvliet",
+"Oude-Tonge"
+],
+"burenkm": {
+"Nieuw-Vossemeer": 5,
+"Sint Annaland": 5,
+"Oud-Vossemeer": 6,
+"Bruinisse": 7,
+"Poortvliet": 8,
+"Oude-Tonge": 9
+},
+"nabij": "Rotterdam",
+"km": 40
+},
+{
+"naam": "Tholen",
+"slug": "tholen",
+"prov": "Zeeland",
+"gem": "Tholen",
+"net": "0166",
+"lat": 51.5333,
+"lon": 4.2162,
+"n": 1,
+"wijken": [],
+"pc": [
+"4691"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Halsteren",
+"Oud-Vossemeer",
+"Lepelstraat",
+"Poortvliet",
+"Nieuw-Vossemeer",
+"Bergen op Zoom"
+],
+"burenkm": {
+"Halsteren": 4,
+"Oud-Vossemeer": 4,
+"Lepelstraat": 5,
+"Poortvliet": 5,
+"Nieuw-Vossemeer": 6,
+"Bergen op Zoom": 8
+},
+"nabij": "Breda",
+"km": 38
+},
+{
+"naam": "Poortvliet",
+"slug": "poortvliet",
+"prov": "Zeeland",
+"gem": "Tholen",
+"net": "0166",
+"lat": 51.5447,
+"lon": 4.1434,
+"n": 1,
+"wijken": [],
+"pc": [
+"4693"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Scherpenisse",
+"Sint Maartensdijk",
+"Oud-Vossemeer",
+"Tholen",
+"Sint Annaland",
+"Nieuw-Vossemeer"
+],
+"burenkm": {
+"Scherpenisse": 3,
+"Sint Maartensdijk": 5,
+"Oud-Vossemeer": 5,
+"Tholen": 5,
+"Sint Annaland": 7,
+"Nieuw-Vossemeer": 7
+},
+"nabij": "Breda",
+"km": 43
+},
+{
+"naam": "Scherpenisse",
+"slug": "scherpenisse",
+"prov": "Zeeland",
+"gem": "Tholen",
+"net": "0166",
+"lat": 51.5463,
+"lon": 4.104,
+"n": 1,
+"wijken": [],
+"pc": [
+"4694"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Sint Maartensdijk",
+"Poortvliet",
+"Sint Annaland",
+"Oud-Vossemeer",
+"Yerseke",
+"Stavenisse"
+],
+"burenkm": {
+"Sint Maartensdijk": 2,
+"Poortvliet": 3,
+"Sint Annaland": 6,
+"Oud-Vossemeer": 7,
+"Yerseke": 7,
+"Stavenisse": 8
+},
+"nabij": "Breda",
+"km": 46
+},
+{
+"naam": "Sint Maartensdijk",
+"slug": "sint-maartensdijk",
+"prov": "Zeeland",
+"gem": "Tholen",
+"net": "0166",
+"lat": 51.5491,
+"lon": 4.0767,
+"n": 1,
+"wijken": [],
+"pc": [
+"4695"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Scherpenisse",
+"Poortvliet",
+"Sint Annaland",
+"Stavenisse",
+"Yerseke",
+"Wemeldinge"
+],
+"burenkm": {
+"Scherpenisse": 2,
+"Poortvliet": 5,
+"Sint Annaland": 6,
+"Stavenisse": 6,
+"Yerseke": 7,
+"Wemeldinge": 7
+},
+"nabij": "Breda",
+"km": 48
+},
+{
+"naam": "Stavenisse",
+"slug": "stavenisse",
+"prov": "Zeeland",
+"gem": "Tholen",
+"net": "0166",
+"lat": 51.5861,
+"lon": 4.0122,
+"n": 1,
+"wijken": [],
+"pc": [
+"4696"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Ouwerkerk",
+"Sint Maartensdijk",
+"Sint Annaland",
+"Nieuwerkerk",
+"Oosterland",
+"Scherpenisse"
+],
+"burenkm": {
+"Ouwerkerk": 5,
+"Sint Maartensdijk": 6,
+"Sint Annaland": 6,
+"Nieuwerkerk": 7,
+"Oosterland": 7,
+"Scherpenisse": 8
+},
+"nabij": "Rotterdam",
+"km": 49
+},
+{
+"naam": "Sint Annaland",
+"slug": "sint-annaland",
+"prov": "Zeeland",
+"gem": "Tholen",
+"net": "0166",
+"lat": 51.5999,
+"lon": 4.1033,
+"n": 1,
+"wijken": [],
+"pc": [
+"4697"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Sint Philipsland",
+"Sint Maartensdijk",
+"Scherpenisse",
+"Stavenisse",
+"Poortvliet",
+"Bruinisse"
+],
+"burenkm": {
+"Sint Philipsland": 5,
+"Sint Maartensdijk": 6,
+"Scherpenisse": 6,
+"Stavenisse": 6,
+"Poortvliet": 7,
+"Bruinisse": 7
+},
+"nabij": "Rotterdam",
+"km": 44
+},
+{
+"naam": "Oud-Vossemeer",
+"slug": "oud-vossemeer",
+"prov": "Zeeland",
+"gem": "Tholen",
+"net": "0166",
+"lat": 51.5706,
+"lon": 4.1981,
+"n": 1,
+"wijken": [],
+"pc": [
+"4698"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nieuw-Vossemeer",
+"Tholen",
+"Poortvliet",
+"Sint Philipsland",
+"Lepelstraat",
+"Halsteren"
+],
+"burenkm": {
+"Nieuw-Vossemeer": 3,
+"Tholen": 4,
+"Poortvliet": 5,
+"Sint Philipsland": 6,
+"Lepelstraat": 6,
+"Halsteren": 7
+},
+"nabij": "Breda",
+"km": 39
+},
+{
+"naam": "Breskens",
+"slug": "breskens",
+"prov": "Zeeland",
+"gem": "Sluis",
+"net": "0117",
+"lat": 51.3945,
+"lon": 3.5559,
+"n": 1,
+"wijken": [],
+"pc": [
+"4511"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Groede",
+"Schoondijke",
+"Nieuwvliet",
+"Vlissingen",
+"Hoofdplaat",
+"Oostburg"
+],
+"burenkm": {
+"Groede": 4,
+"Schoondijke": 5,
+"Nieuwvliet": 6,
+"Vlissingen": 7,
+"Hoofdplaat": 8,
+"Oostburg": 9
+},
+"nabij": "Breda",
+"km": 86
+},
+{
+"naam": "Groede",
+"slug": "groede",
+"prov": "Zeeland",
+"gem": "Sluis",
+"net": "0117",
+"lat": 51.3788,
+"lon": 3.5066,
+"n": 1,
+"wijken": [],
+"pc": [
+"4503"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Nieuwvliet",
+"Breskens",
+"Schoondijke",
+"Oostburg",
+"Cadzand",
+"Retranchement"
+],
+"burenkm": {
+"Nieuwvliet": 2,
+"Breskens": 4,
+"Schoondijke": 4,
+"Oostburg": 6,
+"Cadzand": 7,
+"Retranchement": 9
+},
+"nabij": "Breda",
+"km": 90
+},
+{
+"naam": "Nieuwvliet",
+"slug": "nieuwvliet",
+"prov": "Zeeland",
+"gem": "Sluis",
+"net": "0117",
+"lat": 51.3719,
+"lon": 3.4733,
+"n": 1,
+"wijken": [],
+"pc": [
+"4504"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Groede",
+"Cadzand",
+"Oostburg",
+"Schoondijke",
+"Breskens",
+"Retranchement"
+],
+"burenkm": {
+"Groede": 2,
+"Cadzand": 5,
+"Oostburg": 5,
+"Schoondijke": 6,
+"Breskens": 6,
+"Retranchement": 7
+},
+"nabij": "Rotterdam",
+"km": 93
+},
+{
+"naam": "Cadzand",
+"slug": "cadzand",
+"prov": "Zeeland",
+"gem": "Sluis",
+"net": "0117",
+"lat": 51.3692,
+"lon": 3.4078,
+"n": 1,
+"wijken": [],
+"pc": [
+"4506"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Retranchement",
+"Nieuwvliet",
+"Sluis",
+"Groede",
+"Oostburg",
+"Schoondijke"
+],
+"burenkm": {
+"Retranchement": 3,
+"Nieuwvliet": 5,
+"Sluis": 7,
+"Groede": 7,
+"Oostburg": 7,
+"Schoondijke": 10
+},
+"nabij": "Delft",
+"km": 96
+},
+{
+"naam": "Retranchement",
+"slug": "retranchement",
+"prov": "Zeeland",
+"gem": "Sluis",
+"net": "0117",
+"lat": 51.3481,
+"lon": 3.3853,
+"n": 1,
+"wijken": [],
+"pc": [
+"4525"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Cadzand",
+"Sluis",
+"Nieuwvliet",
+"Oostburg",
+"Groede",
+"Aardenburg"
+],
+"burenkm": {
+"Cadzand": 3,
+"Sluis": 4,
+"Nieuwvliet": 7,
+"Oostburg": 8,
+"Groede": 9,
+"Aardenburg": 9
+},
+"nabij": "Delft",
+"km": 99
+},
+{
+"naam": "Sluis",
+"slug": "sluis",
+"prov": "Zeeland",
+"gem": "Sluis",
+"net": "0117",
+"lat": 51.3087,
+"lon": 3.3879,
+"n": 1,
+"wijken": [],
+"pc": [
+"4524"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Retranchement",
+"Aardenburg",
+"Cadzand",
+"Oostburg",
+"Nieuwvliet",
+"Groede"
+],
+"burenkm": {
+"Retranchement": 4,
+"Aardenburg": 6,
+"Cadzand": 7,
+"Oostburg": 7,
+"Nieuwvliet": 9,
+"Groede": 11
+},
+"nabij": "Breda",
+"km": 100
+},
+{
+"naam": "Aardenburg",
+"slug": "aardenburg",
+"prov": "Zeeland",
+"gem": "Sluis",
+"net": "0117",
+"lat": 51.2743,
+"lon": 3.4453,
+"n": 1,
+"wijken": [],
+"pc": [
+"4527"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Sluis",
+"Oostburg",
+"Retranchement",
+"Cadzand",
+"Nieuwvliet",
+"Schoondijke"
+],
+"burenkm": {
+"Sluis": 6,
+"Oostburg": 7,
+"Retranchement": 9,
+"Cadzand": 11,
+"Nieuwvliet": 11,
+"Schoondijke": 12
+},
+"nabij": "Breda",
+"km": 98
+},
+{
+"naam": "Schoondijke",
+"slug": "schoondijke",
+"prov": "Zeeland",
+"gem": "Sluis",
+"net": "0117",
+"lat": 51.354,
+"lon": 3.5557,
+"n": 1,
+"wijken": [],
+"pc": [
+"4507"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Groede",
+"Breskens",
+"Oostburg",
+"IJzendijke",
+"Nieuwvliet",
+"Hoofdplaat"
+],
+"burenkm": {
+"Groede": 4,
+"Breskens": 5,
+"Oostburg": 5,
+"IJzendijke": 6,
+"Nieuwvliet": 6,
+"Hoofdplaat": 8
+},
+"nabij": "Breda",
+"km": 88
+},
+{
+"naam": "Hoofdplaat",
+"slug": "hoofdplaat",
+"prov": "Zeeland",
+"gem": "Sluis",
+"net": "0117",
+"lat": 51.3698,
+"lon": 3.6616,
+"n": 1,
+"wijken": [],
+"pc": [
+"4513"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Biervliet",
+"IJzendijke",
+"Schoondijke",
+"Breskens",
+"Borssele",
+"Hoek"
+],
+"burenkm": {
+"Biervliet": 5,
+"IJzendijke": 6,
+"Schoondijke": 8,
+"Breskens": 8,
+"Borssele": 8,
+"Hoek": 10
+},
+"nabij": "Breda",
+"km": 80
+},
+{
+"naam": "IJzendijke",
+"slug": "ijzendijke",
+"prov": "Zeeland",
+"gem": "Sluis",
+"net": "0117",
+"lat": 51.3217,
+"lon": 3.6168,
+"n": 1,
+"wijken": [],
+"pc": [
+"4515"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Biervliet",
+"Schoondijke",
+"Hoofdplaat",
+"Oostburg",
+"Breskens",
+"Groede"
+],
+"burenkm": {
+"Biervliet": 3,
+"Schoondijke": 6,
+"Hoofdplaat": 6,
+"Oostburg": 9,
+"Breskens": 9,
+"Groede": 10
+},
+"nabij": "Breda",
+"km": 85
+},
+{
+"naam": "Biervliet",
+"slug": "biervliet",
+"prov": "Zeeland",
+"gem": "Terneuzen",
+"net": "0115",
+"lat": 51.3279,
+"lon": 3.6651,
+"n": 2,
+"wijken": [],
+"pc": [
+"4521",
+"4522"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"IJzendijke",
+"Hoofdplaat",
+"Schoondijke",
+"Philippine",
+"Hoek",
+"Breskens"
+],
+"burenkm": {
+"IJzendijke": 3,
+"Hoofdplaat": 5,
+"Schoondijke": 8,
+"Philippine": 8,
+"Hoek": 8,
+"Breskens": 11
+},
+"nabij": "Breda",
+"km": 82
+},
+{
+"naam": "Sluiskil",
+"slug": "sluiskil",
+"prov": "Zeeland",
+"gem": "Terneuzen",
+"net": "0115",
+"lat": 51.2777,
+"lon": 3.8367,
+"n": 1,
+"wijken": [],
+"pc": [
+"4541"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Westdorpe",
+"Terneuzen",
+"Axel",
+"Hoek",
+"Philippine",
+"Sas van Gent"
+],
+"burenkm": {
+"Westdorpe": 5,
+"Terneuzen": 5,
+"Axel": 5,
+"Hoek": 5,
+"Philippine": 5,
+"Sas van Gent": 6
+},
+"nabij": "Breda",
+"km": 73
+},
+{
+"naam": "Hoek",
+"slug": "hoek",
+"prov": "Zeeland",
+"gem": "Terneuzen",
+"net": "0115",
+"lat": 51.3117,
+"lon": 3.7807,
+"n": 1,
+"wijken": [],
+"pc": [
+"4542"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Philippine",
+"Terneuzen",
+"Sluiskil",
+"Biervliet",
+"Ellewoutsdijk",
+"Zaamslag"
+],
+"burenkm": {
+"Philippine": 4,
+"Terneuzen": 5,
+"Sluiskil": 5,
+"Biervliet": 8,
+"Ellewoutsdijk": 9,
+"Zaamslag": 9
+},
+"nabij": "Breda",
+"km": 75
+},
+{
+"naam": "Zaamslag",
+"slug": "zaamslag",
+"prov": "Zeeland",
+"gem": "Terneuzen",
+"net": "0115",
+"lat": 51.3127,
+"lon": 3.9117,
+"n": 1,
+"wijken": [],
+"pc": [
+"4543"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Terneuzen",
+"Vogelwaarde",
+"Axel",
+"Sluiskil",
+"Hoek",
+"Kloosterzande"
+],
+"burenkm": {
+"Terneuzen": 5,
+"Vogelwaarde": 5,
+"Axel": 5,
+"Sluiskil": 7,
+"Hoek": 9,
+"Kloosterzande": 9
+},
+"nabij": "Breda",
+"km": 67
+},
+{
+"naam": "Sas van Gent",
+"slug": "sas-van-gent",
+"prov": "Zeeland",
+"gem": "Terneuzen",
+"net": "0115",
+"lat": 51.2277,
+"lon": 3.8,
+"n": 1,
+"wijken": [],
+"pc": [
+"4551"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Westdorpe",
+"Sluiskil",
+"Philippine",
+"Axel",
+"Hoek",
+"Terneuzen"
+],
+"burenkm": {
+"Westdorpe": 2,
+"Sluiskil": 6,
+"Philippine": 7,
+"Axel": 9,
+"Hoek": 9,
+"Terneuzen": 11
+},
+"nabij": "Breda",
+"km": 78
+},
+{
+"naam": "Philippine",
+"slug": "philippine",
+"prov": "Zeeland",
+"gem": "Terneuzen",
+"net": "0115",
+"lat": 51.2827,
+"lon": 3.7587,
+"n": 1,
+"wijken": [],
+"pc": [
+"4553"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Hoek",
+"Sluiskil",
+"Sas van Gent",
+"Westdorpe",
+"Terneuzen",
+"Biervliet"
+],
+"burenkm": {
+"Hoek": 4,
+"Sluiskil": 5,
+"Sas van Gent": 7,
+"Westdorpe": 7,
+"Terneuzen": 7,
+"Biervliet": 8
+},
+"nabij": "Breda",
+"km": 78
+},
+{
+"naam": "Westdorpe",
+"slug": "westdorpe",
+"prov": "Zeeland",
+"gem": "Terneuzen",
+"net": "0115",
+"lat": 51.2335,
+"lon": 3.8303,
+"n": 1,
+"wijken": [],
+"pc": [
+"4554"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Sas van Gent",
+"Sluiskil",
+"Axel",
+"Philippine",
+"Hoek",
+"Koewacht"
+],
+"burenkm": {
+"Sas van Gent": 2,
+"Sluiskil": 5,
+"Axel": 7,
+"Philippine": 7,
+"Hoek": 9,
+"Koewacht": 10
+},
+"nabij": "Breda",
+"km": 76
+},
+{
+"naam": "Axel",
+"slug": "axel",
+"prov": "Zeeland",
+"gem": "Terneuzen",
+"net": "0115",
+"lat": 51.2669,
+"lon": 3.9094,
+"n": 1,
+"wijken": [],
+"pc": [
+"4571"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Zaamslag",
+"Sluiskil",
+"Koewacht",
+"Westdorpe",
+"Terneuzen",
+"Vogelwaarde"
+],
+"burenkm": {
+"Zaamslag": 5,
+"Sluiskil": 5,
+"Koewacht": 6,
+"Westdorpe": 7,
+"Terneuzen": 8,
+"Vogelwaarde": 8
+},
+"nabij": "Breda",
+"km": 69
+},
+{
+"naam": "Koewacht",
+"slug": "koewacht",
+"prov": "Zeeland",
+"gem": "Terneuzen",
+"net": "0114",
+"lat": 51.2294,
+"lon": 3.9681,
+"n": 1,
+"wijken": [],
+"pc": [
+"4576"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Axel",
+"Sint Jansteen",
+"Hulst",
+"Clinge",
+"Westdorpe",
+"Zaamslag"
+],
+"burenkm": {
+"Axel": 6,
+"Sint Jansteen": 7,
+"Hulst": 8,
+"Clinge": 10,
+"Westdorpe": 10,
+"Zaamslag": 10
+},
+"nabij": "Breda",
+"km": 68
+},
+{
+"naam": "Sint Jansteen",
+"slug": "sint-jansteen",
+"prov": "Zeeland",
+"gem": "Hulst",
+"net": "0114",
+"lat": 51.2632,
+"lon": 4.0487,
+"n": 1,
+"wijken": [],
+"pc": [
+"4564"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Hulst",
+"Clinge",
+"Koewacht",
+"Graauw",
+"Vogelwaarde",
+"Axel"
+],
+"burenkm": {
+"Hulst": 2,
+"Clinge": 3,
+"Koewacht": 7,
+"Graauw": 8,
+"Vogelwaarde": 8,
+"Axel": 10
+},
+"nabij": "Breda",
+"km": 61
+},
+{
+"naam": "Clinge",
+"slug": "clinge",
+"prov": "Zeeland",
+"gem": "Hulst",
+"net": "0114",
+"lat": 51.2694,
+"lon": 4.0888,
+"n": 1,
+"wijken": [],
+"pc": [
+"4567"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Sint Jansteen",
+"Hulst",
+"Graauw",
+"Koewacht",
+"Vogelwaarde",
+"Kloosterzande"
+],
+"burenkm": {
+"Sint Jansteen": 3,
+"Hulst": 3,
+"Graauw": 7,
+"Koewacht": 10,
+"Vogelwaarde": 10,
+"Kloosterzande": 12
+},
+"nabij": "Breda",
+"km": 59
+},
+{
+"naam": "Graauw",
+"slug": "graauw",
+"prov": "Zeeland",
+"gem": "Hulst",
+"net": "0114",
+"lat": 51.3302,
+"lon": 4.1047,
+"n": 1,
+"wijken": [],
+"pc": [
+"4569"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Clinge",
+"Hulst",
+"Kloosterzande",
+"Sint Jansteen",
+"Vogelwaarde",
+"Rilland"
+],
+"burenkm": {
+"Clinge": 7,
+"Hulst": 7,
+"Kloosterzande": 8,
+"Sint Jansteen": 8,
+"Vogelwaarde": 9,
+"Rilland": 11
+},
+"nabij": "Breda",
+"km": 54
+},
+{
+"naam": "Vogelwaarde",
+"slug": "vogelwaarde",
+"prov": "Zeeland",
+"gem": "Hulst",
+"net": "0114",
+"lat": 51.3247,
+"lon": 3.9776,
+"n": 1,
+"wijken": [],
+"pc": [
+"4581"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Zaamslag",
+"Kloosterzande",
+"Hulst",
+"Axel",
+"Sint Jansteen",
+"Graauw"
+],
+"burenkm": {
+"Zaamslag": 5,
+"Kloosterzande": 6,
+"Hulst": 7,
+"Axel": 8,
+"Sint Jansteen": 8,
+"Graauw": 9
+},
+"nabij": "Breda",
+"km": 62
+},
+{
+"naam": "Kloosterzande",
+"slug": "kloosterzande",
+"prov": "Zeeland",
+"gem": "Hulst",
+"net": "0114",
+"lat": 51.3693,
+"lon": 4.0132,
+"n": 1,
+"wijken": [],
+"pc": [
+"4587"
+],
+"dorpen": [],
+"zin": "",
+"buren": [
+"Vogelwaarde",
+"Graauw",
+"Hansweert",
+"Kruiningen",
+"Hoedekenskerke",
+"Zaamslag"
+],
+"burenkm": {
+"Vogelwaarde": 6,
+"Graauw": 8,
+"Hansweert": 9,
+"Kruiningen": 9,
+"Hoedekenskerke": 9,
+"Zaamslag": 9
+},
+"nabij": "Breda",
+"km": 58
 }
 ]
