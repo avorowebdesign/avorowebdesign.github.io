@@ -24,6 +24,7 @@ PV = {p['naam']: p for p in PROV}
 # plaatsen: gemaakt door maak_plaatsen.py (4pp + CBS 2023), grootste eerst
 PL = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'plaatsen.json'), encoding='utf-8'))
 PL += json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'dorpen.json'), encoding='utf-8'))
+for _p in PL: _p['net'] = {'03425': '0342', '0075': '0597'}.get(_p['net'], _p['net'])   # twee fouten in het bronbestand
 PL.sort(key=lambda p: -p['n'])
 from wijken import WIJKEN, SOORT
 from wijken2 import W2
@@ -59,7 +60,8 @@ CSS = open(os.path.join(os.path.dirname(__file__), 'basis.css')).read() + open(o
 import re
 CSS = re.sub(r'/\*.*?\*/', '', CSS, flags=re.S)
 CSS = '\n'.join(l.strip() for l in CSS.splitlines() if l.strip() and 'avoro' not in l)
-TEL = '0XX XXX XX XX'
+from nummers import NUMMERS, HOOFD, nummer, tellink
+TEL = HOOFD
 E = html.escape
 D = {d['slug']: d for d in DIENSTEN}
 S = {s[1]: s for s in STEDEN}
@@ -106,7 +108,7 @@ def routeer(t):
     t = t.replace('src="app.js"', f'src="{ROOT}app.js"')
     return t
 
-ORG = {"@type": "Plumber", "@id": BASIS + "#bedrijf", "name": "Ravenberg Loodgieters", "url": BASIS,
+ORG = {"@type": "Plumber", "@id": BASIS + "#bedrijf", "name": "Ravenberg Loodgieters", "url": BASIS, "telephone": "+31" + HOOFD.replace(" ", "")[1:],
        "logo": BASIS + "media/logo.png", "image": BASIS + "media/team-1400.webp",
        "description": "Loodgieter voor lekkage, verstopping, riolering, cv-ketel, kranen en sanitair en lekdetectie. Dag en nacht bereikbaar.",
        "areaServed": [{"@type": "AdministrativeArea", "name": p} for p in PROVINCIES],
@@ -175,7 +177,7 @@ def slot(titel='Water waar het niet hoort?', tel=TEL):
 </div></section>
 '''
 
-CONCEPTREGEL = '' if LIVE else "<br>Concept door AVORO. Telefoonnummers en foto's zijn voorbeelden."
+CONCEPTREGEL = '' if LIVE else "<br>Concept door AVORO. Foto's zijn voorbeelden."
 PIL = ''   # conceptpil weggehaald op verzoek (9 dec)
 def voet():
     d = ''.join(f'<li><a href="{x["slug"]}.html">{x["naam"]}</a></li>' for x in DIENSTEN)
@@ -258,6 +260,11 @@ def schrijf(naam, inhoud):
     # in de gemeente Amsterdam beheert Waternet het riool; meldingen gaan daarheen
     for _a, _b in (('meldt u dat bij de gemeente Amsterdam', 'meldt u dat bij Waternet, dat in Amsterdam het riool beheert'), ('Het riool onder de straat is van de gemeente Amsterdam', 'Het riool onder de straat wordt in Amsterdam beheerd door Waternet'), ('daarna de gemeente Amsterdam', 'daarna Waternet, dat in Amsterdam het riool beheert'), ('<dd>Gemeente Amsterdam</dd>', '<dd>Waternet</dd>')): inhoud = inhoud.replace(_a, _b)
     if LIVE and 'avoro' in inhoud.lower(): raise SystemExit('AVORO staat nog in ' + naam)
+    # telefoonnummer van deze pagina: het lokale nummer uit de paginakop, anders het hoofdnummer
+    _m = re.search(r'Bel <span class="nr leeg">([^<]+)</span></a><a class="knop knop-lijn" href="contact.html">Offerte aanvragen', inhoud)
+    _nr = _m.group(1) if _m else HOOFD
+    inhoud = re.sub(r'<span class="nr leeg">[^<]*</span>', f'<span class="nr">{_nr}</span>', inhoud)
+    inhoud = inhoud.replace('<span class="leeg">' + _nr + '</span>', f'<a href="{tellink(_nr)}">{_nr}</a>').replace('href="#bellen"', f'href="{tellink(_nr)}"')
     pad = os.path.join(UIT, ROUTES[naam], 'index.html')
     os.makedirs(os.path.dirname(pad), exist_ok=True)
     open(pad, 'w', encoding='utf-8').write(routeer(inhoud))
@@ -446,7 +453,7 @@ def plaatszinnen(p):
 def stad(s):
     naam, slug, prov, net, wijken, buren, zin = s
     p = PX[slug]; gem = p['gem']; wb = waterbedrijf(p)
-    tel = f'{net} XXX XX XX'
+    tel = nummer(net)
     items = [('Home', 'index.html'), ('Werkgebied', 'werkgebied.html'), (prov, provlink(prov)), (naam, stadlink(slug))]
     langste = max(len(w) for w in re.split(r'[ -]', naam)); lang = 'xl' if langste >= 15 else 'lang' if langste >= 12 else ''
     def slugvan(b):
@@ -595,7 +602,7 @@ def wijk(slug, w):
     rang = [x[0] for x in WIJKEN[slug] if x[1] == soort].index(wn)
     start = (zlib.crc32(slug.encode()) + 3 * rang) % len(alle)
     punten = [alle[(start + i) % len(alle)] for i in range(3)]   # binnen één stad schuift elke wijk drie punten op
-    tel = f'{p["net"]} XXX XX XX'
+    tel = nummer(p['net'])
     langste = max(len(x) for x in re.split(r'[ -]', vol)); lang = 'xl' if langste >= 15 or len(vol) > 30 else 'lang' if langste >= 12 or len(vol) > 22 else ''
     bu = ''.join(f'<span>{E(b)}</span>' for b in buurten)
     pt = ''.join(f'<h3>{E(k)}</h3><p>{E(v)}</p>' for k, v in punten)
@@ -650,7 +657,7 @@ def dienststad(d, slug):
     intro = [x['intro'], INTRO2[d['slug']]][(i + j) % 2]
     key = dslink(d['slug'], slug); h1 = F(x['h1'])
     items = [('Home', 'index.html'), ('Diensten', 'diensten.html'), (d['naam'], d['slug'] + '.html'), (s, key)]
-    tel = f'{p["net"]} XXX XX XX'
+    tel = nummer(p['net'])
     eigen = f'<p>{E(EIGEN[(d["slug"], slug)])}</p>' if (d['slug'], slug) in EIGEN else ''
     groepen = {}
     for w in WIJKEN[slug]: groepen.setdefault(w[1], []).append(w)
