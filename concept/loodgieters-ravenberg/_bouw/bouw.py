@@ -118,6 +118,9 @@ ORG = {"@type": "Plumber", "@id": BASIS + "#bedrijf", "name": "Ravenberg Loodgie
        "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Diensten", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": d['naam'], "url": BASIS + d['slug'] + '.html'}} for d in DIENSTEN]}}
 SITE = {"@type": "WebSite", "@id": BASIS + "#site", "name": "Ravenberg Loodgieters", "url": BASIS, "inLanguage": "nl-NL", "publisher": {"@id": BASIS + "#bedrijf"}}
 
+def kanaal(tel):
+    return {"@type": "ServiceChannel", "servicePhone": {"@type": "ContactPoint", "telephone": "+31" + tel.replace(" ", "")[1:], "contactType": "customer service", "areaServed": "NL", "availableLanguage": "nl"}}
+
 def kruimel_schema(items):
     return {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": BASIS + u} for i, (n, u) in enumerate(items)]}
 
@@ -476,7 +479,9 @@ def stad(s):
     if wb: feiten.append(('Drinkwater', wb))
     fl = ''.join(f'<div><dt>{k}</dt><dd>{v}</dd></div>' for k, v in feiten)
     srv = {"@type": "Service", "@id": BASIS + stadlink(slug) + '#dienst', "name": f"Loodgieter {naam}", "serviceType": "Loodgieter", "provider": {"@id": BASIS + "#bedrijf"},
-           "areaServed": {"@type": "City", "name": naam, "containedInPlace": {"@type": "AdministrativeArea", "name": prov}}, "url": BASIS + stadlink(slug)}
+           "areaServed": {"@type": "City", "name": naam, "geo": {"@type": "GeoCoordinates", "latitude": p['lat'], "longitude": p['lon']}, "containedInPlace": {"@type": "AdministrativeArea", "name": prov}},
+           "availableChannel": kanaal(tel), "url": BASIS + stadlink(slug)}
+    if naam in PL2: srv["description"] = PL2[naam]
     foto = '29226620'
     sdiep = ''
     if slug in STADDIEP:
@@ -484,7 +489,7 @@ def stad(s):
         sdiep = f'<section class="sectie"><div class="wrap twee"><div class="kopblok"><h2 class="kap">Leidingen en ondergrond in {naam}</h2><p>{E(z)}</p></div><div class="tekst">' + ''.join(f'<h3>{E(h)}</h3><p>{E(x)}</p>' for h, x in delen) + '</div></div></section>\n'
     eigen = (f'<p>{E(PL2[naam])}</p>' if naam in PL2 else '') + (f'<p>{E(zin)}</p>' if zin else '') + (f'<p>{E(plaatszinnen(p))}</p>' if plaatszinnen(p) else '')
     wijkblok = (f'<div class="kopblok"><h2 class="kap">Wijken in {naam}</h2></div><div class="chips">{wk}</div>' if wk else '') + (f'<div class="kopblok"{" style=margin-top:28px" if wk else ""}><h2 class="kap">Dorpen bij {naam}</h2></div><div class="chips">{dp}</div>' if dp else '')
-    return head(stadlink(slug), f'Loodgieter {naam}, dag en nacht bereikbaar | Ravenberg', f'Loodgieter nodig in {naam}? Ravenberg helpt bij lekkage, verstopping en cv-storingen. Dag en nacht bereikbaar, u hoort vooraf de prijs.',
+    return head(stadlink(slug), f'Loodgieter {naam}, dag en nacht bereikbaar | Ravenberg', (lambda _d: _d + f' Bel {tel}.' if len(_d) + len(tel) + 6 <= 160 else _d)(f'Loodgieter nodig in {naam}? Ravenberg helpt bij lekkage, verstopping en cv-storingen. Dag en nacht bereikbaar, u hoort vooraf de prijs.'),
                 [srv, kruimel_schema(items), faq_schema(vr)], fotosrc(foto, True)) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, f'Loodgieter <span class="{lang}" style="display:block">{naam}</span>', [f'Lekkage, verstopping of een cv-storing in {naam}? Bel het lokale nummer. Onze loodgieters komen dag en nacht, en u hoort vooraf wat het kost.', f'Een lek, een verstopte afvoer of geen warm water in {naam}? We zijn dag en nacht bereikbaar op het lokale nummer. De prijs hoort u vooraf.', f'Heeft u in {naam} een loodgieter nodig? Bel ons, ook in de avond en het weekend. U weet vooraf wat het kost.'][kies(p, 3) - 2], foto, f'Loodgieter monteert een leiding in een woning in {naam}', f'Foto: loodgieter in {naam}', tel) + f'''
 <section class="sectie sectie-wit"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">Uw loodgieter in {naam}</h2></div>
@@ -616,7 +621,7 @@ def wijk(slug, w):
     if wb: feiten.append(('Drinkwater', wb))
     fl = ''.join(f'<div><dt>{k}</dt><dd>{v}</dd></div>' for k, v in feiten)
     srv = {"@type": "Service", "@id": BASIS + key + '#dienst', "name": f"Loodgieter {vol}", "serviceType": "Loodgieter", "provider": {"@id": BASIS + "#bedrijf"},
-           "areaServed": {"@type": "Place", "name": vol, "containedInPlace": {"@type": "City", "name": stadn}}, "url": BASIS + key}
+           "areaServed": {"@type": "Place", "name": vol, "containedInPlace": {"@type": "City", "name": stadn}}, "availableChannel": kanaal(tel), "url": BASIS + key}
     foto = '29226620'
     return head(key, f'Loodgieter {vol} | Ravenberg', f'Loodgieter nodig in {vol}? Ravenberg helpt bij lekkage, verstopping en cv-storingen. Dag en nacht, prijs vooraf.',
                 [srv, kruimel_schema(items), faq_schema(vr)], fotosrc(foto, True)) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, f'Loodgieter <span class="{lang}" style="display:block">{vol}</span>', zin, foto, f'Loodgieter aan het werk in {vol}', f'Foto: loodgieter in {wn}', tel) + f'''
@@ -672,7 +677,7 @@ def dienststad(d, slug):
     steden = ''.join(f'<a href="{dslink(d["slug"], o)}">{DS[d["slug"]]["h1"].format(s=PX[o]["naam"], g="")}</a>' for o in WIJKEN if o != slug)
     bl = [b for b in BLOGS if b['dienst'] == d['slug']][:3] or [b for b in BLOGS if b['slug'] in ('hoofdkraan-vinden', 'waterschade-verzekering')]
     bll = ''.join(f'<li><a href="{bloglink(b["slug"])}">{E(b["titel"])}</a></li>' for b in bl)
-    srv = {"@type": "Service", "@id": BASIS + key + '#dienst', "name": h1, "serviceType": d['naam'], "provider": {"@id": BASIS + "#bedrijf"}, "areaServed": {"@type": "City", "name": s}, "url": BASIS + key}
+    srv = {"@type": "Service", "@id": BASIS + key + '#dienst', "name": h1, "serviceType": d['naam'], "provider": {"@id": BASIS + "#bedrijf"}, "areaServed": {"@type": "City", "name": s}, "availableChannel": kanaal(tel), "url": BASIS + key}
     langste = max(len(w) for w in re.split(r'[ -]', h1)); lang = 'xl' if langste >= 12 or len(h1) > 24 else 'lang'
     return head(key, F(x['titel']) + ' | Ravenberg', F(x['meta']), [srv, kruimel_schema(items), faq_schema(vr)], fotosrc(d['foto'], True)) + kop('diensten') + '<main id="inhoud">' + pkop(items, f'<span class="{lang}">{h1}</span>', F(intro), d['foto'], d['alt'], f'Foto: {d["naam"].lower()}', tel) + f'''
 <section class="sectie sectie-wit"><div class="wrap twee">
@@ -1049,6 +1054,14 @@ json.dump(sorted(GESCHREVEN), open(os.path.join(os.path.dirname(os.path.abspath(
 # sitemap.xml met alle pagina's; robots.txt alleen op het echte domein (daar staat de site in de hoofdmap)
 with open(os.path.join(UIT, 'sitemap.xml'), 'w', encoding='utf-8') as _f:
     _f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{BASIS}{_p}</loc><lastmod>{VANDAAG}</lastmod></url>\n' for _p in sorted(GESCHREVEN)) + '</urlset>\n')
+_ll = ['# Ravenberg Loodgieters', '', '> Loodgietersbedrijf, opgericht in 1987. Werkt door heel Nederland voor particulieren en bedrijven. Dag en nacht bereikbaar, ook in het weekend.', '',
+       '## Feiten', '- Opgericht: 1987', '- Bereikbaar: 24 uur per dag, 7 dagen per week', '- Aanrijtijd: gemiddeld binnen 25 minuten op locatie, afhankelijk van drukte en afstand', '- De prijs hoort de klant voordat het werk begint',
+       '- Garantie: tot 6 maanden, afhankelijk van het werk', '- Betalen: direct na het werk, met pin, overboeking, Tikkie of contant', f'- Telefoon algemeen: {HOOFD}', '- Elke plaatspagina vermeldt een eigen lokaal telefoonnummer',
+       f"- Werkgebied: {len(PL)} plaatsen in alle 12 provincies", '',
+       '## Tarieven (vanaf-prijzen, exclusief btw)', '- Voorrijkosten: 45 euro', '- Starttarief: vanaf 149 euro', '- Ontstoppen: vanaf 139 euro', '- Lekdetectie: vanaf 389 euro', '- Onderhoud cv-ketel: vanaf 115 euro', '- Toeslag avond: vanaf 75 euro', '- Toeslag weekend: vanaf 125 euro', '- Toeslag spoed: vanaf 75 euro', '',
+       '## Diensten'] + [f"- [{d['naam']}]({BASIS}{ROUTES[d['slug'] + '.html']}): {d['kort']}" for d in DIENSTEN] + ['', '## Werkgebied per provincie'] + [f"- [Loodgieter {p}]({BASIS}{ROUTES[provlink(p)]})" for p in PROVINCIES] + ['',
+       '## Meer', f"- [Tarieven]({BASIS}{ROUTES['kosten.html']})", f"- [Veelgestelde vragen]({BASIS}{ROUTES['vragen.html']})", f"- [Blog]({BASIS}{ROUTES['blog.html']})", f"- [Contact en offerte]({BASIS}{ROUTES['contact.html']})", f"- [Alle pagina's]({BASIS}{ROUTES['overzicht.html']})", '']
+open(os.path.join(UIT, 'llms.txt'), 'w', encoding='utf-8').write('\n'.join(_ll))
 if LIVE: open(os.path.join(UIT, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\n\nSitemap: {BASIS}sitemap.xml\n')
 # 404-pagina (wordt op het echte domein door de host getoond)
 _nv = head('index.html', 'Pagina niet gevonden | Ravenberg Loodgieters', 'Deze pagina bestaat niet of is verplaatst.', []) + kop('nv') + '<main id="inhoud">' + tkop([('Home', 'index.html'), ('Niet gevonden', 'index.html')], 'Niet gevonden', 'Deze pagina bestaat niet of is verplaatst. Hieronder vindt u snel wat u zoekt.') + f'''
