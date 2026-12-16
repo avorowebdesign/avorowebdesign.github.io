@@ -14,3 +14,5 @@ from gem_diep_ut import GEM_UT
 GEMDIEP.update(GEM_UT)
 from gem_diep_ov import GEM_OV
 GEMDIEP.update(GEM_OV)
+from gem_diep_nz import GEM_NZ
+GEMDIEP.update(GEM_NZ)
