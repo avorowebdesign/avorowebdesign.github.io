@@ -210,3 +210,7 @@ body:has(.artikel) .pkop h1{font-size:clamp(38px,9vw,68px)}
 .hero-tijd{margin-top:18px;display:grid;gap:2px;border-left:3px solid var(--oranje);padding-left:12px;color:var(--hero-ink)}
 .hero-tijd b{font:700 20px/1.2 var(--cond);text-transform:uppercase;letter-spacing:.02em}
 .hero-tijd span{font-size:14px;color:var(--hero-zacht)}
+
+/* hoofdmenu met negen punten: uitgeschreven vanaf 1440 px, daaronder het uitklapmenu */
+@media (min-width:1040px) and (max-width:1439px){.kop nav{display:none}.menuknop{display:grid!important}.mobmenu.open{display:block!important}.merk{margin-right:auto}}
+@media (min-width:1440px){.kop .wrap{max-width:1560px;gap:24px}.merk{flex:none}.kop-bel{flex:none;white-space:nowrap}.kop nav{gap:18px}.kop nav a,.nav-item>button{font-size:15px;white-space:nowrap}}
