@@ -33,6 +33,9 @@ from plaatsen3 import PL3
 from stad_diep import STADDIEP
 from stad_diep2 import PLAATSDIEP
 from gem_diep import GEMDIEP
+from wijken3a import W3A
+from wijken3b import W3B
+W3 = {**W3A, **W3B}
 STADDIEP = {**PLAATSDIEP, **STADDIEP}
 PL2.update(PL3)
 from dienststad import DS
@@ -632,7 +635,7 @@ def wijk(slug, w):
 <section class="sectie sectie-wit"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">Wat we in {wt} tegenkomen</h2><p>{kopje}. De bouwperiode bepaalt welke leidingen er liggen en wat er het vaakst stukgaat.</p></div>
 <div class="tekst"><p>{E(W2[slug][wn])}</p>{pt}
-<dl class="tarief feit">{fl}</dl></div>
+<dl class="tarief feit">{fl}</dl>{''.join(f'<h3>{E(h)}</h3><p>{E(x)}</p>' for h, x in W3.get(slug, {}).get(wn, []))}</div>
 </div></section>
 <section class="sectie"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">Buurten in {wt}</h2><p>We komen in alle buurten, dag en nacht.</p></div>
