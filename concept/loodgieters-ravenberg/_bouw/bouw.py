@@ -31,6 +31,8 @@ from wijken2 import W2
 from plaatsen2 import PL2
 from plaatsen3 import PL3
 from stad_diep import STADDIEP
+from stad_diep2 import PLAATSDIEP
+STADDIEP = {**PLAATSDIEP, **STADDIEP}
 PL2.update(PL3)
 from dienststad import DS
 from dienststad2 import P2, INTRO2, VR2
