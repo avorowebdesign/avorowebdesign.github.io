@@ -202,3 +202,11 @@ body:has(.artikel) .pkop h1{font-size:clamp(38px,9vw,68px)}
 
 /* smalle telefoons zonder eigen lettertype: grote woorden in de feitenbalk mogen krimpen */
 @media (max-width:359px){.feiten b{font-size:30px;overflow-wrap:anywhere}}
+
+/* home: langere kop, tweede alinea en aanrijtijd */
+.hero h1.hero-lang{font-size:clamp(32px,10.2vw,92px)}
+.hero-zin{max-width:38ch}
+.hero-zin2{margin-top:10px;font-size:17px}
+.hero-tijd{margin-top:18px;display:grid;gap:2px;border-left:3px solid var(--oranje);padding-left:12px;color:var(--hero-ink)}
+.hero-tijd b{font:700 20px/1.2 var(--cond);text-transform:uppercase;letter-spacing:.02em}
+.hero-tijd span{font-size:14px;color:var(--hero-zacht)}

@@ -278,7 +278,7 @@ def home():
     dl = ''.join(f'<a class="dienst" href="{d["slug"]}.html"><span class="fotovak" data-label="Foto: {d["naam"].lower()}"><img src="{E(fotosrc(d["foto"])[0])}" srcset="{E(fotosrc(d["foto"])[1])}" sizes="{fotosrc(d["foto"])[2]}" width="800" height="500" alt="{E(d["alt"])}" loading="lazy"></span><div><h3>{d["naam"]}</h3><p>{E(d["kort"])}</p><span class="meer">Meer over {d["naam"].lower()}{PIJL}</span></div></a>' for d in [D[s] for s in HOOFD])
     geb = ''.join(f'<div class="prov"><h3><a href="{provlink(p)}">{p}</a></h3><div class="steden">' + ''.join(f'<a href="{stadlink(s[1])}">{s[0]}</a>' for s in [s for s in STEDEN if s[2] == p][:14]) + f'<a href="{provlink(p)}">Alle plaatsen</a></div></div>' for p in PROVINCIES)
     opts = ''
-    vr = [('Hoe snel kan er iemand komen?', 'Bij spoed proberen we zo snel mogelijk langs te komen. Hoe snel precies hangt af van waar u woont en hoe druk het is. Dat hoort u meteen aan de telefoon.'),
+    vr = [('Hoe snel kan er iemand komen?', 'Gemiddeld zijn we binnen 25 minuten op locatie. Dat hangt af van de drukte en van de afstand. Aan de telefoon hoort u meteen hoe laat u ons kunt verwachten.'),
           ('Wat doe ik bij een lekkage?', 'Draai de hoofdkraan dicht, meestal bij de watermeter. Komt er water bij stopcontacten of lampen, zet dan die groep in de meterkast uit. Bel ons daarna.'),
           ('Weet ik vooraf wat het kost?', 'Ja. De loodgieter noemt de prijs voordat hij begint. Bij grotere klussen krijgt u een vaste prijs.'),
           ('Betaalt mijn verzekering?', "Dat hangt af van uw polis. U krijgt een werkbon met foto's, zodat u de schade makkelijk kunt melden.")]
@@ -290,8 +290,10 @@ def home():
 <div class="hero-foto fotovak" data-label="Hier komt uw eigen teamfoto"><img src="media/team-1400.webp" srcset="media/team-640.webp 640w, media/team-740.webp 740w, media/team-1000.webp 1000w, media/team-1400.webp 1400w" sizes="100vw" width="1400" height="933" alt="Het team van Ravenberg Loodgieters" fetchpriority="high"></div>
 <div class="wrap hero-in">
 <div>
-<h1 class="kap"><span>Loodgieter</span><span>nodig?</span><span>Wij komen.</span></h1>
-<p class="hero-zin">Lekkage, verstopping of een ketel die uitvalt: we komen dag en nacht, in heel Nederland. Sinds 1987, en u hoort de prijs voordat we beginnen.</p>
+<h1 class="kap hero-lang"><span>Loodgieter nodig?</span><span>Wij staan voor</span><span>u klaar.</span></h1>
+<p class="hero-zin">Van lekkage tot verstopping en cv-storing: onze loodgieters helpen u dag en nacht, door heel Nederland.</p>
+<p class="hero-zin hero-zin2">Al sinds 1987 een vertrouwd adres. U weet vooraf waar u aan toe bent: we bespreken de kosten voordat we aan de slag gaan.</p>
+<p class="hero-tijd"><b>Gemiddeld binnen 25 minuten op locatie</b><span>Afhankelijk van drukte en afstand</span></p>
 <div class="knoppen"><a class="knop knop-oranje" href="#bellen">{TELSVG}Bel <span class="nr leeg">{TEL}</span></a><a class="knop knop-lijn" href="contact.html">Offerte aanvragen</a></div>
 {score()}
 </div>
@@ -352,7 +354,7 @@ def home():
 </div></section>
 <section class="sectie" id="werkgebied"><div class="wrap">
 <div class="kopblok"><h2 class="kap">Werkgebied</h2><p>We werken in {len(PL)} plaatsen en in 101 stadsdelen van de vijftien grootste steden. Kies uw plaats voor het lokale nummer en informatie over uw regio. <a href="werkgebied.html">Bekijk het hele werkgebied</a></p></div>
-<form class="zoeker" role="search" data-zoeker data-u="werkgebied.html"><label class="vh" for="plaats">Uw plaats</label><input id="plaats" list="plaatsen" placeholder="Typ uw plaats, bijv. Rotterdam" autocomplete="address-level2"><button type="submit">Zoek</button><datalist id="plaatsen">{opts}</datalist></form>
+<form class="zoeker" role="search" data-zoeker data-u="werkgebied.html"><label class="vh" for="plaats">Uw plaats of postcode</label><input id="plaats" list="plaatsen" placeholder="Plaats of postcode, bijv. Rotterdam" autocomplete="address-level2"><button type="submit">Zoek</button><datalist id="plaatsen">{opts}</datalist></form>
 <div class="gebied">{geb}</div>
 </div></section>
 <section class="sectie sectie-wit" id="vragen"><div class="wrap twee">
@@ -709,7 +711,7 @@ def werkgebied():
                 [kruimel_schema(items)], fotosrc('33388390', True)) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, 'Werkgebied', 'Onze loodgieters werken in het hele land, dag en nacht. Kies uw provincie of plaats voor het lokale nummer, de wijken waar we komen en alle diensten bij u in de buurt.', '33388390', 'Loodgieter maakt een afvoer vrij met een ontstoppingsmachine', 'Foto: loodgieter onderweg',
                 lijst=[('12', 'Provincies'), (str(len(STEDEN)), 'Plaatsen met eigen pagina'), ('24/7', 'Dag en nacht'), ('Lokaal', 'Eigen netnummer per plaats')]) + f'''
 <section class="sectie sectie-wit"><div class="wrap">
-<form class="zoeker" role="search" data-zoeker data-u="werkgebied.html"><label class="vh" for="plaats">Uw plaats</label><input id="plaats" list="plaatsen" placeholder="Typ uw plaats, bijv. Utrecht" autocomplete="address-level2"><button type="submit">Zoek</button><datalist id="plaatsen">{opts}</datalist></form>
+<form class="zoeker" role="search" data-zoeker data-u="werkgebied.html"><label class="vh" for="plaats">Uw plaats of postcode</label><input id="plaats" list="plaatsen" placeholder="Plaats of postcode, bijv. Utrecht" autocomplete="address-level2"><button type="submit">Zoek</button><datalist id="plaatsen">{opts}</datalist></form>
 <div class="gebied">{blokken}</div>
 <p class="klein">Liever alles onder elkaar? Op <a href="overzicht.html">alle pagina's</a> staan de provincies, plaatsen en wijken in één lijst.</p>
 </div></section>
@@ -1040,7 +1042,8 @@ for _d, _, _fs in os.walk(UIT, topdown=False):
     if 'index.html' in _fs and _rel != '.' and _rel + '/' not in GESCHREVEN and not _rel.startswith('media'):
         os.remove(os.path.join(_d, 'index.html'))
         if not os.listdir(_d): os.rmdir(_d)
-json.dump([[s[0], ROOT + ROUTES[stadlink(s[1])]] for s in STEDEN], open(os.path.join(UIT, 'zoek.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+_pc = {p['slug']: ' '.join(p.get('pc') or []) for p in PL}
+json.dump([[s[0], ROOT + ROUTES[stadlink(s[1])], _pc.get(s[1], '')] for s in STEDEN], open(os.path.join(UIT, 'zoek.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 json.dump(sorted(GESCHREVEN), open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'paginas.json'), 'w'))
 # sitemap.xml met alle pagina's; robots.txt alleen op het echte domein (daar staat de site in de hoofdmap)
 with open(os.path.join(UIT, 'sitemap.xml'), 'w', encoding='utf-8') as _f:

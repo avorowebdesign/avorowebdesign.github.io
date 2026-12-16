@@ -32,7 +32,11 @@ document.querySelectorAll('[data-zoeker]').forEach(f => {
     const v = inp.value.trim().toLowerCase();
     if (!v) return;
     laad().then(l => {
-      const hit = l.find(p => p[0].toLowerCase() === v) || l.find(p => p[0].toLowerCase().startsWith(v));
+      const kaal = s => s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g, '');
+      const v2 = v.replace(/^st\.? /, 'sint ').replace(/^'?s[- ]hertogenbosch$|^hertogenbosch$/, 'den bosch').replace(/^'?s[- ]gravenhage$/, 'den haag');
+      const pc = (v.match(/^\d{4}/) || [])[0], k = kaal(v2);
+      const hit = pc ? l.find(p => (' ' + (p[2] || '') + ' ').includes(' ' + pc + ' '))
+        : l.find(p => p[0].toLowerCase() === v) || l.find(p => kaal(p[0]) === k) || l.find(p => p[0].toLowerCase().startsWith(v)) || (k.length > 3 && l.find(p => kaal(p[0]).includes(k)));
       location.href = hit ? hit[1] : f.dataset.u;
     });
   });
