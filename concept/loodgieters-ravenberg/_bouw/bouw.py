@@ -290,9 +290,9 @@ def home():
 <div class="hero-foto fotovak" data-label="Hier komt uw eigen teamfoto"><img src="media/team-1400.webp" srcset="media/team-640.webp 640w, media/team-740.webp 740w, media/team-1000.webp 1000w, media/team-1400.webp 1400w" sizes="100vw" width="1400" height="933" alt="Het team van Ravenberg Loodgieters" fetchpriority="high"></div>
 <div class="wrap hero-in">
 <div>
-<h1 class="kap"><span>Vakwerk</span><span>achter elke</span><span>kraan.</span></h1>
-<p class="hero-zin">Lekkage, verstopping of storing? We komen dag en nacht, door heel Nederland. U hoort vooraf wat het kost.</p>
-<div class="knoppen"><a class="knop knop-oranje" href="#bellen">{TELSVG}Bel direct</a><a class="knop knop-lijn" href="contact.html">Offerte aanvragen</a></div>
+<h1 class="kap"><span>Loodgieter</span><span>nodig?</span><span>Wij komen.</span></h1>
+<p class="hero-zin">Lekkage, verstopping of een ketel die uitvalt: we komen dag en nacht, in heel Nederland. Sinds 1987, en u hoort de prijs voordat we beginnen.</p>
+<div class="knoppen"><a class="knop knop-oranje" href="#bellen">{TELSVG}Bel <span class="nr leeg">{TEL}</span></a><a class="knop knop-lijn" href="contact.html">Offerte aanvragen</a></div>
 {score()}
 </div>
 <nav class="hero-lijst" aria-label="Direct naar een dienst">{lijst}</nav>
@@ -323,10 +323,6 @@ def home():
 <li><h3>U hoort de prijs</h3><p>We bekijken het probleem en noemen de prijs voordat we beginnen.</p></li>
 <li><h3>Opgelost</h3><p>We testen of alles werkt en laten de ruimte netjes achter.</p></li>
 </ol>
-</div></section>
-<section class="sectie sectie-wit" id="tarieven"><div class="wrap twee">
-<div class="kopblok"><h2 class="kap">Tarieven</h2><p>Duidelijke prijzen. Bij grotere klussen krijgt u vooraf een vaste prijs. <a href="kosten.html">Alle kosten en tarieven</a></p></div>
-<div>{TARIEF}</div>
 </div></section>
 <section class="sectie" id="lokaal"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">We kennen uw wijk en uw leidingen</h2><p>Wat er in een huis misgaat, hangt af van wanneer het is gebouwd en op welke grond het staat. Daarom kijken we eerst naar de wijk.</p></div>
