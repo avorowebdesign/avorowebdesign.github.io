@@ -4,3 +4,7 @@ GEMDIEP = {}
 GEMDIEP.update(GEM_GLD)
 from gem_diep_nb import GEM_NB
 GEMDIEP.update(GEM_NB)
+from gem_diep_nh import GEM_NH
+GEMDIEP.update(GEM_NH)
+from gem_diep_lb import GEM_LB
+GEMDIEP.update(GEM_LB)
