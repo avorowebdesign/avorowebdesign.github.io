@@ -8,3 +8,9 @@ from gem_diep_nh import GEM_NH
 GEMDIEP.update(GEM_NH)
 from gem_diep_lb import GEM_LB
 GEMDIEP.update(GEM_LB)
+from gem_diep_zh import GEM_ZH
+GEMDIEP.update(GEM_ZH)
+from gem_diep_ut import GEM_UT
+GEMDIEP.update(GEM_UT)
+from gem_diep_ov import GEM_OV
+GEMDIEP.update(GEM_OV)
