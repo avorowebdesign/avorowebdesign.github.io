@@ -32,6 +32,7 @@ from plaatsen2 import PL2
 from plaatsen3 import PL3
 from stad_diep import STADDIEP
 from stad_diep2 import PLAATSDIEP
+from gem_diep import GEMDIEP
 STADDIEP = {**PLAATSDIEP, **STADDIEP}
 PL2.update(PL3)
 from dienststad import DS
@@ -487,6 +488,9 @@ def stad(s):
     if slug in STADDIEP:
         z, delen = STADDIEP[slug]
         sdiep = f'<section class="sectie"><div class="wrap twee"><div class="kopblok"><h2 class="kap">Leidingen en ondergrond in {naam}</h2><p>{E(z)}</p></div><div class="tekst">' + ''.join(f'<h3>{E(h)}</h3><p>{E(x)}</p>' for h, x in delen) + '</div></div></section>\n'
+    elif gem in GEMDIEP:
+        z, delen = GEMDIEP[gem]
+        sdiep = f'<section class="sectie"><div class="wrap twee"><div class="kopblok"><h2 class="kap">Grond en leidingen rond {naam}</h2><p>{naam} ligt in de gemeente {gem}. {E(z)}</p></div><div class="tekst">' + ''.join(f'<h3>{E(h)}</h3><p>{E(x)}</p>' for h, x in delen) + '</div></div></section>\n'
     eigen = (f'<p>{E(PL2[naam])}</p>' if naam in PL2 else '') + (f'<p>{E(zin)}</p>' if zin else '') + (f'<p>{E(plaatszinnen(p))}</p>' if plaatszinnen(p) else '')
     wijkblok = (f'<div class="kopblok"><h2 class="kap">Wijken in {naam}</h2></div><div class="chips">{wk}</div>' if wk else '') + (f'<div class="kopblok"{" style=margin-top:28px" if wk else ""}><h2 class="kap">Dorpen bij {naam}</h2></div><div class="chips">{dp}</div>' if dp else '')
     return head(stadlink(slug), f'Loodgieter {naam}, dag en nacht bereikbaar | Ravenberg', (lambda _d: _d + f' Bel {tel}.' if len(_d) + len(tel) + 6 <= 160 else _d)(f'Loodgieter nodig in {naam}? Ravenberg helpt bij lekkage, verstopping en cv-storingen. Dag en nacht bereikbaar, u hoort vooraf de prijs.'),
