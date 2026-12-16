@@ -885,17 +885,9 @@ def contact():
 <div class="knoppen"><a class="knop knop-oranje" href="#bellen">{TELSVG}Bel <span class="nr leeg">{TEL}</span></a></div></div></div></section>
 <section class="sectie"><div class="wrap twee-r">
 <div>
-<form class="form" id="offerteform" novalidate>
 <h2 class="kap" style="font-size:clamp(30px,6vw,44px);color:var(--inkt)">Offerte aanvragen</h2>
-<div class="rij"><label>Naam<input name="naam" autocomplete="name" required></label><label>Telefoonnummer<input name="tel" type="tel" autocomplete="tel" inputmode="tel" required></label></div>
-<div class="rij"><label>E-mailadres<input name="email" type="email" autocomplete="email"></label><label>Postcode en plaats<input name="plaats" autocomplete="postal-code"></label></div>
-<label>Waar gaat het om?<select name="dienst">{opt}<option>Iets anders</option></select></label>
-<label>Omschrijving<textarea name="omschrijving" placeholder="Wat is er aan de hand, en sinds wanneer?"></textarea></label>
-<label>Foto's (optioneel)<input name="fotos" type="file" accept="image/*" multiple><small>Met een foto kunnen we sneller een prijs geven.</small></label>
-<button class="knop knop-oranje" type="submit">Verstuur aanvraag</button>
-<p class="klein" style="margin:0">Concept: op de echte site komt hier het formulier dat in Teamleader binnenkomt.</p>
-</form>
-<div class="bedankt" id="bedankt" hidden><h2>Bedankt</h2><p>Dit is een concept, dus er is niets verstuurd. Op de echte site komt de aanvraag direct bij Ravenberg binnen.</p></div>
+<iframe class="tlform" title="Offerte aanvragen bij Ravenberg Loodgieters" src="https://meeting.teamleader.eu/embed/form/growleads-bv/loodgieters-ravenberg/" loading="lazy" frameborder="0"></iframe>
+<p class="klein">Lukt het formulier niet? Bel ons, dan noteren we uw aanvraag aan de telefoon.</p>
 </div>
 <aside><dl class="contactlijst">
 <div><dt>Spoed, 24/7</dt><dd><a href="#bellen"><span class="nr leeg">{TEL}</span></a></dd></div>
@@ -930,9 +922,9 @@ def privacy():
 <h2>Hoe lang we ze bewaren</h2>
 <ul><li>Een aanvraag waar geen opdracht uit komt: maximaal één jaar</li><li>Offertes, facturen en werkbonnen: zeven jaar. Dat is de wettelijke bewaartermijn voor de administratie.</li></ul>
 <h2>Met wie we ze delen</h2>
-<p>Alleen met bedrijven die we nodig hebben om ons werk te doen: het systeem waarin we aanvragen en afspraken bijhouden, onze boekhouder en het bedrijf dat deze website host. Met elk van hen is afgesproken dat ze uw gegevens alleen voor ons gebruiken. Moet een ander iets weten om u te helpen, zoals uw verzekeraar of de VvE, dan vragen we dat eerst aan u.</p>
+<p>Alleen met bedrijven die we nodig hebben om ons werk te doen: Teamleader, het systeem waarin we aanvragen en afspraken bijhouden en dat ook het formulier op de contactpagina levert, onze boekhouder en het bedrijf dat deze website host. Met elk van hen is afgesproken dat ze uw gegevens alleen voor ons gebruiken. Moet een ander iets weten om u te helpen, zoals uw verzekeraar of de VvE, dan vragen we dat eerst aan u.</p>
 <h2>Cookies</h2>
-<p>Deze website plaatst geen cookies om u te volgen en toont geen advertenties. We houden niet bij wie u bent of welke andere websites u bezoekt.</p>
+<p>Deze website plaatst geen cookies om u te volgen en toont geen advertenties. We houden niet bij wie u bent of welke andere websites u bezoekt. Het formulier op de contactpagina komt van Teamleader. Voor de werking daarvan kan Teamleader eigen cookies gebruiken.</p>
 <h2>Uw rechten</h2>
 <p>U mag ons vragen welke gegevens we van u hebben. U mag ze laten verbeteren of laten verwijderen, en u mag bezwaar maken tegen het gebruik ervan. Stuur een bericht via het <a href="contact.html">contactformulier</a>. U krijgt binnen een maand antwoord. Gegevens die we van de wet moeten bewaren, zoals facturen, kunnen we niet eerder verwijderen.</p>
 <p>Bent u het niet eens met hoe we met uw gegevens omgaan? Laat het ons weten, dan zoeken we een oplossing. U kunt ook een klacht indienen bij de Autoriteit Persoonsgegevens.</p>
