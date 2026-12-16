@@ -6,6 +6,7 @@ from stad_diep2_nh import NH
 from stad_diep2_utfl import UTFL
 from stad_diep2_lb import LB
 from stad_diep2_ov import OV
+from stad_diep2_nz import NZ
 PLAATSDIEP = {}
 PLAATSDIEP.update(GLD)
 PLAATSDIEP.update(NB)
@@ -14,3 +15,4 @@ PLAATSDIEP.update(NH)
 PLAATSDIEP.update(UTFL)
 PLAATSDIEP.update(LB)
 PLAATSDIEP.update(OV)
+PLAATSDIEP.update(NZ)
