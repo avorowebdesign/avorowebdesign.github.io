@@ -850,7 +850,7 @@ def vragen():
 # ---------- over ons ----------
 def over():
     items = [('Home', 'index.html'), ('Over ons', 'over-ons.html')]
-    return head('over-ons.html', 'Over Ravenberg Loodgieters: sinds 1987 | Ravenberg', 'Ravenberg Loodgieters bestaat sinds 1987 en werkt vanuit Nijmegen door heel Nederland. Dag en nacht bereikbaar en eerlijk over de prijs.',
+    return head('over-ons.html', 'Over Ravenberg Loodgieters: sinds 1987 | Ravenberg', 'Ravenberg Loodgieters bestaat sinds 1987 en werkt door heel Nederland. Dag en nacht bereikbaar en eerlijk over de prijs.',
                 [kruimel_schema(items), {"@type": "AboutPage", "url": BASIS + "over-ons.html", "about": {"@id": BASIS + "#bedrijf"}}], ('media/team-1400.webp', 'media/team-640.webp 640w, media/team-740.webp 740w, media/team-1000.webp 1000w, media/team-1400.webp 1400w', '(min-width:1040px) 45vw, 100vw')) + kop('over') + '<main id="inhoud">' + pkop(items, 'Over ons', 'Sinds 1987 uw loodgieter, voor particulieren en bedrijven. We leggen uit wat er aan de hand is en doen alleen het werk dat nodig is.', 'team', 'Het team van Ravenberg Loodgieters', 'Hier komt uw eigen teamfoto') + f'''
 <section class="sectie sectie-wit"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">Wie we zijn</h2></div>
