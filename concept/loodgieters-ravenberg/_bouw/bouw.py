@@ -193,7 +193,7 @@ def voet():
 <div><h3>Ravenberg</h3><ul><li><a href="over-ons.html">Over ons</a></li><li><a href="vacatures.html">Vacatures</a></li><li><a href="kosten.html">Tarieven</a></li><li><a href="vragen.html">Vragen</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact en offerte</a></li><li><a href="#bellen"><span class="nr leeg">{TEL}</span></a></li></ul></div>
 </div>
 <div class="voet-prov"><h3>Loodgieter per provincie</h3><ul>{pl}</ul></div>
-<p class="voet-onder">© Ravenberg Loodgieters · Industrieweg 64, Nijmegen · <a href="privacy.html">Privacy</a> · <a href="voorwaarden.html">Algemene voorwaarden</a> · <a href="overzicht.html">Alle pagina's</a>{CONCEPTREGEL}</p>
+<p class="voet-onder">© Ravenberg Loodgieters · <a href="privacy.html">Privacy</a> · <a href="voorwaarden.html">Algemene voorwaarden</a> · <a href="overzicht.html">Alle pagina's</a>{CONCEPTREGEL}</p>
 </div></footer>
 <div class="belbalk"><a class="knop knop-oranje" href="#bellen">{TELSVG}Bel direct</a><a class="knop knop-lijn" href="contact.html">Offerte</a></div>
 {PIL}
@@ -855,7 +855,7 @@ def over():
 <section class="sectie sectie-wit"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">Wie we zijn</h2></div>
 <div class="tekst">
-<p>Ravenberg Loodgieters bestaat sinds 1987. We werken voor particulieren en voor bedrijven, vanuit de Industrieweg 64 in Nijmegen en inmiddels door heel Nederland. Elke dag helpen we mensen met een lekkage, een verstopte afvoer, een kapotte waterleiding of sanitair dat vervangen moet worden. Ook het aanleggen en onderhouden van installaties hoort bij ons werk.</p>
+<p>Ravenberg Loodgieters bestaat sinds 1987. We werken voor particulieren en voor bedrijven, door heel Nederland. Elke dag helpen we mensen met een lekkage, een verstopte afvoer, een kapotte waterleiding of sanitair dat vervangen moet worden. Ook het aanleggen en onderhouden van installaties hoort bij ons werk.</p>
 <p>In bijna veertig jaar is het vak veranderd. Loden leidingen werden kunststof en de geiser maakte plaats voor de cv-ketel. Wat we in die tijd hebben geleerd, nemen we mee naar elke klus, of het nu om een druppelende kraan gaat of om een heel leidingnet.</p>
 <h3>U weet waar u aan toe bent</h3>
 <p>Een probleem met water komt bijna altijd onverwacht. Dan wilt u iemand die snel komt en duidelijk is. We kijken eerst wat er aan de hand is en leggen uit wat we zien. Daarna hoort u wat er moet gebeuren en wat het kost. We doen alleen het werk dat nodig is. Is een kleine reparatie genoeg, dan zeggen we dat.</p>
@@ -891,7 +891,6 @@ def contact():
 </div>
 <aside><dl class="contactlijst">
 <div><dt>Spoed, 24/7</dt><dd><a href="#bellen"><span class="nr leeg">{TEL}</span></a></dd></div>
-<div><dt>Adres</dt><dd>Industrieweg 64, Nijmegen</dd></div>
 </dl></aside>
 </div></section>
 {slot()}
@@ -912,7 +911,7 @@ def privacy():
 <article class="tekst artikel">
 <p class="klein">Privacyverklaring van Ravenberg Loodgieters · laatst gewijzigd op 7 december 2026</p>
 <h2>Wie we zijn</h2>
-<p>Ravenberg Loodgieters, Industrieweg 64, Nijmegen. Wij zijn verantwoordelijk voor de gegevens die u met ons deelt. Vragen over uw gegevens stelt u via het <a href="contact.html">contactformulier</a> of u belt <span class="nr leeg">{TEL}</span>.</p>
+<p>Ravenberg Loodgieters is verantwoordelijk voor de gegevens die u met ons deelt. Vragen over uw gegevens stelt u via het <a href="contact.html">contactformulier</a> of u belt <span class="nr leeg">{TEL}</span>.</p>
 <h2>Welke gegevens we bewaren</h2>
 <ul><li>Uw naam, telefoonnummer en e-mailadres</li><li>Het adres waar het werk is</li><li>Wat er aan de hand is, in uw eigen woorden, en foto's die u meestuurt</li><li>Bij een opdracht: de offerte, de factuur en wat we hebben gedaan</li></ul>
 <p>U geeft deze gegevens zelf aan ons, aan de telefoon of via het <a href="contact.html">formulier op de contactpagina</a>. We vragen geen gegevens die we niet nodig hebben.</p>
