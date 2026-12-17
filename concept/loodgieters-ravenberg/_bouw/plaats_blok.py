@@ -109,7 +109,7 @@ def problemen(slug, n, g, dl):
     ]
     slot = ["Ook voor {s} en {k} kunt u bij ons terecht. Wat het kost, leest u bij {p}.", "Daarnaast doen we {k} en komen we met {s}. De prijzen staan bij {p}.", "Is het dringend, kijk dan bij {s}. Voor kranen en toiletten bij {k}, en voor prijzen bij {p}."][k(slug, 'slot', 3)]
     slot = slot.format(s=a('spoed', 'spoed'), k=a('kranen-sanitair', 'sanitair'), p='<a href="kosten.html">kosten en tarieven</a>')
-    return ''.join(f'<h3>{h}</h3><p>{t} {l}</p>' for h, t, l in blokken) + f'<p>{slot}</p>'
+    return '<div class="pkaarten">' + ''.join(f'<article class="pkaart"><h3>{h}</h3><p>{t} {l}</p></article>' for h, t, l in blokken) + f'</div><p>{slot}</p>'
 
 def werkwijze(slug, n, t):
     st = WERKWIJZE[k(slug, 'werk', len(WERKWIJZE))]

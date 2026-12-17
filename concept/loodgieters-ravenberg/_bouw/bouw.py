@@ -67,7 +67,7 @@ BASIS = 'https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/'
 LIVE = os.environ.get('LIVE') == '1'
 if LIVE: BASIS = os.environ['DOMEIN'].rstrip('/') + '/'
 VANDAAG = '2026-12-07'
-CSS = open(os.path.join(os.path.dirname(__file__), 'basis.css')).read() + open(os.path.join(os.path.dirname(__file__), 'extra.css')).read()
+CSS = open(os.path.join(os.path.dirname(__file__), 'stijl.css')).read()
 import re
 CSS = re.sub(r'/\*.*?\*/', '', CSS, flags=re.S)
 CSS = '\n'.join(l.strip() for l in CSS.splitlines() if l.strip() and 'avoro' not in l)
@@ -156,8 +156,8 @@ def head(pad, titel, desc, schema, lcp=None):
 <meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{BASIS}{pad}">
 <meta property="og:type" content="website"><meta property="og:locale" content="nl_NL"><meta property="og:site_name" content="Ravenberg Loodgieters"><meta property="og:title" content="{E(titel)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{BASIS}{pad}"><meta property="og:image" content="{BASIS}media/team-1400.webp">
-<meta name="theme-color" content="#07111f">
-<link rel="preload" href="media/barlow-semi-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#08182c">
+<link rel="preload" href="media/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 {pre}
 <link rel="icon" type="image/png" href="media/favicon.png"><link rel="apple-touch-icon" href="media/apple-touch-icon.png">
 <style>{CSS}</style>
@@ -287,97 +287,138 @@ def schrijf(naam, inhoud):
     GESCHREVEN.append(ROUTES[naam])
 
 # ---------- home ----------
+def ic(d): return f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{d}</svg>'
+IC = {
+ 'klok': ic('<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>'),
+ 'schild': ic('<path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/>'),
+ 'euro': ic('<circle cx="12" cy="12" r="9"/><path d="M15 8.5a4 4 0 1 0 0 7M7.5 11h5M7.5 13.5h5"/>'),
+ 'agenda': ic('<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/>'),
+ 'speld': ic('<path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/>'),
+ 'druppel': ic('<path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/>'),
+ 'put': ic('<circle cx="12" cy="12" r="9"/><path d="M12 6v12M6 12h12M7.8 7.8l8.4 8.4M16.2 7.8l-8.4 8.4"/>'),
+ 'vlam': ic('<path d="M12 3c1 3 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9z"/>'),
+ 'kraan': ic('<path d="M4 11h9a3 3 0 0 1 3 3v2M10 11V6M7 6h6M14.5 16h3v3h-3z"/>'),
+ 'flits': ic('<path d="M13 3L5 13h6l-1 8 8-10h-6l1-8z"/>'),
+ 'bord': ic('<rect x="6" y="5" width="12" height="16" rx="2"/><path d="M9 5a3 3 0 0 1 6 0M9 11h6M9 15h4"/>'),
+ 'vink': ic('<path d="M5 12.5l4.5 4.5L19 7.5"/>'),
+}
+def label(tekst, icoon=None, donker=False):
+    return f'<span class="label{" label-d" if donker else ""}">{IC[icoon] if icoon else ""}{tekst}</span>'
+
+# stippenkaart van Nederland, gemaakt van de plaatsen waar we komen: een stip per vak van ruim zeven kilometer waarin een plaats ligt
+def nlkaart():
+    import math
+    lat0, lat1, lon0, lon1, rijen = 50.72, 53.58, 3.22, 7.32, 46
+    K = math.cos(math.radians(52.2)); cel = (lat1 - lat0) / rijen; kol = int(round((lon1 - lon0) * K / cel))
+    def vak(p): return int((lat1 - p['lat']) / cel), int((p['lon'] - lon0) * K / cel)
+    land = {}
+    for r in range(rijen):
+        for c in range(kol):
+            la = lat1 - (r + .5) * cel; lo = lon0 + (c + .5) * cel / K
+            d, q = min((math.hypot((la - p['lat']) / cel, (lo - p['lon']) * K / cel), i) for i, p in enumerate(PL))
+            if d <= .8: land[(r, c)] = PL[q]['prov']
+    steden = {vak(PX[s]) for s in WIJKEN}
+    def pad(vakken): return ''.join(f'M{c * 10 + 5} {r * 10 + 5}h0' for r, c in sorted(vakken))
+    lagen = ''.join(f'<path class="k k-{pslug(p)}" d="{pad([v for v, q in land.items() if q == p and v not in steden])}"/>' for p in PROVINCIES)
+    return f'<svg class="nlkaart" viewBox="0 0 {kol * 10} {rijen * 10}" role="img" aria-label="Kaart van Nederland met stippen op de plekken waar Ravenberg werkt"><g fill="none" stroke-linecap="round">{lagen}<path class="k-stad" d="{pad(steden)}"/></g></svg>'
+
 def home():
-    lijst = ''.join(f'<a href="{D[s]["slug"]}.html">{D[s]["naam"]}</a>' for s in ('spoed', 'riolering', 'wc-ontstoppen', 'lekkage', 'cv-ketel', 'lekdetectie', 'kranen-sanitair')) + '<a href="diensten.html">Alle diensten</a>'
-    HOOFD = ('spoed', 'riolering', 'verstopping', 'lekkage', 'cv-ketel', 'lekdetectie')
-    meerd = ''.join(f'<a href="{d["slug"]}.html">{d["naam"]}</a>' for d in DIENSTEN if d['slug'] not in HOOFD) + '<a href="diensten.html">Alle diensten</a>'
-    dl = ''.join(f'<a class="dienst" href="{d["slug"]}.html"><span class="fotovak" data-label="Foto: {d["naam"].lower()}"><img src="{E(fotosrc(d["foto"])[0])}" srcset="{E(fotosrc(d["foto"])[1])}" sizes="{fotosrc(d["foto"])[2]}" width="800" height="500" alt="{E(d["alt"])}" loading="lazy"></span><div><h3>{d["naam"]}</h3><p>{E(d["kort"])}</p><span class="meer">Meer over {d["naam"].lower()}{PIJL}</span></div></a>' for d in [D[s] for s in HOOFD])
-    geb = ''.join(f'<div class="prov"><h3><a href="{provlink(p)}">{p}</a></h3><div class="steden">' + ''.join(f'<a href="{stadlink(s[1])}">{s[0]}</a>' for s in [s for s in STEDEN if s[2] == p][:14]) + f'<a href="{provlink(p)}">Alle plaatsen</a></div></div>' for p in PROVINCIES)
-    opts = ''
+    def dl(slug, naam=None): return f'<a href="{D[slug]["slug"]}.html">{naam or D[slug]["naam"]}</a>'
+    groepen = [('put', 'Ontstoppen', 'Water dat niet wegloopt of omhoog komt.', ['riolering', 'wc-ontstoppen', 'verstopping', 'doucheputje-ontstoppen', 'gootsteen-ontstoppen']),
+               ('druppel', 'Lekkage', 'Een natte plek, druppels of water door het plafond.', ['lekkage', 'daklekkage', 'lekdetectie']),
+               ('vlam', 'Cv-ketel', 'Een storing, de jaarlijkse beurt of een nieuwe ketel.', ['cv-ketel', 'cv-ketel-onderhoud', 'cv-ketel-installatie']),
+               ('kraan', 'Sanitair en spoed', 'Een nieuwe kraan of toilet, en hulp die niet kan wachten.', ['kranen-sanitair', 'spoed'])]
+    assert sorted(s for g in groepen for s in g[3]) == sorted(d['slug'] for d in DIENSTEN), 'elke dienst staat precies één keer op de homepage'
+    gr = ''.join(f'<article class="groep"><span class="icoon">{IC[i]}</span><h3>{t}</h3><p>{z}</p><ul>' + ''.join(f'<li><a href="{D[s]["slug"]}.html">{D[s]["naam"]}{PIJL}</a></li>' for s in sl) + '</ul></article>' for i, t, z, sl in groepen)
     vr = [('Hoe snel kan er iemand komen?', 'Gemiddeld zijn we binnen 25 minuten op locatie. Dat hangt af van de drukte en van de afstand. Aan de telefoon hoort u meteen hoe laat u ons kunt verwachten.'),
           ('Wat doe ik bij een lekkage?', 'Draai de hoofdkraan dicht, meestal bij de watermeter. Komt er water bij stopcontacten of lampen, zet dan die groep in de meterkast uit. Bel ons daarna.'),
           ('Weet ik vooraf wat het kost?', 'Ja. De loodgieter noemt de prijs voordat hij begint. Bij grotere klussen krijgt u een vaste prijs.'),
           ('Betaalt mijn verzekering?', "Dat hangt af van uw polis. U krijgt een werkbon met foto's, zodat u de schade makkelijk kunt melden.")]
-    u = px('35290675', 900, 1100)
+    kort = ''.join(f'<article class="pkaart"><h3>{E(q)}</h3><p>{E(a)}</p></article>' for q, a in vr)
+    tegels = ''.join(f'<li class="tegel"><span class="icoon">{IC[i]}</span><b>{t}</b><span>{z}</span></li>' for i, t, z in [
+        ('agenda', 'Sinds 1987', 'Bijna veertig jaar ervaring in het vak.'), ('euro', 'Prijs vooraf', 'U hoort wat het kost voordat we beginnen.'),
+        ('schild', 'Garantie', 'Op het werk dat we uitvoeren.'), ('speld', 'Lokaal nummer', 'Een nummer met het netnummer van uw regio.')])
+    wijk = [('Huizen van voor 1940', 'In de oude binnensteden en de stadswijken uit de jaren twintig en dertig liggen nog leidingen uit de bouwtijd. De waterleiding is soms van lood, de standleiding van gietijzer en het riool van gres. Lood lekt bij oude soldeernaden, gietijzer roest dicht en gres laat wortels binnen bij de naden. U vindt dit in de grachtengordel van <a href="loodgieter-amsterdam.html">Amsterdam</a>, in <a href="loodgieter-haarlem.html">Haarlem</a>-Noord, in de Utrechtse wijken rond het centrum en in Assendorp in <a href="loodgieter-zwolle.html">Zwolle</a>.'),
+            ('Wederopbouw: 1945 tot 1970', 'Portiekflats en rijwoningen, snel en zuinig gebouwd. Meerdere woningen delen één standleiding. De waterleiding is vaak van verzinkt staal, dat van binnenuit roest. In afvoeren uit deze tijd kan asbestcement zitten, en daar mag niet zomaar in gezaagd worden. Denk aan <a href="loodgieter-rotterdam.html">Rotterdam</a>-Zuid, Schalkwijk, de Haagse naoorlogse wijken en Woensel in <a href="loodgieter-eindhoven.html">Eindhoven</a>.'),
+            ('Jaren zeventig en tachtig', 'Ruime wijken met eengezinswoningen en een kruipruimte. Het riool is van pvc en blijft dicht, maar zakt mee met de grond. Cv-leidingen liggen vaak in de vloer gestort. Zakt de druk op de ketel, dan zoeken we daar. Dit is het beeld in Dukenburg in <a href="loodgieter-nijmegen.html">Nijmegen</a>, Kronenburg in <a href="loodgieter-arnhem.html">Arnhem</a>, Enschede-Zuid en de eerste wijken van <a href="loodgieter-almere.html">Almere</a>.'),
+            ('Nieuwbouw na 1990', 'Kunststof leidingen, een gescheiden riool, vloerverwarming en in veel wijken stadsverwarming in plaats van een ketel. De leidingen zelf zijn jong. Wat misgaat, zit bij koppelingen, bij de afvoer die knikt waar de tuin zakt en bij doorvoeren in het dak. Zo is het in Leidsche Rijn, Vathorst, Stadshagen en de Waalsprong.')]
+    wk = ''.join(f'<article class="pkaart"><h3>{t}</h3><p>{z}</p></article>' for t, z in wijk)
+    def prov(p):
+        st = [s for s in STEDEN if s[2] == p]
+        return (f'<details name="prov" data-p="{pslug(p)}"><summary><b>{p}</b><small>{len(st)} plaatsen</small></summary><div class="chips">'
+                + ''.join(f'<a href="{stadlink(s[1])}">Loodgieter {s[0]}</a>' for s in st[:6]) + f'<a class="alle" href="{provlink(p)}">Alle plaatsen in {p}</a></div></details>')
+    provs = ''.join(prov(p) for p in PROVINCIES)
+    sp = ''.join(f'<li>{E(x)}</li>' for x in D['spoed']['signalen'][:4])
+    aantal = f'{len(PL):,}'.replace(',', '.')
+    foto = 'media/team-1400.webp', 'media/team-640.webp 640w, media/team-740.webp 740w, media/team-1000.webp 1000w, media/team-1400.webp 1400w', '(min-width:1040px) 460px, 100vw'
     return head('', 'Loodgieter nodig? Ravenberg komt dag en nacht | Sinds 1987', 'Ravenberg Loodgieters lost lekkage, verstopping, rioolproblemen en cv-storingen op. Loodgieter sinds 1987, dag en nacht bereikbaar, met de prijs vooraf.',
-                [faq_schema(vr), {"@type": "WebPage", "@id": BASIS + "#pagina", "url": BASIS, "name": "Ravenberg Loodgieters", "isPartOf": {"@id": BASIS + "#site"}, "about": {"@id": BASIS + "#bedrijf"}}],
-                ('media/team-1400.webp', 'media/team-640.webp 640w, media/team-740.webp 740w, media/team-1000.webp 1000w, media/team-1400.webp 1400w', '100vw')) + kop() + f'''<main id="inhoud">
-<section class="hero">
-<div class="hero-foto fotovak" data-label="Hier komt uw eigen teamfoto"><img src="media/team-1400.webp" srcset="media/team-640.webp 640w, media/team-740.webp 740w, media/team-1000.webp 1000w, media/team-1400.webp 1400w" sizes="100vw" width="1400" height="933" alt="Het team van Ravenberg Loodgieters" fetchpriority="high"></div>
-<div class="wrap hero-in">
-<div>
-<h1 class="kap hero-lang"><span>Loodgieter nodig?</span><span>Wij staan voor</span><span>u klaar.</span></h1>
+                [faq_schema(vr), {"@type": "WebPage", "@id": BASIS + "#pagina", "url": BASIS, "name": "Ravenberg Loodgieters", "isPartOf": {"@id": BASIS + "#site"}, "about": {"@id": BASIS + "#bedrijf"}}], foto) + kop() + f'''<main id="inhoud">
+<section class="hero"><div class="wrap hero-in">
+<div class="hero-tekst">
+<p class="labels">{label('Loodgieter sinds 1987', 'agenda', True)}{label('24/7 bereikbaar', 'klok', True)}</p>
+<h1 class="kap">Loodgieter nodig? Wij staan voor u klaar.</h1>
 <p class="hero-zin">Van lekkage tot verstopping en cv-storing: onze loodgieters helpen u dag en nacht, door heel Nederland.</p>
-<p class="hero-zin hero-zin2">Al sinds 1987 een vertrouwd adres. U weet vooraf waar u aan toe bent: we bespreken de kosten voordat we aan de slag gaan.</p>
-<p class="hero-tijd"><b>Gemiddeld binnen 25 minuten op locatie</b><span>Afhankelijk van drukte en afstand</span></p>
-<div class="knoppen"><a class="knop knop-oranje" href="#bellen">{TELSVG}Bel <span class="nr leeg">{TEL}</span></a><a class="knop knop-lijn" href="contact.html">Offerte aanvragen</a></div>
+<ul class="checks">
+<li>Gemiddeld binnen 25 minuten op locatie<small>Afhankelijk van drukte en afstand</small></li>
+<li>U hoort de prijs voordat we beginnen</li>
+<li>Al sinds 1987 een vertrouwd adres</li>
+</ul>
+</div>
+<aside class="herokaart" aria-label="Direct contact">
+<span class="fotovak" data-label="Hier komt uw eigen teamfoto"><img src="{foto[0]}" srcset="{foto[1]}" sizes="{foto[2]}" width="1400" height="933" alt="Het team van Ravenberg Loodgieters" fetchpriority="high"></span>
+<div class="herokaart-in">
+<p class="status"><span>Nu bereikbaar<small>Dag en nacht, ook in het weekend</small></span></p>
+<h2>Direct een loodgieter aan de lijn</h2>
+<a class="knop knop-oranje" href="#bellen">{TELSVG}Bel <span class="nr leeg">{TEL}</span></a>
+<a class="of" href="contact.html">Liever een offerte aanvragen?{PIJL}</a>
 {score()}
 </div>
-<nav class="hero-lijst" aria-label="Direct naar een dienst">{lijst}</nav>
-</div>
-</section>
-<section class="feiten" aria-label="Waarom Ravenberg"><div class="wrap"><ul>
-<li><b>24/7</b>Dag en nacht bereikbaar, ook in het weekend</li>
-<li><b>Vooraf</b>U hoort de prijs voordat we beginnen</li>
-<li><b>Sinds 1987</b>Bijna veertig jaar ervaring in het vak</li>
-<li><b>Garantie</b>Op het werk dat we uitvoeren</li>
-</ul></div></section>
-<section class="sectie sectie-wit" id="diensten"><div class="wrap">
-<div class="kopblok"><h2 class="kap">Wat we oplossen</h2><p>Van een druppende kraan tot een verstopt riool. Kies uw probleem voor uitleg, tarieven en wat u zelf alvast kunt doen.</p></div>
-<div class="diensten">{dl}</div>
-<h3 class="kap" style="font-size:clamp(24px,5vw,32px);margin:34px 0 14px">Ook voor</h3><div class="chips">{meerd}</div>
+</aside>
 </div></section>
-<section class="uitspraak">
-<span class="fotovak" data-label="Foto: loodgieter aan het werk"><img src="{E(u)}" srcset="{E(px('35290675',600,750))} 600w, {E(u)} 900w" sizes="(min-width:1040px) 50vw, 100vw" width="900" height="1100" alt="Loodgieter repareert een leiding onder de gootsteen" loading="lazy"></span>
-<div class="uitspraak-tekst"><blockquote>Eerst zoeken waar het zit. Dan pas openmaken.</blockquote>
-<p>Water loopt langs leidingen en balken en komt vaak ergens anders naar buiten. Daarom meten we eerst, en breken we alleen waar het nodig is.</p>
-<p><a class="knop knop-oranje" href="lekdetectie.html" style="margin-top:8px">Over lekdetectie</a></p></div>
-</section>
-{reviews_blok(REVIEWS[:9], wit=False)}
-<section class="sectie sectie-wit" id="werkwijze"><div class="wrap">
-<div class="kopblok"><h2 class="kap">Zo werken we</h2><p>Bij elke klus hetzelfde, overdag en 's nachts.</p></div>
+<section class="sectie sectie-wit" id="over"><div class="wrap intro">
+<div class="tekst">
+{label('Ravenberg Loodgieters')}
+<h2 class="kap">Loodgieter voor huis en bedrijf, door heel Nederland</h2>
+<p>Ravenberg Loodgieters werkt sinds 1987 aan alles waar water doorheen loopt, van de waterleiding tot het riool. U belt ons bij een {dl('lekkage', 'lekkage')} of bij een {dl('verstopping', 'afvoer die verstopt zit')}. Loopt het {dl('riolering', 'riool')} niet meer weg, dan zoeken we uit waar het vastzit. Ook voor {dl('cv-ketel-onderhoud', 'onderhoud aan de cv-ketel')} en nieuw {dl('kranen-sanitair', 'sanitair')} kunt u bij ons terecht.</p>
+<p>We werken in alle twaalf provincies en hebben per plaats een eigen telefoonnummer. Aan de telefoon hoort u wanneer de loodgieter bij u kan zijn. De kosten bespreken we voordat we aan de slag gaan, zodat u weet waar u aan toe bent. Zoek uw plaats in het <a href="werkgebied.html">werkgebied</a> of bel ons meteen.</p>
+</div>
+<ul class="tegels" aria-label="Waarom Ravenberg">{tegels}</ul>
+</div></section>
+<section class="sectie sectie-licht" id="kort"><div class="wrap twee">
+<div class="kopblok">{label('In het kort')}<h2 class="kap">Wat mensen ons als eerste vragen</h2><p>Vier korte antwoorden. Meer vindt u bij de <a href="vragen.html">veelgestelde vragen</a>.</p></div>
+<div class="pkaarten pk2">{kort}</div>
+</div></section>
+<section class="sectie sectie-wit" id="diensten"><div class="wrap">
+<div class="kopblok">{label('Diensten')}<h2 class="kap">Wat we oplossen</h2><p>Dertien diensten in vier groepen. Kies wat bij uw probleem past voor uitleg en wat u zelf alvast kunt doen.</p></div>
+<div class="groepen">{gr}</div>
+<p class="onder"><a class="knop knop-wit" href="diensten.html">Alle diensten op een rij{PIJL}</a></p>
+</div></section>
+<section class="sectie" id="werkwijze"><div class="wrap">
+<div class="kopblok">{label('Werkwijze')}<h2 class="kap">Zo werken we</h2><p>Bij elke klus hetzelfde, overdag en 's nachts.</p></div>
 <ol class="stappen">
-<li><h3>U belt</h3><p>U vertelt wat er aan de hand is en hoort wat u zelf alvast kunt doen.</p></li>
-<li><h3>U hoort de prijs</h3><p>We bekijken het probleem en noemen de prijs voordat we beginnen.</p></li>
-<li><h3>Opgelost</h3><p>We testen of alles werkt en laten de ruimte netjes achter.</p></li>
+<li><span class="icoon">{TELSVG}</span><h3>U belt</h3><p>U vertelt wat er aan de hand is en hoort wat u zelf alvast kunt doen.</p></li>
+<li><span class="icoon">{IC['euro']}</span><h3>U hoort de prijs</h3><p>We bekijken het probleem en noemen de prijs voordat we beginnen.</p></li>
+<li><span class="icoon">{IC['vink']}</span><h3>Opgelost</h3><p>We testen of alles werkt en laten de ruimte netjes achter.</p></li>
 </ol>
 </div></section>
-<section class="sectie" id="lokaal"><div class="wrap twee">
-<div class="kopblok"><h2 class="kap">We kennen uw wijk en uw leidingen</h2><p>Wat er in een huis misgaat, hangt af van wanneer het is gebouwd en op welke grond het staat. Daarom kijken we eerst naar de wijk.</p></div>
-<div class="tekst">
-<h3>Huizen van voor 1940</h3>
-<p>In de oude binnensteden en de stadswijken uit de jaren twintig en dertig liggen nog leidingen uit de bouwtijd. De waterleiding is soms van lood, de standleiding van gietijzer en het riool van gres. Lood lekt bij oude soldeernaden, gietijzer roest dicht en gres laat wortels binnen bij de naden. U vindt dit in de grachtengordel van <a href="loodgieter-amsterdam.html">Amsterdam</a>, in <a href="loodgieter-haarlem.html">Haarlem</a>-Noord, in de Utrechtse wijken rond het centrum en in Assendorp in <a href="loodgieter-zwolle.html">Zwolle</a>.</p>
-<h3>Wederopbouw: 1945 tot 1970</h3>
-<p>Portiekflats en rijwoningen, snel en zuinig gebouwd. Meerdere woningen delen één standleiding. De waterleiding is vaak van verzinkt staal, dat van binnenuit roest. In afvoeren uit deze tijd kan asbestcement zitten, en daar mag niet zomaar in gezaagd worden. Denk aan <a href="loodgieter-rotterdam.html">Rotterdam</a>-Zuid, Schalkwijk, de Haagse naoorlogse wijken en Woensel in <a href="loodgieter-eindhoven.html">Eindhoven</a>.</p>
-<h3>Jaren zeventig en tachtig</h3>
-<p>Ruime wijken met eengezinswoningen en een kruipruimte. Het riool is van pvc en blijft dicht, maar zakt mee met de grond. Cv-leidingen liggen vaak in de vloer gestort. Zakt de druk op de ketel, dan zoeken we daar. Dit is het beeld in Dukenburg in <a href="loodgieter-nijmegen.html">Nijmegen</a>, Kronenburg in <a href="loodgieter-arnhem.html">Arnhem</a>, Enschede-Zuid en de eerste wijken van <a href="loodgieter-almere.html">Almere</a>.</p>
-<h3>Nieuwbouw na 1990</h3>
-<p>Kunststof leidingen, een gescheiden riool, vloerverwarming en in veel wijken stadsverwarming in plaats van een ketel. De leidingen zelf zijn jong. Wat misgaat, zit bij koppelingen, bij de afvoer die knikt waar de tuin zakt en bij doorvoeren in het dak. Zo is het in Leidsche Rijn, Vathorst, Stadshagen en de Waalsprong.</p>
-</div>
+<section class="sectie sectie-nacht" id="spoed"><div class="wrap spoed">
+<div class="kopblok">{label('Spoed loodgieter', 'flits', True)}<h2 class="kap">Kan het niet wachten?</h2><p>Een gesprongen leiding of een toilet dat overloopt kan niet tot morgen blijven liggen. Bel ons. U hoort meteen wat u nu zelf kunt doen en wanneer we er zijn.</p>
+<div class="knoppen"><a class="knop knop-oranje" href="#bellen">{TELSVG}Bel <span class="nr leeg">{TEL}</span></a><a class="knop knop-lijn" href="{D['spoed']['slug']}.html">Meer over spoed</a></div></div>
+<div><h3 class="tussen">Dit is spoed</h3><ul class="signalen">{sp}</ul></div>
 </div></section>
-<section class="sectie sectie-wit" id="grond"><div class="wrap twee">
-<div class="kopblok"><h2 class="kap">De grond onder uw huis</h2><p>Nederland heeft vier soorten ondergrond. Elke soort geeft zijn eigen problemen met riool en leidingen.</p></div>
-<div class="tekst">
-<h3>Veen</h3>
-<p>In het westen zakt de bodem elk jaar een beetje. Huizen staan op palen en blijven op hoogte, de tuin en de leidingen zakken mee. Bij de gevel breekt of knikt de afvoer. Dat zien we in <a href="loodgieter-gouda.html">Gouda</a>, <a href="loodgieter-woerden.html">Woerden</a>, grote delen van <a href="loodgieter-rotterdam.html">Rotterdam</a> en rond <a href="loodgieter-amsterdam.html">Amsterdam</a>.</p>
-<h3>Zand</h3>
-<p>In Brabant, op de Veluwe, in Twente en in Drenthe ligt een riool stabiel. Daar zijn boomwortels de oorzaak van de meeste verstoppingen. Ze groeien door de kleinste opening naar binnen. Bekend uit <a href="loodgieter-breda.html">Breda</a>, <a href="loodgieter-tilburg.html">Tilburg</a>, <a href="loodgieter-apeldoorn.html">Apeldoorn</a>, <a href="loodgieter-enschede.html">Enschede</a> en <a href="loodgieter-assen.html">Assen</a>.</p>
-<h3>Klei</h3>
-<p>Langs de rivieren en in de kustprovincies krimpt klei in een droge zomer en zwelt hij in een natte winter. Leidingen in de grond bewegen mee en verbindingen gaan wijken. Dat speelt in de Betuwe rond <a href="loodgieter-tiel.html">Tiel</a>, in <a href="loodgieter-leeuwarden.html">Leeuwarden</a>, <a href="loodgieter-groningen.html">Groningen</a>, <a href="loodgieter-middelburg.html">Middelburg</a> en <a href="loodgieter-lelystad.html">Lelystad</a>.</p>
-<h3>Heuvels en löss</h3>
-<p>In Zuid-Limburg loopt regenwater bij een hoosbui snel naar het laagste punt. Putten en kelders krijgen dan in korte tijd veel water en modder te verwerken. In <a href="loodgieter-maastricht.html">Maastricht</a> en <a href="loodgieter-heerlen.html">Heerlen</a> letten we daarom extra op terugslagkleppen en op de afvoer rond het huis.</p>
-</div>
+{reviews_blok(REVIEWS[:9], wit=True)}
+<section class="sectie" id="lokaal"><div class="wrap">
+<div class="kopblok">{label('Lokale kennis')}<h2 class="kap">We kennen uw wijk en uw leidingen</h2><p>Wat er in een huis misgaat, hangt af van wanneer het is gebouwd en op welke grond het staat. Daarom kijken we eerst naar de wijk.</p></div>
+<div class="pkaarten pk2">{wk}</div>
 </div></section>
-<section class="sectie" id="werkgebied"><div class="wrap">
-<div class="kopblok"><h2 class="kap">Werkgebied</h2><p>We werken in {len(PL)} plaatsen en in 101 stadsdelen van de vijftien grootste steden. Kies uw plaats voor het lokale nummer en informatie over uw regio. <a href="werkgebied.html">Bekijk het hele werkgebied</a></p></div>
-<form class="zoeker" role="search" data-zoeker data-u="werkgebied.html"><label class="vh" for="plaats">Uw plaats of postcode</label><input id="plaats" list="plaatsen" placeholder="Plaats of postcode, bijv. Rotterdam" autocomplete="address-level2"><button type="submit">Zoek</button><datalist id="plaatsen">{opts}</datalist></form>
-<div class="gebied">{geb}</div>
+<section class="sectie sectie-nacht" id="werkgebied"><div class="wrap gebiedkaart">
+<div class="kopblok">{label('Werkgebied', 'speld', True)}<h2 class="kap">Loodgieter in heel Nederland</h2><p>We werken in {aantal} plaatsen en in 101 stadsdelen van de vijftien grootste steden. Kies uw plaats voor het lokale nummer en informatie over uw regio.</p>
+<form class="zoeker" role="search" data-zoeker data-u="werkgebied.html"><label class="vh" for="plaats">Uw plaats of postcode</label><input id="plaats" list="plaatsen" placeholder="Plaats of postcode" autocomplete="address-level2"><button type="submit">Zoek</button><datalist id="plaatsen"></datalist></form>
+{nlkaart()}
+<p class="klein">Elke stip is een gebied waar we komen. Oranje zijn de vijftien grootste steden.</p></div>
+<div class="provs"><h3 class="tussen">Kies uw provincie</h3>{provs}<p class="onder"><a class="knop knop-lijn" href="werkgebied.html">Bekijk het hele werkgebied{PIJL}</a></p></div>
 </div></section>
-<section class="sectie sectie-wit" id="vragen"><div class="wrap twee">
-<div class="kopblok"><h2 class="kap">Vragen</h2></div>
-{vragen_html(vr)}
-</div></section>
-<section class="sectie"><div class="wrap"><div class="kopblok"><h2 class="kap">Uit ons blog</h2><p>Eerst zelf kijken wat er aan de hand is? Onze loodgieters leggen het uit. <a href="blog.html">Alle artikelen</a>.</p></div>{blogkaarten([BL['wc-verstopt'], BL['lekkage-in-de-muur-herkennen'], BL['cv-ketel-bijvullen']])}</div></section>
+<section class="sectie sectie-wit"><div class="wrap"><div class="kopblok">{label('Blog')}<h2 class="kap">Uit ons blog</h2><p>Eerst zelf kijken wat er aan de hand is? Onze loodgieters leggen het uit. <a href="blog.html">Alle artikelen</a>.</p></div>{blogkaarten([BL['wc-verstopt'], BL['lekkage-in-de-muur-herkennen'], BL['cv-ketel-bijvullen']])}</div></section>
 {slot()}
 </main>
 ''' + voet()
@@ -522,7 +563,7 @@ def stad(s):
 </div></section>
 {sdiep}{won}<section class="sectie"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">{PB.kop(slug, 'problemen', naam)}</h2><p>Vier problemen waarvoor mensen een loodgieter bellen, en wat u er zelf aan kunt doen.</p></div>
-<div class="tekst">{PB.problemen(slug, naam, gemn, _dl)}</div>
+<div>{PB.problemen(slug, naam, gemn, _dl)}</div>
 </div></section>
 <section class="sectie sectie-wit"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">{PB.kop(slug, 'werk', naam)}</h2><p>Van het eerste telefoontje tot de rekening.</p></div>
@@ -743,7 +784,7 @@ def werkgebied():
     def blok(p):
         st = [s for s in STEDEN if s[2] == p]
         lijst = ''.join(f'<a href="{stadlink(s[1])}">Loodgieter {s[0]}</a>' for s in st) if st else ''
-        return f'<div class="prov"><h2 class="kap" style="font-size:clamp(28px,5.4vw,40px);margin-bottom:10px;color:var(--inkt)"><a href="{provlink(p)}">Loodgieter {p}</a></h2><p>{E(PV[p]["intro"].split(". ")[0])}.</p>' + (f'<div class="steden">{lijst}</div>' if lijst else '') + f'<p style="margin-top:10px"><a href="{provlink(p)}">Alles over ons werk in {p}</a></p></div>'
+        return f'<div class="prov"><h2 class="kap"><a href="{provlink(p)}">Loodgieter {p}</a></h2><p>{E(PV[p]["intro"].split(". ")[0])}.</p>' + (f'<div class="steden">{lijst}</div>' if lijst else '') + f'<p style="margin-top:10px"><a href="{provlink(p)}">Alles over ons werk in {p}</a></p></div>'
     blokken = ''.join(blok(p) for p in PROVINCIES)
     return head('werkgebied.html', 'Werkgebied: loodgieter in uw provincie en plaats | Ravenberg', 'Ravenberg Loodgieters werkt in alle twaalf provincies. Kies uw provincie of plaats voor het lokale nummer en de wijken waar we komen.',
                 [kruimel_schema(items)], fotosrc('33388390', True)) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, 'Werkgebied', 'Onze loodgieters werken in het hele land, dag en nacht. Kies uw provincie of plaats voor het lokale nummer, de wijken waar we komen en alle diensten bij u in de buurt.', '33388390', 'Loodgieter maakt een afvoer vrij met een ontstoppingsmachine', 'Foto: loodgieter onderweg',
@@ -921,7 +962,7 @@ def contact():
 <div class="knoppen"><a class="knop knop-oranje" href="#bellen">{TELSVG}Bel <span class="nr leeg">{TEL}</span></a></div></div></div></section>
 <section class="sectie"><div class="wrap twee-r">
 <div>
-<h2 class="kap" style="font-size:clamp(30px,6vw,44px);color:var(--inkt)">Offerte aanvragen</h2>
+<h2 class="kap" style="font-size:clamp(24px,5vw,32px);color:var(--inkt)">Offerte aanvragen</h2>
 <iframe class="tlform" title="Offerte aanvragen bij Ravenberg Loodgieters" src="https://meeting.teamleader.eu/embed/form/growleads-bv/loodgieters-ravenberg/" loading="lazy" frameborder="0"></iframe>
 <p class="klein">Lukt het formulier niet? Bel ons, dan noteren we uw aanvraag aan de telefoon.</p>
 </div>
