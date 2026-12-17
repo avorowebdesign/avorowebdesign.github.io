@@ -131,7 +131,7 @@ P4 = {
  'cv-ketel-onderhoud': dict(
   oud=['Dikke muren en hoge plafonds: de ketel draait hier lang op vol vermogen. De brander vervuilt daardoor sneller.', 'In een gesplitst pand hangen soms drie ketels aan één schacht. We controleren of de afvoer van de uwe nog goed afsluit.'],
   vooroorlogs=['Gietijzeren radiatoren houden veel water en veel slib vast. Een vuilafscheider bij de ketel scheelt storingen.', 'De ketel hangt vaak op zolder. Vriest het daar, dan kijken we ook naar de condensafvoer.'],
-  naoorlogs=['Sommige flats hebben blokverwarming en geen eigen ketel. Hebt u alleen een geiser of boiler, dan kijken we die na.', 'Ketels in een keukenkast krijgen weinig lucht en veel stof en vet. Reinigen is hier geen overbodige stap.'],
+  naoorlogs=['Sommige flats hebben blokverwarming en geen eigen ketel. Hebt u alleen een geiser, dan kijken we die na.', 'Ketels in een keukenkast krijgen weinig lucht en veel stof en vet. Reinigen is hier geen overbodige stap.'],
   jaren70=['Grote woningen met veel radiatoren: we controleren ook het expansievat. Is dat leeg, dan schommelt de druk.', 'Ketels die hier voor de tweede of derde keer zijn vervangen, hangen aan leidingen van vijftig jaar. Die bepalen hoe schoon het water blijft.'],
   nieuwbouw=['Bij vloerverwarming hoort een verdeler met een pomp. Die nemen we mee in de beurt.', 'Hybride opstellingen met een warmtepomp erbij vragen dat ketel en pomp goed op elkaar zijn afgesteld. Dat controleren we.'],
   gemengd=['We noteren het bouwjaar en de staat van de ketel. Zo weet u of u moet sparen voor een nieuwe of nog jaren vooruit kunt.', 'In een straat met oud en nieuw door elkaar verschilt de installatie per huis. We kijken na wat er bij u hangt.']),

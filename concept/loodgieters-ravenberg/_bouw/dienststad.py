@@ -50,7 +50,7 @@ DS = {
   kop='Sanitair per stadsdeel',
   p={'oud': 'Aansluitingen zitten zelden op de standaardplek. Nieuw sanitair passen we aan op wat er ligt.',
      'vooroorlogs': 'Stopkraantjes zijn hier vaak oud en zitten vast. Die vervangen we meteen mee, zodat u later zelf kunt afsluiten.',
-     'naoorlogs': 'In keukens hangt soms nog een geiser. Die vervangen we door een boiler of een aansluiting op de ketel.',
+     'naoorlogs': 'In keukens hangt soms nog een geiser. Die halen we weg en we sluiten de keuken aan op de ketel.',
      'jaren70': 'Kranen en stopkranen zijn hier tegelijk geplaatst en dus tegelijk versleten.',
      'nieuwbouw': 'Hangende toiletten en inbouwkranen: de onderdelen zitten achter de wand. We komen erbij zonder tegels te breken.',
      'gemengd': 'Van een opbouwkraan uit de jaren zestig tot een inbouwthermostaat: we nemen de gangbare onderdelen mee.'},

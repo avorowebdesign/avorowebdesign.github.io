@@ -1,7 +1,7 @@
 """Eigen alinea per stadsdeel (met de hand geschreven): wat de bouw van dit stadsdeel betekent voor loodgieterswerk."""
 W2 = {
  'amsterdam': {
-  'Centrum': 'In een grachtenpand gaat een nieuwe boiler of ketel over een steile trap of via de hijsbalk naar binnen. De afvoer in het souterrain ligt lager dan de gracht, dus een terugslagklep is hier vaker nodig dan elders in de stad.',
+  'Centrum': 'In een grachtenpand gaat een nieuwe ketel over een steile trap of via de hijsbalk naar binnen. De afvoer in het souterrain ligt lager dan de gracht, dus een terugslagklep is hier vaker nodig dan elders in de stad.',
   'West': 'In Oud-West en De Baarsjes delen vier woningen één standleiding achter in het huis. Lekt die op de tweede verdieping, dan zit de schade op de eerste. Bij een melding vragen we daarom altijd op welke verdieping u woont en wat de buren merken.',
   'Nieuw-West': 'De portiekflats in Slotermeer en Osdorp hebben leidingen uit de bouwtijd in een gezamenlijke schacht. Bij renovatie worden die per blok vervangen. Zit u daar nog voor, dan is een lek in de schacht een zaak voor de corporatie of de VvE.',
   'Zuid': 'In De Pijp zijn de woningen klein en zit de badkamer vaak in een voormalige alkoof, zonder buitenmuur. Afvoeren lopen er lang en vlak onder de vloer. In Buitenveldert zit alles in beton en is verplaatsen lastiger.',
@@ -97,7 +97,7 @@ W2 = {
   'Noord': 'In Lent en Oosterhout is vrijwel alles van na 2000, met een warmtenet en vloerverwarming. Lekken zitten bij de verdeler of achter een hangend toilet. Regenwater gaat er gescheiden weg naar singels.',
  },
  'haarlem': {
-  'Centrum': 'In de Haarlemse binnenstad en de hofjes zijn huizen smal, met de trap als enige weg naar boven. Een boiler of ketel moet daar in delen naar binnen. Leidingen lopen langs eeuwenoude balken die we heel laten.',
+  'Centrum': 'In de Haarlemse binnenstad en de hofjes zijn huizen smal, met de trap als enige weg naar boven. Een ketel moet daar in delen naar binnen. Leidingen lopen langs eeuwenoude balken die we heel laten.',
   'Noord': 'De lange rijen jaren-dertigwoningen in Haarlem-Noord hebben een houten vloer boven een lage kruipruimte. De watermeter zit bij de voordeur onder een luik. Daar ligt ook het oudste stuk leiding.',
   'Oost': 'In de Amsterdamsebuurt en de Slachthuisbuurt staan kleine vooroorlogse woningen, in Parkwijk naoorlogse flats. De flats delen een standleiding, de oude huisjes hebben elk een eigen, smalle afvoer.',
   'Zuid-West': 'In de Koninginnebuurt en bij de Haarlemmerhout staan villa\'s met grote cv-installaties en oude bomen in de tuin. In de Leidsebuurt en het Rozenprieel zijn de huizen klein en de badkamers krap.',

@@ -101,7 +101,7 @@ PROV = [
       plaatsen=['Middelburg','Vlissingen','Goes','Terneuzen','Zierikzee','Hulst','Yerseke','Domburg','Renesse','Oostburg']),
  dict(naam='Limburg',
       intro='Limburg loopt van de Maasdorpen in het noorden tot het Heuvelland in het zuiden. Vooral in Zuid-Limburg is het anders werken dan in de rest van Nederland: er is hoogteverschil en het water bevat veel kalk.',
-      kenmerken=[('Hard water in het zuiden','In Zuid-Limburg komt het water uit kalkrijke grond. Kalk zet zich af in boilers, kranen en douchekoppen. Een boiler die hier nooit ontkalkt wordt, verbruikt meer stroom en gaat korter mee.'),
+      kenmerken=[('Hard water in het zuiden','In Zuid-Limburg komt het water uit kalkrijke grond. Kalk zet zich af in ketels, kranen en douchekoppen. Een ketel die hier nooit wordt nagekeken, verbruikt meer en gaat korter mee.'),
                  ('Hoogteverschil en hevige buien','In het Heuvelland stroomt regenwater snel naar de dalen. Woningen onder aan een helling hebben vaker last van riool dat terugslaat. Een terugslagklep kan dat voorkomen.'),
                  ('Waterbedrijf WML','WML levert het drinkwater in de hele provincie.')],
       plaatsen=['Maastricht','Venlo','Heerlen','Sittard','Roermond','Weert','Kerkrade','Venray','Geleen','Landgraaf','Brunssum','Valkenburg']),

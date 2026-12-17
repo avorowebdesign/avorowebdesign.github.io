@@ -536,7 +536,7 @@ PL3 = {
 'Oirsbeek': 'Oirsbeek ligt in een dal tussen Schinnen en Amstenrade. Het is een langgerekt dorp met vakwerkboerderijen. De löss is diep. Na een bui staat het water in de holle wegen.',
 'Doenrade': 'Doenrade ligt op een hoogte boven Sittard, met een kasteel dat nu hotel is. Het dorp is klein. Het ligt open op het plateau. Lössgrond en wind bepalen hier het onderhoud aan huis.',
 'Eygelshoven': 'Eygelshoven ligt in het dal van de Worm, tegen de Duitse grens. Hier lagen de mijnen Laura en Julia. Het dorp bestaat grotendeels uit mijnwerkerswoningen. Onder de grond liggen oude gangen, en verzakkingen komen in dit gebied voor.',
-'Bocholtz': 'Bocholtz ligt tegen de Duitse grens bij Aken, op een hoog plateau. Het dorp heeft grote vierkantshoeven en een eigen dialect. De bodem is löss op kalk. Het water is hier hard, wat u merkt aan kranen en boilers.',
+'Bocholtz': 'Bocholtz ligt tegen de Duitse grens bij Aken, op een hoog plateau. Het dorp heeft grote vierkantshoeven en een eigen dialect. De bodem is löss op kalk. Het water is hier hard, wat u merkt aan kranen en ketels.',
 'Voerendaal': 'Voerendaal ligt aan de voet van het plateau, met een station en vier kastelen in de buurt. Het dorp ligt op de rand van de oude mijnstreek. In 2021 kwam hier veel water van de hellingen. De bodem is löss op kalksteen.',
 'Klimmen': 'Klimmen ligt boven op het plateau en heeft een hoge kerk die van ver te zien is. Het dorp ligt aan de oude weg van Maastricht naar Heerlen. De ligging is hoog en open. Regenwater stroomt van hier naar de dalen.',
 'Ransdaal': 'Ransdaal ligt in een droog dal en heeft een station aan de lijn naar Heerlen. Het dorp is klein en landelijk. Het dal is meestal droog, maar bij een wolkbreuk verzamelt zich hier het water van de hellingen.',

@@ -1,7 +1,7 @@
 # Limburg: 21 plaatsen (16 dec)
 LB = {
 'maastricht': ('Een van de oudste steden van het land, aan de Maas.', [
- ('Mergel en grind', 'Maastricht ligt in het Maasdal, op grind en löss, met mergel in de heuvels eromheen. In de Sint-Pietersberg zijn eeuwenlang blokken mergel gezaagd. Het leidingwater is hier hard, want het komt uit kalkrijke grond. Kalk zet zich af in boilers, kranen en douchekoppen.'),
+ ('Mergel en grind', 'Maastricht ligt in het Maasdal, op grind en löss, met mergel in de heuvels eromheen. In de Sint-Pietersberg zijn eeuwenlang blokken mergel gezaagd. Het leidingwater is hier hard, want het komt uit kalkrijke grond. Kalk zet zich af in ketels, kranen en douchekoppen.'),
  ('Binnenstad', 'De binnenstad heeft Romeinse resten, twee grote kerken aan het Vrijthof en honderden monumenten. Veel panden hebben gewelfde kelders. Leidingen lopen door dikke muren van mergel en baksteen. De Jeker stroomt door het Jekerkwartier.'),
  ('Van Wyck tot Céramique', 'Wyck, aan de oostoever, is negentiende-eeuws. Wittevrouwenveld en Mariaberg zijn van de jaren twintig tot vijftig. Malberg, Pottenberg en Daalhof zijn naoorlogs. Céramique, op een oud fabrieksterrein, is van rond 2000. De A2 loopt sinds 2016 door een tunnel.')]),
 'venlo': ('Een handelsstad aan de Maas, tegen de Duitse grens.', [

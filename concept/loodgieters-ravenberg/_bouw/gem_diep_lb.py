@@ -8,7 +8,7 @@ GEM_LB = {
  ('Dorpen', 'Buggenum, Horn en Neer liggen bij de Maas. Heythuysen, Roggel en Baexem liggen op het zand. Ell, Hunsel, Ittervoort en Neeritter liggen tegen de Belgische grens. Het buitengebied heeft drukriolering.')]),
 'Beekdaelen': ('Heuvels van löss.', [
  ('Löss', 'De dorpen van Beekdaelen liggen op löss, een fijne, vruchtbare grond. Bij een stortbui spoelt die van de akkers en komt als modder de dorpen in. Kolken en putten slibben dan dicht.'),
- ('Hard water en hellingen', 'Het leidingwater is hard. Kalk zet zich af in boilers, cv-ketels en kranen. Straten lopen op en af, en een verstopping zit vaak op het laagste punt van de leiding.')]),
+ ('Hard water en hellingen', 'Het leidingwater is hard. Kalk zet zich af in cv-ketels en kranen. Straten lopen op en af, en een verstopping zit vaak op het laagste punt van de leiding.')]),
 'Eijsden-Margraten': ('Het plateau en het Maasdal.', [
  ('Plateau van Margraten', 'Margraten, Cadier en Keer, Sint Geertruid, Mheer, Noorbeek en Banholt liggen op een plateau van löss op kalksteen. Regenwater zakt weg in de kalk of stroomt door droogdalen naar beneden.'),
  ('Maasdal', 'Eijsden en Gronsveld liggen beneden, aan de Maas, op grind. Het leidingwater in de streek is hard. Kalkaanslag in ketels en kranen is hier het gewone onderhoud.')]),

@@ -140,7 +140,7 @@ SOORT = {
  'oud': ('Panden van voor 1900', [
    ('Leidingen op onverwachte plekken', 'In deze panden zijn water en afvoer pas later aangelegd. Leidingen lopen door kasten, achter lambriseringen en langs balken. We meten eerst waar ze liggen voordat er iets opengaat.'),
    ('Lood en gietijzer', 'Onder vloeren en in kelders liggen soms nog loden waterleidingen en gietijzeren afvoeren. Die vervangen we in delen, zodat het pand bewoonbaar blijft.'),
-   ('Smalle trappen en kelders', 'Een boiler of ketel vervangen vraagt hier om passen en meten. We bekijken vooraf hoe het toestel naar binnen kan.'),
+   ('Smalle trappen en kelders', 'Een ketel vervangen vraagt hier om passen en meten. We bekijken vooraf hoe het toestel naar binnen kan.'),
    ('Kelders onder straatniveau', 'Een afvoer in de kelder ligt lager dan het riool in de straat. Zonder terugslagklep of pomp kan er bij zware regen rioolwater terugkomen.'),
    ('Gesplitste panden', 'Oude panden zijn vaak opgedeeld in appartementen die samen één wateraansluiting en één afvoer gebruiken. We zoeken eerst uit welke leiding van wie is.')],
    ['loden-leidingen', 'lage-waterdruk', 'rioolwater-komt-omhoog']),
@@ -154,7 +154,7 @@ SOORT = {
  'naoorlogs': ('Woningen uit 1945 tot 1970', [
    ('Portiekflats met gezamenlijke leidingen', 'Afvoeren en standleidingen worden gedeeld door het hele portiek. Een verstopping beneden merkt u boven. Vaak is dan de VvE of de verhuurder aan zet.'),
    ('Stalen waterleidingen', 'Waterleidingen van verzinkt staal roesten na zestig jaar van binnenuit dicht. De druk zakt en het water is soms even bruin.'),
-   ('Geisers', 'In keukens hangt soms nog een geiser. Die vervangen we door een boiler of we sluiten de keuken aan op de cv-ketel.'),
+   ('Geisers', 'In keukens hangt soms nog een geiser. Die halen we weg en we sluiten de keuken aan op de cv-ketel.'),
    ('Lood in de meterkast', 'Tot 1960 is er lood gebruikt voor waterleidingen. In woningen van vlak na de oorlog zit het soms nog tussen de meter en de eerste kraan.'),
    ('Asbestcement', 'Afvoeren en rookkanalen uit deze tijd zijn soms van asbestcement. Daar zagen of boren we niet in: dat hoort een erkend bedrijf weg te halen.')],
    ['riool-verstopt-gemeente-of-eigenaar', 'lage-waterdruk', 'toilet-loopt-door']),
@@ -169,7 +169,7 @@ SOORT = {
    ('Vloerverwarming en kunststof leidingen', 'Leidingen liggen in de vloer en komen samen in een verdeler. Een lek sporen we op met een warmtebeeldcamera en een drukmeting.'),
    ('Verzakte rioolaansluiting', 'Nieuwbouw staat op palen, de tuin eromheen zakt. Daardoor komt er spanning op de afvoer bij de gevel. Loopt het water traag weg, dan kijken we daar eerst.'),
    ('Hangende toiletten en inbouwkranen', 'Onderdelen zitten achter de wand. We weten per merk hoe we erbij komen zonder tegels te breken.'),
-   ('Warmtepomp of stadsverwarming', 'Nieuwere woningen hebben vaak geen cv-ketel meer. Voor de waterleiding, de kranen, het boilervat en de afvoeren kunt u gewoon bij ons terecht.'),
+   ('Warmtepomp of stadsverwarming', 'Nieuwere woningen hebben vaak geen cv-ketel meer. Voor de waterleiding, de kranen en de afvoeren kunt u gewoon bij ons terecht.'),
    ('Gescheiden riool', 'Regenwater en afvalwater gaan hier door aparte leidingen. Is er bij een verbouwing iets verkeerd aangesloten, dan merkt u dat aan stank of een put die overloopt.')],
    ['lekkage-in-de-muur-herkennen', 'toilet-loopt-door', 'geen-warm-water']),
  'gemengd': ('Oud en nieuw door elkaar', [

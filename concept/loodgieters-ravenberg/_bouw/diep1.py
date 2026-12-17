@@ -123,7 +123,7 @@ DIEP1 = {
    ('Pot los of lek aan de voet', 'Een wc die beweegt of water bij de voet: de aansluiting op de afvoer is gaan schuiven. Dat lekt ongemerkt in de vloer. Laat dit niet lang zitten.')]),
   ('Nieuw sanitair plaatsen', 'Waar u op let als u iets nieuws wilt.', [
    ('Past het op wat er zit?', 'Een nieuwe wastafel of wc moet aansluiten op de bestaande afvoer en waterleiding. Een andere maat of plek betekent breekwerk. We meten vooraf op, zodat u weet wat de keuze voor een model in werk betekent.'),
-   ('Waterdruk en doorstroming', 'Een regendouche vraagt meer water per minuut dan een gewone douchekop. Uw ketel of boiler en de leidingen moeten dat kunnen leveren. Anders wordt het een dun straaltje.'),
+   ('Waterdruk en doorstroming', 'Een regendouche vraagt meer water per minuut dan een gewone douchekop. Uw ketel en de leidingen moeten dat kunnen leveren. Anders wordt het een dun straaltje.'),
    ('Kitnaden en afdichting', 'De meeste lekkages in een badkamer komen niet uit een leiding, maar door een naad. We werken aansluitingen waterdicht af en zeggen het als een bestaande kitnaad aan vervanging toe is.')]),
   ('Kalk', 'Hard water is in grote delen van Nederland de stille oorzaak van slijtage.', [
    ('Wat kalk doet', 'Kalk zet zich af waar water wordt verwarmd of opdroogt: in de perlator, op de douchekop, in het binnenwerk van de kraan. De straal wordt dunner en de kraan gaat zwaar.'),

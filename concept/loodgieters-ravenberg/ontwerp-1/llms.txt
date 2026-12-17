@@ -37,7 +37,6 @@
 - [Cv-ketel installatie](https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/diensten/cv-ketel-installatie/): Nieuwe ketel nodig? We adviseren, plaatsen en stellen af, en voeren de oude af.
 - [Lekdetectie](https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/diensten/lekdetectie/): Met warmtecamera en meetapparatuur vinden we verborgen lekken.
 - [Sanitair](https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/diensten/sanitair/): Repareren, vervangen en plaatsen, netjes en waterdicht aangesloten.
-- [Boiler](https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/diensten/boiler/): Geen warm water, een lekkende boiler of een close-in boiler die blijft druppelen. We repareren of vervangen hem.
 
 ## Werkgebied per provincie
 - [Loodgieter Zuid-Holland](https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/loodgieter/zuid-holland/)
