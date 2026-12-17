@@ -800,20 +800,47 @@ def dienststad(d, slug):
 ''' + voet()
 
 # ---------- werkgebied ----------
+def sorteer(naam):
+    """Alfabetisch zoals in een plaatsnamenregister: 's-Gravenzande onder de G, 't Veld onder de V, zonder accenten."""
+    import unicodedata
+    n = re.sub(r"^('s-|'t )", '', naam)
+    return unicodedata.normalize('NFD', n).encode('ascii', 'ignore').decode().lower()
+def az_lijst(steden):
+    out = []; letter = ''
+    for st in sorted(steden, key=lambda x: sorteer(x[0])):
+        l = sorteer(st[0])[0].upper()
+        if l != letter: letter = l; out.append(f'<li class="az-letter" aria-hidden="true">{l}</li>')
+        out.append(f'<li><a href="{stadlink(st[1])}">{st[0]}</a></li>')
+    return '<ul class="az">' + ''.join(out) + '</ul>'
+
+GROND = [('Veen', 'In het westen zakt de bodem elk jaar een beetje. Huizen staan op palen en blijven op hoogte, de tuin en de leidingen zakken mee. Bij de gevel breekt of knikt de afvoer. Dat zien we in <a href="loodgieter-gouda.html">Gouda</a>, <a href="loodgieter-woerden.html">Woerden</a>, grote delen van <a href="loodgieter-rotterdam.html">Rotterdam</a> en rond <a href="loodgieter-amsterdam.html">Amsterdam</a>.'),
+         ('Zand', 'In Brabant, op de Veluwe, in Twente en in Drenthe ligt een riool stabiel. Daar zijn boomwortels de oorzaak van de meeste verstoppingen. Ze groeien door de kleinste opening naar binnen. Bekend uit <a href="loodgieter-breda.html">Breda</a>, <a href="loodgieter-tilburg.html">Tilburg</a>, <a href="loodgieter-apeldoorn.html">Apeldoorn</a>, <a href="loodgieter-enschede.html">Enschede</a> en <a href="loodgieter-assen.html">Assen</a>.'),
+         ('Klei', 'Langs de rivieren en in de kustprovincies krimpt klei in een droge zomer en zwelt hij in een natte winter. Leidingen in de grond bewegen mee en verbindingen gaan wijken. Dat speelt in de Betuwe rond <a href="loodgieter-tiel.html">Tiel</a>, in <a href="loodgieter-leeuwarden.html">Leeuwarden</a>, <a href="loodgieter-groningen.html">Groningen</a>, <a href="loodgieter-middelburg.html">Middelburg</a> en <a href="loodgieter-lelystad.html">Lelystad</a>.'),
+         ('Heuvels en löss', 'In Zuid-Limburg loopt regenwater bij een hoosbui snel naar het laagste punt. Putten en kelders krijgen dan in korte tijd veel water en modder te verwerken. In <a href="loodgieter-maastricht.html">Maastricht</a> en <a href="loodgieter-heerlen.html">Heerlen</a> letten we daarom extra op terugslagkleppen en op de afvoer rond het huis.')]
+
 def werkgebied():
     items = [('Home', 'index.html'), ('Werkgebied', 'werkgebied.html')]
-    opts = ''
-    def blok(p):
-        st = [s for s in STEDEN if s[2] == p]
-        lijst = ''.join(f'<a href="{stadlink(s[1])}">Loodgieter {s[0]}</a>' for s in st) if st else ''
-        return f'<div class="prov"><h2 class="kap"><a href="{provlink(p)}">Loodgieter {p}</a></h2><p>{E(PV[p]["intro"].split(". ")[0])}.</p>' + (f'<div class="steden">{lijst}</div>' if lijst else '') + f'<p style="margin-top:10px"><a href="{provlink(p)}">Alles over ons werk in {p}</a></p></div>'
-    blokken = ''.join(blok(p) for p in PROVINCIES)
+    aantal = f'{len(STEDEN):,}'.replace(',', '.')
+    rijen = ''.join(f'<a class="provrij" data-p="{pslug(p)}" href="{provlink(p)}"><b>Loodgieter {p}</b><small>{len([x for x in STEDEN if x[2] == p])} plaatsen</small>{PIJL}</a>' for p in PROVINCIES)
+    groot = ''.join(f'<a href="{stadlink(x)}">Loodgieter {S[x][0]} <small>{len(WIJKEN[x])} stadsdelen</small></a>' for x in sorted(WIJKEN, key=lambda x: STEDEN.index(S[x])))
+    grond = ''.join(f'<article class="pkaart"><h3>{t}</h3><p>{z}</p></article>' for t, z in GROND)
     return head('werkgebied.html', 'Werkgebied: loodgieter in uw provincie en plaats | Ravenberg', 'Ravenberg Loodgieters werkt in alle twaalf provincies. Kies uw provincie of plaats voor het lokale nummer en de wijken waar we komen.',
-                [kruimel_schema(items)], fotosrc('33388390', True)) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, 'Werkgebied', 'Onze loodgieters werken in het hele land, dag en nacht. Kies uw provincie of plaats voor het lokale nummer, de wijken waar we komen en alle diensten bij u in de buurt.', '33388390', 'Loodgieter maakt een afvoer vrij met een ontstoppingsmachine', 'Foto: loodgieter onderweg',
-                lijst=[('12', 'Provincies'), (str(len(STEDEN)), 'Plaatsen met eigen pagina'), ('24/7', 'Dag en nacht'), ('Lokaal', 'Eigen netnummer per plaats')]) + f'''
-<section class="sectie sectie-wit"><div class="wrap">
-<form class="zoeker" role="search" data-zoeker data-u="werkgebied.html"><label class="vh" for="plaats">Uw plaats of postcode</label><input id="plaats" list="plaatsen" placeholder="Plaats of postcode, bijv. Utrecht" autocomplete="address-level2"><button type="submit">Zoek</button><datalist id="plaatsen">{opts}</datalist></form>
-<div class="gebied">{blokken}</div>
+                [kruimel_schema(items)], fotosrc('33388390', True)) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, 'Werkgebied', 'Onze loodgieters werken in het hele land, dag en nacht. Zoek uw plaats of kies uw provincie voor het lokale nummer en de wijken waar we komen.', '33388390', 'Loodgieter maakt een afvoer vrij met een ontstoppingsmachine', 'Foto: loodgieter onderweg',
+                lijst=[('12', 'Provincies'), (aantal, 'Plaatsen met eigen pagina'), ('24/7', 'Dag en nacht'), ('Lokaal', 'Eigen netnummer per plaats')]) + f'''
+<section class="sectie" id="kaart"><div class="wrap gebiedkaart gk-licht">
+<div class="kopblok">{label('Werkgebied', 'speld')}<h2 class="kap">Zoek uw plaats</h2><p>Typ uw plaats of de vier cijfers van uw postcode. U komt dan op de pagina met het lokale nummer.</p>
+<form class="zoeker" role="search" data-zoeker data-u="werkgebied.html"><label class="vh" for="plaats">Uw plaats of postcode</label><input id="plaats" list="plaatsen" placeholder="Plaats of postcode, bijv. Utrecht" autocomplete="address-level2"><button type="submit">Zoek</button><datalist id="plaatsen"></datalist></form>
+{nlkaart()}
+<p class="klein">Elke stip is een gebied waar we komen. Oranje zijn de vijftien grootste steden.</p></div>
+<div class="provrijen"><h3 class="tussen">Of kies uw provincie</h3>{rijen}</div>
+</div></section>
+<section class="sectie sectie-wit"><div class="wrap twee">
+<div class="kopblok"><h2 class="kap">De vijftien grootste steden</h2><p>In deze steden hebben we ook een pagina per stadsdeel, met de leidingen en de bouwperiode van die buurt.</p></div>
+<div class="chips">{groot}</div>
+</div></section>
+<section class="sectie"><div class="wrap">
+<div class="kopblok"><h2 class="kap">De grond onder uw huis</h2><p>Nederland heeft vier soorten ondergrond. Elke soort geeft zijn eigen problemen met riool en leidingen.</p></div>
+<div class="pkaarten pk2">{grond}</div>
 <p class="klein">Liever alles onder elkaar? Op <a href="overzicht.html">alle pagina's</a> staan de provincies, plaatsen en wijken in één lijst.</p>
 </div></section>
 {slot()}
@@ -825,10 +852,10 @@ def provincie(pv):
     p = pv['naam']
     items = [('Home', 'index.html'), ('Werkgebied', 'werkgebied.html'), (p, provlink(p))]
     met = {s[0]: s for s in STEDEN if s[2] == p}
-    pl = ''.join(f'<a href="{stadlink(met[n][1])}">Loodgieter {n}</a>' if n in met else f'<span>{n}</span>' for n in pv['plaatsen'])
-    extra = ''.join(f'<a href="{stadlink(s[1])}">Loodgieter {s[0]}</a>' for s in STEDEN if s[2] == p and s[0] not in pv['plaatsen'])
+    hier = [x for x in STEDEN if x[2] == p]   # grootste eerst
+    ntop = 12 if len(hier) >= 40 else 0
+    top = ''.join(f'<a href="{stadlink(x[1])}">Loodgieter {x[0]}</a>' for x in hier[:ntop])
     ken = ''.join(f'<h3>{E(k)}</h3><p>{E(v)}</p>' for k, v in pv['kenmerken'])
-    buren = ''.join(f'<a href="{provlink(q)}">Loodgieter {q}</a>' for q in PROVINCIES if q != p)
     vr = [(f'In welke plaatsen in {p} werken jullie?', f'In de hele provincie. De grootste plaatsen zijn {", ".join(pv["plaatsen"][:5])} en {pv["plaatsen"][5]}, maar we komen ook in de dorpen daartussen.'),
           (f'Wie levert het drinkwater in {p}?', pv['kenmerken'][-1][1] + ' Voor een storing in de levering belt u het waterbedrijf. Voor alles achter de watermeter belt u ons.')]
     srv = {"@type": "Service", "@id": BASIS + provlink(p) + '#dienst', "name": f"Loodgieter {p}", "serviceType": "Loodgieter", "provider": {"@id": BASIS + "#bedrijf"},
@@ -841,21 +868,16 @@ def provincie(pv):
 <div class="kopblok"><h2 class="kap">Wat we in {p} tegenkomen</h2><p>Elke streek heeft zijn eigen bodem en zijn eigen soort huizen. Dat bepaalt welke problemen we het vaakst oplossen.</p></div>
 <div class="tekst">{ken}</div>
 </div></section>
-<section class="sectie"><div class="wrap">
-<div class="kopblok"><h2 class="kap">Plaatsen in {p}</h2><p>Kies uw plaats voor het lokale nummer en de wijken waar we komen.</p></div>
-<div class="chips">{pl}{extra}</div>{geen}
+<section class="sectie" id="plaatsenlijst"><div class="wrap">
+<div class="kopblok"><h2 class="kap">Plaatsen in {p}</h2><p>We hebben in {p} {len(hier)} plaatsen met een eigen pagina en een lokaal nummer. Zoek uw plaats of kies hem uit de lijst.</p></div>
+<form class="zoeker" role="search" data-zoeker data-u="werkgebied.html"><label class="vh" for="plaats">Uw plaats of postcode</label><input id="plaats" list="plaatsen" placeholder="Plaats of postcode" autocomplete="address-level2"><button type="submit">Zoek</button><datalist id="plaatsen"></datalist></form>
+{f'<h3 class="tussen">De grootste plaatsen</h3><div class="chips">{top}</div>' if top else ''}
+<h3 class="tussen">Alle plaatsen op alfabet</h3>
+<div class="az-vak">{az_lijst(hier)}</div>{geen}
 </div></section>
-<section class="sectie sectie-wit"><div class="wrap">
-<div class="kopblok"><h2 class="kap">Diensten in {p}</h2></div>
-<div class="chips">{"".join(f'<a href="{d["slug"]}.html">{d["naam"]}</a>' for d in DIENSTEN)}<a href="kosten.html">Tarieven</a></div>
-</div></section>
-<section class="sectie" id="vragen"><div class="wrap twee">
+<section class="sectie sectie-wit" id="vragen"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">Vragen over {p}</h2><p>Meer weten? Kijk bij <a href="vragen.html">alle vragen</a> of bij <a href="kosten.html">kosten</a>.</p></div>
 {vragen_html(vr)}
-</div></section>
-<section class="sectie sectie-wit"><div class="wrap">
-<div class="kopblok"><h2 class="kap">Andere provincies</h2></div>
-<div class="chips">{buren}</div>
 </div></section>
 {slot(f'Loodgieter nodig in {p}?')}
 </main>
@@ -1087,24 +1109,28 @@ def overzicht():
     items = [('Home', 'index.html'), ("Alle pagina's", 'overzicht.html')]
     a = lambda u, t: f'<li><a href="{u}">{t}</a></li>'
     alg = a('index.html', 'Home') + a('diensten.html', 'Diensten') + a('werkgebied.html', 'Werkgebied') + a('kosten.html', 'Kosten en tarieven') + a('vragen.html', 'Veelgestelde vragen') + a('blog.html', 'Blog') + a('over-ons.html', 'Over ons') + a('vacatures.html', 'Vacatures') + a('contact.html', 'Contact en offerte') + a('privacy.html', 'Privacy') + a('voorwaarden.html', 'Voorwaarden')
-    dn = ''.join(f'<li><a href="{d["slug"]}.html">{d["naam"]}</a><ul class="sub">' + (''.join(a(dslink(d['slug'], s), PX[s]['naam']) for s in WIJKEN) if d['slug'] in DS else '') + '</ul></li>' for d in DIENSTEN)
+    dn = ''.join(f'<li><a href="{d["slug"]}.html">{d["naam"]}</a>' + ('<ul class="sub">' + ''.join(a(dslink(d['slug'], s), PX[s]['naam']) for s in WIJKEN) + '</ul>' if d['slug'] in DS else '') + '</li>' for d in DIENSTEN)
     bl = ''.join(a(bloglink(b['slug']), E(b['titel'])) for b in BLOGS)
     def plaats(s):
         w = ''
         if s[1] in WIJKEN: w = '<ul class="sub">' + ''.join(a(wijklink(s[1], x[0]), x[0]) for x in WIJKEN[s[1]]) + '</ul>'
         return f'<li><a href="{stadlink(s[1])}">{s[0]}</a>{w}</li>'
-    pr = ''.join(f'<div class="prov"><h3><a href="{provlink(p)}">{p}</a></h3><ul class="vraaglijst kolommen">' + ''.join(plaats(s) for s in sorted([s for s in STEDEN if s[2] == p], key=lambda s: s[0].lstrip("'")) ) + '</ul></div>' for p in PROVINCIES)
+    def provblok(p):
+        hier = sorted([x for x in STEDEN if x[2] == p], key=lambda x: sorteer(x[0]))
+        return (f'<details class="prov"><summary><h3>{p}</h3><small>{len(hier)} plaatsen</small></summary><ul class="vraaglijst kolommen"><li><a href="{provlink(p)}"><b>Loodgieter {p}</b></a></li>'
+                + ''.join(plaats(x) for x in hier) + '</ul></details>')
+    pr = ''.join(provblok(p) for p in PROVINCIES)
     return head('overzicht.html', "Alle pagina's op een rij | Ravenberg Loodgieters", "Overzicht van alle pagina's van Ravenberg Loodgieters: diensten, kosten, blog en alle provincies, plaatsen en wijken waar we werken.",
                 [kruimel_schema(items)]) + kop('overzicht') + '<main id="inhoud">' + tkop(items, "Alle pagina's", 'Alles op een rij: de diensten, het blog en elke provincie, plaats en wijk waar we werken.') + f'''
 <section class="sectie sectie-wit"><div class="wrap">
-<div class="gebied"><div class="prov"><h2 class="vh">Algemeen en diensten</h2><h3>Algemeen</h3><ul class="vraaglijst">{alg}</ul></div><div class="prov"><h3><a href="diensten.html">Diensten</a></h3><p class="klein">Per dienst ook een pagina voor de 15 grootste steden.</p><ul class="vraaglijst kolommen">{dn}</ul></div></div>
+<div class="gebied g2"><div class="prov"><h2 class="vh">Algemeen en diensten</h2><h3>Algemeen</h3><ul class="vraaglijst">{alg}</ul></div><div class="prov"><h3><a href="diensten.html">Diensten</a></h3><ul class="vraaglijst">{dn}</ul></div></div>
 </div></section>
 <section class="sectie"><div class="wrap">
 <div class="kopblok"><h2 class="kap">Blog</h2></div>
 <div class="prov"><ul class="vraaglijst kolommen">{bl}</ul></div>
 </div></section>
 <section class="sectie sectie-wit"><div class="wrap">
-<div class="kopblok"><h2 class="kap">Werkgebied</h2><p>Per provincie alle plaatsen met een eigen pagina. Bij de grootste steden staan de stadsdelen eronder.</p></div>
+<div class="kopblok"><h2 class="kap">Werkgebied</h2><p>Klik een provincie open voor alle plaatsen met een eigen pagina. Bij de grootste steden staan de stadsdelen eronder.</p></div>
 {pr}
 </div></section>
 {slot()}
