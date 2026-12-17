@@ -1190,6 +1190,7 @@ _nv = head('index.html', 'Pagina niet gevonden | Ravenberg Loodgieters', 'Deze p
 </main>
 ''' + voet()
 _nv = re.sub(r'<link rel="canonical"[^>]*>\n?', '', _nv); _nv = re.sub(r'<meta property="og:url"[^>]*>', '', _nv); _nv = re.sub(r'<meta name="robots"[^>]*>', '<meta name="robots" content="noindex">', _nv)
+_nv = re.sub(r'<span class="nr leeg">[^<]*</span>', f'<span class="nr">{HOOFD}</span>', _nv).replace('href="#bellen"', f'href="{tellink(HOOFD)}"')
 open(os.path.join(UIT, '404.html'), 'w', encoding='utf-8').write(routeer(_nv))
 # app.js meeleveren; live zonder het conceptblok
 _js = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'app.js'), encoding='utf-8').read()

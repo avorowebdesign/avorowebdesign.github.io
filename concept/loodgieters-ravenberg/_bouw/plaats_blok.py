@@ -10,15 +10,15 @@ SPOED = [
  "Een gesprongen leiding of een wc die overloopt wacht niet tot maandag. In {n} belt u het lokale nummer {t}, ook 's nachts en op feestdagen. Aan de telefoon hoort u wat u zelf meteen kunt doen, zoals de hoofdkraan dichtdraaien, en wanneer de loodgieter bij u is.",
  "Water op de vloer om drie uur 's nachts: ook dan neemt er iemand op. U belt {t}, vertelt wat er aan de hand is en hoort hoe u de schade klein houdt tot we er zijn. Buiten kantoortijd geldt een toeslag. Die hoort u vooraf.",
  "Bij spoed in {n} telt elke minuut dat het water doorloopt. Draai eerst de hoofdkraan dicht; die zit meestal in de meterkast. Bel daarna {t}. We zeggen eerlijk hoe laat we er kunnen zijn.",
- "Lekkage, een verstopt riool of geen warm water midden in de winter: daarvoor zijn we in {n} dag en nacht bereikbaar op {t}. U hoort aan de telefoon wat het gaat kosten en wanneer we er zijn.",
+ "Een gesprongen leiding of geen warm water midden in de winter: daarvoor zijn we in {n} dag en nacht bereikbaar op {t}. U hoort aan de telefoon wat het gaat kosten en wanneer we er zijn.",
  "Lang niet elk probleem is spoed. Een druppelende kraan kan tot morgen, een natte plek in het plafond kan dat niet. Twijfelt u, bel dan {t}. We stellen een paar vragen en zeggen of het kan wachten. Dat scheelt u een avond- of weekendtoeslag.",
 ]
 
 LEK = [
  "Een natte plek in het plafond komt zelden van recht erboven. Water loopt langs balken en leidingen en komt een meter verder naar beneden. We zoeken eerst waar het vandaan komt en maken dan pas iets open.",
  "Loopt de watermeter terwijl alle kranen dicht zijn, dan lekt er ergens een leiding. Vaak zit dat in de kruipruimte of in de vloer, waar u het niet ziet. Hoe eerder u belt, hoe kleiner de schade.",
- "Een koppeling onder het aanrecht, een kraan die blijft druppelen of een cv-leiding in de vloer: de meeste lekkages beginnen klein. Zet een emmer neer, draai de kraan dicht waar dat kan en bel.",
- "Schimmel in een hoek, een muffe geur of loslatend behang wijzen op vocht dat er al langer zit. Dat kan een lekkende leiding zijn, of water van buiten. We zoeken uit welke van de twee het is.",
+ "Een koppeling onder het aanrecht of een kraan die blijft druppelen: de meeste lekkages beginnen klein. Zet een emmer neer en draai de kraan dicht waar dat kan. Bel daarna.",
+ "Schimmel in een hoek of loslatend behang wijst op vocht dat er al langer zit. Dat kan een lekkende leiding zijn, of water van buiten. We zoeken uit welke van de twee het is.",
  "Bij een lek in een appartement is de eerste vraag van wie de leiding is: van u, van de buren of van de vereniging van eigenaren. We stellen vast waar het water vandaan komt, zodat u weet wie u moet aanspreken.",
 ]
 VERSTOPT = [
@@ -32,20 +32,20 @@ RIOOL = [
  "Lopen meerdere afvoeren tegelijk slecht weg, dan zit het probleem in het riool. Vraag de buren of zij het ook hebben. Zo ja, dan belt u de gemeente {g}. Zo nee, dan zit het op uw eigen terrein en belt u ons.",
  "Stank uit de afvoer zonder dat er iets verstopt lijkt, komt vaak van een drooggevallen sifon of een scheur in de leiding. Bij een putje dat weinig wordt gebruikt helpt een emmer water.",
  "Tot aan de erfgrens is het riool van de eigenaar van het huis, daarna van de gemeente {g}. Een verzakking of breuk onder uw eigen tuin betaalt u dus zelf.",
- "Komt de verstopping steeds terug op dezelfde plek, dan is er meer aan de hand: een verzakte buis, wortels of een breuk. Opnieuw doorspuiten heeft dan weinig zin. We kijken eerst wat er in de buis zit.",
+ "Komt de verstopping steeds terug op dezelfde plek, dan is er meer aan de hand, zoals een verzakte buis of wortels in de leiding. Opnieuw doorspuiten heeft dan weinig zin. We kijken eerst wat er in de buis zit.",
  "Oude riolen zijn van gres: stukken van een meter met naden ertussen. Na tientallen jaren gaan die naden open en groeien er wortels in. Nieuwere riolen zijn van pvc en verzakken eerder dan dat ze breken.",
 ]
 KETEL = [
  "Valt de ketel uit op een koude avond, kijk dan eerst naar de waterdruk. Die hoort tussen 1,5 en 2 bar te staan. Is hij lager, dan vult u bij. Moet dat vaker dan een paar keer per jaar, dan lekt er ergens water weg.",
  "Radiatoren die boven koud blijven, moeten worden ontlucht. Tikt of borrelt de installatie daarna nog, dan zit er te weinig water in of is er iets met de pomp.",
  "Geen warm water terwijl de verwarming wel werkt, wijst meestal op een onderdeel in de ketel en zelden op de hele ketel. Dat is te repareren.",
- "Een ketel die elk jaar wordt nagekeken, gaat langer mee en verbruikt minder gas. Storingen komen zelden zonder waarschuwing: de druk zakt, de ketel tikt of het warme water wordt lauw.",
+ "Een ketel die elk jaar wordt nagekeken, gaat langer mee en verbruikt minder gas. Storingen komen zelden zonder waarschuwing: de druk zakt of het warme water wordt lauw.",
  "Lekt er water onder de ketel, zet hem dan uit en draai de kraan eronder dicht. Een druppel bij het overstortventiel is normaal als de ketel opwarmt. Een plas eronder is dat niet.",
 ]
 
 WERKWIJZE = [
- [("U belt {t}", "U vertelt wat er aan de hand is. We vragen door: waar zit het, sinds wanneer en wat heeft u al geprobeerd."),
-  ("U hoort de prijs", "Voordat er iemand komt, hoort u wat het kost. Voorrijkosten en starttarief staan vast. Is er meer werk dan gedacht, dan overleggen we eerst."),
+ [("U belt {t}", "U vertelt wat er aan de hand is. We vragen door: waar zit het en wat heeft u al geprobeerd?"),
+  ("U hoort de prijs", "Voordat er iemand komt, hoort u de voorrijkosten en het starttarief. Is er meer werk dan gedacht, dan overleggen we eerst."),
   ("De loodgieter komt naar {n}", "Hij kijkt, legt uit wat hij ziet en lost het op. Kan dat niet in één keer, dan maakt hij het eerst veilig en droog."),
   ("Opgeruimd en afgerekend", "De werkplek blijft schoon achter. U betaalt direct en hoort welke garantie er op het werk zit.")],
  [("Eerst de telefoon", "Bel {t} en beschrijf wat u ziet. Vaak kunnen we aan de telefoon al zeggen wat u zelf meteen kunt doen."),
@@ -69,7 +69,7 @@ VOORKOMEN = [
   "Spoel een putje dat u weinig gebruikt eens per maand door. Anders valt het droog en gaat het stinken.",
   "Kijk af en toe in de kruipruimte. Staat er water, dan lekt er een leiding of staat het grondwater hoog."],
  ["Vervang flexibele slangen onder wastafel en wc na een jaar of tien. Ze barsten zonder waarschuwing.",
-  "Gooi geen doekjes, tampons of wattenstaafjes in de wc.",
+  "Gooi geen vochtige doekjes of wattenstaafjes in de wc.",
   "Ziet u een natte plek, maak er dan een foto van met de datum erbij. Zo weet u later of hij groeit."],
 ]
 
@@ -129,8 +129,8 @@ def vragen(slug, n, g, t):
     v.append((f"Komt er ook 's nachts of in het weekend een loodgieter naar {n}?", [
         f"Ja, we zijn dag en nacht bereikbaar op {t}, ook op feestdagen. Voor avond, weekend en spoed geldt een toeslag. Die hoort u aan de telefoon, voordat de loodgieter vertrekt.",
         f"Ja. U belt {t} en hoort wanneer we er kunnen zijn. Kan het probleem veilig tot de volgende werkdag wachten, dan zeggen we dat ook. Dat scheelt u de toeslag."][k(slug, 'vnacht', 2)]))
-    huur = ["Lekkende leidingen, een kapotte cv-ketel en een verzakt riool zijn voor de verhuurder. Een verstopping door eigen gebruik, zoals vet of haren, is voor de huurder. Meld schade altijd eerst bij de verhuurder.",
-            "Groot onderhoud aan leidingen, riool en ketel hoort bij de verhuurder. Kleine dingen, zoals een verstopte afvoer door eigen gebruik of een nieuw kraanleertje, betaalt de huurder. Bel bij twijfel eerst uw verhuurder."][k(slug, 'vhuur', 2)]
+    huur = ["Lekkende leidingen en een kapotte cv-ketel zijn voor de verhuurder. Een verstopping door eigen gebruik, zoals vet of haren, is voor de huurder. Meld schade altijd eerst bij de verhuurder.",
+            "Groot onderhoud aan leidingen en ketel hoort bij de verhuurder. Kleine dingen, zoals een verstopte afvoer door eigen gebruik of een nieuw kraanleertje, betaalt de huurder. Bel bij twijfel eerst uw verhuurder."][k(slug, 'vhuur', 2)]
     if c and c['corp']: huur += f" In de gemeente {g} is {c['corp']}% van de woningen van een woningcorporatie."
     v.append((f'Ik huur een woning in {n}. Wie betaalt de loodgieter?', huur))
     v.append(('Hoe weet ik of er nog oude leidingen in mijn huis zitten?', [
@@ -147,7 +147,7 @@ KOPPEN = {
  'spoed': ["Spoed in {n}", "Met spoed een loodgieter in {n}", "Dag en nacht in {n}", "Bij spoed in {n}"],
  'grond': ["Leidingen en ondergrond in {n}", "Grond en leidingen in {n}", "Wat er in {n} onder de grond ligt", "Bodem en bouw in {n}"],
  'woningen': ["Woningen in {gg}", "{gg} in cijfers", "Hoe er gewoond wordt in {gg}"],
- 'problemen': ["Waarvoor belt u ons in {n}?", "Wat we in {n} oplossen", "Lekkage, verstopping of storing in {n}", "Waarmee we in {n} helpen", "Veelvoorkomende problemen in {n}"],
+ 'problemen': ["Waarvoor belt u ons in {n}?", "Wat we in {n} oplossen", "Waar het in {n} vaak misgaat", "Waarmee we in {n} helpen", "Veelvoorkomende problemen in {n}"],
  'lek': ["Lekkage in {n}", "Een lek in huis", "Lekkage opsporen en herstellen"],
  'verstopt': ["Verstopte wc, gootsteen of douche", "Verstopping in {n}", "Afvoer of wc verstopt"],
  'riool': ["Riool verstopt in {n}", "Problemen met het riool", "Het riool in {n}"],
