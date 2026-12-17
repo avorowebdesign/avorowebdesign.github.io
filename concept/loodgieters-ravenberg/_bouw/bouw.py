@@ -22,6 +22,11 @@ DIENSTEN = DIENSTEN + DIENSTEN3
 for _d in DIENSTEN: _d.update(HERNOEM.get(_d['slug'], {}))
 DIENSTEN.sort(key=lambda d: VOLGORDE.index(d['slug']))
 DIENSTEN = [d for d in DIENSTEN if d['slug'] != 'boiler']
+from vragen_extra import EXTRA_VRAGEN
+assert set(EXTRA_VRAGEN) == {d['slug'] for d in DIENSTEN}
+for _d in DIENSTEN:
+    assert not {q for q, _ in _d['vragen']} & {q for q, _ in EXTRA_VRAGEN[_d['slug']]}, _d['slug']
+    _d['vragen'] = list(_d['vragen']) + EXTRA_VRAGEN[_d['slug']]
 def durl(d): return d.get('url', d['slug'])
 PROVINCIES = [p['naam'] for p in PROV]
 PV = {p['naam']: p for p in PROV}
@@ -322,14 +327,29 @@ def nlkaart():
     lagen = ''.join(f'<path class="k k-{pslug(p)}" d="{pad([v for v, q in land.items() if q == p and v not in steden])}"/>' for p in PROVINCIES)
     return f'<svg class="nlkaart" viewBox="0 0 {kol * 10} {rijen * 10}" role="img" aria-label="Kaart van Nederland met stippen op de plekken waar Ravenberg werkt"><g fill="none" stroke-linecap="round">{lagen}<path class="k-stad" d="{pad(steden)}"/></g></svg>'
 
+# de dertien diensten in vier groepen: zo staan ze op de homepage en op het dienstenoverzicht
+GROEPEN = [('put', 'Ontstoppen', 'Water dat niet wegloopt of omhoog komt.', ['riolering', 'wc-ontstoppen', 'verstopping', 'doucheputje-ontstoppen', 'gootsteen-ontstoppen']),
+           ('druppel', 'Lekkage', 'Een natte plek, druppels of water door het plafond.', ['lekkage', 'daklekkage', 'lekdetectie']),
+           ('vlam', 'Cv-ketel', 'Een storing, de jaarlijkse beurt of een nieuwe ketel.', ['cv-ketel', 'cv-ketel-onderhoud', 'cv-ketel-installatie']),
+           ('kraan', 'Sanitair en spoed', 'Een nieuwe kraan of toilet, en hulp die niet kan wachten.', ['kranen-sanitair', 'spoed'])]
+assert sorted(s for g in GROEPEN for s in g[3]) == sorted(d['slug'] for d in DIENSTEN), 'elke dienst hoort in precies één groep'
+# diensten die bij elkaar horen: op een dienstpagina tonen we alleen deze, niet alle twaalf andere
+VERWANT = {'spoed': ['lekkage', 'riolering', 'wc-ontstoppen', 'cv-ketel'], 'riolering': ['verstopping', 'wc-ontstoppen', 'doucheputje-ontstoppen', 'gootsteen-ontstoppen'],
+           'wc-ontstoppen': ['riolering', 'verstopping', 'kranen-sanitair'], 'verstopping': ['riolering', 'wc-ontstoppen', 'doucheputje-ontstoppen', 'gootsteen-ontstoppen'],
+           'doucheputje-ontstoppen': ['verstopping', 'gootsteen-ontstoppen', 'riolering'], 'gootsteen-ontstoppen': ['verstopping', 'doucheputje-ontstoppen', 'riolering'],
+           'lekkage': ['lekdetectie', 'daklekkage', 'spoed'], 'daklekkage': ['lekkage', 'lekdetectie', 'spoed'], 'lekdetectie': ['lekkage', 'daklekkage', 'cv-ketel'],
+           'cv-ketel-onderhoud': ['cv-ketel', 'cv-ketel-installatie', 'spoed'], 'cv-ketel': ['cv-ketel-onderhoud', 'cv-ketel-installatie', 'spoed'], 'cv-ketel-installatie': ['cv-ketel-onderhoud', 'cv-ketel', 'kranen-sanitair'],
+           'kranen-sanitair': ['lekkage', 'wc-ontstoppen', 'doucheputje-ontstoppen']}
+assert set(VERWANT) == {d['slug'] for d in DIENSTEN} and all(x in D and x != k for k, v in VERWANT.items() for x in v)
+def dienstkaart(d, suffix=''):
+    return f'<a class="kaart" href="{d["slug"]}.html"><span class="fotovak"><img src="{E(px(d["foto"],192,144))}" width="96" height="72" alt="" loading="lazy"></span><span><b>{d["naam"]}{suffix}</b><small>{E(d["kort"])}</small></span></a>'
+
+def groepen_html():
+    return ''.join(f'<article class="groep"><span class="icoon">{IC[i]}</span><h3>{t}</h3><p>{z}</p><ul>' + ''.join(f'<li><a href="{D[s]["slug"]}.html">{D[s]["naam"]}{PIJL}</a></li>' for s in sl) + '</ul></article>' for i, t, z, sl in GROEPEN)
+
 def home():
     def dl(slug, naam=None): return f'<a href="{D[slug]["slug"]}.html">{naam or D[slug]["naam"]}</a>'
-    groepen = [('put', 'Ontstoppen', 'Water dat niet wegloopt of omhoog komt.', ['riolering', 'wc-ontstoppen', 'verstopping', 'doucheputje-ontstoppen', 'gootsteen-ontstoppen']),
-               ('druppel', 'Lekkage', 'Een natte plek, druppels of water door het plafond.', ['lekkage', 'daklekkage', 'lekdetectie']),
-               ('vlam', 'Cv-ketel', 'Een storing, de jaarlijkse beurt of een nieuwe ketel.', ['cv-ketel', 'cv-ketel-onderhoud', 'cv-ketel-installatie']),
-               ('kraan', 'Sanitair en spoed', 'Een nieuwe kraan of toilet, en hulp die niet kan wachten.', ['kranen-sanitair', 'spoed'])]
-    assert sorted(s for g in groepen for s in g[3]) == sorted(d['slug'] for d in DIENSTEN), 'elke dienst staat precies één keer op de homepage'
-    gr = ''.join(f'<article class="groep"><span class="icoon">{IC[i]}</span><h3>{t}</h3><p>{z}</p><ul>' + ''.join(f'<li><a href="{D[s]["slug"]}.html">{D[s]["naam"]}{PIJL}</a></li>' for s in sl) + '</ul></article>' for i, t, z, sl in groepen)
+    gr = groepen_html()
     vr = [('Hoe snel kan er iemand komen?', 'Gemiddeld zijn we binnen 25 minuten op locatie. Dat hangt af van de drukte en van de afstand. Aan de telefoon hoort u meteen hoe laat u ons kunt verwachten.'),
           ('Wat doe ik bij een lekkage?', 'Draai de hoofdkraan dicht, meestal bij de watermeter. Komt er water bij stopcontacten of lampen, zet dan die groep in de meterkast uit. Bel ons daarna.'),
           ('Weet ik vooraf wat het kost?', 'Ja. De loodgieter noemt de prijs voordat hij begint. Bij grotere klussen krijgt u een vaste prijs.'),
@@ -437,7 +457,8 @@ def dienst(d):
     items = [('Home', 'index.html'), ('Diensten', 'diensten.html'), (d['naam'], d['slug'] + '.html')]
     # alleen de steden met een eigen pagina voor deze dienst, op alfabet
     sd = ''.join(f'<a href="{dslink(d["slug"], s[1])}">{d["naam"]} {s[0]}</a>' for s in sorted(STEDEN, key=lambda s: s[0]) if s[1] in WIJKEN and d["slug"] in DS) + '<a href="werkgebied.html">Alle plaatsen</a>'
-    aanpak = ''.join(f'<h3>{E(t)}</h3><p>{E(p)}</p>' for t, p in d['aanpak'])
+    aanpak = ''.join(f'<article class="pkaart"><h3>{E(t)}</h3><p>{E(p)}</p></article>' for t, p in d['aanpak'])
+    verwant = '<div class="kaarten">' + ''.join(dienstkaart(D[x]) for x in VERWANT[d['slug']]) + '</div>'
     diep = ''.join(f'<section class="sectie{" sectie-wit" if n % 2 else ""}"><div class="wrap twee"><div class="kopblok"><h2 class="kap">{E(k)}</h2><p>{E(z)}</p></div><div class="tekst">' + ''.join(f'<h3>{E(h)}</h3><p>{E(x)}</p>' for h, x in delen) + '</div></div></section>\n' for n, (k, z, delen) in enumerate(DIEP[d['slug']]))
     srv = {"@type": "Service", "@id": BASIS + d['slug'] + '.html#dienst', "name": d['naam'], "serviceType": d['naam'], "description": d['intro'], "provider": {"@id": BASIS + "#bedrijf"},
            "areaServed": {"@type": "Country", "name": "Nederland"}, "url": BASIS + d['slug'] + '.html', "image": px(d['foto'], 1200, 900)}
@@ -450,9 +471,9 @@ def dienst(d):
 <div class="kopblok"><h2 class="kap">Wat u zelf alvast kunt doen</h2><p>Een paar stappen voordat de loodgieter er is. Twijfelt u? Bel ons, dan lopen we het samen door.</p></div>
 <ol class="zelf">{''.join(f'<li><p>{E(x)}</p></li>' for x in d['zelf'])}</ol>
 </div></section>
-<section class="sectie sectie-wit"><div class="wrap twee">
+<section class="sectie sectie-wit"><div class="wrap">
 <div class="kopblok"><h2 class="kap">Zo pakken we het aan</h2><p>Snel waar het moet, zorgvuldig waar het kan.</p></div>
-<div class="tekst">{aanpak}</div>
+<div class="pkaarten pk3">{aanpak}</div>
 </div></section>
 {diep}
 <section class="sectie" id="tarieven"><div class="wrap twee">
@@ -469,8 +490,9 @@ def dienst(d):
 {vragen_html(d['vragen'])}
 </div></section>
 <section class="sectie sectie-wit"><div class="wrap">
-<div class="kopblok"><h2 class="kap">Andere diensten</h2></div>
-{dienstkaarten(d['slug'])}
+<div class="kopblok"><h2 class="kap">Diensten die hierbij horen</h2><p>Soms zit de oorzaak net ergens anders. Deze diensten liggen het dichtst bij {d.get('over', d['naam'].lower())}.</p></div>
+{verwant}
+<p class="onder"><a class="knop knop-wit" href="diensten.html">Alle diensten op een rij{PIJL}</a></p>
 </div></section>
 {dienstblogs(d)}
 {slot(d['naam'] + '? Bel ons meteen.')}
@@ -881,7 +903,7 @@ def tarieven():
 <div class="kopblok"><h2 class="kap">Vragen over de prijs</h2><p>Meer vragen? Kijk bij <a href="vragen.html">alle vragen</a>.</p></div>
 {vragen_html(vr)}
 </div></section>
-<section class="sectie"><div class="wrap"><div class="kopblok"><h2 class="kap">Onze diensten</h2></div>{dienstkaarten()}</div></section>
+<section class="sectie"><div class="wrap"><div class="kopblok"><h2 class="kap">Onze diensten</h2></div><div class="groepen">{groepen_html()}</div></div></section>
 {slot()}
 </main>
 ''' + voet()
@@ -892,8 +914,8 @@ def diensten_overzicht():
     return head('diensten.html', 'Loodgieter diensten: van lekkage tot riolering | Ravenberg', 'Alle diensten van Ravenberg Loodgieters: lekkage, verstopping, riolering, cv-ketel, kranen en sanitair, lekdetectie en spoed. Dag en nacht bereikbaar.',
                 [kruimel_schema(items)], fotosrc('15206136', True)) + kop('diensten') + '<main id="inhoud">' + pkop(items, 'Diensten', 'Van een druppende kraan tot een verstopt riool. Kies uw probleem. Op elke pagina leest u hoe u het herkent, wat u zelf alvast kunt doen en hoe wij het oplossen.', '15206136', 'Lekkende leiding waar water uit druppelt', 'Foto: loodgieter aan het werk') + f'''
 <section class="sectie sectie-wit"><div class="wrap">
-<div class="kopblok"><h2 class="kap">Wat we oplossen</h2><p>Weet u niet zeker wat er aan de hand is? Bel ons, dan denken we mee.</p></div>
-{dienstkaarten()}
+<div class="kopblok"><h2 class="kap">Wat we oplossen</h2><p>Dertien diensten in vier groepen. Weet u niet zeker wat er aan de hand is? Bel ons, dan denken we mee.</p></div>
+{''.join(f'<div class="dgroep"><h3><span class="icoon">{IC[i]}</span>{t}</h3><p>{z}</p><div class="kaarten">' + ''.join(dienstkaart(D[x]) for x in sl) + '</div></div>' for i, t, z, sl in GROEPEN)}
 </div></section>
 <section class="sectie"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">Goed om te weten</h2></div>
@@ -909,7 +931,7 @@ def diensten_overzicht():
 # ---------- vragen ----------
 def vragen():
     items = [('Home', 'index.html'), ('Vragen', 'vragen.html')]
-    per = ''.join(f'<div class="prov"><h3><a href="{d["slug"]}.html">{d["naam"]}</a></h3><ul class="vraaglijst">' + ''.join(f'<li><a href="{d["slug"]}.html#vragen">{E(q)}</a></li>' for q, _ in d['vragen']) + '</ul></div>' for d in DIENSTEN)
+    per = ''.join(f'<div class="prov"><h3><a href="{d["slug"]}.html">{d["naam"]}</a></h3><ul class="vraaglijst">' + ''.join(f'<li><a href="{d["slug"]}.html#vragen">{E(q)}</a></li>' for q, _ in d['vragen'][:3]) + '</ul></div>' for d in DIENSTEN)
     return head('vragen.html', 'Veelgestelde vragen over loodgieterswerk | Ravenberg', 'Veelgestelde vragen: waar zit de hoofdkraan, wie betaalt de loodgieter, wanneer belt u de gemeente en wat kunt u zelf doen bij een lekkage?',
                 [kruimel_schema(items), faq_schema(ALGEMENE_VRAGEN)], fotosrc('4239131', True)) + kop('vragen') + '<main id="inhoud">' + pkop(items, 'Veelgestelde vragen', 'De vragen die we het vaakst aan de telefoon krijgen, met een duidelijk antwoord. Staat uw vraag er niet bij? Bel ons gerust.', '4239131', 'Loodgieter werkt aan een kraan', 'Foto: loodgieter aan het werk') + f'''
 <section class="sectie sectie-wit"><div class="wrap twee">
@@ -947,7 +969,7 @@ def over():
 <ol class="stappen"><li><h3>U belt</h3><p>U vertelt wat er aan de hand is en hoort wat u zelf alvast kunt doen.</p></li><li><h3>U hoort de prijs</h3><p>We bekijken het probleem en noemen de prijs voordat we beginnen.</p></li><li><h3>Opgelost</h3><p>We testen of alles werkt en laten de ruimte netjes achter.</p></li></ol>
 </div></section>
 {reviews_blok(REVIEWS, 'Alle reviews', alle=True, wit=True)}
-<section class="sectie"><div class="wrap"><div class="kopblok"><h2 class="kap">Onze diensten</h2></div>{dienstkaarten()}</div></section>
+<section class="sectie"><div class="wrap"><div class="kopblok"><h2 class="kap">Onze diensten</h2></div><div class="groepen">{groepen_html()}</div></div></section>
 {slot()}
 </main>
 ''' + voet()
