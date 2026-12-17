@@ -385,7 +385,8 @@ def dienstblogs(d):
 
 def dienst(d):
     items = [('Home', 'index.html'), ('Diensten', 'diensten.html'), (d['naam'], d['slug'] + '.html')]
-    sd = ''.join(f'<a href="{dslink(d["slug"], s[1]) if s[1] in WIJKEN and d["slug"] in DS else stadlink(s[1])}">{d["naam"]} {s[0]}</a>' for s in STEDEN[:24]) + '<a href="werkgebied.html">Alle plaatsen</a>'
+    # alleen steden met een eigen dienstpagina krijgen de dienstnaam in de link; de rest heet gewoon 'Loodgieter <stad>'
+    sd = ''.join((f'<a href="{dslink(d["slug"], s[1])}">{d["naam"]} {s[0]}</a>' if s[1] in WIJKEN and d["slug"] in DS else f'<a href="{stadlink(s[1])}">Loodgieter {s[0]}</a>') for s in STEDEN[:24]) + '<a href="werkgebied.html">Alle plaatsen</a>'
     aanpak = ''.join(f'<h3>{E(t)}</h3><p>{E(p)}</p>' for t, p in d['aanpak'])
     diep = ''.join(f'<section class="sectie{" sectie-wit" if n % 2 else ""}"><div class="wrap twee"><div class="kopblok"><h2 class="kap">{E(k)}</h2><p>{E(z)}</p></div><div class="tekst">' + ''.join(f'<h3>{E(h)}</h3><p>{E(x)}</p>' for h, x in delen) + '</div></div></section>\n' for n, (k, z, delen) in enumerate(DIEP[d['slug']]))
     srv = {"@type": "Service", "@id": BASIS + d['slug'] + '.html#dienst', "name": d['naam'], "serviceType": d['naam'], "description": d['intro'], "provider": {"@id": BASIS + "#bedrijf"},
