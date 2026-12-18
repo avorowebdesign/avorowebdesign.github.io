@@ -616,7 +616,7 @@ def stad(s):
            "areaServed": {"@type": "City", "name": naam, "geo": {"@type": "GeoCoordinates", "latitude": p['lat'], "longitude": p['lon']}, "containedInPlace": {"@type": "AdministrativeArea", "name": prov}},
            "availableChannel": kanaal(tel), "url": BASIS + stadlink(slug)}
     if naam in PL2: srv["description"] = PL2[naam]
-    foto = '29226620'
+    foto = 'klus-bus'
     sdiep = ''
     if slug in STADDIEP:
         z, delen = STADDIEP[slug]
@@ -627,7 +627,7 @@ def stad(s):
     eigen = (f'<p>{E(PL2[naam])}</p>' if naam in PL2 else '') + (f'<p>{E(zin)}</p>' if zin else '') + (f'<p>{E(plaatszinnen(p))}</p>' if plaatszinnen(p) else '')
     wijkblok = (f'<div class="kopblok"><h2 class="kap">Wijken in {naam}</h2></div><div class="chips">{wk}</div>' if wk else '') + (f'<div class="kopblok"{" style=margin-top:28px" if wk else ""}><h2 class="kap">Dorpen bij {naam}</h2></div><div class="chips">{dp}</div>' if dp else '')
     return head(stadlink(slug), PB.titel(slug, naam, tel), PB.meta(slug, naam, tel),
-                [srv, kruimel_schema(items), faq_schema(vr)], fotosrc(foto, True)) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, f'Loodgieter <span class="{lang}" style="display:block">{naam}</span>', [f'Lekkage, verstopping of een cv-storing in {naam}? Bel het lokale nummer. Onze loodgieters komen dag en nacht, en u hoort vooraf wat het kost.', f'Een lek, een verstopte afvoer of geen warm water in {naam}? We zijn dag en nacht bereikbaar op het lokale nummer. De prijs hoort u vooraf.', f'Heeft u in {naam} een loodgieter nodig? Bel ons, ook in de avond en het weekend. U weet vooraf wat het kost.'][kies(p, 3) - 2], foto, f'Loodgieter monteert een leiding in een woning in {naam}', f'Foto: loodgieter in {naam}', tel) + f'''
+                [srv, kruimel_schema(items), faq_schema(vr)], fotosrc(foto, True)) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, f'Loodgieter <span class="{lang}" style="display:block">{naam}</span>', [f'Lekkage, verstopping of een cv-storing in {naam}? Bel het lokale nummer. Onze loodgieters komen dag en nacht, en u hoort vooraf wat het kost.', f'Een lek, een verstopte afvoer of geen warm water in {naam}? We zijn dag en nacht bereikbaar op het lokale nummer. De prijs hoort u vooraf.', f'Heeft u in {naam} een loodgieter nodig? Bel ons, ook in de avond en het weekend. U weet vooraf wat het kost.'][kies(p, 3) - 2], foto, f'Loodgieter {naam}: monteur van Ravenberg met gereedschap bij de bus', f'Foto: loodgieter in {naam}', tel) + f'''
 <section class="sectie sectie-wit"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">{PB.kop(slug, 'eigen', naam)}</h2></div>
 <div class="tekst">{eigen}
@@ -731,7 +731,7 @@ def blog_overzicht():
     per = ''.join(f'<h2 class="kap" style="margin:34px 0 14px">{d["naam"]}</h2>' + blogkaarten([b for b in BLOGS if b['dienst'] == d['slug']]) for d in DIENSTEN if any(b['dienst'] == d['slug'] for b in BLOGS))
     lijst = {"@type": "Blog", "@id": BASIS + 'blog.html#blog', "name": "Blog van Ravenberg Loodgieters", "publisher": {"@id": BASIS + "#bedrijf"}, "blogPost": [{"@type": "BlogPosting", "headline": b['titel'], "url": BASIS + bloglink(b['slug'])} for b in BLOGS]}
     return head('blog.html', 'Blog: uitleg en tips van de loodgieter | Ravenberg', 'Praktische uitleg van onze loodgieters: wat u zelf kunt doen bij een verstopping, lekkage of storing, en wanneer u beter kunt bellen.',
-                [kruimel_schema(items), lijst], fotosrc('4239131', True)) + kop('blog') + '<main id="inhoud">' + pkop(items, 'Blog', 'Wat kunt u zelf doen bij een verstopte afvoer, een druppende kraan of een ketel die uitvalt? Onze loodgieters leggen het stap voor stap uit, en zeggen erbij wanneer u beter kunt bellen.', '4239131', 'Loodgieter werkt aan een kraan', 'Foto: loodgieter aan het werk') + f'''
+                [kruimel_schema(items), lijst], fotosrc('klus-sifon', True)) + kop('blog') + '<main id="inhoud">' + pkop(items, 'Blog', 'Wat kunt u zelf doen bij een verstopte afvoer, een druppende kraan of een ketel die uitvalt? Onze loodgieters leggen het stap voor stap uit, en zeggen erbij wanneer u beter kunt bellen.', 'klus-sifon', 'Loodgieter van Ravenberg maakt de sifon onder een gootsteen los', 'Foto: loodgieter aan het werk') + f'''
 <section class="sectie sectie-wit"><div class="wrap">
 {per}
 </div></section>
@@ -771,9 +771,9 @@ def wijk(slug, w):
     fl = ''.join(f'<div><dt>{k}</dt><dd>{v}</dd></div>' for k, v in feiten)
     srv = {"@type": "Service", "@id": BASIS + key + '#dienst', "name": f"Loodgieter {vol}", "serviceType": "Loodgieter", "provider": {"@id": BASIS + "#bedrijf"},
            "areaServed": {"@type": "Place", "name": vol, "containedInPlace": {"@type": "City", "name": stadn}}, "availableChannel": kanaal(tel), "url": BASIS + key}
-    foto = '29226620'
+    foto = 'klus-bus'
     return head(key, PB.titel(key, vol, tel), (lambda m: m + f' Bel {tel}.' if len(m) + len(tel) + 6 <= 160 else m)(f'Loodgieter nodig in {vol}? Ravenberg helpt bij lekkage, verstopping en cv-storingen. Dag en nacht, prijs vooraf.'),
-                [srv, kruimel_schema(items), faq_schema(vr)], fotosrc(foto, True)) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, f'Loodgieter <span class="{lang}" style="display:block">{vol}</span>', zin, foto, f'Loodgieter aan het werk in {vol}', f'Foto: loodgieter in {wn}', tel) + f'''
+                [srv, kruimel_schema(items), faq_schema(vr)], fotosrc(foto, True)) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, f'Loodgieter <span class="{lang}" style="display:block">{vol}</span>', zin, foto, f'Loodgieter {vol}: monteur van Ravenberg met gereedschap bij de bus', f'Foto: loodgieter in {wn}', tel) + f'''
 <section class="sectie sectie-wit"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">Wat we in {wt} tegenkomen</h2><p>{kopje}. De bouwperiode bepaalt welke leidingen er liggen en wat er het vaakst stukgaat.</p></div>
 <div class="tekst"><p>{E(W2[slug][wn])}</p>{pt}
@@ -880,7 +880,7 @@ def werkgebied():
     groot = ''.join(f'<a href="{stadlink(x)}">Loodgieter {S[x][0]}</a>' for x in sorted(WIJKEN, key=lambda x: STEDEN.index(S[x])))
     grond = ''.join(f'<article class="pkaart"><h3>{t}</h3><p>{z}</p></article>' for t, z in GROND)
     return head('werkgebied.html', 'Werkgebied: loodgieter in uw provincie en plaats | Ravenberg', 'Ravenberg Loodgieters werkt in alle twaalf provincies. Kies uw provincie of plaats voor het lokale nummer en de wijken waar we komen.',
-                [kruimel_schema(items)], fotosrc('33388390', True)) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, 'Werkgebied', 'Onze loodgieters werken in het hele land, dag en nacht. Zoek uw plaats of kies uw provincie voor het lokale nummer en de wijken waar we komen.', '33388390', 'Loodgieter maakt een afvoer vrij met een ontstoppingsmachine', 'Foto: loodgieter onderweg',
+                [kruimel_schema(items)], fotosrc('klus-riool', True)) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, 'Werkgebied', 'Onze loodgieters werken in het hele land, dag en nacht. Zoek uw plaats of kies uw provincie voor het lokale nummer en de wijken waar we komen.', 'klus-riool', 'Loodgieter van Ravenberg inspecteert een riool met een camera via de put', 'Foto: loodgieter onderweg',
                 lijst=[('12', 'Provincies'), ('Lokaal', 'Eigen netnummer per plaats'), ('24/7', 'Dag en nacht'), ('Vooraf', 'U hoort eerst de prijs')]) + f'''
 <section class="sectie sectie-wit" id="kaart"><div class="wrap gebiedkaart">
 <div class="kopblok">{label('Werkgebied', 'speld')}<h2 class="kap">Zoek uw plaats</h2><p>Typ uw plaats of de vier cijfers van uw postcode. U komt dan op de pagina met het lokale nummer.</p>
@@ -916,7 +916,7 @@ def provincie(pv):
            "areaServed": {"@type": "AdministrativeArea", "name": p}, "url": BASIS + provlink(p)}
     geen = '' if met else '<p class="klein">De pagina’s per plaats in deze provincie volgen.</p>'
     return head(provlink(p), f'Loodgieter {p}: dag en nacht bij u in de buurt | Ravenberg', f'Loodgieter nodig in {p}? Ravenberg helpt bij lekkage, verstopping, riolering en cv-ketel. Dag en nacht bereikbaar, u hoort vooraf de prijs.',
-                [kruimel_schema(items), srv, faq_schema(vr)], fotosrc('33388390', True)) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, f'Loodgieter {p}', pv['intro'], '33388390', f'Loodgieter aan het werk in {p}', f'Foto: loodgieter in {p}',
+                [kruimel_schema(items), srv, faq_schema(vr)], fotosrc('klus-riool', True)) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, f'Loodgieter {p}', pv['intro'], '33388390', f'Loodgieter aan het werk in {p}', f'Foto: loodgieter in {p}',
                 lijst=[('24/7', 'Dag en nacht bereikbaar'), ('Vooraf', 'U hoort eerst de prijs'), ('Lokaal', 'Eigen netnummer per plaats'), ('Garantie', 'Op ons werk')]) + f'''
 <section class="sectie sectie-wit"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">Wat we in {p} tegenkomen</h2><p>Elke streek heeft zijn eigen bodem en zijn eigen soort huizen. Dat bepaalt welke problemen we het vaakst oplossen.</p></div>
@@ -949,7 +949,7 @@ def tarieven():
     wie = ''.join(f'<h3>{E(k)}</h3><p>{E(v)}</p>' for k, v in KOSTEN_WIE)
     tips = ''.join(f'<li>{E(x)}</li>' for x in KOSTEN_TIPS)
     return head('kosten.html', 'Wat kost een loodgieter? Kosten en tarieven | Ravenberg', 'Wat kost een loodgieter? Bekijk de tarieven van Ravenberg, waar de prijs van afhangt en wie de rekening betaalt: u, de verhuurder, de VvE of de verzekering.',
-                [kruimel_schema(items), faq_schema(vr)], fotosrc('7859953', True)) + kop('kosten') + '<main id="inhoud">' + pkop(items, 'Wat kost een loodgieter?', 'U hoort de prijs altijd voordat we beginnen. Hier leest u hoe die prijs is opgebouwd, wie de rekening betaalt en hoe u onnodige kosten voorkomt.', '7859953', 'Monteur werkt aan een cv-ketel', 'Foto: monteur aan het werk') + f'''
+                [kruimel_schema(items), faq_schema(vr)], fotosrc('klus-ketelmeting', True)) + kop('kosten') + '<main id="inhoud">' + pkop(items, 'Wat kost een loodgieter?', 'U hoort de prijs altijd voordat we beginnen. Hier leest u hoe die prijs is opgebouwd, wie de rekening betaalt en hoe u onnodige kosten voorkomt.', 'klus-ketelmeting', 'Loodgieter van Ravenberg meet een cv-ketel door', 'Foto: monteur aan het werk') + f'''
 <section class="sectie sectie-wit" id="tarieven"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">Onze tarieven</h2><p>Alle bedragen zijn vanaf-prijzen en exclusief btw. De prijs voor uw klus hoort u voordat we beginnen.</p></div>
 <div><dl class="tarief">
@@ -988,7 +988,7 @@ def tarieven():
 def diensten_overzicht():
     items = [('Home', 'index.html'), ('Diensten', 'diensten.html')]
     return head('diensten.html', 'Loodgieter diensten: van lekkage tot riolering | Ravenberg', 'Alle diensten van Ravenberg Loodgieters: lekkage, verstopping, riolering, cv-ketel, kranen en sanitair, lekdetectie en spoed. Dag en nacht bereikbaar.',
-                [kruimel_schema(items)], fotosrc('15206136', True)) + kop('diensten') + '<main id="inhoud">' + pkop(items, 'Diensten', 'Van een druppende kraan tot een verstopt riool. Kies uw probleem. Op elke pagina leest u hoe u het herkent, wat u zelf alvast kunt doen en hoe wij het oplossen.', '15206136', 'Lekkende leiding waar water uit druppelt', 'Foto: loodgieter aan het werk') + f'''
+                [kruimel_schema(items)], fotosrc('klus-wastafel', True)) + kop('diensten') + '<main id="inhoud">' + pkop(items, 'Diensten', 'Van een druppende kraan tot een verstopt riool. Kies uw probleem. Op elke pagina leest u hoe u het herkent, wat u zelf alvast kunt doen en hoe wij het oplossen.', 'klus-wastafel', 'Loodgieter van Ravenberg sluit de afvoer van een wastafel aan', 'Foto: loodgieter aan het werk') + f'''
 <section class="sectie sectie-wit"><div class="wrap">
 <div class="kopblok"><h2 class="kap">Wat we oplossen</h2><p>Weet u niet zeker wat er aan de hand is? Bel ons, dan denken we mee.</p></div>
 {''.join(f'<div class="dgroep"><h3><span class="icoon">{IC[i]}</span>{t}</h3><p>{z}</p><div class="kaarten">' + ''.join(dienstkaart(D[x]) for x in sl) + '</div></div>' for i, t, z, sl in GROEPEN)}
@@ -1009,7 +1009,7 @@ def vragen():
     items = [('Home', 'index.html'), ('Vragen', 'vragen.html')]
     per = ''.join(f'<div class="prov"><h3><a href="{d["slug"]}.html">{d["naam"]}</a></h3><ul class="vraaglijst">' + ''.join(f'<li><a href="{d["slug"]}.html#vragen">{E(q)}</a></li>' for q, _ in d['vragen'][:3]) + '</ul></div>' for d in DIENSTEN)
     return head('vragen.html', 'Veelgestelde vragen over loodgieterswerk | Ravenberg', 'Veelgestelde vragen: waar zit de hoofdkraan, wie betaalt de loodgieter, wanneer belt u de gemeente en wat kunt u zelf doen bij een lekkage?',
-                [kruimel_schema(items), faq_schema(ALGEMENE_VRAGEN)], fotosrc('4239131', True)) + kop('vragen') + '<main id="inhoud">' + pkop(items, 'Veelgestelde vragen', 'De vragen die we het vaakst aan de telefoon krijgen, met een duidelijk antwoord. Staat uw vraag er niet bij? Bel ons gerust.', '4239131', 'Loodgieter werkt aan een kraan', 'Foto: loodgieter aan het werk') + f'''
+                [kruimel_schema(items), faq_schema(ALGEMENE_VRAGEN)], fotosrc('klus-sifon', True)) + kop('vragen') + '<main id="inhoud">' + pkop(items, 'Veelgestelde vragen', 'De vragen die we het vaakst aan de telefoon krijgen, met een duidelijk antwoord. Staat uw vraag er niet bij? Bel ons gerust.', 'klus-sifon', 'Loodgieter van Ravenberg maakt de sifon onder een gootsteen los', 'Foto: loodgieter aan het werk') + f'''
 <section class="sectie sectie-wit"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">Algemene vragen</h2><p>Over de hoofdkraan, huur, de gemeente en wat u zelf mag doen. Uitgebreide uitleg staat in het <a href="blog.html">blog</a>.</p></div>
 {vragen_html(ALGEMENE_VRAGEN)}
