@@ -419,7 +419,7 @@ def home():
 <aside class="herokaart" aria-label="Direct contact">
 <p class="status"><span>Nu bereikbaar</span><i aria-hidden="true"></i><span>24/7</span></p>
 <div class="knoppen"><a class="knop knop-oranje" href="#bellen">{TELSVG}Bel <span class="nr leeg">{TEL}</span></a><a class="knop knop-lijn" href="contact.html">Offerte aanvragen</a></div>
-<div class="bewijs">{score()}<p class="ploeg"><img src="media/team-koppen.webp" width="150" height="48" alt="" decoding="async"><span>Onze gecertificeerde loodgieters staan door heel Nederland voor u klaar</span></p></div>
+<div class="bewijs">{score()}<p class="ploeg"><img src="media/team-koppen-2.webp" width="150" height="48" alt="" decoding="async"><span>Onze gecertificeerde loodgieters staan door heel Nederland voor u klaar</span></p></div>
 </aside>
 </div></section>
 <section class="sectie sectie-wit" id="over"><div class="wrap intro">
