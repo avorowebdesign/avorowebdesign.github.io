@@ -375,8 +375,15 @@ WERKWIJZE = [('tel', 'U belt', 'U kunt ons dag en nacht bellen. U vertelt wat er
              ('klok', 'U hoort wanneer we er zijn', 'Aan de telefoon hoort u hoe laat de loodgieter bij u kan zijn. Gepland werk doen we op een moment dat u past.', 'U weet hoe laat we komen'),
              ('euro', 'U hoort de prijs', 'De loodgieter bekijkt het probleem en noemt de prijs voordat hij begint. Bij grotere klussen krijgt u een vaste prijs. Pas na uw akkoord gaan we aan het werk.', 'U weet wat het kost'),
              ('schild', 'Opgelost en nagekeken', 'We testen of alles werkt en laten de ruimte netjes achter. U krijgt een werkbon met foto’s. Op het werk zit garantie, hoe lang hangt af van de klus.', 'U heeft een werkbon en garantie')]
+TEAM = [('team-richard', 'Richard van Dijk', 'Ervaren loodgieter', 'Richard is een echte vakman met oog voor detail. Hij houdt van duidelijkheid, werkt zorgvuldig en denkt graag mee met de klant. Of het nu gaat om een lekkage, een installatie of een ingewikkelde reparatie: Richard zoekt altijd naar een passende oplossing. Zijn ervaring en rustige aanpak maken hem een vertrouwd gezicht binnen Ravenberg.'),
+        ('team-naomi', 'Naomi Johnson', 'Loodgieter en installatiemonteur', 'Naomi staat bekend om haar nauwkeurige werkwijze en positieve instelling. Ze vindt het belangrijk dat iedere klant goed geholpen wordt en dat werkzaamheden netjes worden afgerond. Met haar praktische instelling en enthousiasme is ze een waardevolle kracht binnen het team van Ravenberg.'),
+        ('team-samir', 'Samir El Amrani', 'Loodgieter en servicemonteur', 'Samir is een enthousiaste vakman die graag de handen uit de mouwen steekt. Hij houdt van afwisselend werk en vindt het mooi om klanten te helpen met praktische oplossingen. Hij werkt nauwkeurig, denkt vooruit en zorgt ervoor dat iedere klus met aandacht wordt uitgevoerd.')]
+def leden_html(kort=False):
+    # kort: alleen de eerste zin, voor de rij op de homepage
+    return f'<div class="leden{" leden-rij" if kort else ""}">' + ''.join(f'<article class="lid"><img src="media/{f}.webp" width="480" height="600" alt="{n}, {r.lower()} bij Ravenberg Loodgieters" loading="lazy" decoding="async"><div><p class="lid-rol">{r}</p><h3>{n}</h3><p>{t.split(". ")[0] + "." if kort else t}</p></div></article>' for f, n, r, t in TEAM) + '</div>'
+
 def werkwijze_html():
-    return '<ol class="werkwijze">' + ''.join(f'<li><span class="ww-nr">{n}</span><div class="ww-in"><span class="icoon">{TELSVG if i == "tel" else IC[i]}</span><h3>{t}</h3><p>{z}</p><p class="ww-uit">{u}</p></div></li>' for n, (i, t, z, u) in enumerate(WERKWIJZE, 1)) + '</ol>'
+    return '<ol class="werkwijze">' + ''.join(f'<li><span class="ww-nr">{n}</span><div class="ww-in"><span class="icoon">{TELSVG if i == "tel" else IC[i]}</span><h3>{t}</h3><p>{z}</p><p class="ww-uit">{u}</p></div></li>' for n, (i, t, z, u) in enumerate(WERKWIJZE, 1)) + f'<li class="ww-klaar"><span class="ww-nr">5</span><div class="ww-in"><span class="icoon">{IC["vink"]}</span><div><h3>U kunt weer verder</h3><p>Het probleem is verholpen en u hoeft nergens meer achteraan. Is er later toch iets met ons werk, dan belt u ons en kijken we er opnieuw naar.</p></div><p class="ww-uit">U bent geholpen</p></div></li></ol>'
 
 def groepen_html():
     return ''.join(f'<article class="groep{" groep-spoed" if sl == ["spoed"] else ""}"><span class="icoon">{IC[i]}</span><h3>{t}</h3><p>{z}</p><ul>' + ''.join(f'<li><a href="{D[s]["slug"]}.html">{D[s]["naam"]}{PIJL}</a></li>' for s in sl) + '</ul></article>' for i, t, z, sl in GROEPEN)
@@ -452,6 +459,11 @@ def home():
 <div class="kopblok">{label('Spoed loodgieter', 'flits', True)}<h2 class="kap">Kan het niet wachten?</h2><p>Een gesprongen leiding of een toilet dat overloopt kan niet tot morgen blijven liggen. Bel ons. U hoort meteen wat u nu zelf kunt doen en wanneer we er zijn.</p>
 <div class="knoppen"><a class="knop knop-oranje" href="#bellen">{TELSVG}Bel <span class="nr leeg">{TEL}</span></a><a class="knop knop-lijn" href="{D['spoed']['slug']}.html">Meer over spoed</a></div></div>
 <div><h3 class="tussen">Dit is spoed</h3><ul class="signalen">{sp}</ul></div>
+</div></section>
+<section class="sectie" id="team"><div class="wrap">
+<div class="kopblok">{label('Ons team')}<h2 class="kap">De loodgieters van Ravenberg</h2><p>Drie van de mensen die bij u aan de deur kunnen staan.</p></div>
+{leden_html(kort=True)}
+<p class="onder"><a class="knop knop-wit" href="over-ons.html">Maak kennis met het team{PIJL}</a></p>
 </div></section>
 {reviews_blok(REVIEWS[:9], wit=True)}
 <section class="sectie" id="lokaal"><div class="wrap">
@@ -1028,12 +1040,16 @@ def over():
 <ul><li>Dag en nacht bereikbaar, ook in het weekend en op feestdagen</li><li>U hoort de prijs voordat we beginnen</li><li>Eerlijk advies, geen onnodig werk</li><li>Netjes werken en de ruimte schoon achterlaten</li><li>Tot zes maanden garantie op het werk, afhankelijk van de klus</li></ul>
 </div>
 </div></section>
-<section class="sectie"><div class="wrap">
+<section class="sectie" id="team"><div class="wrap">
+<div class="kopblok">{label('Ons team')}<h2 class="kap">De loodgieters van Ravenberg</h2><p>Drie van de mensen die bij u aan de deur kunnen staan.</p></div>
+{leden_html()}
+</div></section>
+<section class="sectie sectie-wit"><div class="wrap">
 <div class="kopblok"><h2 class="kap">Zo werken we</h2><p>Bij elke klus hetzelfde, overdag en 's nachts.</p></div>
 {werkwijze_html()}
 </div></section>
-{reviews_blok(REVIEWS, 'Alle reviews', alle=True, wit=True)}
-<section class="sectie"><div class="wrap"><div class="kopblok"><h2 class="kap">Onze diensten</h2></div><div class="groepen">{groepen_html()}</div></div></section>
+{reviews_blok(REVIEWS, 'Alle reviews', alle=True)}
+<section class="sectie sectie-wit"><div class="wrap"><div class="kopblok"><h2 class="kap">Onze diensten</h2></div><div class="groepen">{groepen_html()}</div></div></section>
 {slot()}
 </main>
 ''' + voet()
