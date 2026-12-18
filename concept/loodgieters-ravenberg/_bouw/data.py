@@ -6,8 +6,8 @@ def px(i, w, h):
 
 # slug, naam, kort, pexels-id, alt
 DIENSTEN = [
- dict(slug='lekkage', naam='Lekkage', kort='Een natte plek, druppels of water op de vloer. We vinden het lek en maken het dicht.', foto='15206136',
-      alt='Lekkende leiding waar water uit druppelt',
+ dict(slug='lekkage', naam='Lekkage', kort='Een natte plek, druppels of water op de vloer. We vinden het lek en maken het dicht.', foto='klus-lekkage',
+      alt='Loodgieter van Ravenberg draait een lekkende koperen leiding dicht',
       titel='Lekkage verhelpen, dag en nacht', meta='Lekkage in huis? Ravenberg vindt het lek en maakt het dicht. Dag en nacht bereikbaar, u hoort vooraf wat het kost. Bel direct of vraag een offerte aan.',
       intro='Een natte plek op het plafond, een druppelende leiding of water op de vloer. We zoeken waar het lek echt zit en maken het dicht.',
       signalen=['Een natte of bruine plek op het plafond of de muur','De waterrekening is ineens hoger dan normaal','U hoort water lopen terwijl alle kranen dicht zijn','Schimmel of een muffe lucht in badkamer of kelder','De druk van de cv-ketel zakt steeds weg'],
