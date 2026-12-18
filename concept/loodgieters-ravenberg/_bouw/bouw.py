@@ -411,15 +411,15 @@ def home():
 <h1 class="kap">Loodgieter nodig? Wij staan voor u klaar.</h1>
 <p class="hero-zin">Van lekkage tot verstopping en cv-storing: onze loodgieters helpen u dag en nacht, door heel Nederland.</p>
 <ul class="checks">
-<li>Gemiddeld binnen 25 minuten op locatie<small>Afhankelijk van drukte en afstand</small></li>
-<li>U hoort de prijs voordat we beginnen</li>
-<li>Al sinds 1987 een vertrouwd adres</li>
+<li>{IC['klok']}<span>Gemiddeld binnen 25 minuten op locatie<small>Afhankelijk van drukte en afstand</small></span></li>
+<li>{IC['schild']}<span>Alleen gecertificeerde loodgieters<small>Voor lekkage, verstopping en cv-ketel</small></span></li>
+<li>{IC['agenda']}<span>Al sinds 1987 een vertrouwd adres<small>Bijna 40 jaar ervaring</small></span></li>
 </ul>
 </div>
 <aside class="herokaart" aria-label="Direct contact">
-<p class="status"><span>Nu bereikbaar<small>Dag en nacht, ook in het weekend</small></span></p>
+<p class="status"><span>Nu bereikbaar</span><i aria-hidden="true"></i><span>24/7</span></p>
 <div class="knoppen"><a class="knop knop-oranje" href="#bellen">{TELSVG}Bel <span class="nr leeg">{TEL}</span></a><a class="knop knop-lijn" href="contact.html">Offerte aanvragen</a></div>
-{score()}
+<div class="bewijs">{score()}<p class="ploeg"><img src="media/team-koppen.webp" width="150" height="48" alt="" decoding="async"><span>Onze gecertificeerde loodgieters staan door heel Nederland voor u klaar</span></p></div>
 </aside>
 </div></section>
 <section class="sectie sectie-wit" id="over"><div class="wrap intro">
