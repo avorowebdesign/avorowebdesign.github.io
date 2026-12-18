@@ -29,7 +29,7 @@ VERSTOPT = [
  "Vochtige doekjes lossen niet op in water, ook als er doorspoelbaar op de verpakking staat. Ze blijven in de bocht hangen en vangen alles wat erna komt. Het is een van de meest voorkomende oorzaken van een verstopte wc.",
 ]
 RIOOL = [
- "Lopen meerdere afvoeren tegelijk slecht weg, dan zit het probleem in het riool. Vraag de buren of zij het ook hebben. Zo ja, dan belt u de gemeente {g}. Zo nee, dan zit het op uw eigen terrein en belt u ons.",
+ "Lopen meerdere afvoeren tegelijk slecht weg, dan zit het probleem in het riool. Vraag de buren of zij het ook hebben. Zo ja, dan ligt het waarschijnlijk aan het gemeenteriool en belt u de gemeente {g}. Zo nee, dan zit het op uw eigen terrein en belt u ons.",
  "Stank uit de afvoer zonder dat er iets verstopt lijkt, komt vaak van een drooggevallen sifon of een scheur in de leiding. Bij een putje dat weinig wordt gebruikt helpt een emmer water.",
  "Tot aan de erfgrens is het riool van de eigenaar van het huis, daarna van de gemeente {g}. Een verzakking of breuk onder uw eigen tuin betaalt u dus zelf.",
  "Komt de verstopping steeds terug op dezelfde plek, dan is er meer aan de hand, zoals een verzakte buis of wortels in de leiding. Opnieuw doorspuiten heeft dan weinig zin. We kijken eerst wat er in de buis zit.",
@@ -55,7 +55,7 @@ WERKWIJZE = [
  [("Melden", "U belt {t}. Is het spoed, zeg dat er dan meteen bij, dan plannen we u voor."),
   ("Afspreken", "U hoort wanneer de loodgieter in {n} kan zijn en wat u in de tussentijd kunt doen. De kosten noemen we erbij."),
   ("Oplossen", "Op locatie kijkt de loodgieter eerst en vertelt hij wat er moet gebeuren. Valt het anders uit dan gedacht, dan hoort u dat voordat hij verdergaat."),
-  ("Afronden", "Hij ruimt op en loopt met u na wat er is gedaan. Garantie hangt af van het werk en hoort u ter plekke.")],
+  ("Afronden", "Hij ruimt op en loopt met u na wat er is gedaan. Op het werk zit garantie. Hoe lang hangt af van de klus.")],
 ]
 
 VOORKOMEN = [
@@ -65,7 +65,7 @@ VOORKOMEN = [
  ["Kijk een paar keer per jaar naar de drukmeter van de cv-ketel. Zakt de druk steeds, dan lekt er iets.",
   "Sluit de buitenkraan af en laat hem leeglopen voor de eerste vorst.",
   "Leg een zeefje in het doucheputje. Dat scheelt de meeste verstoppingen in de badkamer."],
- ["Noteer de stand van de watermeter voordat u een paar dagen weggaat. Is hij bij thuiskomst verlopen, dan lekt er iets.",
+ ["Noteer de stand van de watermeter voordat u een paar dagen weggaat. Is de stand bij thuiskomst hoger, dan lekt er iets.",
   "Spoel een putje dat u weinig gebruikt eens per maand door. Anders valt het droog en gaat het stinken.",
   "Kijk af en toe in de kruipruimte. Staat er water, dan lekt er een leiding of staat het grondwater hoog."],
  ["Vervang flexibele slangen onder wastafel en wc na een jaar of tien. Ze barsten zonder waarschuwing.",
@@ -143,19 +143,20 @@ def vragen(slug, n, g, t):
 
 # ---------- variatie in titels en tussenkoppen (17 dec): niet op elke plaats dezelfde kop ----------
 KOPPEN = {
- 'eigen': ["Uw loodgieter in {n}", "Loodgieter in {n} en omgeving", "Loodgieter nodig in {n}?", "{n}: dag en nacht een loodgieter", "Loodgieter {n} in het kort"],
+ 'eigen': ["Uw loodgieter in {n}", "Loodgieter in {n} en omgeving", "Loodgieter {n}: bel het lokale nummer", "{n}: dag en nacht een loodgieter", "Loodgieter {n} in het kort"],
  'spoed': ["Spoed in {n}", "Met spoed een loodgieter in {n}", "Dag en nacht in {n}", "Bij spoed in {n}"],
  'grond': ["Leidingen en ondergrond in {n}", "Grond en leidingen in {n}", "Wat er in {n} onder de grond ligt", "Bodem en bouw in {n}"],
+ 'grondgem': ["Grond en leidingen rond {n}", "De ondergrond rond {n}", "Bodem en leidingen rond {n}", "Rond {n}: grond en leidingen"],
  'woningen': ["Woningen in {gg}", "{gg} in cijfers", "Hoe er gewoond wordt in {gg}"],
  'problemen': ["Waarvoor belt u ons in {n}?", "Wat we in {n} oplossen", "Waar het in {n} vaak misgaat", "Waarmee we in {n} helpen", "Veelvoorkomende problemen in {n}"],
  'lek': ["Lekkage in {n}", "Een lek in huis", "Lekkage opsporen en herstellen"],
  'verstopt': ["Verstopte wc, gootsteen of douche", "Verstopping in {n}", "Afvoer of wc verstopt"],
- 'riool': ["Riool verstopt in {n}", "Problemen met het riool", "Het riool in {n}"],
- 'ketel': ["Cv-ketel en warm water", "Cv-storing in {n}", "De ketel valt uit"],
+ 'riool': ["Riool en afvoer in {n}", "Problemen met het riool", "Het riool in {n}"],
+ 'ketel': ["Cv-ketel en warm water", "Cv-ketel in {n}", "Verwarming en warm water"],
  'diensten': ["Diensten in {n}", "Alle diensten in {n}", "Wat we doen in {n}", "Ons werk in {n}"],
- 'werk': ["Zo werken we in {n}", "Onze werkwijze in {n}", "Van telefoontje tot rekening", "Zo gaat het in zijn werk"],
- 'buurt': ["In de buurt", "Ook rond {n}", "Plaatsen in de buurt van {n}", "Loodgieter in de omgeving van {n}"],
- 'voorkomen': ["Zo voorkomt u problemen", "Problemen voorkomen", "Drie dingen die u zelf kunt doen", "Wat u zelf in de gaten kunt houden"],
+ 'werk': ["Zo werken we in {n}", "Onze werkwijze in {n}", "Wat er gebeurt als u belt", "Zo gaat het in zijn werk"],
+ 'buurt': ["In de buurt", "Rond {n}", "Plaatsen in de buurt van {n}", "Loodgieter in de omgeving van {n}"],
+ 'voorkomen': ["Zo voorkomt u problemen", "Problemen voorkomen", "Zelf problemen voor zijn", "Wat u zelf in de gaten kunt houden"],
  'vragen': ["Vragen uit {n}", "Veelgestelde vragen over een loodgieter in {n}", "Wat mensen in {n} ons vragen", "Loodgieter {n}: vragen en antwoorden"],
 }
 def kop(slug, sleutel, n, g=None):

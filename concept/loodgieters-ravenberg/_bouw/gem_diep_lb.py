@@ -47,7 +47,7 @@ GEM_LB = {
  ('Zand en hoog water', 'De grond is zand. In 1993 en 1995 stond de Maas in de lage delen. Siebengewald ligt tegen de Duitse grens. Bij Well staat een kasteel aan het water.')]),
 'Echt-Susteren': ('Op het smalste stuk van Nederland.', [
  ('Maas en terras', 'Roosteren ligt aan de Grensmaas, tegenover België. Koningsbosch ligt hoog, op het terras bij de Duitse grens. Nieuwstadt is een oud stadje daartussen.'),
- ('Grind en leem', 'Bij de rivier is de grond grind en klei. Hogerop zand en leem. Bij het hoge water van 1993 en 1995 stond de Maas hier tot aan het dorp.')]),
+ ('Grind en leem', 'Bij de rivier is de grond grind en klei. Hogerop zand en leem. Bij het hoge water van 1993 en 1995 stond de Maas tot aan de dorpen langs de rivier.')]),
 'Meerssen': ('Helling, plateau en Maasdal.', [
  ('Bronbos', 'Bunde en Geulle liggen onderaan de helling, bij het Julianakanaal. In het bos op de helling komen tientallen bronnen uit de grond. Het water stroomt door de dorpen naar beneden.'),
  ('Plateau', 'Ulestraten ligt boven, op het lössplateau, naast het vliegveld. Het leidingwater in de streek is hard.')]),

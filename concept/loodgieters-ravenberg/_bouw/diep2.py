@@ -61,7 +61,7 @@ DIEP2 = {
    ('De aansluiting van de vaatwasser', 'De slang van de vaatwasser komt op de sifon uit. Zit daar een prop, dan pompt de machine zijn water de spoelbak in. Dat lijkt een verstopte gootsteen, maar het zit in dat ene aansluitstuk.')]),
   ('Vet: het echte probleem', 'Negen van de tien keukenverstoppingen bestaan uit vet.', [
    ('Hoe het ontstaat', 'Warm vet is vloeibaar en spoelt weg. Een meter verder is de buis koud en stolt het tegen de wand. Elke afwas legt er een laagje op. Na een paar jaar is er van de buis een rietje over.'),
-   ('Waarom heet water niet helpt', 'Heet water smelt de bovenste laag en neemt die mee. Verderop koelt het af en zet het vet zich opnieuw vast, nu op een plek waar u niet bij kunt.'),
+   ('Waarom heet water alleen niet genoeg is', 'Heet water smelt de bovenste laag en neemt die mee. Bij een beginnende verstopping loopt de afvoer daarna weer even door. Verderop koelt het water af en zet het vet zich opnieuw vast, nu op een plek waar u niet bij kunt.'),
    ('Wat wel werkt', 'De laag mechanisch van de wand halen. Met een veer boort u een gang door het vet. Met hoge druk gaat de hele laag eraf. Het eerste houdt weken, het tweede jaren.')]),
   ('Flat of bovenwoning', 'In een gestapelde woning is uw keukenafvoer niet alleen van u.', [
    ('De standleiding', 'Alle keukens boven elkaar lozen op één verticale leiding. Vet van alle verdiepingen komt daarin samen. Onderaan, waar de leiding de bocht maakt, loopt hij het eerst dicht.'),
@@ -69,7 +69,7 @@ DIEP2 = {
    ('Wie belt u?', 'De standleiding is gezamenlijk. Meld het bij de VvE of de verhuurder. Die geeft opdracht om de hele leiding te reinigen. Dat is voor iedereen goedkoper dan per woning doorprikken.')]),
   ('Zelf de sifon schoonmaken', 'Tien minuten werk, en vaak is het daarmee opgelost.', [
    ('Voorbereiden', 'Haal het kastje leeg en zet een emmer of teiltje onder de sifon. Leg een oude handdoek neer. Hebt u net ontstopper gebruikt, doe dit dan niet zelf.'),
-   ('Losdraaien en legen', 'Draai de wartels met de hand los, tegen de klok in. Laat het water in de emmer lopen en haal de inhoud eruit. Spoel de delen schoon in een andere kraan of buiten.'),
+   ('Losdraaien en legen', 'Draai de wartels met de hand los, tegen de klok in. Laat het water in de emmer lopen en haal de inhoud eruit. Spoel de delen schoon onder een andere kraan of buiten.'),
    ('Terugzetten', 'Controleer of de rubberen ringen op hun plek zitten en draai de wartels handvast aan. Laat de kraan lopen en voel of alles droog blijft. Loopt het nog steeds traag, dan zit de prop voorbij de muur.')]),
  ],
  'daklekkage': [

@@ -25,7 +25,7 @@ W3B = {
   ('De Wijert en Corpus den Hoorn', 'Deze wijken zijn van de jaren vijftig en zestig, met portiekflats. Daar zijn standleidingen en cv-leidingen uit de bouwtijd aan vervanging toe.')],
  'West': [('Flatwijken', 'Paddepoel, Selwerd en Vinkhuizen zijn in de jaren zestig gebouwd, met veel flats. In Paddepoel en Selwerd wordt een warmtenet aangelegd. Aangesloten woningen hebben geen ketel meer.'),
   ('Hoogkerk', 'Hoogkerk was een eigen dorp, gegroeid rond de suikerfabriek. De grond is klei. Bij de universiteitscampus aan de noordkant staan studentenflats.')],
- 'Oost': [('Woonerven', 'Lewenborg en Beijum zijn in de jaren zeventig en tachtig gebouwd, met woonerven en veel groen. De leidingen zijn daar veertig tot vijftig jaar oud.'),
+ 'Oost': [('Woonerven', 'De woonerven van Lewenborg en Beijum zijn nu veertig tot vijftig jaar oud, en de leidingen ook.'),
   ('Meerstad', 'Meerstad wordt gebouwd aan een gegraven meer. De grond is klei. Aan deze kant van de stad zijn de aardbevingen uit het gasveld het meest gevoeld.')],
 },
 'tilburg': {
@@ -81,7 +81,7 @@ W3B = {
   ('Waalfront', 'Het oude industrieterrein aan de rivier wordt een woonwijk. In de bestaande buurten liggen gresriolen en is veel gerenoveerd.')],
  'Nieuw-West': [('Hees', 'Hees is een oud dorp met buitenhuizen en veel groen. Heseveld en Neerbosch-Oost zijn van de jaren vijftig en zestig.'),
   ('Naoorlogs', 'In de portiekflats en rijwoningen van die jaren zitten leidingen uit de bouwtijd. De grond is zand en lichte klei.')],
- 'Midden': [('Tussen 1920 en 1955', 'De Hazenkamp, St. Anna en het Nije Veld zijn in die jaren gebouwd. Het Goffertpark is in de jaren dertig met de schop aangelegd als werkverschaffing.'),
+ 'Midden': [('Jaren twintig en dertig', 'De Hazenkamp en het Nije Veld zijn in die jaren gebouwd, St. Anna en de Goffert voor een deel kort na de oorlog. Het Goffertpark is in de jaren dertig met de schop aangelegd als werkverschaffing.'),
   ('Heijendaal', 'In Heijendaal liggen de universiteit en het ziekenhuis. In de buurten eromheen wonen veel studenten, in huizen die daar niet voor gebouwd zijn.')],
  'Zuid': [('Hatert en Grootstal', 'Hatert en Grootstal zijn van de jaren vijftig en zestig. Brakkenstein is ouder, met een eigen dorpskarakter. De Hatertse Hei is van daarna.'),
   ('Zand', 'De grond is zand. In Hatert zijn veel flats gerenoveerd of vervangen. In de rijwoningen liggen de afvoeren uit de bouwtijd.')],

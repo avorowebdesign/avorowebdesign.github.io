@@ -22,7 +22,7 @@ GEM_NB = {
  ('Zand en klei', 'Made, Terheijden en Wagenberg liggen op de rand van het zand. Drimmelen, Lage Zwaluwe en Hooge Zwaluwe liggen in het lage land bij de Amer, op klei en veen.'),
  ('Laag land', 'In de lage dorpen staat het grondwater hoog en zakt de grond. Terheijden ligt aan de Mark. Drimmelen heeft een grote jachthaven aan de rand van de Biesbosch.')]),
 'Maashorst': ('Op de Peelhorst.', [
- ('Breuk en wijst', 'De dorpen liggen op en langs de Peelhorst, een hoger blok grond. Langs de breuk komt op plekken ijzerrijk grondwater omhoog. Dat kleurt sloten roestbruin en maakt de grond nat op plaatsen waar je droog zand verwacht.'),
+ ('Breuk en wijst', 'De dorpen liggen op en langs de Peelhorst, een hoger blok grond. Langs de breuk komt op plekken ijzerrijk grondwater omhoog. Dat kleurt sloten roestbruin en maakt de grond nat op plaatsen waar u droog zand verwacht.'),
  ('Zand en ontginning', 'Schaijk, Reek en Zeeland liggen op zand. Odiliapeel is een ontginningsdorp uit de vorige eeuw. Bij Volkel ligt de vliegbasis. Woningen in de buurt zijn daarom extra geïsoleerd.')]),
 'Cranendonck': ('Kempische dorpen tegen de Belgische grens.', [
  ('Zink', 'Budel-Dorplein is gebouwd als fabrieksdorp bij de zinkfabriek, eind negentiende eeuw. Het dorp is beschermd. Slakken van de zinkproductie zijn in de streek lang gebruikt om wegen en erven te verharden.'),

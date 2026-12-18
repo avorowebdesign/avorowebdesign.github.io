@@ -50,7 +50,7 @@ BLOGS1 = [
           ('Kan ik een kraan zelf vervangen?', 'Een opbouwkraan op het aanrecht of de wastafel met flexibele slangen is goed zelf te doen. Draai de stopkraantjes dicht en zet na het aansluiten de wartels handvast met een kwartslag extra.')],
   verwant=['toilet-loopt-door', 'hoofdkraan-vinden', 'lage-waterdruk']),
 
- dict(slug='lekkage-in-de-muur-herkennen', dienst='lekdetectie', titel='Lekkage in de muur herkennen: zes signalen', kort='Een lekkende leiding in de muur of vloer ziet u niet, maar merkt u wel. Zes signalen, een simpele test met de watermeter en wat u daarna doet.',
+ dict(slug='lekkage-in-de-muur-herkennen', dienst='lekdetectie', titel='Lekkage in de muur herkennen: zes signalen', kort='Een lekkende leiding in de muur of vloer ziet u niet. U merkt hem wel. Zes signalen, een simpele test met de watermeter en wat u daarna doet.',
   intro='Een leiding in de muur lekt zelden met een straal. Meestal is het een speldenprik of een zwetende koppeling, en duurt het weken voordat u iets ziet. Hoe eerder u het herkent, hoe kleiner de schade.',
   secties=[
    ('Zes signalen', '- Een vochtplek die groter wordt, ook als het niet regent.\n- Verf of behang dat bladdert of bolt, vaak laag bij de plint.\n- Schimmel of een muffe geur in een ruimte die goed geventileerd wordt.\n- Een warme plek op de vloer of muur. Dat wijst op een warmwater- of cv-leiding.\n- De druk van de cv-ketel zakt steeds, zonder dat u ergens water ziet.\n- Een zacht sissend of tikkend geluid in de muur als het stil is in huis.'),

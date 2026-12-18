@@ -124,7 +124,7 @@ DIEP1 = {
   ('Nieuw sanitair plaatsen', 'Waar u op let als u iets nieuws wilt.', [
    ('Past het op wat er zit?', 'Een nieuwe wastafel of wc moet aansluiten op de bestaande afvoer en waterleiding. Een andere maat of plek betekent breekwerk. We meten vooraf op, zodat u weet wat de keuze voor een model in werk betekent.'),
    ('Waterdruk en doorstroming', 'Een regendouche vraagt meer water per minuut dan een gewone douchekop. Uw ketel en de leidingen moeten dat kunnen leveren. Anders wordt het een dun straaltje.'),
-   ('Kitnaden en afdichting', 'De meeste lekkages in een badkamer komen niet uit een leiding, maar door een naad. We werken aansluitingen waterdicht af en zeggen het als een bestaande kitnaad aan vervanging toe is.')]),
+   ('Kitnaden en afdichting', 'De meeste lekkages in een badkamer komen door een naad en zelden uit een leiding. We werken aansluitingen waterdicht af en zeggen het als een bestaande kitnaad aan vervanging toe is.')]),
   ('Kalk', 'Hard water is in grote delen van Nederland de stille oorzaak van slijtage.', [
    ('Wat kalk doet', 'Kalk zet zich af waar water wordt verwarmd of opdroogt: in de perlator, op de douchekop, in het binnenwerk van de kraan. De straal wordt dunner en de kraan gaat zwaar.'),
    ('Wat u zelf doet', 'Schroef de perlator van de kraan en leg hem een uur in schoonmaakazijn. Doe hetzelfde met de douchekop. Droog kranen na gebruik af als u in een gebied met hard water woont.'),

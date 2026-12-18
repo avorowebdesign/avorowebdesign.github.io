@@ -31,7 +31,7 @@ UTFL = {
 'de-bilt': ('Het dorp van het weerbericht.', [
  ('Zand en klei', 'De Bilt ligt op de overgang van de Heuvelrug naar het lage land van de Kromme Rijn en de Vecht. De noordoostkant is zand. De zuidwestkant is natter.'),
  ('KNMI', 'Het KNMI zit hier sinds 1897. De temperatuur van De Bilt geldt als die van het land. Langs de Utrechtseweg liggen buitenplaatsen.'),
- ('Wijken', 'Het oude dorp ligt aan de Dorpsstraat. De wijken zijn van de jaren dertig tot zeventig.')]),
+ ('Wijken', 'De oudste uitbreidingen zijn van de jaren dertig. Het grootste deel van de wijken is van na de oorlog.')]),
 'maarssen': ('Een Vechtdorp met een grote nieuwe wijk.', [
  ('Aan de Vecht', 'Maarssen-Dorp ligt aan de Vecht, met buitenplaatsen van Amsterdamse kooplieden langs het water. De grond op de oever is klei.'),
  ('Maarssenbroek', 'Aan de andere kant van het Amsterdam-Rijnkanaal ligt Maarssenbroek, gebouwd in de jaren zeventig en tachtig. De buurten eindigen op -stede, -kamp of -spoor. De grond is klei en veen en is opgehoogd.'),

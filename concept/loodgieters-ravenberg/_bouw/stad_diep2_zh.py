@@ -3,7 +3,7 @@ ZH = {
 'leiden': ('Een grachtenstad aan de Oude Rijn, met de oudste universiteit van het land.', [
  ('Grachten en hofjes', 'De binnenstad van Leiden heeft kilometers gracht en tientallen hofjes. De panden zijn smal, diep en vaak eeuwen oud. Afvoeren lopen onder houten vloeren naar de straat of naar de gracht toe. Veel huizen zijn in kamers verdeeld voor studenten, met extra douches op leidingen die daar niet op berekend zijn.'),
  ('Klei, veen en een strandwal', 'Leiden ligt waar de Oude en de Nieuwe Rijn samenkomen. De grond is klei op veen. Aan de westkant begint het zand van de oude strandwallen. In de binnenstad staan de huizen op houten palen of op staal. Het grondwater staat hoog.'),
- ('Van de Kooi tot Roomburg', 'De Kooi en Tuinstad-Staalwijk zijn van de jaren twintig en dertig. De Merenwijk en de Stevenshof zijn van de jaren zeventig en tachtig. Roomburg is van na 2000. In de vooroorlogse wijken ligt gres in de grond en kom je nog loden leidingen tegen.')]),
+ ('Van de Kooi tot Roomburg', 'De Kooi en Tuinstad-Staalwijk zijn van de jaren twintig en dertig. De Merenwijk en de Stevenshof zijn van de jaren zeventig en tachtig. Roomburg is van na 2000. In de vooroorlogse wijken ligt gres in de grond en komt u nog loden leidingen tegen.')]),
 'dordrecht': ('De oudste stad van Holland, op een eiland tussen de rivieren.', [
  ('Water aan alle kanten', 'Dordrecht ligt op een eiland waar de Oude Maas, de Noord en de Beneden-Merwede samenkomen. Het historische havengebied ligt buiten de dijk. Bij hoge rivierstanden komt het water daar op de kade te staan. Kelders in de binnenstad zijn daarop ingericht, of zouden dat moeten zijn.'),
  ('Klei en veen', 'De grond is rivierklei met veen eronder. Na de Sint-Elisabethsvloed van 1421 lag de stad midden in het water. De polders op het eiland zijn daarna stuk voor stuk ingedijkt. Huizen staan op palen.'),
@@ -49,7 +49,7 @@ ZH = {
  ('Rivierklei', 'De stad ligt op rivierklei, achter de dijk. Bij hoog water in de Merwede komt kwel omhoog. De polders rondom, de Alblasserwaard, liggen laag en hebben veen in de grond.'),
  ('Wijken', 'De Gildenwijk en de Haarwijk zijn naoorlogs. Wijdschild en Laag Dalem zijn van de jaren tachtig en negentig. Hoog Dalem is de jongste wijk. De A15 en de A27 kruisen bij de stad.')]),
 'rijswijk': ('Een stad tussen Den Haag en Delft.', [
- ('Zand en veen', 'Oud-Rijswijk ligt op een strandwal, een strook zand. Daarnaast is de grond veen en klei. Dat verschil merk je per straat. Op het zand is het droog. In de lage delen staat het grondwater hoog.'),
+ ('Zand en veen', 'Oud-Rijswijk ligt op een strandwal, een strook zand. Daarnaast is de grond veen en klei. Dat verschil merkt u per straat. Op het zand is het droog. In de lage delen staat het grondwater hoog.'),
  ('Flats uit de jaren zestig', 'Rijswijk heeft veel hoogbouw uit de jaren vijftig en zestig, in wijken als Te Werve en Steenvoorde. In die flats delen woningen standleidingen. Een lek of verstopping gaat dan meerdere verdiepingen aan.'),
  ('Oud-Rijswijk en RijswijkBuiten', 'De oude kern heeft een dorpsstraat met historische panden. De Strijp is van de jaren negentig. RijswijkBuiten wordt aan de zuidkant gebouwd, zonder gasaansluiting.')]),
 'ridderkerk': ('Een plaats op IJsselmonde, waar drie rivieren samenkomen.', [

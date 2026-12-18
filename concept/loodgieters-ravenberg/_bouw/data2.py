@@ -3,15 +3,15 @@ Feiten over waterbedrijven, bodem en bouwperiodes komen uit openbare bronnen. Ge
 staat iets er niet in, dan is het niet nagekeken."""
 
 NIEUWE_DIENSTEN = [
- dict(slug='spoed', naam='Spoed loodgieter', over='spoed', kort='Water dat blijft stromen, een toilet dat overloopt of geen verwarming bij vorst. We komen direct, ook ’s nachts.', foto='33388390',
+ dict(slug='spoed', naam='Spoed loodgieter', over='spoed', kort='Water dat blijft stromen, een toilet dat overloopt of geen verwarming bij vorst. U kunt ons dag en nacht bellen.', foto='33388390',
       alt='Loodgieter aan het werk bij een spoedklus',
-      titel='Spoed loodgieter, dag en nacht', meta='Spoed loodgieter nodig? Bij een gesprongen leiding, een overstroomd toilet of rioolwater in huis komt Ravenberg direct. Dag en nacht, u hoort vooraf de prijs.',
+      titel='Spoed loodgieter, dag en nacht', meta='Spoed loodgieter nodig? Bel bij een gesprongen leiding, een overstroomd toilet of rioolwater in huis. Dag en nacht bereikbaar, u hoort vooraf de prijs.',
       intro='Een gesprongen leiding, een toilet dat overloopt of rioolwater dat omhoog komt: dat kan niet wachten tot morgen. Bel ons. U hoort meteen wat u nu zelf kunt doen en wanneer we er zijn.',
       signalen=['Er spuit of stroomt water uit een leiding, kraan of koppeling','Het toilet of de afvoer loopt over en het water blijft stijgen','Er komt rioolwater omhoog in de douche, de gootsteen of de kelder','Water lekt door het plafond of bij de meterkast','De cv-ketel valt uit terwijl het buiten vriest'],
       zelf=['Draai de hoofdkraan dicht. Die zit bij de watermeter, meestal in de meterkast of de kruipruimte.','Komt er water bij stopcontacten, lampen of apparaten? Zet dan die groep in de meterkast uit.','Loopt een toilet of afvoer over? Gebruik dan in het hele huis geen water meer, ook geen wasmachine of vaatwasser.','Ruikt u gas? Ga naar buiten en bel het Nationaal Storingsnummer Gas en Stroom: 0800-9009. Daarvoor heeft u geen loodgieter nodig, maar de netbeheerder.'],
       aanpak=[('Aan de telefoon: eerst de schade stoppen','U vertelt wat er aan de hand is en hoort meteen wat u zelf kunt doen, zoals de hoofdkraan dichtdraaien. We zeggen erbij hoe laat de loodgieter bij u kan zijn.'),
               ('Bij u thuis: lek dicht of afvoer vrij','We zorgen eerst dat het water stopt en dat u het huis weer kunt gebruiken. Vaak is dat meteen de definitieve reparatie. Lukt dat ’s nachts niet in één keer, dan maken we een veilige noodoplossing en plannen we de rest overdag in.'),
-              ('Daarna: prijs, werkbon en foto’s','Ook bij spoed hoort u de prijs voordat we beginnen. Na afloop krijgt u een werkbon met foto’s. Die kunt u gebruiken voor uw verzekering of uw verhuurder.')],
+              ('Daarna: werkbon en foto’s','Ook bij spoed hoort u de prijs voordat we beginnen. Na afloop krijgt u een werkbon met foto’s. Die kunt u gebruiken voor uw verzekering of uw verhuurder.')],
       vragen=[('Is een spoed loodgieter duurder?','Buiten kantoortijden geldt een toeslag voor avond, nacht en weekend. U hoort het bedrag aan de telefoon en nog een keer voordat de loodgieter begint. Zo weet u vooraf waar u aan toe bent.'),
               ('Hoe snel zijn jullie er?','Dat hangt af van waar u woont en hoe druk het is. Aan de telefoon hoort u een verwachte aankomsttijd. Kunnen we er niet snel genoeg zijn, dan zeggen we dat ook.'),
               ('Wanneer is het echt spoed?','Als water blijft stromen, als er rioolwater in huis komt, als u geen enkel toilet meer kunt gebruiken of als de verwarming uitvalt bij vorst. Een druppende kraan of een trage afvoer kan meestal wachten tot de volgende werkdag. Dat scheelt u de toeslag.'),
@@ -83,7 +83,7 @@ PROV = [
       plaatsen=['Leeuwarden','Drachten','Sneek','Heerenveen','Harlingen','Dokkum','Franeker','Joure','Wolvega','Bolsward','Lemmer','Burgum']),
  dict(naam='Groningen',
       intro='In Groningen werken we in de stad en in de dorpen in het Ommeland. De stad heeft veel studentenhuizen en bovenwoningen, daarbuiten staan vooral oudere huizen en boerderijen op klei.',
-      kenmerken=[('Schade door aardbevingen','In het gebied van de gaswinning kunnen bevingen ook leidingen en riolering beschadigen. Een scheur in een afvoer onder de grond ziet u niet, maar merkt u wel aan stank, natte plekken of een afvoer die steeds trager loopt.'),
+      kenmerken=[('Schade door aardbevingen','In het gebied van de gaswinning kunnen bevingen ook leidingen en riolering beschadigen. Een scheur in een afvoer onder de grond ziet u niet. U merkt hem aan stank, natte plekken of een afvoer die steeds trager loopt.'),
                  ('Kamerverhuur in de stad','In een huis met veel bewoners worden afvoeren en toiletten zwaar belast. Verstoppingen in de standleiding komen we in de stad Groningen daarom vaak tegen.'),
                  ('Eén waterbedrijf','Waterbedrijf Groningen levert het drinkwater in de provincie.')],
       plaatsen=['Groningen','Hoogezand','Veendam','Stadskanaal','Winschoten','Delfzijl','Haren','Leek','Appingedam','Zuidhorn']),

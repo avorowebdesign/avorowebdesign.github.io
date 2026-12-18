@@ -22,7 +22,7 @@ GLD = {
  ('Zuidwijken, Leesten en De Mars', 'De Zuidwijken zijn van de jaren vijftig tot zeventig, met veel portiekflats. Leesten, aan de oostkant, is van na 1995 en heeft een gescheiden riool. Het Deventerwegkwartier is vooroorlogs, met houten vloeren en gresafvoeren.')]),
 'tiel': ('Fruitstad aan de Waal.', [
  ('Stad aan de dijk', 'Tiel ligt direct aan de Waal, waar het Amsterdam-Rijnkanaal begint. De binnenstad is in 1944 en 1945 zwaar beschadigd toen het front langs de rivier lag. Veel is herbouwd. In 1995 is de stad ontruimd voor het hoge water.'),
- ('Rivierklei', 'De ondergrond is klei, met zandige stroomruggen ertussen. Klei krimpt in een droge zomer en zwelt in de winter. Leidingen in de grond bewegen mee. Bij hoog water komt kwel onder de dijk door, vooral in de wijken dicht bij de rivier.'),
+ ('Rivierklei', 'De ondergrond is klei, met zandige stroomruggen ertussen. Bij hoog water komt kwel onder de dijk door, vooral in de wijken dicht bij de rivier.'),
  ('Tiel-West, Passewaaij en de Drumpt', 'Tiel-West is van de jaren zestig en zeventig. Passewaaij is vanaf 1995 gebouwd op lage komgrond aan de Linge en is opgehoogd. Drumpt is een oud dorp dat door de stad is ingehaald. In Passewaaij zakken tuinen terwijl de huizen op palen blijven staan.')]),
 'wageningen': ('Universiteitsstad tussen de Rijn en de Veluwe.', [
  ('De berg en het binnenveld', 'Wageningen ligt aan de voet van de Wageningse Berg, het uiterste puntje van de Veluwe. De oostkant is hoog zand. Naar het westen en noorden loopt het af naar het Binnenveld, laag en veenachtig. De uiterwaarden van de Rijn liggen aan de zuidkant.'),
@@ -33,7 +33,7 @@ GLD = {
  ('Snelle groei', 'Barneveld is een van de snelst groeiende plaatsen van het land. De wijken Veller en Eilanden-Oost zijn van na 2000. In Veller zijn waterpartijen aangelegd om regenwater op te vangen. De gezinnen zijn hier groot, wat afvoeren zwaarder belast.'),
  ('Bedrijven aan huis', 'Rond Barneveld staan honderden bedrijven met een woning erbij. Daar lopen leidingen van het huis naar loodsen en stallen. Een lek in zo\'n lange leiding blijft soms maanden onopgemerkt.')]),
 'zevenaar': ('Het centrum van de Liemers.', [
- ('Rivierklei en oude Rijnlopen', 'Zevenaar ligt op rivierklei, tussen oude lopen van de Rijn. De kern ligt iets hoger. Daaromheen is het land laag. Na een droge zomer zie je hier scheuren in bestrating en soms in gevels.'),
+ ('Rivierklei en oude Rijnlopen', 'Zevenaar ligt op rivierklei, tussen oude lopen van de Rijn. De kern ligt iets hoger. Daaromheen is het land laag. Na een droge zomer ziet u hier scheuren in bestrating en soms in gevels.'),
  ('Een Kleefse enclave', 'Zevenaar hoorde tot 1816 bij Kleef en heeft een eigen geschiedenis. De binnenstad is in de oorlog beschadigd en heeft veel naoorlogse panden. De BAT-sigarettenfabriek bepaalde decennia het werk.'),
  ('Lentemorgen en Groot Holthuizen', 'Lentemorgen en Zonnemaat zijn van de jaren zeventig tot negentig. Groot Holthuizen, aan de oostkant, is vanaf 2005 gebouwd op opgehoogde klei. De Betuweroute en de A12 lopen langs de noordkant.')]),
 'winterswijk': ('Hoog in de Achterhoek, op een bodem die nergens anders voorkomt.', [

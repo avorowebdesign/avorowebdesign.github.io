@@ -31,7 +31,7 @@ GEM_NZ = {
 'Ooststellingwerf': ('Bos, veen en beekdalen.', [
  ('Zand', 'Appelscha ligt bij het Drents-Friese Wold, met bos en stuifzand. Oldeberkoop, Makkinga en Donkerbroek liggen op zand en keileem, bij de Tjonger en de Linde.'),
  ('Veen', 'Haulerwijk is een veenkolonie. Fochteloo ligt aan het Fochteloërveen, een van de laatste stukken hoogveen. In de veendorpen zit nog veen in de grond.')]),
-'Smallingerland': ('Dorpen rond Drachten.', [
+'Smallingerland': ('Zand, veen en water rond Drachten.', [
  ('Zand', 'Opeinde, Rottevalle en Boornbergum liggen op zand, met houtsingels. Drachtstercompagnie is een veenkolonie langs een vaart.'),
  ('Laagveen', 'De Veenhoop ligt in het lage land bij de meren. Daar is de grond veen en staat het water hoog.')]),
 'Weststellingwerf': ('Langs de Linde.', [
@@ -77,9 +77,9 @@ GEM_NZ = {
 'Hulst': ('Polders en bossen bij de grens.', [
  ('Zand', 'Sint Jansteen en Clinge liggen tegen België, op zand, met bos. Clinge is vergroeid met het Belgische De Klinge.'),
  ('Klei', 'Graauw, Vogelwaarde en Kloosterzande liggen in de polders, op zeeklei. Bij Graauw begint het Verdronken Land van Saeftinghe.')]),
-'Goes': ('Dorpen rond Goes.', [
+'Goes': ('Kreekruggen en polders rond Goes.', [
  ('Kreekruggen', 'Kloetinge, \'s-Heer-Arendskerke en \'s-Heer-Hendrikskinderen liggen op kreekruggen in de zeeklei. Kloetinge heeft een dorpsplein met een vate, een oude drinkpoel.'),
- ('Veerse Meer', 'Wolphaartsdijk ligt aan het Veerse Meer, met een jachthaven. Klei krimpt bij droogte, en dat merk je aan leidingen en funderingen.')]),
+ ('Veerse Meer', 'Wolphaartsdijk ligt aan het Veerse Meer, met een jachthaven. Klei krimpt bij droogte, en dat merkt u aan leidingen en funderingen.')]),
 'Reimerswaal': ('Het smalle oosten van Zuid-Beveland.', [
  ('Klei en water', 'Kruiningen, Krabbendijke en Rilland liggen op zeeklei, tussen Oosterschelde en Westerschelde. In 1953 liepen Kruiningen en Rilland onder.'),
  ('Kanaal', 'Hansweert ligt bij de sluizen van het Kanaal door Zuid-Beveland. Spoor en snelweg naar Zeeland lopen door deze smalle strook.')]),

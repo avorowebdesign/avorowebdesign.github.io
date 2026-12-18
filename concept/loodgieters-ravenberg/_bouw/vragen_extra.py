@@ -39,7 +39,7 @@ EXTRA_VRAGEN = {
  'cv-ketel': [
   ('De druk van mijn ketel zakt steeds. Wat is er aan de hand?', 'Dan verdwijnt er ergens water uit de installatie. Vaak is het een lekkende koppeling of een kapot expansievat. Een keer bijvullen is geen probleem, elke week bijvullen wel.'),
   ('Wat betekent de storingscode op mijn ketel?', 'Dat verschilt per merk en staat in de handleiding van uw ketel. Geef de code door als u belt. Dan weet de monteur waar hij moet zoeken.'),
-  ('Ik ruik gas. Wat moet ik doen?', 'Zet ramen en deuren open, gebruik geen schakelaars of vuur en ga naar buiten. Bel daarna het Nationaal Storingsnummer Gas en Stroom: 0800-9009. Dat nummer is gratis en dag en nacht bereikbaar.')],
+  ('Repareren jullie ook oudere ketels?', 'Ja, zolang er onderdelen voor te krijgen zijn. Bij ketels van vijftien jaar of ouder lukt dat niet altijd. Dan hoort u wat vervangen kost, zodat u kunt kiezen.')],
  'cv-ketel-installatie': [
   ('Welke ketel past bij mijn huis?', 'Dat hangt af van de grootte van het huis en van hoeveel warm water u tegelijk gebruikt. Een gezin met een bad heeft meer tapwater nodig dan iemand die alleen doucht. We rekenen het vooraf met u door.'),
   ('Wat gebeurt er met de oude ketel?', 'Die halen we weg en voeren we af. U hoeft daar zelf niets voor te regelen.'),

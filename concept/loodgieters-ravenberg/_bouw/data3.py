@@ -46,7 +46,7 @@ DIENSTEN3 = [
   kort='Staat het water in de spoelbak? We maken de keukenafvoer vrij, tot in de leiding in de muur.',
   titel='Gootsteen ontstoppen: keukenafvoer weer vrij',
   meta='Gootsteen verstopt? Ravenberg maakt de keukenafvoer vrij, ook als het vet diep in de leiding zit. Vanaf € 139, de prijs hoort u vooraf.',
-  intro='In de keuken is het bijna altijd vet. Warm loopt het weg, een paar meter verder stolt het tegen de wand van de buis. Daar blijft koffiedik en etensrest aan plakken, tot er niets meer door kan.',
+  intro='In de keuken is het bijna altijd vet. Warm loopt het weg, een paar meter verder stolt het tegen de wand van de buis. Daar blijven koffiedik en etensresten aan plakken, tot er niets meer door kan.',
   signalen=['Het water blijft in de spoelbak staan', 'De vaatwasser pompt water omhoog in de gootsteen', 'Het loopt al weken trager weg', 'Er komt een zure lucht uit de afvoer', 'Het borrelt als de wasmachine pompt'],
   zelf=['Giet heet kraanwater met een scheut afwasmiddel in de afvoer, in twee of drie keer.', 'Sluit de overloop af met een natte doek en gebruik een ontstopper.', 'Zet een emmer onder de sifon, draai de wartels los en maak hem schoon. Let op de rubberen ringen bij het terugzetten.', 'Giet geen kokend water in een kunststof afvoer en gebruik geen chemische ontstopper als het water al stilstaat.'],
   aanpak=[['De prop opzoeken', 'Is de sifon schoon en loopt het niet weg, dan zit het vet in de leiding in de muur of onder de vloer. Met een veer op een machine komen we er wel bij.'],
@@ -92,6 +92,6 @@ DIENSTEN3 = [
           ['Plaatsen', 'We halen de oude ketel weg, hangen de nieuwe op en sluiten gas, water, afvoer en rookgasafvoer aan. De installatie spoelen we door, zodat oud vuil niet in de nieuwe ketel komt.'],
           ['Afstellen en uitleg', 'We vullen en ontluchten de installatie, stellen de ketel in en meten de verbranding. U krijgt uitleg over de bediening en hoort wanneer het eerste onderhoud is.']],
   vragen=[['Hoe lang duurt het plaatsen van een nieuwe ketel?', 'Meestal een dag. Moet de rookgasafvoer of de plek van de ketel worden aangepast, dan kan het langer duren.'],
-          ['Krijg ik een vaste prijs?', 'Ja. Na het advies krijgt u een vaste prijs voor de ketel en het plaatsen, voordat u beslist.'],
+          ['Krijg ik een vaste prijs voor een nieuwe ketel?', 'Ja. Na het advies krijgt u een vaste prijs voor de ketel en het plaatsen, voordat u beslist.'],
           ['Cv-ketel of warmtepomp?', 'Dat hangt af van de isolatie van uw huis, de radiatoren en uw budget. Een hybride warmtepomp naast de ketel is vaak een tussenstap. We leggen de mogelijkheden naast elkaar.']]),
 ]

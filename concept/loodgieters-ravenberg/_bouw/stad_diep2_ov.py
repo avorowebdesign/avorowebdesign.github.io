@@ -61,7 +61,7 @@ OV = {
  ('Steen en textiel', 'Bij Losser werd zandsteen gewonnen en klei voor bakstenen gebakken. De kern heeft een losstaande toren. De wijken zijn naoorlogs.')]),
 'goor': ('Een stadje aan de Regge en het Twentekanaal.', [
  ('Zand en water', 'Goor ligt op zand, waar de Regge het Twentekanaal kruist. In de lage delen is de grondwaterstand hoog.'),
- ('Stad', 'Goor heeft oude stadsrechten. Het was een textielstad en had een asbestcementfabriek. In oudere woningen en schuren in de streek kom je dat materiaal nog tegen, ook als buis of standleiding.')]),
+ ('Stad', 'Goor heeft oude stadsrechten. Het was een textielstad en had een asbestcementfabriek. In oudere woningen en schuren in de streek komt u dat materiaal nog tegen, ook als buis of standleiding.')]),
 'hellendoorn': ('Een dorp tegen de Sallandse Heuvelrug.', [
  ('Heuvel', 'Hellendoorn ligt aan de voet van de heuvelrug, op zand. De hellingen zijn droog. Naar de Regge toe wordt het natter.'),
  ('Dorp', 'De kern heeft een oude kerk en een molen. Bij het dorp ligt een bekend pretpark. De woningen zijn overwegend van na de oorlog.')]),

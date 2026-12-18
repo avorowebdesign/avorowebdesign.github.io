@@ -61,7 +61,7 @@ PL2 = {
  'Soest': 'Soest ligt langgerekt tussen de Heuvelrug en de Eem. Aan de boskant staan huizen op zand tussen de bomen, aan de polderkant op lage, natte grond. Wortels in het riool aan de ene kant, natte kruipruimtes aan de andere.',
  'Waalwijk': 'Waalwijk ligt op de grens van zand en rivierklei, onder aan de Langstraat. De oude lintbebouwing heeft diepe, smalle percelen met lange afvoeren. Naar het noorden toe wordt de grond natter.',
  'Zutphen': 'Zutphen is een Hanzestad op de plek waar de Berkel in de IJssel stroomt. De binnenstad heeft middeleeuwse kelders die bij hoog water vochtig worden. In Leesten en Zuidwijken staan woningen van na 1970.',
- 'Tiel': 'Tiel ligt aan de Waal, midden in de Betuwe. De rivierklei krimpt in droge zomers en zwelt in natte winters. Leidingen in de grond bewegen mee. Bij hoog water in de Waal komt er kwelwater achter de dijk omhoog.',
+ 'Tiel': 'Tiel ligt aan de Waal, midden in de Betuwe. De rivierklei krimpt in droge zomers en zwelt in natte winters. Leidingen in de grond bewegen mee.',
  'Oldenzaal': 'Oldenzaal ligt tegen de stuwwal van Twente. Het centrum ligt hoog, de wijken eromheen lager. Regenwater stroomt van de heuvel naar beneden, en de leemgrond laat het slecht wegzakken.',
  'Drachten': 'Drachten groeide na de komst van Philips van dorp tot de tweede plaats van Friesland. De meeste wijken zijn van de jaren zestig tot tachtig, met woonerven in De Trisken en De Drait. De grond is zand met leem.',
  'Vlissingen': 'Vlissingen ligt aan de monding van de Westerschelde, met de boulevard direct aan zee. Zout en wind tasten buitenleidingen en kranen aan. De oude stad ligt laag achter de zeewering; Paauwenburg en Westerzicht zijn van na 1960.',
