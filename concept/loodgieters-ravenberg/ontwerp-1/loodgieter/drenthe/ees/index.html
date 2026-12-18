@@ -363,10 +363,15 @@ details.prov>ul{padding:0 0 22px}
 .status i{flex:none;width:1px;height:16px;background:rgba(255,255,255,.4)}
 .herokaart .knoppen{display:grid;gap:10px}
 .herokaart .score{margin:0;flex:none}
-.bewijs{display:flex;flex-wrap:wrap;align-items:center;gap:16px 22px;margin-top:6px}
-.ploeg{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;min-width:0;color:var(--wit);font:600 14.5px/1.4 var(--body)}
-.ploeg img{flex:none;width:150px;height:48px}
-.ploeg span{flex:1 1 170px;max-width:24ch}
+.bewijs{display:grid;grid-template-columns:minmax(0,1fr);margin-top:6px;border:1px solid var(--hero-lijn);background:rgba(255,255,255,.05)}
+.ploeg{display:flex;align-items:center;gap:14px;min-width:0;padding:14px 16px;color:var(--wit);font:700 15px/1.35 var(--body);order:1}
+.ploeg img{flex:none;width:164px;height:52px}
+.ploeg span{min-width:0}
+.bewijs .score{order:2;display:flex;align-items:center;gap:12px;margin:0;padding:12px 16px;background:none;color:var(--wit);border-top:1px solid var(--hero-lijn)}
+.bewijs .score>span{display:flex;flex-wrap:wrap;align-items:center;gap:2px 10px}
+.bewijs .score b{color:var(--wit)}
+.bewijs .score small{color:var(--hero-zacht);font-size:14px}
+@media (max-width:599px){.ploeg{flex-direction:column;align-items:flex-start;gap:12px;font-size:16px}}
 .icoon{width:28px;height:28px;display:grid;place-items:center;color:var(--staal)}
 .icoon svg{width:28px;height:28px;stroke-width:1.6}
 .intro{display:grid;gap:34px}
@@ -464,7 +469,9 @@ details.prov>ul{padding:0 0 22px}
 .hero-tekst{grid-column:1}
 .herokaart{grid-column:1/-1;grid-template-columns:auto minmax(0,1fr);justify-items:start;align-items:center;gap:20px 32px;padding:22px 0 26px;border-top:1px solid var(--hero-lijn)}
 .herokaart .knoppen{flex-wrap:nowrap}
-.bewijs{grid-column:1/-1;margin-top:0}
+.bewijs{grid-column:1/-1;margin-top:0;grid-template-columns:auto auto;justify-self:start}
+.bewijs .score{order:0;border-top:0;border-right:1px solid var(--hero-lijn);padding:12px 20px}
+.ploeg{padding:12px 20px}
 .intro{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:72px;align-items:center}
 .groepen{grid-template-columns:repeat(4,minmax(0,1fr));gap:36px}
 .werkwijze{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
