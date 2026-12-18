@@ -142,7 +142,7 @@ def routeer(t):
     return t
 
 ORG = {"@type": "Plumber", "@id": BASIS + "#bedrijf", "name": "Ravenberg Loodgieters", "url": BASIS, "telephone": "+31" + HOOFD.replace(" ", "")[1:],
-       "logo": BASIS + "media/logo.png", "image": BASIS + "media/team-1400.webp",
+       "logo": BASIS + "media/logo.png", "image": BASIS + "media/team2-1400.webp",
        "description": "Loodgieter voor lekkage, verstopping, riolering, cv-ketel, kranen en sanitair en lekdetectie. Dag en nacht bereikbaar.",
        "areaServed": [{"@type": "AdministrativeArea", "name": p} for p in PROVINCIES],
        "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "00:00", "closes": "23:59"}],
@@ -175,7 +175,7 @@ def head(pad, titel, desc, schema, lcp=None):
 <title>{E(titel)}</title>
 <meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{BASIS}{pad}">
-<meta property="og:type" content="website"><meta property="og:locale" content="nl_NL"><meta property="og:site_name" content="Ravenberg Loodgieters"><meta property="og:title" content="{E(titel)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{BASIS}{pad}"><meta property="og:image" content="{BASIS}media/team-1400.webp">
+<meta property="og:type" content="website"><meta property="og:locale" content="nl_NL"><meta property="og:site_name" content="Ravenberg Loodgieters"><meta property="og:title" content="{E(titel)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{BASIS}{pad}"><meta property="og:image" content="{BASIS}media/team2-1400.webp">
 <meta name="theme-color" content="#07111f">
 <link rel="preload" href="media/archivo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 {pre}
@@ -400,7 +400,7 @@ def home():
     provs = ''.join(prov(p) for p in PROVINCIES)
     sp = ''.join(f'<li>{E(x)}</li>' for x in D['spoed']['signalen'][:4])
     aantal = f'{len(PL):,}'.replace(',', '.')
-    foto = 'media/team-1400.webp', 'media/team-640.webp 640w, media/team-740.webp 740w, media/team-1000.webp 1000w, media/team-1400.webp 1400w', '100vw'
+    foto = 'media/team2-1400.webp', 'media/team2-640.webp 640w, media/team2-740.webp 740w, media/team2-1000.webp 1000w, media/team2-1400.webp 1400w', '100vw'
     return head('', 'Loodgieter nodig? Ravenberg komt dag en nacht | Sinds 1987', 'Ravenberg Loodgieters lost lekkage, verstopping, rioolproblemen en cv-storingen op. Loodgieter sinds 1987, dag en nacht bereikbaar, met de prijs vooraf.',
                 [faq_schema(vr), {"@type": "WebPage", "@id": BASIS + "#pagina", "url": BASIS, "name": "Ravenberg Loodgieters", "isPartOf": {"@id": BASIS + "#site"}, "about": {"@id": BASIS + "#bedrijf"}}], foto) + kop() + f'''<main id="inhoud">
 <section class="hero">
@@ -1010,7 +1010,7 @@ def vragen():
 def over():
     items = [('Home', 'index.html'), ('Over ons', 'over-ons.html')]
     return head('over-ons.html', 'Over Ravenberg Loodgieters: sinds 1987 | Ravenberg', 'Ravenberg Loodgieters bestaat sinds 1987 en werkt door heel Nederland. Dag en nacht bereikbaar en eerlijk over de prijs.',
-                [kruimel_schema(items), {"@type": "AboutPage", "url": BASIS + "over-ons.html", "about": {"@id": BASIS + "#bedrijf"}}], ('media/team-1400.webp', 'media/team-640.webp 640w, media/team-740.webp 740w, media/team-1000.webp 1000w, media/team-1400.webp 1400w', '(min-width:1040px) 45vw, 100vw')) + kop('over') + '<main id="inhoud">' + pkop(items, 'Over ons', 'Sinds 1987 uw loodgieter, voor particulieren en bedrijven. We leggen uit wat er aan de hand is en doen alleen het werk dat nodig is.', 'team', 'Het team van Ravenberg Loodgieters', 'Hier komt uw eigen teamfoto') + f'''
+                [kruimel_schema(items), {"@type": "AboutPage", "url": BASIS + "over-ons.html", "about": {"@id": BASIS + "#bedrijf"}}], ('media/team2-1400.webp', 'media/team2-640.webp 640w, media/team2-740.webp 740w, media/team2-1000.webp 1000w, media/team2-1400.webp 1400w', '(min-width:1040px) 45vw, 100vw')) + kop('over') + '<main id="inhoud">' + pkop(items, 'Over ons', 'Sinds 1987 uw loodgieter, voor particulieren en bedrijven. We leggen uit wat er aan de hand is en doen alleen het werk dat nodig is.', 'team2', 'Het team van Ravenberg Loodgieters', 'Hier komt uw eigen teamfoto') + f'''
 <section class="sectie sectie-wit"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">Wie we zijn</h2></div>
 <div class="tekst">
