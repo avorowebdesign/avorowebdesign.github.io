@@ -1,6 +1,7 @@
 """Inhoud voor de Ravenberg-concept-site. Nummers, tarieven en reviews zijn plaatshouders."""
 
 def px(i, w, h):
+    if not i.isdigit(): return f'media/{i}-{w}x{h}.webp'  # eigen foto van de klant
     return f"https://images.pexels.com/photos/{i}/pexels-photo-{i}.jpeg?auto=compress&cs=tinysrgb&w={w}&h={h}&fit=crop"
 
 # slug, naam, kort, pexels-id, alt
@@ -41,8 +42,8 @@ DIENSTEN = [
       vragen=[('Tot waar ben ik verantwoordelijk voor het riool?','Meestal tot de erfgrens of de ontstoppingsput. Daarna is de gemeente verantwoordelijk. We kijken met de camera waar het probleem zit.'),
               ('Wat kost een camera-inspectie?','U hoort de prijs vooraf. Vaak kunnen we inspectie en ontstoppen in één bezoek doen.'),
               ('Kan een riool zonder graven worden hersteld?','Soms wel. Bij kleine schade kan de leiding van binnen worden hersteld. We bekijken met de camera wat mogelijk is.')]),
- dict(slug='cv-ketel', naam='Cv-ketel', kort='Storing, onderhoud of vervanging. Vaak in één bezoek opgelost.', foto='7859953',
-      alt='Monteur werkt aan de binnenkant van een cv-ketel',
+ dict(slug='cv-ketel', naam='Cv-ketel', kort='Storing, onderhoud of vervanging. Vaak in één bezoek opgelost.', foto='klus-cv',
+      alt='Loodgieter van Ravenberg werkt aan een geopende cv-ketel',
       titel='Cv-ketel storing, onderhoud en vervanging', meta='Cv-ketel in storing of tijd voor onderhoud? Ravenberg lost storingen op, doet onderhoud en vervangt uw ketel. Dag en nacht bereikbaar, prijs vooraf.',
       intro='Geen warm water, een koude woning of een storingscode op het display. We lossen de storing op, onderhouden uw ketel en adviseren eerlijk als vervangen slimmer is.',
       signalen=['Er staat een storingscode op het display','De druk zakt steeds onder de 1 bar','Geen warm water of de radiatoren blijven koud','De ketel maakt tikkende of borrelende geluiden','De ketel slaat steeds aan en af'],
@@ -53,8 +54,8 @@ DIENSTEN = [
       vragen=[('Welke merken ketels doen jullie?','We werken aan alle gangbare merken, zoals Remeha, Intergas, Nefit, Vaillant en ATAG.'),
               ('Hoe vaak moet een cv-ketel onderhoud krijgen?','Meestal eens per één tot twee jaar, afhankelijk van het type en de leeftijd. Wij adviseren wat bij uw ketel past.'),
               ('Wanneer is vervangen slimmer dan repareren?','Als de ketel ouder is dan zo’n 12 tot 15 jaar en vaker storingen heeft. We vertellen eerlijk wat voor u het voordeligst is.')]),
- dict(slug='kranen-sanitair', naam='Kranen en sanitair', kort='Repareren, vervangen en plaatsen, netjes en waterdicht aangesloten.', foto='4239131',
-      alt='Gouden kraan boven een witte wastafel',
+ dict(slug='kranen-sanitair', naam='Kranen en sanitair', kort='Repareren, vervangen en plaatsen, netjes en waterdicht aangesloten.', foto='klus-sanitair',
+      alt='Loodgieter van Ravenberg sluit de afvoer van een wastafel aan',
       titel='Kranen en sanitair repareren en plaatsen', meta='Druppelende kraan, lekkend toilet of nieuw sanitair plaatsen? Ravenberg repareert en plaatst kranen, toiletten en wastafels. Netjes en waterdicht. Bel direct.',
       intro='Een druppelende kraan, een toilet dat blijft doorlopen of nieuw sanitair dat aangesloten moet worden. We repareren, vervangen en plaatsen alles netjes en waterdicht.',
       signalen=['De kraan blijft druppelen, ook als hij dicht is','Het toilet blijft doorlopen na het doortrekken','Een wastafel of toilet zit los of wiebelt','Kalkaanslag of weinig druk uit de kraan of douche','Lekkage onder de gootsteen of wastafel'],

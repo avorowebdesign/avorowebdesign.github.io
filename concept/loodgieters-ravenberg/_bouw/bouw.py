@@ -239,13 +239,17 @@ def kruimel(items):
     li = ''.join(f'<li><a href="{u}">{n}</a></li>' for n, u in items[:-1]) + f'<li aria-current="page">{items[-1][0]}</li>'
     return f'<nav aria-label="Kruimelpad"><ol class="kruimel">{li}</ol></nav>'
 
+def pxabs(i, w, h):
+    u = px(i, w, h)
+    return u if u.startswith('http') else BASIS + u
+
 def fotosrc(i, groot=False):
     if groot:
         return px(i, 1200, 900), f'{px(i,640,480)} 640w, {px(i,960,720)} 960w, {px(i,1200,900)} 1200w', '(min-width:1040px) 45vw, 100vw'
     return px(i, 800, 500), f'{px(i,480,300)} 480w, {px(i,800,500)} 800w', '(min-width:1040px) 40vw, (min-width:700px) 40vw, 100vw'
 
 def pkop(items, h1, zin, foto, alt, label, tel=TEL, lijst=None):
-    src, srcset, sizes = fotosrc(foto, True) if foto.isdigit() else (f'media/{foto}-1400.webp', f'media/{foto}-640.webp 640w, media/{foto}-740.webp 740w, media/{foto}-1000.webp 1000w, media/{foto}-1400.webp 1400w', '(min-width:1040px) 45vw, 100vw')
+    src, srcset, sizes = fotosrc(foto, True) if foto.isdigit() or foto.startswith('klus-') else (f'media/{foto}-1400.webp', f'media/{foto}-640.webp 640w, media/{foto}-740.webp 740w, media/{foto}-1000.webp 1000w, media/{foto}-1400.webp 1400w', '(min-width:1040px) 45vw, 100vw')
     l = lijst or [('24/7', 'Dag en nacht bereikbaar'), ('Vooraf', 'U hoort eerst de prijs'), ('1987', 'Loodgieter sinds 1987'), ('Garantie', 'Op ons werk')]
     return f'''<section class="pkop"><div class="wrap pkop-in">
 <div>{kruimel(items)}<h1 class="kap">{h1}</h1><p class="hero-zin">{zin}</p>
@@ -495,7 +499,7 @@ def dienst(d):
     verwant = '<div class="kaarten">' + ''.join(dienstkaart(D[x]) for x in VERWANT[d['slug']]) + '</div>'
     diep = ''.join(f'<section class="sectie{" sectie-wit" if n % 2 else ""}"><div class="wrap twee"><div class="kopblok"><h2 class="kap">{E(k)}</h2><p>{E(z)}</p></div><div class="tekst">' + ''.join(f'<h3>{E(h)}</h3><p>{E(x)}</p>' for h, x in delen) + '</div></div></section>\n' for n, (k, z, delen) in enumerate(DIEP[d['slug']]))
     srv = {"@type": "Service", "@id": BASIS + d['slug'] + '.html#dienst', "name": d['naam'], "serviceType": d['naam'], "description": d['intro'], "provider": {"@id": BASIS + "#bedrijf"},
-           "areaServed": {"@type": "Country", "name": "Nederland"}, "url": BASIS + d['slug'] + '.html', "image": px(d['foto'], 1200, 900)}
+           "areaServed": {"@type": "Country", "name": "Nederland"}, "url": BASIS + d['slug'] + '.html', "image": pxabs(d['foto'], 1200, 900)}
     return head(d['slug'] + '.html', f"{d['titel']} | Ravenberg", d['meta'], [srv, kruimel_schema(items), faq_schema(d['vragen'])], fotosrc(d['foto'], True)) + kop('diensten') + '<main id="inhoud">' + pkop(items, d['naam'], d['intro'], d['foto'], d['alt'], 'Foto: ' + d['naam'].lower()) + f'''
 <section class="sectie sectie-wit"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">Herkent u dit?</h2><p>Dit zijn de signalen die we het vaakst horen bij {d.get('over', d['naam'].lower())}.</p></div>
@@ -689,7 +693,7 @@ def blog(b):
     vr = [(q, re.sub(r'\[\[[a-z0-9:-]+\|([^\]]+)\]\]', r'\1', a)) for q, a in b['vragen']]
     vrhtml = vragen_html([(q, a) for q, a in vr])
     art = {"@type": "BlogPosting", "@id": BASIS + naam + '#artikel', "headline": b['titel'], "description": b['kort'], "inLanguage": "nl-NL", "datePublished": BLOGDATUM, "dateModified": BLOGDATUM,
-           "author": {"@id": BASIS + "#bedrijf"}, "publisher": {"@id": BASIS + "#bedrijf"}, "mainEntityOfPage": BASIS + naam, "image": px(d['foto'], 1200, 900), "wordCount": woorden}
+           "author": {"@id": BASIS + "#bedrijf"}, "publisher": {"@id": BASIS + "#bedrijf"}, "mainEntityOfPage": BASIS + naam, "image": pxabs(d['foto'], 1200, 900), "wordCount": woorden}
     verwant = [BL[s] for s in b['verwant'] if s in BL]
     return head(naam, f'{b["titel"]} | Ravenberg', b['kort'], [kruimel_schema(items), art, faq_schema(vr)], fotosrc(d['foto'], True)) + kop('blog') + '<main id="inhoud">' + pkop(items, E(b['titel']), b['intro'], d['foto'], d['alt'], 'Foto: ' + d['naam'].lower()) + f'''
 <section class="sectie sectie-wit"><div class="wrap">
