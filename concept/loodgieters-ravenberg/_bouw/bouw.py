@@ -390,7 +390,7 @@ def home():
 <p class="status"><span>Nu bereikbaar<small>Dag en nacht, ook in het weekend</small></span></p>
 <h2>Direct een loodgieter aan de lijn</h2>
 <a class="knop knop-oranje" href="#bellen">{TELSVG}Bel <span class="nr leeg">{TEL}</span></a>
-<a class="of" href="contact.html">Liever een offerte aanvragen?{PIJL}</a>
+<a class="of" href="contact.html">Of vraag een offerte aan{PIJL}</a>
 {score()}
 </div>
 </aside>
