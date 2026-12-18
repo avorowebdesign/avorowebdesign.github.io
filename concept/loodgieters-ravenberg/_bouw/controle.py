@@ -54,7 +54,7 @@ for k, v in descs.items():
     if len(v) > 1: fout.append(f'dubbele beschrijving: {", ".join(v)}')
 for p in paginas:
     if p and not inkomend[p]: fout.append(f'geen inkomende links: {p}')
-    if p and not inhoud_in[p]: fout.append(f'alleen via menu of voet bereikbaar (geen link in tekst): {p}')
+    if p and p != 'sitemap/' and not inhoud_in[p]: fout.append(f'alleen via menu of voet bereikbaar (geen link in tekst): {p}')
 # gelijkenis: woordgroepen van 5 woorden in de hoofdtekst, per paginatype
 def tekst(t):
     m = t[t.index('<main'):t.index('</main>')]

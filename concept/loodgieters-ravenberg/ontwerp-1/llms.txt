@@ -11,7 +11,7 @@
 - Betalen: direct na het werk, met pin, overboeking, Tikkie of contant
 - Telefoon algemeen: 024 781 0039
 - Elke plaatspagina vermeldt een eigen lokaal telefoonnummer
-- Werkgebied: 1660 plaatsen in alle 12 provincies
+- Werkgebied: alle 12 provincies, in steden, dorpen en wijken
 
 ## Tarieven (vanaf-prijzen, exclusief btw)
 - Voorrijkosten: 45 euro
@@ -57,4 +57,4 @@
 - [Veelgestelde vragen](https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/vragen/)
 - [Blog](https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/blog/)
 - [Contact en offerte](https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/contact/)
-- [Alle pagina's](https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/alle-paginas/)
+- [Alle pagina's](https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/sitemap/)
