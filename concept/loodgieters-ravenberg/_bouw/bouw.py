@@ -350,8 +350,16 @@ def nlkaart():
             if d <= .8: land[(r, c)] = PL[q]['prov']
     steden = {vak(PX[s]) for s in WIJKEN}
     def pad(vakken): return ''.join(f'M{c * 10 + 5} {r * 10 + 5}h0' for r, c in sorted(vakken))
+    # bussen op de kaart: één per provincie, met stippellijnen naar het midden van het land
+    NAAM = {p['naam']: p for p in PL}
+    def punt(n): r, c = vak(NAAM[n]); return c * 10 + 5, r * 10 + 5
+    hub = punt('Utrecht')
+    standen = [n for n in ('Groningen', 'Leeuwarden', 'Assen', 'Zwolle', 'Lelystad', 'Arnhem', 'Utrecht', 'Amsterdam', 'Rotterdam', 'Middelburg', 'Eindhoven', 'Maastricht') if n in NAAM]
+    routes = '<g class="k-route">' + ''.join(f'<path d="M{hub[0]} {hub[1]}L{punt(n)[0]} {punt(n)[1]}"/>' for n in standen if n != 'Utrecht') + '</g>'
+    def bus(x, y): return f'<g class="k-bus" transform="translate({x - 21} {y - 14}) scale(1.6)"><path class="b1" d="M0 2h17v12H0z"/><path class="b1" d="M17 5h5l4 4v5h-9z"/><path class="b2" d="M0 9h17v2H0z"/><path class="b3" d="M19 7h2.5l2 2H19z"/><circle cx="6" cy="15" r="2.6"/><circle cx="20" cy="15" r="2.6"/></g>'
+    bussen = ''.join(bus(*punt(n)) for n in standen)
     lagen = ''.join(f'<path class="k k-{pslug(p)}" d="{pad([v for v, q in land.items() if q == p and v not in steden])}"/>' for p in PROVINCIES)
-    return f'<svg class="nlkaart" viewBox="0 0 {kol * 10} {rijen * 10}" role="img" aria-label="Kaart van Nederland met stippen op de plekken waar Ravenberg werkt"><g fill="none" stroke-linecap="round">{lagen}<path class="k-stad" d="{pad(steden)}"/></g></svg>'
+    return f'<svg class="nlkaart" viewBox="0 0 {kol * 10} {rijen * 10}" role="img" aria-label="Kaart van Nederland met stippen en bussen op de plekken waar Ravenberg werkt"><g fill="none" stroke-linecap="round">{lagen}<path class="k-stad" d="{pad(steden)}"/></g>{routes}{bussen}<g class="k-247"><circle cx="34" cy="{rijen * 10 - 36}" r="24"/><text x="34" y="{rijen * 10 - 30}" text-anchor="middle">24/7</text></g></svg>'
 
 # de dertien diensten in vier groepen: zo staan ze op de homepage en op het dienstenoverzicht
 GROEPEN = [('flits', 'Spoed', 'Hulp die niet kan wachten, dag en nacht.', ['spoed']),
