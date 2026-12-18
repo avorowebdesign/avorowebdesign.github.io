@@ -192,7 +192,7 @@ def kop(actief=''):
     def a(href, naam, key):
         return f'<a href="{href}"{" aria-current=\"page\"" if actief == key else ""}>{naam}</a>'
     mob_d = ''.join(f'<li class="mob-sub"><a href="{d["slug"]}.html">{d["naam"]}</a></li>' for d in DIENSTEN)
-    return f'''<div class="balk"><a href="#bellen">24/7 spoed? Bel <span class="nr leeg">{TEL}</span></a></div>
+    return f'''<div class="balk"><a href="#bellen">{IC['klok']}<span>24/7 spoedservice</span><i aria-hidden="true"></i><b>Bel <span class="nr leeg">{TEL}</span></b></a></div>
 <header class="kop {'kop-vlak' if actief else 'kop-foto'}"><div class="wrap">
 <a class="merk" href="index.html" aria-label="Ravenberg Loodgieters, naar de homepage"><img class="logo-w" src="media/logo-wit.webp" width="312" height="96" alt="Ravenberg Loodgieters"><img class="logo-k" src="media/logo.webp" width="312" height="96" alt=""></a>
 <nav aria-label="Hoofdmenu">{a('index.html','Home','home')}<div class="nav-item{' actief' if actief == 'diensten' else ''}"><button type="button" aria-expanded="false" aria-controls="uitklap">Diensten</button><div class="uitklap" id="uitklap"><ul>{dl}</ul></div></div>{a('werkgebied.html','Werkgebieden','werkgebied')}{a('kosten.html','Tarieven','kosten')}{a('over-ons.html','Over ons','over')}{a('vragen.html','Veelgestelde vragen','vragen')}{a('blog.html','Blog','blog')}{a('vacatures.html','Vacatures','vacatures')}{a('contact.html','Contact &amp; offerte','contact')}</nav>
@@ -465,7 +465,7 @@ def home():
 <section class="sectie sectie-wit" id="formulier"><div class="wrap twee-r">
 <div>
 <div class="kopblok">{label('Offerte')}<h2 class="kap">Offerte aanvragen</h2><p>Voor gepland werk vult u het formulier in. U ontvangt binnen een werkdag een prijs.</p></div>
-<iframe class="tlform" title="Offerte aanvragen bij Ravenberg Loodgieters" src="https://meeting.teamleader.eu/embed/form/growleads-bv/loodgieters-ravenberg/" loading="lazy" frameborder="0"></iframe>
+<div class="tlvak"><iframe class="tlform" title="Offerte aanvragen bij Ravenberg Loodgieters" src="https://meeting.teamleader.eu/embed/form/growleads-bv/loodgieters-ravenberg/" loading="lazy" frameborder="0"></iframe></div>
 <p class="klein">Lukt het formulier niet? Bel ons, dan noteren we uw aanvraag aan de telefoon.</p>
 </div>
 <aside><dl class="contactlijst">
@@ -1045,7 +1045,7 @@ def contact():
 <section class="sectie"><div class="wrap twee-r">
 <div>
 <h2 class="kap" style="font-size:clamp(24px,5vw,32px);color:var(--inkt)">Offerte aanvragen</h2>
-<iframe class="tlform" title="Offerte aanvragen bij Ravenberg Loodgieters" src="https://meeting.teamleader.eu/embed/form/growleads-bv/loodgieters-ravenberg/" loading="lazy" frameborder="0"></iframe>
+<div class="tlvak"><iframe class="tlform" title="Offerte aanvragen bij Ravenberg Loodgieters" src="https://meeting.teamleader.eu/embed/form/growleads-bv/loodgieters-ravenberg/" loading="lazy" frameborder="0"></iframe></div>
 <p class="klein">Lukt het formulier niet? Bel ons, dan noteren we uw aanvraag aan de telefoon.</p>
 </div>
 <aside><dl class="contactlijst">

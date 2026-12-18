@@ -55,9 +55,12 @@ a{color:inherit}
 .knop-wit:hover{background:var(--inkt);color:var(--wit)}
 
 /* balk bovenaan */
-.balk{background:var(--staal);color:var(--staal-ink);text-align:center;font:600 14px/1.2 var(--body)}
-.balk a{display:block;padding:10px var(--pad);text-decoration:none}
-.balk a:hover{background:var(--staal-d)}
+.balk{background:#0c1a30;color:var(--wit);border-bottom:1px solid rgba(255,255,255,.16);font:400 clamp(13px,3.9vw,15.5px)/1.2 var(--body)}
+.balk a{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 12px;padding:11px 12px;text-decoration:none;color:inherit}
+.balk svg{flex:none;width:20px;height:20px;color:var(--oranje)}
+.balk i{flex:none;width:1px;height:16px;background:rgba(255,255,255,.38)}
+.balk b{font-weight:700}
+.balk a:hover b{text-decoration:underline;text-underline-offset:3px}
 
 /* kop */
 .kop{position:relative;z-index:50;background:var(--nacht);color:var(--wit)}
@@ -300,7 +303,13 @@ details.prov>ul{padding:0 0 22px}
 .contactlijst div{padding:16px 0;border-bottom:1px solid var(--lijn)}
 .contactlijst dt{font:600 13px/1.2 var(--body);color:var(--grijs);margin-bottom:6px}
 .contactlijst dd{color:var(--inkt);font-size:19px;font-weight:700}
-.tlform{display:block;width:100%;height:1400px;border:0;background:#fff}
+/* het formulier van Teamleader meldt zijn hoogte niet; de hoogtes hieronder zijn gemeten per breedte van het vak (18 dec) plus 24 px ruimte */
+.tlvak{container-type:inline-size}
+.tlform{display:block;width:100%;height:1238px;border:0;background:#fff}
+@container (max-width:560px){.tlform{height:1151px}}
+@container (max-width:339px){.tlform{height:1172px}}
+@container (max-width:309px){.tlform{height:1202px}}
+.twee-r>aside{margin-top:32px}
 
 /* slot: bellen of offerte */
 .slot{background:var(--staal);color:var(--staal-ink);padding:56px 0}
@@ -363,6 +372,7 @@ details.prov>ul{padding:0 0 22px}
  .twee .kopblok{position:sticky;top:112px;margin-bottom:0}
  .twee-r{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:64px;align-items:start}
  .twee-r aside{position:sticky;top:112px}
+ .twee-r>aside{margin-top:0}
  .kaarten{grid-template-columns:repeat(3,minmax(0,1fr))}
  .blogs{grid-template-columns:repeat(3,minmax(0,1fr))}
  .reviews{grid-auto-columns:calc(33.333% - 10px)}.reviews-alle{grid-template-columns:repeat(3,minmax(0,1fr))}

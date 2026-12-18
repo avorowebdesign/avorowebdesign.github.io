@@ -51,9 +51,12 @@ a{color:inherit}
 .knop-donker:hover{background:var(--staal)}
 .knop-wit{background:transparent;color:var(--inkt);box-shadow:inset 0 0 0 2px var(--inkt)}
 .knop-wit:hover{background:var(--inkt);color:var(--wit)}
-.balk{background:var(--staal);color:var(--staal-ink);text-align:center;font:600 14px/1.2 var(--body)}
-.balk a{display:block;padding:10px var(--pad);text-decoration:none}
-.balk a:hover{background:var(--staal-d)}
+.balk{background:#0c1a30;color:var(--wit);border-bottom:1px solid rgba(255,255,255,.16);font:400 clamp(13px,3.9vw,15.5px)/1.2 var(--body)}
+.balk a{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 12px;padding:11px 12px;text-decoration:none;color:inherit}
+.balk svg{flex:none;width:20px;height:20px;color:var(--oranje)}
+.balk i{flex:none;width:1px;height:16px;background:rgba(255,255,255,.38)}
+.balk b{font-weight:700}
+.balk a:hover b{text-decoration:underline;text-underline-offset:3px}
 .kop{position:relative;z-index:50;background:var(--nacht);color:var(--wit)}
 .kop .wrap{display:flex;align-items:center;gap:10px;min-height:72px}
 .merk{margin-right:auto}.merk img{height:42px;width:auto}
@@ -259,7 +262,12 @@ details.prov>ul{padding:0 0 22px}
 .contactlijst div{padding:16px 0;border-bottom:1px solid var(--lijn)}
 .contactlijst dt{font:600 13px/1.2 var(--body);color:var(--grijs);margin-bottom:6px}
 .contactlijst dd{color:var(--inkt);font-size:19px;font-weight:700}
-.tlform{display:block;width:100%;height:1400px;border:0;background:#fff}
+.tlvak{container-type:inline-size}
+.tlform{display:block;width:100%;height:1238px;border:0;background:#fff}
+@container (max-width:560px){.tlform{height:1151px}}
+@container (max-width:339px){.tlform{height:1172px}}
+@container (max-width:309px){.tlform{height:1202px}}
+.twee-r>aside{margin-top:32px}
 .slot{background:var(--staal);color:var(--staal-ink);padding:56px 0}
 .slot h2{font-size:clamp(28px,7vw,46px);color:var(--staal-ink)}
 .slot p{margin:14px 0 26px;max-width:44ch;font-size:18px;line-height:1.6;color:#e2eefb}
@@ -315,6 +323,7 @@ details.prov>ul{padding:0 0 22px}
 .twee .kopblok{position:sticky;top:112px;margin-bottom:0}
 .twee-r{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:64px;align-items:start}
 .twee-r aside{position:sticky;top:112px}
+.twee-r>aside{margin-top:0}
 .kaarten{grid-template-columns:repeat(3,minmax(0,1fr))}
 .blogs{grid-template-columns:repeat(3,minmax(0,1fr))}
 .reviews{grid-auto-columns:calc(33.333% - 10px)}.reviews-alle{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -472,7 +481,7 @@ details.prov>ul{padding:0 0 22px}
 <script src="/concept/loodgieters-ravenberg/ontwerp-1/app.js" defer></script>
 </head><body>
 <a class="skip" href="#inhoud">Naar de inhoud</a>
-<div class="balk"><a href="tel:+31525781009">24/7 spoed? Bel <span class="nr">0525 781 009</span></a></div>
+<div class="balk"><a href="tel:+31525781009"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>24/7 spoedservice</span><i aria-hidden="true"></i><b>Bel <span class="nr">0525 781 009</span></b></a></div>
 <header class="kop kop-vlak"><div class="wrap">
 <a class="merk" href="/concept/loodgieters-ravenberg/ontwerp-1/" aria-label="Ravenberg Loodgieters, naar de homepage"><img class="logo-w" src="/concept/loodgieters-ravenberg/ontwerp-1/media/logo-wit.webp" width="312" height="96" alt="Ravenberg Loodgieters"><img class="logo-k" src="/concept/loodgieters-ravenberg/ontwerp-1/media/logo.webp" width="312" height="96" alt=""></a>
 <nav aria-label="Hoofdmenu"><a href="/concept/loodgieters-ravenberg/ontwerp-1/">Home</a><div class="nav-item"><button type="button" aria-expanded="false" aria-controls="uitklap">Diensten</button><div class="uitklap" id="uitklap"><ul><li><a href="/concept/loodgieters-ravenberg/ontwerp-1/diensten/spoed-loodgieter/">Spoed loodgieter</a></li><li><a href="/concept/loodgieters-ravenberg/ontwerp-1/diensten/riool-ontstoppen/">Riool ontstoppen</a></li><li><a href="/concept/loodgieters-ravenberg/ontwerp-1/diensten/wc-ontstoppen/">WC ontstoppen</a></li><li><a href="/concept/loodgieters-ravenberg/ontwerp-1/diensten/afvoer-ontstoppen/">Afvoer ontstoppen</a></li><li><a href="/concept/loodgieters-ravenberg/ontwerp-1/diensten/doucheputje-ontstoppen/">Doucheputje ontstoppen</a></li><li><a href="/concept/loodgieters-ravenberg/ontwerp-1/diensten/gootsteen-ontstoppen/">Gootsteen ontstoppen</a></li><li><a href="/concept/loodgieters-ravenberg/ontwerp-1/diensten/lekkage/">Lekkage</a></li><li><a href="/concept/loodgieters-ravenberg/ontwerp-1/diensten/daklekkage/">Daklekkage</a></li><li><a href="/concept/loodgieters-ravenberg/ontwerp-1/diensten/cv-ketel-onderhoud/">Cv-ketel onderhoud</a></li><li><a href="/concept/loodgieters-ravenberg/ontwerp-1/diensten/cv-ketel-reparatie/">Cv-ketel reparatie</a></li><li><a href="/concept/loodgieters-ravenberg/ontwerp-1/diensten/cv-ketel-installatie/">Cv-ketel installatie</a></li><li><a href="/concept/loodgieters-ravenberg/ontwerp-1/diensten/lekdetectie/">Lekdetectie</a></li><li><a href="/concept/loodgieters-ravenberg/ontwerp-1/diensten/sanitair/">Sanitair</a></li><li><a href="/concept/loodgieters-ravenberg/ontwerp-1/diensten/">Alle diensten</a></li></ul></div></div><a href="/concept/loodgieters-ravenberg/ontwerp-1/loodgieter/" aria-current="page">Werkgebieden</a><a href="/concept/loodgieters-ravenberg/ontwerp-1/kosten/">Tarieven</a><a href="/concept/loodgieters-ravenberg/ontwerp-1/over-ons/">Over ons</a><a href="/concept/loodgieters-ravenberg/ontwerp-1/vragen/">Veelgestelde vragen</a><a href="/concept/loodgieters-ravenberg/ontwerp-1/blog/">Blog</a><a href="/concept/loodgieters-ravenberg/ontwerp-1/vacatures/">Vacatures</a><a href="/concept/loodgieters-ravenberg/ontwerp-1/contact/">Contact &amp; offerte</a></nav>
