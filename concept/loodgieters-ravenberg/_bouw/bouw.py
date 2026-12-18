@@ -176,8 +176,8 @@ def head(pad, titel, desc, schema, lcp=None):
 <meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{BASIS}{pad}">
 <meta property="og:type" content="website"><meta property="og:locale" content="nl_NL"><meta property="og:site_name" content="Ravenberg Loodgieters"><meta property="og:title" content="{E(titel)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{BASIS}{pad}"><meta property="og:image" content="{BASIS}media/team-1400.webp">
-<meta name="theme-color" content="#08182c">
-<link rel="preload" href="media/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#07111f">
+<link rel="preload" href="media/archivo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 {pre}
 <link rel="icon" type="image/png" href="media/favicon.png"><link rel="apple-touch-icon" href="media/apple-touch-icon.png">
 <style>{CSS}</style>
@@ -392,10 +392,12 @@ def home():
     provs = ''.join(prov(p) for p in PROVINCIES)
     sp = ''.join(f'<li>{E(x)}</li>' for x in D['spoed']['signalen'][:4])
     aantal = f'{len(PL):,}'.replace(',', '.')
-    foto = 'media/team-1400.webp', 'media/team-640.webp 640w, media/team-740.webp 740w, media/team-1000.webp 1000w, media/team-1400.webp 1400w', '(min-width:1040px) 460px, 100vw'
+    foto = 'media/team-1400.webp', 'media/team-640.webp 640w, media/team-740.webp 740w, media/team-1000.webp 1000w, media/team-1400.webp 1400w', '100vw'
     return head('', 'Loodgieter nodig? Ravenberg komt dag en nacht | Sinds 1987', 'Ravenberg Loodgieters lost lekkage, verstopping, rioolproblemen en cv-storingen op. Loodgieter sinds 1987, dag en nacht bereikbaar, met de prijs vooraf.',
                 [faq_schema(vr), {"@type": "WebPage", "@id": BASIS + "#pagina", "url": BASIS, "name": "Ravenberg Loodgieters", "isPartOf": {"@id": BASIS + "#site"}, "about": {"@id": BASIS + "#bedrijf"}}], foto) + kop() + f'''<main id="inhoud">
-<section class="hero"><div class="wrap hero-in">
+<section class="hero">
+<span class="hero-foto fotovak" data-label="Hier komt uw eigen teamfoto"><img src="{foto[0]}" srcset="{foto[1]}" sizes="{foto[2]}" width="1400" height="933" alt="Het team van Ravenberg Loodgieters" fetchpriority="high"></span>
+<div class="wrap hero-in">
 <div class="hero-tekst">
 <p class="labels">{label('Loodgieter sinds 1987', 'agenda', True)}{label('24/7 bereikbaar', 'klok', True)}</p>
 <h1 class="kap">Loodgieter nodig? Wij staan voor u klaar.</h1>
@@ -407,14 +409,10 @@ def home():
 </ul>
 </div>
 <aside class="herokaart" aria-label="Direct contact">
-<span class="fotovak" data-label="Hier komt uw eigen teamfoto"><img src="{foto[0]}" srcset="{foto[1]}" sizes="{foto[2]}" width="1400" height="933" alt="Het team van Ravenberg Loodgieters" fetchpriority="high"></span>
-<div class="herokaart-in">
 <p class="status"><span>Nu bereikbaar<small>Dag en nacht, ook in het weekend</small></span></p>
 <h2>Direct een loodgieter aan de lijn</h2>
-<a class="knop knop-oranje" href="#bellen">{TELSVG}Bel <span class="nr leeg">{TEL}</span></a>
-<a class="of" href="contact.html">Of vraag een offerte aan{PIJL}</a>
+<div class="knoppen"><a class="knop knop-oranje" href="#bellen">{TELSVG}Bel <span class="nr leeg">{TEL}</span></a><a class="knop knop-lijn" href="contact.html">Offerte aanvragen</a></div>
 {score()}
-</div>
 </aside>
 </div></section>
 <section class="sectie sectie-wit" id="over"><div class="wrap intro">
@@ -453,14 +451,14 @@ def home():
 <div class="kopblok">{label('Lokale kennis')}<h2 class="kap">We kennen uw wijk en uw leidingen</h2><p>Wat er in een huis misgaat, hangt af van wanneer het is gebouwd en op welke grond het staat. Daarom kijken we eerst naar de wijk.</p></div>
 <div class="pkaarten pk2">{wk}</div>
 </div></section>
-<section class="sectie sectie-nacht" id="werkgebied"><div class="wrap gebiedkaart">
-<div class="kopblok">{label('Werkgebied', 'speld', True)}<h2 class="kap">Loodgieter in heel Nederland</h2><p>We werken in {aantal} plaatsen en in 101 stadsdelen van de vijftien grootste steden. Kies uw plaats voor het lokale nummer en informatie over uw regio.</p>
+<section class="sectie sectie-wit" id="werkgebied"><div class="wrap gebiedkaart">
+<div class="kopblok">{label('Werkgebied', 'speld')}<h2 class="kap">Loodgieter in heel Nederland</h2><p>We werken in {aantal} plaatsen en in 101 stadsdelen van de vijftien grootste steden. Kies uw plaats voor het lokale nummer en informatie over uw regio.</p>
 <form class="zoeker" role="search" data-zoeker data-u="werkgebied.html"><label class="vh" for="plaats">Uw plaats of postcode</label><input id="plaats" list="plaatsen" placeholder="Plaats of postcode" autocomplete="address-level2"><button type="submit">Zoek</button><datalist id="plaatsen"></datalist></form>
 {nlkaart()}
 <p class="klein">Elke stip is een gebied waar we komen. Oranje zijn de vijftien grootste steden.</p></div>
-<div class="provs"><h3 class="tussen">Kies uw provincie</h3>{provs}<p class="onder"><a class="knop knop-lijn" href="werkgebied.html">Bekijk het hele werkgebied{PIJL}</a></p></div>
+<div class="provs"><h3 class="tussen">Kies uw provincie</h3>{provs}<p class="onder"><a class="knop knop-wit" href="werkgebied.html">Bekijk het hele werkgebied{PIJL}</a></p></div>
 </div></section>
-<section class="sectie sectie-wit"><div class="wrap"><div class="kopblok">{label('Blog')}<h2 class="kap">Uit ons blog</h2><p>Eerst zelf kijken wat er aan de hand is? Onze loodgieters leggen het uit. <a href="blog.html">Alle artikelen</a>.</p></div>{blogkaarten([BL['wc-verstopt'], BL['lekkage-in-de-muur-herkennen'], BL['cv-ketel-bijvullen']])}</div></section>
+<section class="sectie"><div class="wrap"><div class="kopblok">{label('Blog')}<h2 class="kap">Uit ons blog</h2><p>Eerst zelf kijken wat er aan de hand is? Onze loodgieters leggen het uit. <a href="blog.html">Alle artikelen</a>.</p></div>{blogkaarten([BL['wc-verstopt'], BL['lekkage-in-de-muur-herkennen'], BL['cv-ketel-bijvullen']])}</div></section>
 {slot()}
 </main>
 ''' + voet()
@@ -854,18 +852,18 @@ def werkgebied():
     return head('werkgebied.html', 'Werkgebied: loodgieter in uw provincie en plaats | Ravenberg', 'Ravenberg Loodgieters werkt in alle twaalf provincies. Kies uw provincie of plaats voor het lokale nummer en de wijken waar we komen.',
                 [kruimel_schema(items)], fotosrc('33388390', True)) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, 'Werkgebied', 'Onze loodgieters werken in het hele land, dag en nacht. Zoek uw plaats of kies uw provincie voor het lokale nummer en de wijken waar we komen.', '33388390', 'Loodgieter maakt een afvoer vrij met een ontstoppingsmachine', 'Foto: loodgieter onderweg',
                 lijst=[('12', 'Provincies'), (aantal, 'Plaatsen met eigen pagina'), ('24/7', 'Dag en nacht'), ('Lokaal', 'Eigen netnummer per plaats')]) + f'''
-<section class="sectie" id="kaart"><div class="wrap gebiedkaart gk-licht">
+<section class="sectie sectie-wit" id="kaart"><div class="wrap gebiedkaart">
 <div class="kopblok">{label('Werkgebied', 'speld')}<h2 class="kap">Zoek uw plaats</h2><p>Typ uw plaats of de vier cijfers van uw postcode. U komt dan op de pagina met het lokale nummer.</p>
 <form class="zoeker" role="search" data-zoeker data-u="werkgebied.html"><label class="vh" for="plaats">Uw plaats of postcode</label><input id="plaats" list="plaatsen" placeholder="Plaats of postcode, bijv. Utrecht" autocomplete="address-level2"><button type="submit">Zoek</button><datalist id="plaatsen"></datalist></form>
 {nlkaart()}
 <p class="klein">Elke stip is een gebied waar we komen. Oranje zijn de vijftien grootste steden.</p></div>
 <div class="provrijen"><h3 class="tussen">Of kies uw provincie</h3>{rijen}</div>
 </div></section>
-<section class="sectie sectie-wit"><div class="wrap twee">
+<section class="sectie"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">De vijftien grootste steden</h2><p>In deze steden hebben we ook een pagina per stadsdeel, met de leidingen en de bouwperiode van die buurt.</p></div>
 <div class="chips">{groot}</div>
 </div></section>
-<section class="sectie"><div class="wrap">
+<section class="sectie sectie-wit"><div class="wrap">
 <div class="kopblok"><h2 class="kap">De grond onder uw huis</h2><p>Nederland heeft vier soorten ondergrond. Elke soort geeft zijn eigen problemen met riool en leidingen.</p></div>
 <div class="pkaarten pk2">{grond}</div>
 <p class="klein">Liever alles onder elkaar? Op <a href="overzicht.html">alle pagina's</a> staan de provincies, plaatsen en wijken in één lijst.</p>
