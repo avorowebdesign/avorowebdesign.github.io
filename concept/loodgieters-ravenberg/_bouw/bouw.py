@@ -405,7 +405,7 @@ def home():
     sp = ''.join(f'<li>{E(x)}</li>' for x in D['spoed']['signalen'][:4])
     aantal = f'{len(PL):,}'.replace(',', '.')
     foto = 'media/team2-1400.webp', 'media/team2-640.webp 640w, media/team2-740.webp 740w, media/team2-1000.webp 1000w, media/team2-1400.webp 1400w', '100vw'
-    return head('', 'Loodgieter nodig? Ravenberg komt dag en nacht | Sinds 1987', 'Ravenberg Loodgieters lost lekkage, verstopping, rioolproblemen en cv-storingen op. Loodgieter sinds 1987, dag en nacht bereikbaar, met de prijs vooraf.',
+    return head('', 'Loodgieter nodig? Ravenberg is 24/7 bereikbaar | Sinds 1987', 'Lekkage, verstopping, rioolprobleem of cv-storing? Ravenberg Loodgieters is 24/7 bereikbaar en noemt de prijs vooraf. Sinds 1987 een vertrouwd adres.',
                 [faq_schema(vr), {"@type": "WebPage", "@id": BASIS + "#pagina", "url": BASIS, "name": "Ravenberg Loodgieters", "isPartOf": {"@id": BASIS + "#site"}, "about": {"@id": BASIS + "#bedrijf"}}], foto) + kop() + f'''<main id="inhoud">
 <section class="hero">
 <span class="hero-foto fotovak" data-label="Hier komt uw eigen teamfoto"><img src="{foto[0]}" srcset="{foto[1]}" sizes="{foto[2]}" width="1400" height="933" alt="Het team van Ravenberg Loodgieters" fetchpriority="high"></span>
@@ -423,7 +423,7 @@ def home():
 <aside class="herokaart" aria-label="Direct contact">
 <p class="status"><span>Nu bereikbaar</span><i aria-hidden="true"></i><span>24/7</span></p>
 <div class="knoppen"><a class="knop knop-oranje" href="#bellen">{TELSVG}Bel <span class="nr leeg">{TEL}</span></a><a class="knop knop-lijn" href="contact.html">Offerte aanvragen</a></div>
-<div class="bewijs">{score()}<p class="ploeg"><img src="media/team-koppen-3.webp" width="164" height="52" alt="" decoding="async"><span>Onze gecertificeerde loodgieters staan door heel Nederland voor u klaar</span></p></div>
+<div class="bewijs">{score()}<p class="ploeg"><span class="koppen"><img src="media/team-koppen-3.webp" width="164" height="52" alt="" decoding="async"><b>50+</b></span><span>Onze gecertificeerde loodgieters staan door heel Nederland voor u klaar</span></p></div>
 </aside>
 </div></section>
 <section class="sectie sectie-wit" id="over"><div class="wrap intro">
