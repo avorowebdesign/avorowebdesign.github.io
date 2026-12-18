@@ -1,7 +1,7 @@
 """Dienstenlijst van de klant (10 dec): namen en adressen van bestaande diensten, plus zes nieuwe diensten."""
 # bestaande diensten: nieuwe naam, adres (url) en titel. De interne sleutel (slug) blijft gelijk.
 HERNOEM = {
- 'spoed': dict(naam='Spoed loodgieter', url='spoed-loodgieter', foto='32497162', alt='Loodgieter controleert een badkamer'),
+ 'spoed': dict(naam='Spoed loodgieter', url='spoed-loodgieter', foto='klus-bus', alt='Loodgieter van Ravenberg loopt met gereedschap van de bus naar een woning'),
  'riolering': dict(naam='Riool ontstoppen', url='riool-ontstoppen', titel='Riool ontstoppen, inspecteren en herstellen', over='het riool'),
  'verstopping': dict(naam='Afvoer ontstoppen', url='afvoer-ontstoppen', titel='Afvoer ontstoppen: keuken, badkamer en toilet', over='een verstopte afvoer'),
  'cv-ketel': dict(naam='Cv-ketel reparatie', url='cv-ketel-reparatie', titel='Cv-ketel reparatie bij storing of geen warm water', over='de cv-ketel', kort='Ketel in storing of geen warm water? We zoeken de oorzaak en repareren hem.'),
@@ -16,7 +16,7 @@ TREFWOORD = {'wc-ontstoppen': ['toilet', 'wc', 'verstop'], 'doucheputje-ontstopp
              'cv-ketel-onderhoud': ['ketel', 'cv', 'onderhoud'], 'cv-ketel-installatie': ['ketel', 'cv', 'verwarming']}
 
 DIENSTEN3 = [
- dict(slug='wc-ontstoppen', naam='WC ontstoppen', over='een verstopte wc', foto='4239088', alt='Wc-pot die wordt schoongemaakt',
+ dict(slug='wc-ontstoppen', naam='WC ontstoppen', over='een verstopte wc', foto='klus-toilet', alt='Loodgieter van Ravenberg werkt aan een hangend toilet',
   kort='Wc verstopt of loopt hij bijna over? We maken hem vrij, ook als de prop diep zit.',
   titel='WC ontstoppen: verstopt toilet snel verholpen',
   meta='Wc verstopt? Ravenberg ontstopt uw toilet, ook in de avond en het weekend. Ontstoppen vanaf € 139, de prijs hoort u vooraf.',
@@ -42,7 +42,7 @@ DIENSTEN3 = [
   vragen=[['Waarom stinkt mijn doucheputje?', 'Het water in het putje is weg, de beker zit er niet goed in of er ligt vuil te rotten. Vul het putje met water en maak de beker schoon.'],
           ['Hoe vaak moet ik het doucheputje schoonmaken?', 'Ongeveer eens per maand, en vaker bij lang haar. Een haarvangertje op het rooster scheelt veel.'],
           ['Kan een verstopt putje lekkage geven?', 'Ja. Water dat blijft staan, trekt door voegen en kitranden naar de vloer eronder. Los een verstopping dus op tijd op.']]),
- dict(slug='gootsteen-ontstoppen', naam='Gootsteen ontstoppen', over='een verstopte gootsteen', foto='klus-gootsteen', alt='Loodgieter van Ravenberg maakt de sifon onder een gootsteen los',
+ dict(slug='gootsteen-ontstoppen', naam='Gootsteen ontstoppen', over='een verstopte gootsteen', foto='klus-sifon', alt='Loodgieter van Ravenberg maakt de sifon onder een gootsteen los',
   kort='Staat het water in de spoelbak? We maken de keukenafvoer vrij, tot in de leiding in de muur.',
   titel='Gootsteen ontstoppen: keukenafvoer weer vrij',
   meta='Gootsteen verstopt? Ravenberg maakt de keukenafvoer vrij, ook als het vet diep in de leiding zit. Vanaf € 139, de prijs hoort u vooraf.',
@@ -68,7 +68,7 @@ DIENSTEN3 = [
   vragen=[['Betaalt de verzekering een daklekkage?', 'De schade binnen is vaak gedekt als die plotseling ontstond, bijvoorbeeld bij storm. Een lek door achterstallig onderhoud meestal niet. Lees uw polis of bel uw verzekeraar.'],
           ['Kunnen jullie een dak repareren als het regent?', 'We kunnen het dan tijdelijk dichten, zodat de schade niet groter wordt. De blijvende reparatie doen we bij droog weer.'],
           ['Hoe lang gaat een plat dak mee?', 'Bitumen dakbedekking gaat gemiddeld twintig tot dertig jaar mee, afhankelijk van het onderhoud. Laat het dak elk najaar schoonmaken en nakijken.']]),
- dict(slug='cv-ketel-onderhoud', naam='Cv-ketel onderhoud', over='onderhoud van de cv-ketel', foto='34938442', alt='Monteur die een cv-ketel nakijkt',
+ dict(slug='cv-ketel-onderhoud', naam='Cv-ketel onderhoud', over='onderhoud van de cv-ketel', foto='klus-ketelmeting', alt='Loodgieter van Ravenberg meet een cv-ketel door bij het onderhoud',
   kort='Onderhoud voorkomt storingen en houdt het gasverbruik laag. Vanaf € 115.',
   titel='Cv-ketel onderhoud: veilig en zuinig de winter in',
   meta='Cv-ketel onderhoud door Ravenberg vanaf € 115. We reinigen de ketel, meten de verbranding en controleren druk en expansievat.',
