@@ -5,34 +5,53 @@
 # lokaal nummer, werkbon met foto's, garantie tot zes maanden afhankelijk van het werk.
 
 INTRO = [
-    'Ravenberg Loodgieters verhelpt in {n} lekkages, verstoppingen en storingen aan de cv-ketel, bij particulieren en bedrijven. U hoort de prijs voordat we beginnen.',
-    'Ravenberg Loodgieters bestaat sinds 1987 en werkt ook in {n}. U kunt bij ons terecht met een lekkende leiding, een verstopte afvoer of een cv-ketel die vervangen moet worden.',
-    'Voor een lekkage, een verstopte afvoer of een cv-storing in {n} belt u Ravenberg Loodgieters. Onze gecertificeerde loodgieters zoeken de oorzaak en lossen het probleem op.',
-    'Zoekt u een vakkundige loodgieter in {n}? Ravenberg Loodgieters lost lekkages, verstoppingen en cv-storingen op en plaatst sanitair. De prijs hoort u vooraf.',
-    'In {n} kunt u Ravenberg Loodgieters dag en nacht bellen. Wij verhelpen lekkages, ontstoppen afvoeren en riolen en repareren cv-ketels.',
+    'Een loodgieter in {n} nodig? Ravenberg Loodgieters staat 24/7 voor u klaar bij lekkages, verstoppingen en cv-storingen. Zowel particulieren als bedrijven kunnen bij ons terecht voor spoedreparaties, onderhoud en installatie. U weet vooraf wat de werkzaamheden kosten.',
+    'Ravenberg Loodgieters is uw loodgieter in {n} voor lekkages, verstopte afvoeren en storingen aan de cv-ketel. Wij werken voor particulieren en bedrijven, bij spoed en op afspraak. Voordat we beginnen, hoort u wat de reparatie kost.',
+    'Heeft u in {n} een lekkage, een verstopping of een cv-ketel die uitvalt? De gecertificeerde loodgieters van Ravenberg helpen u dag en nacht. Ook voor onderhoud, nieuw sanitair en leidingwerk kunt u bij ons terecht. De kosten bespreken we vooraf.',
+    'Zoekt u een vakkundige loodgieter in {n}? Ravenberg Loodgieters verhelpt lekkages, ontstopt afvoeren en riolen en repareert cv-ketels. Particulieren en bedrijven bellen ons voor spoed, onderhoud en installatie. U krijgt vooraf een duidelijke prijs.',
+    'In {n} staat Ravenberg Loodgieters voor u klaar, ook \u2019s nachts en in het weekend. Wij lossen lekkages, verstoppingen en cv-storingen op en plaatsen sanitair en leidingen. Sinds 1987 werken wij voor particulieren en bedrijven, met een prijs die u vooraf kent.',
 ]
 
 OMGEVING_KOP = ['Uw loodgieter in {n}', 'Loodgieter in {n} voor reparatie en onderhoud', 'Ravenberg, uw loodgieter in {n}', 'Een loodgieter in {n} voor elke klus', 'Loodgieterswerk in {n} door Ravenberg']
 # Eerste tekstblok: twee alinea's, samen rond de honderd woorden; de eigen alinea van de plaats komt ervoor.
 OMGEVING_TEKST = [
-    ['Als loodgieter in {n} doen wij al het werk aan water, afvoer en verwarming. U belt ons voor een lekkage, een verstopte afvoer of een cv-ketel die uitvalt, en ook voor gepland werk zoals een nieuwe kraan, een toilet of leidingen bij een verbouwing.',
-     'Ravenberg bestaat sinds 1987. Aan de telefoon vragen we wat er aan de hand is en hoort u wanneer de loodgieter bij u kan zijn. Ter plekke zoekt hij eerst de oorzaak en noemt hij de prijs. Pas na uw akkoord gaat hij aan het werk. Na afloop ontvangt u een werkbon met foto\u2019s, en op het uitgevoerde werk krijgt u garantie.'],
-    ['Ravenberg Loodgieters werkt in {n} voor huiseigenaren, huurders, verenigingen van eigenaren en bedrijven. Onze loodgieters verhelpen lekkages, ontstoppen afvoeren en riolen, repareren en vervangen cv-ketels en plaatsen sanitair.',
-     'De loodgieter stelt vast wat de oorzaak is en bespreekt de oplossing en de prijs met u voordat hij begint. Zo weet u vooraf waar u aan toe bent. Het werk leggen we vast op een werkbon met foto\u2019s, en op de reparatie krijgt u garantie. Voor gepland werk, zoals een nieuwe badkamer of het vervangen van een cv-ketel, maken we een afspraak op een moment dat u past.'],
-    ['Een goede loodgieter in {n} is bereikbaar wanneer u hem nodig heeft en vertelt vooraf wat de reparatie kost. Zo werkt Ravenberg sinds 1987.',
-     'U kunt ons inschakelen voor spoed en voor werk dat u vooruit plant, zoals onderhoud aan de cv-ketel, een nieuwe kraan of het vervangen van sanitair. De loodgieter onderzoekt eerst waar het probleem vandaan komt, zodat de reparatie de oorzaak wegneemt. U krijgt een werkbon met foto\u2019s en garantie op het werk. Twijfelt u of iets kan wachten? Bel ons, dan denken we met u mee.'],
-    ['Heeft u in {n} een loodgieter nodig, dan wilt u snel weten waar u aan toe bent. Bij Ravenberg hoort u aan de telefoon wanneer we kunnen komen en ter plekke wat de reparatie kost.',
-     'Onze gecertificeerde loodgieters sporen lekkages op en dichten ze, ontstoppen afvoeren en riolen, onderhouden, repareren en vervangen cv-ketels en plaatsen kranen, toiletten en leidingen. We werken voor particulieren en voor bedrijven. Na elke klus ontvangt u een werkbon met foto\u2019s van het werk. Op ons werk zit garantie, tot zes maanden afhankelijk van de klus.'],
+    ['Heeft u last van een lekkende waterleiding, een verstopte afvoer of een cv-ketel die niet meer werkt? Onze loodgieters helpen u bij uiteenlopende werkzaamheden in {n}, van het opsporen van verborgen lekkages tot het vervangen van sanitair en het aanleggen van nieuwe leidingen.',
+     '{wijkzin}',
+     'Vooraf bespreken we de oorzaak, de mogelijke oplossingen en de kosten. Pas na uw akkoord beginnen we met de werkzaamheden. Na afloop ontvangt u een werkbon met foto\u2019s en garantie op het uitgevoerde werk.'],
+    ['Een leiding die lekt, een toilet dat niet doorspoelt of een woning zonder warm water: voor al het loodgieterswerk in {n} kunt u bij Ravenberg terecht. Onze loodgieters sporen lekkages op, ontstoppen afvoeren en riolen en onderhouden, repareren en vervangen cv-ketels.',
+     '{wijkzin}',
+     'De loodgieter stelt eerst vast waar het probleem vandaan komt. Daarna hoort u welke oplossing hij voorstelt en wat die kost. U beslist of we het werk uitvoeren. Het resultaat leggen we vast op een werkbon met foto\u2019s, en op de reparatie krijgt u garantie.'],
+    ['Ravenberg Loodgieters werkt in {n} voor huiseigenaren, huurders, verenigingen van eigenaren en bedrijven. U schakelt ons in voor een spoedreparatie, voor onderhoud aan de cv-ketel en voor installatiewerk, zoals een nieuwe badkamer, een keukenaansluiting of het vervangen van oude leidingen.',
+     '{wijkzin}',
+     'U weet bij ons vooraf waar u aan toe bent. De loodgieter legt uit wat er aan de hand is, welke mogelijkheden er zijn en wat de kosten zijn. Na uw akkoord gaat hij aan het werk. Achteraf ontvangt u een werkbon met foto\u2019s en garantie op het werk.'],
+    ['Loodgieterswerk vraagt om iemand die eerst de oorzaak zoekt en daarna pas repareert. Zo werken de gecertificeerde loodgieters van Ravenberg in {n} sinds 1987. Wij verhelpen lekkages en verstoppingen, repareren cv-ketels en plaatsen kranen, toiletten en leidingen.',
+     '{wijkzin}',
+     'Aan de telefoon hoort u wanneer de loodgieter bij u kan zijn. Ter plekke bespreekt hij de oorzaak, de oplossing en de prijs. Pas als u akkoord bent, begint hij. U ontvangt een werkbon met foto\u2019s, en op het uitgevoerde werk zit garantie.'],
 ]
+WIJKZIN = ['Of u nu in {w1} woont of in {w2}, wij stemmen onze werkzaamheden af op uw woning en installatie.',
+           'Van {w1} tot {w2}: in elke wijk kijken we naar uw woning en de installatie die er ligt.',
+           'In {w1}, {w2} en de andere wijken van {n} stemmen we het werk af op uw woning en installatie.']
+WIJKZIN_ALG = ['Of u nu in een oudere woning woont of in een nieuwbouwhuis, wij stemmen onze werkzaamheden af op uw woning en installatie.',
+               'Elke woning is anders. In een ouder huis liggen andere leidingen dan in nieuwbouw, en daar stemmen wij ons werk op af.',
+               'Een oud huis vraagt om een andere aanpak dan een nieuwbouwwoning. Wij kijken naar uw woning en uw installatie.']
 SPOED_KOP = ['Met spoed een loodgieter in {n} nodig?', 'Spoedloodgieter in {n} nodig?', 'Direct een loodgieter nodig in {n}?', 'Loodgieter met spoed nodig in {n}?', 'Spoedservice van onze loodgieter in {n}']
 DIENSTEN_KOP = ['Onze loodgietersdiensten']
 REVIEWS_KOP = ['Wat klanten over Ravenberg vertellen', 'Wat klanten zeggen', 'Ervaringen van klanten']
 SLOT_KOP = ['Direct een loodgieter nodig?', 'Bel Ravenberg in {n}', 'Een afspraak maken in {n}?']
 
 SPOED_TEKST = [
-    'Een gesprongen leiding of een toilet dat overloopt, geeft in korte tijd veel waterschade. Daarom is ons nummer in {n} dag en nacht bereikbaar, ook in het weekend en op feestdagen.',
-    'Loopt er ergens water waar het niet hoort, dan wordt de schade met het uur groter. In {n} kunt u ons daarom ook \u2019s nachts en in het weekend bellen.',
-    'Sommige problemen kunnen niet tot morgen blijven liggen. Voor die gevallen is ons nummer in {n} ook buiten werktijd bereikbaar, zeven dagen per week.',
+    'Een gesprongen leiding, een toilet dat overloopt of rioolwater dat omhoogkomt: bij zulke problemen telt elk uur. Hoe langer het water blijft lopen, hoe groter de schade aan vloeren, plafonds en meubels. In {n} kunt u ons daarom dag en nacht bellen, ook in het weekend en op feestdagen.',
+    'Sommige problemen kunnen niet wachten tot de volgende ochtend. Lekt er water door het plafond, staat de keuken blank of valt de cv-ketel uit terwijl het vriest, dan wilt u direct iemand aan de lijn. Ons nummer in {n} wordt ook \u2019s nachts en in het weekend opgenomen.',
+    'Water dat op de verkeerde plek terechtkomt, richt in korte tijd veel schade aan. Dat geldt voor een lekkende leiding in de meterkast en ook voor een afvoer waar het water uit terugkomt. Voor spoed in {n} zijn onze loodgieters daarom zeven dagen per week bereikbaar, overdag en \u2019s nachts.',
+    'Bij een lekkage, een verstopt riool of een ketel die het midden in de winter opgeeft, heeft u snel een loodgieter nodig. In {n} belt u Ravenberg op elk moment van de dag. Er neemt altijd iemand op, ook \u2019s nachts, in het weekend en op feestdagen.',
+    'Een spoedgeval herkent u meestal direct: er loopt water waar het niet hoort, de afvoer loopt over of er is geen verwarming meer. Wacht in dat geval niet af. Onze loodgieters zijn voor {n} dag en nacht bereikbaar, het hele jaar door.',
+]
+# tweede alinea van het spoedblok: wat de loodgieter doet
+SPOED_TEKST2 = [
+    'De loodgieter beperkt eerst de schade: hij stopt het water, maakt de afvoer vrij of stelt de ketel veilig. Daarna zoekt hij de oorzaak en bespreekt hij met u wat nodig is voor een definitief herstel en wat dat kost.',
+    'Na de spoedreparatie ontvangt u een werkbon met foto\u2019s. Daarop staat wat er aan de hand was en wat er is gedaan. Is er vervolgwerk nodig, zoals het vervangen van een stuk leiding, dan krijgt u daarvoor vooraf een prijs.',
+    'Spoed betekent voor ons eerst de schade stoppen en daarna pas herstellen. De loodgieter sluit het water af of maakt de afvoer vrij, controleert of de situatie veilig is en bespreekt dan met u het verdere herstel.',
+    'Ook bij spoed werken we met een prijs vooraf. De loodgieter bekijkt de situatie, legt uit wat hij gaat doen en noemt het bedrag. Na uw akkoord begint hij, en na afloop krijgt u een werkbon met foto\u2019s.',
 ]
 SPOED_LIJST = ['Een gesprongen of lekkende waterleiding', 'Water dat door het plafond of langs de muur komt', 'Een toilet dat overloopt',
                'Rioolwater dat omhoogkomt in de douche of de gootsteen', 'Een daklekkage tijdens regen', 'Een cv-ketel die uitvalt terwijl het vriest',

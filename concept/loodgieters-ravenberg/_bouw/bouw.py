@@ -420,6 +420,7 @@ def tarief(slug=None):
 TARIEF = tarief('riolering')
 
 GESCHREVEN = []
+STADPROB = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'stad_problemen.json'), encoding='utf-8'))
 OFFERTE = {}
 def schrijf(naam, inhoud):
     # in de gemeente Amsterdam beheert Waternet het riool; meldingen gaan daarheen
@@ -783,7 +784,7 @@ def stad(s):
     if T: niveau = 'stad'
     def kz(zout, n): return zlib.crc32((slug + '|' + zout).encode()) % n
     def f(t): return t.replace('{n}', naam).replace('{g}', gemn).replace('{t}', tel).replace('{net}', net)
-    def kv(lijst, zout): return f(lijst[0 if (slug in ('arnhem', 'tiel') and zout.endswith('kop')) else kz(zout, len(lijst))])   # Arnhem en Tiel: de koppen uit het advies van de klant
+    def kv(lijst, zout): return f(lijst[0 if ((slug in ('arnhem', 'tiel') and zout.endswith('kop')) or (slug == 'arnhem' and zout == 'intro')) else kz(zout, len(lijst))])   # Arnhem en Tiel: de koppen uit het advies van de klant
     eur = lambda b: ('€ ' + f'{b:.2f}'.replace('.', ',')).replace(',00', '')
     if T:
         intro, omg_kop, omg = T.INTRO, f'Uw loodgieter in {naam}', ''.join(f'<p>{E(x)}</p>' for x in T.OMGEVING)
@@ -799,14 +800,18 @@ def stad(s):
         riool_kop, riool_intro, stappen_l, riool_slot = T.RIOOL_KOP, T.RIOOL[0], T.RIOOL_STAPPEN, T.RIOOL_SLOT
         buurt_kop, vragen_kop, meta = f'Loodgieter in de buurt van {naam}', f'Veelgestelde vragen in {naam}', T.META.format(tel=tel)
     else:
-        intro, omg_kop = kv(N.INTRO, 'intro'), kv(N.OMGEVING_KOP, 'omgkop')
-        omg = eigen + ''.join(f'<p>{E(f(x))}</p>' for x in N.OMGEVING_TEKST[kz('omgtekst', len(N.OMGEVING_TEKST))])
-        spoed_tekst, spoed_slot = kv(N.SPOED_TEKST, 'spoed'), kv(N.SPOED_SLOT, 'spoedslot')
+        intro, omg_kop = (f(N.INTRO[0]) if slug == 'arnhem' else f(N.INTRO[1 + kz('intro', len(N.INTRO) - 1)])), kv(N.OMGEVING_KOP, 'omgkop')
+        _wz = ('Of u nu in een karakteristieke woning in het Spijkerkwartier woont of in een moderne woning in Schuytgraaf, wij stemmen onze werkzaamheden af op uw woning en installatie.' if slug == 'arnhem'
+               else kv(N.WIJKZIN, 'wijkzin').replace('{w1}', _eigw[0]).replace('{w2}', _eigw[-1]) if len(_eigw) >= 2 else kv(N.WIJKZIN_ALG, 'wijkzin'))
+        omg = ''.join(f'<p>{E(f(x).replace("{wijkzin}", _wz))}</p>' for x in N.OMGEVING_TEKST[0 if slug == 'arnhem' else 1 + kz('omgtekst', len(N.OMGEVING_TEKST) - 1)])   # tekst 1 is de tekst van de klant voor Arnhem
+        spoed_tekst, spoed_slot = kv(N.SPOED_TEKST, 'spoed') + '</p><p>' + kv(N.SPOED_TEKST2, 'spoed2'), kv(N.SPOED_SLOT, 'spoedslot')
         _b = kz('spoedlijst', len(N.SPOED_LIJST)); spoed_lijst = [N.SPOED_LIJST[(_b + i) % len(N.SPOED_LIJST)] for i in range(4 if niveau == 'dorp' else 6)]
-        diensten = [(f(k[kz('dk' + str(i), len(k))]), f(t[kz('dt' + str(i), len(t))]), l) for i, (k, l, t) in enumerate(N.DIENSTEN_KORT if niveau == 'dorp' else N.DIENSTEN)]
+        diensten = [(f(k[kz('dk' + str(i), len(k))]), f(t[kz('dt' + str(i), len(t))]), l) for i, (k, l, t) in enumerate(N.DIENSTEN)]   # acht diensten op elke plaatspagina (wens klant 19 dec)
         lokaal_kop, lokaal_intro, lokaal_slot = kv(N.LOKAAL_KOP, 'lokkop'), kv(N.LOKAAL_INTRO, 'lokintro'), kv(N.LOKAAL_SLOT, 'lokslot')
         lokaal = ''
-        if slug in STADDIEP and not _klein:
+        if slug in STADPROB:
+            lokaal_intro = STADPROB[slug]['intro']; lokaal = ''.join(f'<h3>{E(h)}</h3><p>{E(x)}</p>' for h, x in STADPROB[slug]['blokken']); _grondtekst = ''
+        elif slug in STADDIEP and not _klein:
             lokaal = ''.join(f'<h3>{E(h)}</h3><p>{E(x)}</p>' for h, x in STADDIEP[slug][1] if len(x.split()) >= 8)
             _grondtekst = ' '.join(x for h, x in STADDIEP[slug][1]) + ' ' + PL2.get(naam, '')
         else:
@@ -877,7 +882,7 @@ def stad(s):
 <div class="tekst">{omg}</div>
 </div></section>
 <section class="sectie sectie-nacht" id="spoed"><div class="wrap twee">
-<div class="kopblok">{label('Spoed', donker=True)}<h2 class="kap">{E(kv(N.SPOED_KOP, 'spoedkop'))}</h2><p>{E(spoed_tekst)}</p>
+<div class="kopblok">{label('Spoed', donker=True)}<h2 class="kap">{E(kv(N.SPOED_KOP, 'spoedkop'))}</h2><p>{E(spoed_tekst).replace('&lt;/p&gt;&lt;p&gt;', '</p><p>')}</p>
 <div class="knoppen"><a class="knop knop-oranje" href="#bellen">{TELSVG}Bel <span class="nr leeg">{tel}</span></a><a class="knop knop-lijn" href="{_dl('spoed')}">Meer over spoed</a></div></div>
 <div><ul class="signalen">{''.join(f'<li>{E(x)}</li>' for x in spoed_lijst)}</ul><p class="spoed-slot">{E(spoed_slot)}</p></div>
 </div>{busfoto}</section>
@@ -1020,9 +1025,9 @@ def wijk(slug, w):
     def f(t): return t.replace('{n}', wt).replace('{g}', gemn).replace('{t}', tel).replace('{net}', p['net'])
     def kv(lijst, zout): return f(lijst[kz(zout, len(lijst))])
     _dl = lambda ds: dslink(ds, slug) if slug in WIJKEN and ds in DS else ds + '.html'
-    omg = ''.join(f'<p>{E(f(x))}</p>' for x in N.OMGEVING_TEKST[kz('omgtekst', len(N.OMGEVING_TEKST))])
+    omg = ''.join(f'<p>{E(f(x).replace("{wijkzin}", kv(N.WIJKZIN_ALG, "wijkzin")))}</p>' for x in N.OMGEVING_TEKST[kz('omgtekst', len(N.OMGEVING_TEKST))])
     _b = kz('spoedlijst', len(N.SPOED_LIJST)); spoed_lijst = [N.SPOED_LIJST[(_b + i) % len(N.SPOED_LIJST)] for i in range(4)]
-    diensten = [(f(k[kz('dk' + str(i), len(k))]), f(t[kz('dt' + str(i), len(t))]), l) for i, (k, l, t) in enumerate(N.DIENSTEN_KORT)]
+    diensten = [(f(k[kz('dk' + str(i), len(k))]), f(t[kz('dt' + str(i), len(t))]), l) for i, (k, l, t) in enumerate(N.DIENSTEN)]
     dblok = ''.join(f'<article class="pkaart"><h3>{E(h)}</h3><p>{E(t)}</p><p class="pk-links">' + ''.join(f'<a href="{_dl(ds)}">{E(lt)}{PIJL}</a>' for lt, ds in ls) + '</p></article>' for h, t, ls in diensten)
     eur = lambda b: ('€ ' + f'{b:.2f}'.replace('.', ',')).replace(',00', '')
     kosten = ''.join(f'<tr><th scope="row">{E(o)}</th><td>{v + " " if v else ""}{eur(b)}</td></tr>' for o, b, v in N.KOSTEN)
@@ -1039,7 +1044,7 @@ def wijk(slug, w):
 <div class="tekst">{omg}</div>
 </div></section>
 <section class="sectie sectie-nacht" id="spoed"><div class="wrap twee">
-<div class="kopblok">{label('Spoed', donker=True)}<h2 class="kap">{E(_spoedkop)}</h2><p>{E(kv(N.SPOED_TEKST, 'spoed'))}</p>
+<div class="kopblok">{label('Spoed', donker=True)}<h2 class="kap">{E(_spoedkop)}</h2><p>{E(kv(N.SPOED_TEKST, 'spoed'))}</p><p>{E(kv(N.SPOED_TEKST2, 'spoed2'))}</p>
 <div class="knoppen"><a class="knop knop-oranje" href="#bellen">{TELSVG}Bel <span class="nr leeg">{tel}</span></a><a class="knop knop-lijn" href="{_dl('spoed')}">Meer over spoed</a></div></div>
 <div><ul class="signalen">{''.join(f'<li>{E(x)}</li>' for x in spoed_lijst)}</ul><p class="spoed-slot">{E(kv(N.SPOED_SLOT, 'spoedslot'))}</p></div>
 </div>{busfoto}</section>
