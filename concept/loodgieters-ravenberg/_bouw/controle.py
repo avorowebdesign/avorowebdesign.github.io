@@ -35,6 +35,7 @@ for p, t in paginas.items():
             if a.startswith(('http', '#', 'tel:', 'mailto:', 'data:')): continue
             if not a.startswith(ROOT): fout.append(f'relatieve of vreemde verwijzing: {p} -> {a}'); continue
             pad, _, frag = a[len(ROOT):].partition('#')
+            pad = pad.partition('?')[0]   # de offerteknop geeft ?plaats= mee
             if not bestaat(pad): fout.append(f'dode link: {p} -> {a}'); continue
             if pad in paginas:
                 if frag and not re.search(r'id="' + re.escape(frag) + '"', paginas[pad]): fout.append(f'anker bestaat niet: {p} -> {a}')

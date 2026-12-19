@@ -418,6 +418,7 @@ def tarief(slug=None):
 TARIEF = tarief('riolering')
 
 GESCHREVEN = []
+OFFERTE = {}
 def schrijf(naam, inhoud):
     # in de gemeente Amsterdam beheert Waternet het riool; meldingen gaan daarheen
     for _a, _b in (('meldt u dat bij de gemeente Amsterdam', 'meldt u dat bij Waternet, dat in Amsterdam het riool beheert'), ('Het riool onder de straat is van de gemeente Amsterdam', 'Het riool onder de straat wordt in Amsterdam beheerd door Waternet'), ('daarna de gemeente Amsterdam', 'daarna Waternet, dat in Amsterdam het riool beheert'), ('<dd>Gemeente Amsterdam</dd>', '<dd>Waternet</dd>'), ('meldt u dat bij de gemeente Doetinchem', 'meldt u dat bij Buha, dat in Doetinchem het riool beheert'), ('daarna de gemeente Doetinchem', 'daarna Buha, dat in Doetinchem het riool beheert'), ('Het riool onder de straat is van de gemeente Doetinchem', 'Het riool onder de straat wordt in Doetinchem beheerd door Buha')): inhoud = inhoud.replace(_a, _b)
@@ -429,7 +430,13 @@ def schrijf(naam, inhoud):
     inhoud = inhoud.replace('<span class="leeg">' + _nr + '</span>', f'<a href="{tellink(_nr)}">{_nr}</a>').replace('href="#bellen"', f'href="{tellink(_nr)}"')
     pad = os.path.join(UIT, ROUTES[naam], 'index.html')
     os.makedirs(os.path.dirname(pad), exist_ok=True)
-    open(pad, 'w', encoding='utf-8').write(routeer(inhoud))
+    uit = routeer(inhoud)
+    # plaatspagina's: de offerteknop geeft de plaats mee, zodat de offertepagina de plaatsnaam en het nummer van die plaats toont
+    _sl = naam[len('loodgieter-'):-len('.html')] if naam.startswith('loodgieter-') else next((x for x in sorted(PX, key=len, reverse=True) if naam.startswith('wijk-' + x + '-')), '') if naam.startswith('wijk-') else ''
+    if _m and _sl in PX:
+        OFFERTE[_sl] = [PX[_sl]['naam'], _nr]
+        uit = uit.replace(f'href="{ROOT}contact/"', f'href="{ROOT}contact/?plaats={_sl}"')
+    open(pad, 'w', encoding='utf-8').write(uit)
     GESCHREVEN.append(ROUTES[naam])
 
 # ---------- home ----------
@@ -1256,7 +1263,8 @@ def contact():
 <div class="knoppen"><a class="knop knop-oranje" href="#bellen">{TELSVG}Bel <span class="nr leeg">{TEL}</span></a></div></div></div></section>
 <section class="sectie"><div class="wrap twee-r">
 <div>
-<h2 class="kap" style="font-size:clamp(24px,5vw,32px);color:var(--inkt)">Offerte aanvragen</h2>
+<h2 class="kap" id="offertekop" style="font-size:clamp(24px,5vw,32px);color:var(--inkt)">Offerte aanvragen</h2>
+<p id="offerteplaats" style="margin:8px 0 18px" hidden></p>
 <div class="tlvak"><iframe class="tlform" title="Offerte aanvragen bij Ravenberg Loodgieters" src="https://meeting.teamleader.eu/embed/form/growleads-bv/loodgieters-ravenberg/" loading="lazy" frameborder="0"></iframe></div>
 <p class="klein">Lukt het formulier niet? Bel ons, dan noteren we uw aanvraag aan de telefoon.</p>
 </div>
@@ -1266,6 +1274,12 @@ def contact():
 </div></section>
 {slot()}
 </main>
+<script>(function(){{var s=new URLSearchParams(location.search).get('plaats');if(!s||!/^[a-z0-9-]{{1,60}}$/.test(s))return;
+fetch('{ROOT}plaatsnummers.json').then(function(r){{return r.json()}}).then(function(d){{var p=d[s];if(!p)return;var n=p[0],t=p[1];
+document.getElementById('offertekop').textContent='Offerte aanvragen in '+n;
+var z=document.getElementById('offerteplaats');z.textContent='U vraagt een offerte aan voor loodgieterswerk in '+n+'. Liever bellen? Het nummer voor '+n+' is '+t+'.';z.hidden=false;
+document.querySelectorAll('.nr').forEach(function(e){{e.textContent=t}});
+document.querySelectorAll('a[href^="tel:"]').forEach(function(a){{a.href='tel:+31'+t.replace(/\\s/g,'').slice(1)}});}}).catch(function(){{}})}})();</script>
 ''' + voet()
 
 # ---------- tekstpagina's: privacy, voorwaarden, alle pagina's ----------
@@ -1447,4 +1461,5 @@ _js = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'app.js'), e
 _js = re.sub(r'// PIL-BEGIN.*?// PIL-EIND\n', '', _js, flags=re.S)
 if LIVE and 'avoro' in _js.lower(): raise SystemExit('AVORO staat nog in app.js')
 open(os.path.join(UIT, 'app.js'), 'w', encoding='utf-8').write(_js)
+json.dump(OFFERTE, open(os.path.join(UIT, 'plaatsnummers.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'), sort_keys=True)
 print(len(GESCHREVEN), "pagina's,", len(OUD), 'doorverwijzingen')

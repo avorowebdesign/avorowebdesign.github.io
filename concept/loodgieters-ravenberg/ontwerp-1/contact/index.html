@@ -593,7 +593,8 @@ details.prov>ul{padding:0 0 22px}
 <div class="knoppen"><a class="knop knop-oranje" href="tel:+31247810039"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Bel <span class="nr">024 781 0039</span></a></div></div></div></section>
 <section class="sectie"><div class="wrap twee-r">
 <div>
-<h2 class="kap" style="font-size:clamp(24px,5vw,32px);color:var(--inkt)">Offerte aanvragen</h2>
+<h2 class="kap" id="offertekop" style="font-size:clamp(24px,5vw,32px);color:var(--inkt)">Offerte aanvragen</h2>
+<p id="offerteplaats" style="margin:8px 0 18px" hidden></p>
 <div class="tlvak"><iframe class="tlform" title="Offerte aanvragen bij Ravenberg Loodgieters" src="https://meeting.teamleader.eu/embed/form/growleads-bv/loodgieters-ravenberg/" loading="lazy" frameborder="0"></iframe></div>
 <p class="klein">Lukt het formulier niet? Bel ons, dan noteren we uw aanvraag aan de telefoon.</p>
 </div>
@@ -607,6 +608,12 @@ details.prov>ul{padding:0 0 22px}
 </div></section>
 
 </main>
+<script>(function(){var s=new URLSearchParams(location.search).get('plaats');if(!s||!/^[a-z0-9-]{1,60}$/.test(s))return;
+fetch('/concept/loodgieters-ravenberg/ontwerp-1/plaatsnummers.json').then(function(r){return r.json()}).then(function(d){var p=d[s];if(!p)return;var n=p[0],t=p[1];
+document.getElementById('offertekop').textContent='Offerte aanvragen in '+n;
+var z=document.getElementById('offerteplaats');z.textContent='U vraagt een offerte aan voor loodgieterswerk in '+n+'. Liever bellen? Het nummer voor '+n+' is '+t+'.';z.hidden=false;
+document.querySelectorAll('.nr').forEach(function(e){e.textContent=t});
+document.querySelectorAll('a[href^="tel:"]').forEach(function(a){a.href='tel:+31'+t.replace(/\s/g,'').slice(1)});}).catch(function(){})})();</script>
 <footer class="voet"><div class="wrap">
 <div class="voet-kol">
 <div><a class="merk" href="/concept/loodgieters-ravenberg/ontwerp-1/" aria-label="Ravenberg Loodgieters, naar de homepage"><img src="/concept/loodgieters-ravenberg/ontwerp-1/media/logo-wit.webp" width="312" height="96" alt="Ravenberg Loodgieters" loading="lazy"></a><p style="margin-top:16px;max-width:34ch">Loodgieter voor lekkage, verstopping, riolering en cv-ketel. Dag en nacht bereikbaar, prijs vooraf.</p></div>
