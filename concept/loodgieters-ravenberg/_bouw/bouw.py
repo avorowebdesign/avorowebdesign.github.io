@@ -89,6 +89,28 @@ def _schrap():
         t = re.sub(r'\b(dus|daardoor|daarna) ', '', t)
         PL2[naam] = t
 _schrap()
+# Weetjes die niets met loodgieterswerk te maken hebben (snelweg, toerisme, bezienswaardigheden) gaan eruit.
+_TRIV = re.compile(r"\bA\d{1,2}\b|snelweg|Betuweroute|hogesnelheidslijn|\bHSL\b|museum|corso|festival|toerist|bezoekers|hunebed|Van Gogh|bombardement|vuurtoren|walvisvaarders|Hanzestad|Hanzetijd|beroemd|bekend om|bekend van|is (in de \w+ eeuw )?ontstaan|eeuw ontstaan|eeuw begonnen|gesticht|Oogstfeest|carnaval|kermis|Spinoza|begraafplaats|pretpark|wielerronde|windmolens")
+_NUT = re.compile(r"leiding|riool|afvoer|\bput|grondwater|klei|zand|veen|löss|verzak|fundering|palen|kelder|kruipruimte|woningen|huizen|flats|panden|bouw|dak|water|vorst|sanitair|ketel|wijk", re.I)
+_WEG = re.compile(r",? (en )?(vlak |direct )?(aan|bij|langs|onder) (de afslag van |het knooppunt van |de brug van )?de A\d{1,2}((,| en) de A\d{1,2})*(?=[,.]| en | met )")
+def _weetjes(t, eerste_blijft):
+    z = re.split(r'(?<=[.!?])\s+', _WEG.sub('', t.strip())); uit = []
+    for k, x in enumerate(z):
+        volgt = z[k + 1] if k + 1 < len(z) else ''
+        if _TRIV.search(x) and not _NUT.search(x) and not (eerste_blijft and k == 0) and not re.match(r'(Ze|Die|Dat|Deze|Daar\w*|Hier|Eromheen)\b', volgt): continue
+        uit.append(x)
+    if uit: uit[0] = re.sub(r'^(\w+ \w+) dus ', r'\1 ', uit[0])
+    return ' '.join(uit)
+for _D in (STADDIEP, GEMDIEP):
+    for _k in list(_D): _D[_k] = (_D[_k][0], [(h, y) for h, y in ((h, _weetjes(x, False)) for h, x in _D[_k][1]) if y.strip()])
+for _k in list(PL2): PL2[_k] = _weetjes(PL2[_k], True)
+def _kop(h):
+    h2 = re.sub(r'\s*(en|,)?\s*\b(19[0-5]\d)\b', '', h).strip(' ,')
+    h2 = re.sub(r'^(Herbouwd|Verwoest|Na de ramp|De ramp)\b.*$', 'Bouwperiode', h2)
+    if re.fullmatch(r'Na (14 mei )?19(40|44|45)', h.strip()): return 'Wederopbouw'
+    return h2 or 'Bouwperiode'
+for _D in (STADDIEP, GEMDIEP):
+    for _k in list(_D): _D[_k] = (_D[_k][0], [(_kop(h), x) for h, x in _D[_k][1]])
 # Per gemeente: de officiële pagina over een verstopt riool (opgezocht 19 dec 2026, zie gemeenten_riool.json).
 # Alleen wat op de site van de gemeente zelf stond; ontbreekt iets, dan noemen we het niet.
 _gr = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'gemeenten_riool.json')
@@ -97,13 +119,14 @@ def rioolblok(gem, gemn, kz):
     g = GEMRIOOL.get(gem) or {}
     zeker = g.get('zeker') == 'ja' and (g.get('url') or '').startswith('https://')
     putnaam = (g.get('naam_putje') or 'ontstoppingsputje') if zeker else 'ontstoppingsputje'
+    het = putnaam.endswith(('je', 'stuk', 'punt')); lw, dat, hij = ('het', 'Dat', 'het') if het else ('de', 'Die', 'hij')
+    wijst = 'een leeg putje' if putnaam.endswith('je') else f'een lege {putnaam}' if not het else f'een leeg {putnaam}'
+    vol = 'een vol putje' if putnaam.endswith('je') else f'een volle {putnaam}' if not het else f'een vol {putnaam}'
     st = [[('Huurt u de woning?', 'Bel dan eerst uw verhuurder of de woningcorporatie. Die bepaalt wie er komt.'),
-           ('Bent u huurder?', 'Meld de verstopping dan bij uw verhuurder. Die is verantwoordelijk voor de riolering van de woning.')][kz('rh', 2)]]
+           ('Bent u huurder?', 'Meld de verstopping dan bij uw verhuurder. Die regelt wie er komt.')][kz('rh', 2)]]
     if zeker and g.get('putje') == 'vol_gemeente':
-        st.append([(f'Kijk in het {putnaam}', 'Dat zit bij de erfgrens. Is het leeg, dan zit de verstopping waarschijnlijk op uw eigen terrein. Staat het vol, dan zit hij waarschijnlijk in het riool van de gemeente.'),
-                   (f'Zoek het {putnaam} op', 'Daar ziet u waar de verstopping zit: een leeg putje wijst op uw eigen terrein, een vol putje op het riool van de gemeente.')][kz('rp', 2)])
-    elif zeker and g.get('putje') == 'genoemd':
-        st.append((f'Kijk in het {putnaam}', f'De gemeente {gemn} noemt dit putje bij de erfgrens. Daar is te zien aan welke kant de verstopping zit.'))
+        st.append([(f'Kijk in {lw} {putnaam}', f'{dat} zit bij de erfgrens. Is {hij} leeg, dan zit de verstopping waarschijnlijk op uw eigen terrein. Staat {hij} vol, dan zit de verstopping waarschijnlijk in het riool van de gemeente.'),
+                   (f'Zoek {lw} {putnaam} op', f'Daar ziet u waar de verstopping zit: {wijst} wijst op uw eigen terrein, {vol} op het riool van de gemeente.')][kz('rp', 2)])
     else:
         st.append([('Kijk in het ontstoppingsputje', 'Bij veel huizen zit bij de erfgrens een putje in de afvoer. Is het leeg, dan zit de verstopping meestal op uw eigen terrein. Staat het vol, dan zit hij meestal in het riool van de gemeente.'),
                    ('Zoek het ontstoppingsputje', 'Dat ligt meestal op de grens van uw perceel. Een leeg putje wijst meestal op een verstopping op uw eigen terrein, een vol putje op een verstopping in het riool van de gemeente.')][kz('rp', 2)])
@@ -111,7 +134,10 @@ def rioolblok(gem, gemn, kz):
         st.append([('Hebben de buren ook last?', 'Loopt het water bij meerdere huizen niet weg, dan zit de verstopping waarschijnlijk in het riool van de gemeente.'),
                    ('Vraag het de buren', 'Hebben zij hetzelfde probleem, dan ligt het vrijwel zeker aan het riool onder de straat.')][kz('rb', 2)])
     # Telefoonnummers nemen we niet over: ze zijn niet letterlijk nagelezen. De link naar de gemeente is de bron.
-    if zeker: hoe = [f'Meld het bij de gemeente {gemn}. Hoe dat gaat, staat op de pagina hieronder.', f'Geef het door aan de gemeente {gemn}. Op de pagina hieronder staat hoe u meldt.'][kz('rm', 2)]
+    if zeker and re.search(r'waternet\.nl|buha\.nl', g.get('url') or ''):
+        _b = 'Waternet' if 'waternet' in g['url'] else 'Buha'
+        hoe = f'In {gemn} meldt u dat bij {_b}, dat het riool voor de gemeente beheert. Hoe dat gaat, staat op de pagina hieronder.'
+    elif zeker: hoe = [f'Meld het bij de gemeente {gemn}. Hoe dat gaat, staat op de pagina hieronder.', f'Geef het door aan de gemeente {gemn}. Op de pagina hieronder staat hoe u dat meldt.'][kz('rm', 2)]
     else: hoe = f'Meld het bij de gemeente {gemn}. Op de website van de gemeente staat hoe u dat doet.'
     st.append((['Verstopping bij de gemeente', 'Ligt het aan het riool van de gemeente?'][kz('rg', 2)], hoe))
     st.append([('Verstopping op eigen terrein', 'Dan schakelt u zelf een loodgieter in. Bel ons, dan maken we de leiding vrij en zoeken we de oorzaak.'),
@@ -653,15 +679,17 @@ for _g in sorted({q['gem'] for q in PL}):
 def kies(p, n): return (sum(ord(c) for c in p['gem']) + _RANG[p['slug']] * (1 if n < 4 else 3)) % n
 def gelijk(a, b): return re.sub(r'[^a-z]', '', a.lower()) == re.sub(r'[^a-z]', '', b.lower())
 def plaatszinnen(p):
-    naam, nab, k, prov, gem = p['naam'], p['nabij'], p['km'], p['prov'], p['gem']
+    naam, gem = p['naam'], p['gem']
+    gemn = {"'s-Gravenhage": 'Den Haag', "'s-Hertogenbosch": 'Den Bosch'}.get(gem, re.sub(r' \(.*\)$', '', gem))
     z = []
-    if not gelijk(gem, naam): z.append([f'Het hoort bij de gemeente {gem}.', f'{naam} is onderdeel van de gemeente {gem}.'][kies(p, 2)])
-    if p['dorpen']: z.append([f'We komen ook in {opsom(p["dorpen"][:4])}.', f'Ook in {opsom(p["dorpen"][:4])} kunt u bij ons terecht.'][kies(p, 2)])
+    if not gelijk(gemn, naam): z.append([f'{naam} hoort bij de gemeente {gemn}.', f'{naam} is onderdeel van de gemeente {gemn}.'][kies(p, 2)])
+    if p['dorpen']: z.append([f'We komen ook in {opsom(p["dorpen"][:4])}.', f'We werken ook in {opsom(p["dorpen"][:4])}.'][kies(p, 2)])
     return ' '.join(z)
 
 def stad(s):
     naam, slug, prov, net, wijken, buren, zin = s
     p = PX[slug]; gem = p['gem']; wb = waterbedrijf(p)
+    gemn = {"'s-Gravenhage": 'Den Haag', "'s-Hertogenbosch": 'Den Bosch'}.get(gem, re.sub(r' \(.*\)$', '', gem))
     tel = nummer(net)
     items = [('Home', 'index.html'), ('Werkgebied', 'werkgebied.html'), (prov, provlink(prov)), (naam, stadlink(slug))]
     langste = max(len(w) for w in re.split(r'[ -]', naam)); lang = 'xl' if langste >= 15 else 'lang' if langste >= 12 else ''
@@ -674,18 +702,18 @@ def stad(s):
     wk = ''.join(f'<a href="{wijklink(slug, w)}">{w}</a>' if (slug, w) in WIJKPAGINAS else f'<span>{w}</span>' for w in wijken if w.lower() not in _dorpen)
     dp = ''.join(f'<a href="{stadlink(slugvan(d))}">{d}</a>' if slugvan(d) else f'<span>{d}</span>' for d in p['dorpen'])
     dn = ''.join(f'<a href="{dslink(d["slug"], slug) if slug in WIJKEN and d["slug"] in DS else d["slug"] + ".html"}">{d["naam"]}</a>' for d in DIENSTEN) + '<a href="kosten.html">Kosten en tarieven</a>'
-    vr = [(f'Bij wie meld ik een verstopt riool in {naam}?', [f'Zit de verstopping in uw eigen afvoer of op uw eigen terrein, dan belt u ons. Ligt het probleem in het riool onder de straat, dan meldt u dat bij de gemeente {gem}. Hebben de buren ook last? Dan ligt het meestal aan het gemeenteriool.',
-          f'Het riool onder de straat is van de gemeente {gem}. Alles tot aan de erfgrens is van de eigenaar van het huis. Twijfelt u waar de verstopping zit, vraag dan of de buren hetzelfde merken. Zo ja, dan ligt het meestal aan het riool van de gemeente.',
-          f'Tot aan de grens van uw perceel bent u zelf verantwoordelijk, daarna de gemeente {gem}. Loopt alleen bij u het water niet weg, dan zit de verstopping bijna altijd op uw eigen terrein en kunt u ons bellen.'][kies(p, 3)])]
+    vr = [(f'Bij wie meld ik een verstopt riool in {naam}?', [f'Zit de verstopping in uw eigen afvoer of op uw eigen terrein, dan belt u ons. Ligt het probleem in het riool onder de straat, dan meldt u dat bij de gemeente {gemn}. Hebben de buren ook last? Dan ligt het meestal aan het gemeenteriool.',
+          f'Het riool onder de straat is van de gemeente {gemn}. Alles tot aan de erfgrens is van de eigenaar van het huis. Twijfelt u waar de verstopping zit, vraag dan of de buren hetzelfde merken. Zo ja, dan ligt het meestal aan het riool van de gemeente.',
+          f'Tot aan de grens van uw perceel bent u zelf verantwoordelijk, daarna de gemeente {gemn}. Loopt alleen bij u het water niet weg, dan zit de verstopping bijna altijd op uw eigen terrein en kunt u ons bellen.'][kies(p, 3)])]
     if wb: vr.append((f'Wie levert het drinkwater in {naam}?', f'{wb}. Is er een storing in de levering, dan belt u {wb}. Voor alles achter de watermeter belt u ons.'))
     rond = p['dorpen'][:4] or buren[:4]
-    if rond: vr.append((f'Komen jullie ook in de plaatsen rond {naam}?', f'Ja. We komen onder meer in {opsom(rond)}.'))
+    if rond: vr.append((f'Werkt Ravenberg ook in de plaatsen rond {naam}?', f'Ja. We komen onder meer in {opsom(rond)}.'))
     gemn = {"'s-Gravenhage": 'Den Haag', "'s-Hertogenbosch": 'Den Bosch'}.get(gem, re.sub(r' \(.*\)$', '', gem))
     vr = PB.vragen(slug, naam, gemn, tel)[:2] + vr + PB.vragen(slug, naam, gemn, tel)[2:]
     _won = PB.woningen(slug, naam, gemn)
     won = f'<section class="sectie sectie-wit"><div class="wrap twee">{_won}</div></section>\n' if _won else ''
     _dl = lambda ds: dslink(ds, slug) if slug in WIJKEN and ds in DS else ds + '.html'
-    feiten = [('Lokaal nummer', f'<span class="leeg">{tel}</span>'), ('Gemeente', E(gem)), ('Provincie', f'<a href="{provlink(prov)}">{prov}</a>'), ('Riool onder de straat', f'Gemeente {E(gem)}')]
+    feiten = [('Lokaal nummer', f'<span class="leeg">{tel}</span>'), ('Gemeente', E(gemn)), ('Provincie', f'<a href="{provlink(prov)}">{prov}</a>'), ('Riool onder de straat', f'Gemeente {E(gemn)}')]
     pc = p['pc']
     if pc: feiten.insert(1, ('Postcodes', pc[0] if len(pc) == 1 else f'{pc[0]} t/m {pc[-1]}' if int(pc[-1]) - int(pc[0]) + 1 == len(pc) else ', '.join(pc) if len(pc) <= 6 else ', '.join(pc[:5]) + f' en {len(pc) - 5} andere'))
     if wb: feiten.append(('Drinkwater', wb))
@@ -734,12 +762,19 @@ def stad(s):
         _b = kz('spoedlijst', len(N.SPOED_LIJST)); spoed_lijst = [N.SPOED_LIJST[(_b + i) % len(N.SPOED_LIJST)] for i in range(4 if niveau == 'dorp' else 6)]
         diensten = [(f(k[kz('dk' + str(i), len(k))]), f(t[kz('dt' + str(i), len(t))]), l) for i, (k, l, t) in enumerate(N.DIENSTEN_KORT if niveau == 'dorp' else N.DIENSTEN)]
         lokaal_kop, lokaal_intro, lokaal_slot = kv(N.LOKAAL_KOP, 'lokkop'), kv(N.LOKAAL_INTRO, 'lokintro'), kv(N.LOKAAL_SLOT, 'lokslot')
-        _delen = STADDIEP[slug] if slug in STADDIEP else GEMDIEP.get(gem)
         lokaal = ''
-        if _delen:
-            _z, _d = _delen
-            _voor = f'{naam} ligt in de gemeente {gemn}. ' if slug not in STADDIEP and not gelijk(gem, naam) else ''
-            lokaal = (f'<p>{E(_voor + _z)}</p>' if (_voor + _z).strip() else '') + ''.join(f'<h3>{E(h)}</h3><p>{E(x)}</p>' for h, x in _d if x.strip())
+        if slug in STADDIEP:
+            lokaal = ''.join(f'<h3>{E(h)}</h3><p>{E(x)}</p>' for h, x in STADDIEP[slug][1] if len(x.split()) >= 8)
+            _grondtekst = ' '.join(x for h, x in STADDIEP[slug][1]) + ' ' + PL2.get(naam, '')
+        else:
+            # gemeentetekst alleen tonen als het stuk over deze plaats gaat
+            _eigen = [(h, x) for h, x in (GEMDIEP.get(gem) or ('', []))[1] if re.search(r'\b' + re.escape(naam) + r'\b', h + ' ' + x)]
+            _eigen = [(h, x) for h, x in _eigen if len(x.split()) >= 8]
+            lokaal = ''.join(f'<h3>{E(h)}</h3><p>{E(x)}</p>' for h, x in _eigen)
+            _grondtekst = ' '.join(x for h, x in _eigen) + ' ' + PL2.get(naam, '')
+        _gl = [v[kz('gl' + str(i), len(v))] for i, (pat, v) in enumerate(N.GROND_LEIDING) if re.search(pat, _grondtekst, re.I)][:2]
+        if _gl: lokaal += '<h3>Wat dat voor leidingen betekent</h3>' + ''.join(f'<p>{E(x)}</p>' for x in _gl)
+        if not _gl and not lokaal: lokaal = ''
         wijken_kop, wijken_tekst = kv(N.WIJKEN_KOP, 'wijkkop'), kv(N.WIJKEN_TEKST, 'wijktekst')
         wijkhtml = (f'<div class="chips">{wk}</div>' if wk else '') + (f'<h3 class="tussenkop"{" style=margin-top:0" if not wk else ""}>Dorpen bij {naam}</h3><div class="chips">{dp}</div>' if dp else '')
         kosten_kop, kosten_intro, kosten_slot = kv(N.KOSTEN_KOP, 'kostkop'), kv(N.KOSTEN_INTRO, 'kostintro'), kv(N.KOSTEN_SLOT, 'kostslot')

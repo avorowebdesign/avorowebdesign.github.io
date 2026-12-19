@@ -28,9 +28,9 @@ SPOED_LIJST = ['Een gesprongen of lekkende waterleiding', 'Water dat door het pl
                'Rioolwater dat omhoog komt in de douche of de gootsteen', 'Een daklekkage tijdens regen', 'Een cv-ketel die uitvalt terwijl het vriest',
                'Een kraan die niet meer dicht wil', 'Een afvoer waar het water uit terugkomt', 'Een lek bij de meterkast']
 SPOED_SLOT = [
-    'Geef aan de telefoon uw postcode door en vertel wat er aan de hand is. U hoort dan wanneer we er kunnen zijn, welke toeslag er buiten werktijd geldt en wat u in de tussentijd zelf kunt doen, zoals de hoofdkraan dichtdraaien.',
-    'Vertel aan de telefoon waar u woont en wat u ziet. We zeggen wanneer de loodgieter er kan zijn en welke toeslag er geldt. Draai intussen de hoofdkraan dicht als er water lekt.',
-    'Aan de telefoon vragen we naar uw postcode en naar wat er gebeurt. U hoort eerlijk wanneer we kunnen komen en wat de toeslag buiten werktijd is. Tot die tijd helpt het om de hoofdkraan te sluiten.',
+    'Geef aan de telefoon uw postcode door en vertel wat er aan de hand is. U hoort dan wanneer we er kunnen zijn, welke toeslag er buiten werktijd geldt en wat u in de tussentijd zelf kunt doen. Bij een lek is dat de hoofdkraan dichtdraaien.',
+    'Vertel aan de telefoon waar u woont en wat u ziet. We zeggen wanneer de loodgieter er kan zijn en welke toeslag er geldt. Lekt er water, draai dan intussen de hoofdkraan dicht.',
+    'Aan de telefoon vragen we naar uw postcode en naar wat er gebeurt. U hoort eerlijk wanneer we kunnen komen en wat de toeslag buiten werktijd is. Lekt er water, sluit dan intussen de hoofdkraan.',
 ]
 
 # Acht dienstenblokken: (kop-varianten, [(linktekst, dienstslug)], tekst-varianten)
@@ -81,23 +81,23 @@ DIENSTEN = [
      [('Sanitair', 'kranen-sanitair')],
      ['Een nieuwe kraan, een hangend toilet, een wastafel of een douche: we sluiten het aan en controleren alle koppelingen op lekken. Bij een verbouwing van de badkamer of de keuken leggen we de waterleidingen en afvoeren opnieuw aan of verleggen we ze. In oudere huizen vervangen we dan ook leidingen die aan het einde van hun tijd zijn, zodat ze niet in de nieuwe muur gaan lekken.',
       'Een kraan die blijft druppelen, een stortbak die doorloopt of een toilet dat los zit: het zijn kleine klussen die veel water kosten als u ze laat zitten. We repareren of vervangen het. Voor een nieuwe badkamer of keuken leggen we de leidingen aan en sluiten we het sanitair aan.',
-      'Wilt u een toilet vervangen, een extra wastafel of een buitenkraan? We plaatsen het en zorgen dat aanvoer en afvoer kloppen. Bij een verbouwing denken we mee over waar de leidingen het best kunnen lopen. Oude loden of stalen leidingen vervangen we op uw verzoek door nieuwe.',
+      'Wilt u een toilet vervangen, een extra wastafel of een buitenkraan? We plaatsen het en zorgen dat aanvoer en afvoer kloppen. Bij een verbouwing denken we mee over waar de leidingen het best kunnen lopen. Verouderde leidingen vervangen we op uw verzoek door nieuwe.',
       'Nieuw sanitair is pas goed als het goed is aangesloten. We monteren kranen, toiletten, wastafels en douches en testen elke koppeling. Moeten er leidingen worden verlegd of bijgelegd, dan doen we dat erbij. U hoort vooraf wat het werk inhoudt en wat het kost.']),
 ]
 
-LOKAAL_KOP = ['Loodgietersproblemen die we in {n} vaak zien', 'Grond, bouwjaar en leidingen in {n}', 'Wat de ondergrond in {n} met leidingen doet', 'Waar het in {n} vaak misgaat']
+LOKAAL_KOP = ['Grond, bouwjaar en leidingen in {n}', 'Wat de ondergrond in {n} met leidingen doet', 'De grond en de huizen in {n}']
 LOKAAL_INTRO = ['De grond en de bouwjaren bepalen wat er met leidingen en afvoeren gebeurt.', 'Aan de ondergrond en het bouwjaar is vaak al te zien welke problemen een huis krijgt.', 'Elke plaats heeft zijn eigen grond en zijn eigen soort huizen. Dat merkt u aan de leidingen.']
 LOKAAL_SLOT = [
     'Lopen meerdere afvoeren steeds langzamer leeg, of komt dezelfde verstopping terug? Dan laat een inspectie van het riool zien of de buis verzakt, gescheurd of dichtgegroeid is. Daarna weet u of ontstoppen genoeg is of dat een stuk leiding vervangen moet worden.',
     'Keert een probleem steeds terug, dan zit de oorzaak meestal dieper dan de plek waar u het merkt. We kijken dan naar de leiding zelf: ligt hij nog goed, is hij heel en loopt hij af naar de straat? Pas dan weet u wat een blijvende oplossing is.',
-    'Herkent u een van deze situaties in uw eigen huis? Bel ons, dan kijken we of het om slijtage gaat, om een verzakking of om iets wat eenvoudig te verhelpen is. U hoort daarna wat we aanraden.',
+    'Twijfelt u of een probleem in uw huis met de grond of met de leeftijd van de leidingen te maken heeft? Bel ons, dan kijken we of het om slijtage gaat, om een verzakking of om iets wat eenvoudig te verhelpen is.',
 ]
 
 WIJKEN_KOP = ['Loodgieter in de wijken van {n}', 'Wijken en dorpen waar we komen', 'Waar we in {n} werken']
-WIJKEN_TEKST = ['We komen in alle wijken van {n} en in de dorpen eromheen.', 'In elke wijk van {n} kunt u ons bellen, en ook in de dorpen in de buurt.', 'Van het centrum tot de buitenwijken: we werken in heel {n}.']
+WIJKEN_TEKST = ['We komen in alle wijken van {n}.', 'In elke wijk van {n} kunt u ons bellen.', 'Van het centrum tot de buitenwijken: we werken in heel {n}.']
 
 KOSTEN_KOP = ['Wat kost een loodgieter in {n}?', 'Kosten van een loodgieter in {n}', 'Tarieven voor loodgieterswerk in {n}']
-KOSTEN_INTRO = ['U hoort de prijs altijd voordat we beginnen. Hieronder staan de bedragen waar een klus mee begint, exclusief btw.', 'Dit zijn de bedragen waar we mee rekenen, exclusief btw. De prijs voor uw klus hoort u voordat de loodgieter begint.', 'Geen rekening achteraf die u niet zag aankomen: u hoort eerst de prijs. De vaste bedragen staan hieronder, exclusief btw.']
+KOSTEN_INTRO = ['U hoort de prijs altijd voordat we beginnen. Hieronder staan de bedragen waar een klus mee begint, exclusief btw.', 'Dit zijn de bedragen waar we mee rekenen, exclusief btw. De prijs voor uw klus hoort u voordat de loodgieter begint.', 'Geen rekening achteraf die u niet zag aankomen: u hoort eerst de prijs. De bedragen waar een klus mee begint, staan hieronder, exclusief btw.']
 KOSTEN = [('Voorrijkosten', 45, ''), ('Starttarief', 149, 'vanaf'), ('Ontstoppen', 139, 'vanaf'), ('Lekdetectie', 389, 'vanaf'),
           ('Onderhoud cv-ketel', 115, 'vanaf'), ('Toeslag avond', 75, 'vanaf'), ('Toeslag weekend', 125, 'vanaf'), ('Toeslag spoed', 75, 'vanaf')]
 KOSTEN_SLOT = ['De prijs hangt af van wat we aantreffen: hoe diep een verstopping zit, of een leiding bereikbaar is en welk materiaal nodig is. Bij grotere klussen krijgt u een vaste prijs. Pas na uw akkoord gaan we aan het werk.',
@@ -166,7 +166,7 @@ DIENSTEN_KORT = [
      [('Riool ontstoppen', 'riolering'), ('Wc ontstoppen', 'wc-ontstoppen'), ('Afvoer ontstoppen', 'verstopping'), ('Doucheputje', 'doucheputje-ontstoppen'), ('Gootsteen', 'gootsteen-ontstoppen')],
      ['Loopt het water in één afvoer niet weg, dan zit de verstopping dicht bij dat punt. Lopen meerdere afvoeren slecht door of borrelt het toilet, dan zit hij in het riool. We maken de leiding vrij en kijken waardoor hij dichtzat. Gebruik liever geen chemische ontstopper.',
       'Een toilet dat volloopt, een douche waar het water blijft staan of een gootsteen die niet leegloopt: we halen de prop weg en spoelen de leiding na. Komt de verstopping steeds terug, dan kijken we of de buis verzakt of gescheurd is.',
-      'Vet, haar en vochtige doekjes zijn de meeste oorzaken van een verstopping. We ontstoppen het toilet, de afvoer of het riool en vertellen wat erin zat. Bij een verstopping in het riool zoeken we ook uit of de leiding zelf nog goed ligt.']),
+      'Vet, haar en vochtige doekjes zijn de meest voorkomende oorzaken van een verstopping. We ontstoppen het toilet, de afvoer of het riool en vertellen wat erin zat. Bij een verstopping in het riool zoeken we ook uit of de leiding zelf nog goed ligt.']),
     (['Cv-ketel: storing en onderhoud', 'Cv-ketel in {n}', 'Reparatie en onderhoud van de cv-ketel'],
      [('Reparatie', 'cv-ketel'), ('Onderhoud', 'cv-ketel-onderhoud'), ('Installatie', 'cv-ketel-installatie')],
      ['Geen warm water of een ketel die op storing springt? We zoeken de oorzaak en repareren de ketel. Met een jaarlijkse beurt voorkomt u veel storingen. Is de ketel op, dan bespreken we een nieuwe en plaatsen die.',
@@ -177,4 +177,15 @@ DIENSTEN_KORT = [
      ['Een nieuwe kraan, een toilet of een wastafel: we sluiten het aan en controleren de koppelingen. Bij een verbouwing leggen we de waterleidingen en afvoeren aan of verleggen we ze.',
       'Een druppelende kraan of een stortbak die doorloopt, kost meer water dan u denkt. We repareren of vervangen het. Ook voor nieuw sanitair en leidingwerk bij een verbouwing kunt u ons bellen.',
       'We plaatsen kranen, toiletten, wastafels en douches en testen elke aansluiting. Moeten er leidingen worden bijgelegd of vervangen, dan doen we dat erbij.']),
+]
+
+# Wat de grondsoort met leidingen doet: komt onder de lokale tekst als die grondsoort daarin genoemd wordt.
+GROND_LEIDING = [
+    (r'\b(rivierklei|zeeklei|klei|kleigrond|komgrond|zavel)\b', ['Klei krimpt in een droge zomer en zwelt in een natte winter. Leidingen in de grond bewegen mee, en een afvoer die een paar centimeter zakt, slibt sneller dicht.',
+                                                               'Kleigrond werkt: hij krimpt bij droogte en zwelt bij regen. Een afvoer in de grond kan daardoor verzakken, wat u merkt aan een verstopping die steeds terugkomt.']),
+    (r'\b(veen|veengrond|laagveen|hoogveen)\b', ['Veen zakt langzaam in. Het huis blijft op zijn fundering staan, maar de afvoer buiten zakt mee met de grond en kan bij de gevel knikken of losschieten.',
+                                                          'Op veen daalt de bodem elk jaar een beetje. Leidingen en afvoeren in de tuin dalen mee, terwijl het huis blijft staan. Bij de gevel ontstaat dan spanning op de buis.']),
+    (r'\b(zand|zandgrond|zandrug|dekzand|stuwwal|duinzand)\b', ['Zandgrond is stabiel en droog. Leidingen blijven er goed liggen, maar boomwortels vinden makkelijk de naden van een oud riool en groeien de buis in.',
+                                                                    'Op zand verzakt een leiding niet snel. Verstoppingen in het riool komen hier vaker door wortels die via een naad de buis in groeien.']),
+    (r'\b(löss|helling|hellingen)\b', ['Op hellingen stroomt regenwater snel naar het laagste punt. Putten en afvoeren onderaan krijgen dan in korte tijd veel water te verwerken.']),
 ]
