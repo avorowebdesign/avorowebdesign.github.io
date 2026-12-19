@@ -14,12 +14,12 @@
   "buren": false,
   "huurder": false,
   "naam_putje": null,
-  "online": null,
-  "opmerking": "Geen pagina over rioolverstopping gevonden op s-hertogenbosch.nl. Pagina Rioolaansluiting was niet leesbaar (browsercontrole). Alleen algemeen 'Melding openbare ruimte' (073 - 615 55 55, online formulier) gezien, dat verstopte straatputten noemt maar geen huisriool.",
-  "putje": "geen",
+  "online": false,
+  "opmerking": "Zelf onderzoeken waar verstopping zit; eigen terrein zelf betalen, gemeentelijk deel: contact opnemen (drukriool 073-6155555).",
+  "putje": "genoemd",
   "tel_niet_gecontroleerd": null,
-  "url": null,
-  "zeker": "nee"
+  "url": "https://s-hertogenbosch.nl/inwoner/bouwen-en-wonen/rioolaansluiting",
+  "zeker": "ja"
  },
  "Aa en Hunze": {
   "buren": false,
@@ -3689,11 +3689,11 @@
   "huurder": false,
   "naam_putje": null,
   "online": false,
-  "opmerking": "Geen aparte verstoppingspagina; staat op de algemene meldpagina. Bellen en vragen naar de beheerder riolering. Eerst zelf expert inschakelen; bij mechanisch defect vergoedt gemeente alleen met inspectievideo's/foto's en rekeningen.",
+  "opmerking": "Kopje 'Problemen met uw riolering': expert inschakelen; bij mechanisch defect vergoedt gemeente kosten na inspectiebeelden en rekening (0180 330 300).",
   "putje": "geen",
   "tel_niet_gecontroleerd": "(0180) 330 300",
-  "url": null,
-  "zeker": "twijfel"
+  "url": "https://www.zuidplas.nl/melding-woon-en-leefomgeving",
+  "zeker": "ja"
  },
  "Zundert": {
   "buren": false,

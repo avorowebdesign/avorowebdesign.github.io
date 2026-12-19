@@ -424,6 +424,7 @@ TARIEF = tarief('riolering')
 
 GESCHREVEN = []
 STADPROB = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'stad_problemen.json'), encoding='utf-8'))
+CORRECTIES = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'correcties.json'), encoding='utf-8'))
 OFFERTE = {}
 def schrijf(naam, inhoud):
     # in de gemeente Amsterdam beheert Waternet het riool; meldingen gaan daarheen
@@ -442,6 +443,9 @@ def schrijf(naam, inhoud):
     if _m and _sl in PX:
         OFFERTE[_sl] = [PX[_sl]['naam'], _nr]
         uit = uit.replace(f'href="{ROOT}contact/"', f'href="{ROOT}contact/?plaats={_sl}"')
+    for _a, _b in CORRECTIES.get(ROUTES[naam], []):   # losse punten uit de leesrondes, per pagina
+        uit = uit.replace(E(_a) + ' ', E(_b) + ' ' if _b else '').replace(E(_a), E(_b))
+    uit = re.sub(r'<p>\s*</p>', '', uit); uit = re.sub(r'<h3>[^<]*</h3>(?=\s*(<h3>|</div>))', '', uit)
     open(pad, 'w', encoding='utf-8').write(uit)
     GESCHREVEN.append(ROUTES[naam])
 
@@ -736,7 +740,8 @@ def stad(s):
     _wl = [w for w in wijken if w.lower() not in _dorpen]
     wk = ''.join(f'<a href="{wijklink(slug, w)}">{_wn(w)}</a>' if (slug, w) in WIJKPAGINAS else f'<span>{_wn(w)}</span>' for w in _wl)
     if len(_wl) < 2: wk = ''
-    _eigw = [w for w in _wl if w not in _alg]
+    _plaatsnamen = {q['naam'] for q in PL}
+    _eigw = [w for w in _wl if w not in _alg and w not in _plaatsnamen]   # een dorp dat als wijk in de lijst staat, telt niet mee in 'van … tot …'
     dp = ''.join(f'<a href="{stadlink(slugvan(d))}">{d}</a>' if slugvan(d) else f'<span>{d}</span>' for d in p['dorpen'])
     dn = ''.join(f'<a href="{dslink(d["slug"], slug) if slug in WIJKEN and d["slug"] in DS else d["slug"] + ".html"}">{d["naam"]}</a>' for d in DIENSTEN) + '<a href="kosten.html">Kosten en tarieven</a>'
     vr = [(f'Bij wie meld ik een verstopt riool in {naam}?', [f'Zit de verstopping in uw eigen afvoer of op uw eigen terrein, dan belt u ons. Ligt het probleem in het riool onder de straat, dan meldt u dat bij de gemeente {gemn}. Hebben de buren ook last? Dan ligt het meestal aan het gemeenteriool.',
@@ -831,7 +836,14 @@ def stad(s):
             _kopzin = ([f'{naam} ligt op {_gn[0]}grond.', f'De ondergrond in {naam} is {_gn[0]}.'] if len(_gn) == 1 else [f'In {naam} komen {_gn[0]} en {_gn[1]} allebei voor. Het verschilt per straat.', f'De ondergrond in {naam} is deels {_gn[0]} en deels {_gn[1]}.'])[kz('gk', 2)] if _gn else ''
             _heeftnaam = bool(re.search(r'\b' + re.escape(naam) + r'\b', eigen_grond))
             lokaal = (f'<p>{E(_kopzin)}</p>' if _kopzin and not _heeftnaam else '') + (f'<p>{E(eigen_grond)}</p>' if eigen_grond else '') + ''.join(f'<p>{E(x)}</p>' for x in _gl)
-        elif _klein: lokaal = ''   # zonder gevolg voor leidingen geen blok over lokale problemen
+        elif _klein: lokaal = ''
+        if _klein:   # elke plaats zonder eigen stadstekst: drie algemene probleemblokken, per plaats een andere keuze
+            _np = len(N.PROBLEMEN); _a = kz('prob', _np); _st = 1 + kz('probstap', _np - 1)
+            while __import__('math').gcd(_st, _np) != 1: _st += 1
+            for _i in range(3):
+                _pr = N.PROBLEMEN[(_a + _i * _st) % _np]
+                lokaal += f'<h3>{E(f(_pr["kop"][kz("pk" + str(_i), len(_pr["kop"]))]))}</h3><p>{E(f(_pr["tekst"][kz("pt" + str(_i), len(_pr["tekst"]))]))}</p>'
+            lokaal_intro = kv(N.PROB_INLEIDING, 'probintro')
         if not _gl and not lokaal: lokaal = ''
         wijken_kop, wijken_tekst = kv(N.WIJKEN_KOP, 'wijkkop'), kv(N.WIJKEN_TEKST, 'wijktekst')
         # alleen tekst en wijken; de dorpen eromheen staan onderaan bij 'in de buurt' (wens klant 19 dec)

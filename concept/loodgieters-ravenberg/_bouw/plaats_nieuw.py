@@ -217,3 +217,14 @@ GROND_LEIDING = [
                                                                     'Op zand verzakt een leiding niet snel. Verstoppingen in het riool komen hier vaker door wortels die via een naad de buis in groeien.']),
     (r'\b(löss|helling|hellingen)\b', ['Op hellingen stroomt regenwater snel naar het laagste punt. Putten en afvoeren onderaan krijgen dan in korte tijd veel water te verwerken.']),
 ]
+
+# Extra varianten (19 dec, laat): minder gelijke pagina's. Variant 1 van INTRO en OMGEVING_TEKST blijft de tekst van de klant voor Arnhem.
+import json as _json, os as _os
+_hier = _os.path.dirname(_os.path.abspath(__file__))
+_X = _json.load(open(_os.path.join(_hier, 'varianten_extra.json'), encoding='utf-8'))
+DIENSTEN = [(k, l, t + _X['DIENSTEN'][i]) for i, (k, l, t) in enumerate(DIENSTEN)]
+for _naam in ('INTRO', 'OMGEVING_TEKST', 'WIJKZIN', 'WIJKZIN_ALG', 'SPOED_TEKST', 'SPOED_TEKST2', 'KOSTEN_INTRO', 'KOSTEN_SLOT'):
+    globals()[_naam] = globals()[_naam] + _X[_naam]
+# Algemene probleemblokken voor plaatsen zonder eigen stadstekst: per pagina drie, gekozen op de plaats
+_P = _json.load(open(_os.path.join(_hier, 'problemen_algemeen.json'), encoding='utf-8'))
+PROB_INLEIDING, PROBLEMEN = _P['inleiding'], _P['problemen']
