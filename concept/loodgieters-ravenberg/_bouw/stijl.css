@@ -140,7 +140,7 @@ body:has(.artikel) .pkop h1{font-size:clamp(28px,6.4vw,46px)}
 .sterren{color:#f5a400;letter-spacing:1px;font-size:15px;line-height:1}
 
 /* secties */
-.sectie{padding:60px 0}
+.sectie{padding:48px 0}
 .sectie-wit{background:var(--wit)}
 .sectie-licht{background:var(--gebroken)}
 .sectie-nacht{background:var(--nacht);color:var(--hero-zacht)}

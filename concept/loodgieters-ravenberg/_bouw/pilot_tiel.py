@@ -47,7 +47,7 @@ DIENSTEN = [
      [('Sanitair', 'kranen-sanitair')]),
 ]
 
-LOKAAL_KOP = 'Loodgietersproblemen die we in Tiel vaak zien'
+LOKAAL_KOP = 'Veelvoorkomende loodgietersproblemen in Tiel'
 LOKAAL = [
     ('Verzakte afvoeren op rivierklei',
      'Tiel ligt aan de Waal op rivierklei. Die klei krimpt in een droge zomer en zwelt in een natte winter, en de leidingen in de grond bewegen mee. Zakt een afvoer een paar centimeter, dan blijft er water in staan en hoopt vuil zich op. U merkt dat aan een verstopping die na een paar maanden weer terug is.'),
@@ -74,14 +74,14 @@ KOSTEN = [('Voorrijkosten', 45, ''), ('Starttarief', 149, 'vanaf'), ('Ontstoppen
           ('Onderhoud cv-ketel', 115, 'vanaf'), ('Toeslag avond', 75, 'vanaf'), ('Toeslag weekend', 125, 'vanaf'), ('Toeslag spoed', 75, 'vanaf')]
 KOSTEN_SLOT = 'De prijs hangt af van wat we aantreffen: hoe diep een verstopping zit, of een leiding bereikbaar is en welk materiaal nodig is. Bij grotere klussen krijgt u een vaste prijs. Pas na uw akkoord gaan we aan het werk.'
 
-WAAROM_KOP = 'Waarom mensen in Tiel voor Ravenberg kiezen'
+WAAROM_KOP = 'Waarom kiezen voor Ravenberg?'
 WAAROM = [('Sinds 1987', 'We doen dit werk al bijna veertig jaar.'),
           ('Dag en nacht bereikbaar', 'Ook in het weekend en op feestdagen krijgt u iemand aan de lijn.'),
           ('De prijs vooraf', 'U hoort wat het kost voordat de loodgieter begint.'),
           ('Werkbon met foto\u2019s', 'U ziet achteraf wat er aan de hand was en wat er gedaan is.'),
           ('Garantie op het werk', 'Tot zes maanden, afhankelijk van de klus.')]
 
-RIOOL_KOP = 'Verstopt riool in Tiel: belt u ons of de gemeente?'
+RIOOL_KOP = 'Van wie is het riool in Tiel?'
 RIOOL = [
     'Het hoofdriool onder de straat is van de gemeente Tiel. De leiding op uw eigen terrein, tot aan de erfgrens, is van de eigenaar van het huis. Wie de verstopping moet oplossen, hangt dus af van waar hij zit.',
 ]

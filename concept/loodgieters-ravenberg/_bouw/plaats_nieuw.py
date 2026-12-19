@@ -5,19 +5,29 @@
 # lokaal nummer, werkbon met foto's, garantie tot zes maanden afhankelijk van het werk.
 
 INTRO = [
-    'Zoekt u een loodgieter in {n} voor een lekkage, een verstopte afvoer of een cv-ketel die uitvalt? Ravenberg Loodgieters werkt in {n} en omgeving, bij spoed en voor werk dat u vooruit plant. U hoort de prijs voordat we beginnen.',
-    'Een lek, een afvoer die niet meer doorloopt of geen warm water in {n}? Ravenberg Loodgieters komt voor spoed en voor gepland werk. U krijgt aan de telefoon te horen wanneer we er kunnen zijn, en ter plekke eerst de prijs.',
-    'Ravenberg Loodgieters helpt in {n} bij lekkage, verstopping, sanitair en storingen aan de cv-ketel. We zijn dag en nacht bereikbaar. Pas als u akkoord bent met de prijs, gaan we aan het werk.',
-    'Heeft u in {n} een loodgieter nodig? Voor een leiding die lekt, een toilet dat overloopt of een ketel op storing belt u Ravenberg Loodgieters. We zijn dag en nacht bereikbaar en noemen de prijs vooraf.',
-    'Loodgieterswerk in {n}, van een druppelende kraan tot een verstopt riool: Ravenberg Loodgieters doet het sinds 1987. U belt, hoort wanneer we komen en weet vooraf wat het kost.',
+    'Loodgieter nodig in {n}? Ravenberg Loodgieters verhelpt lekkages, verstoppingen en storingen aan de cv-ketel, bij particulieren en bedrijven. We zijn dag en nacht bereikbaar en u hoort de prijs voordat we beginnen.',
+    'Ravenberg Loodgieters is sinds 1987 uw loodgieter in {n}. U kunt bij ons terecht voor spoed en voor gepland werk, van een lekkende leiding tot een nieuwe cv-ketel. De prijs spreken we vooraf met u af.',
+    'Voor een lekkage, een verstopte afvoer of een cv-storing in {n} belt u Ravenberg Loodgieters. Onze gecertificeerde loodgieters zijn dag en nacht bereikbaar. U weet vooraf wat het kost en krijgt garantie op het werk.',
+    'Zoekt u een vakkundige loodgieter in {n}? Ravenberg Loodgieters lost lekkages, verstoppingen en cv-storingen op en plaatst sanitair. U belt, hoort wanneer we er kunnen zijn en krijgt vooraf een duidelijke prijs.',
+    'In {n} staat Ravenberg Loodgieters dag en nacht voor u klaar. Wij verhelpen lekkages, ontstoppen afvoeren en riolen en repareren cv-ketels. U hoort de prijs vooraf en ontvangt na afloop een werkbon met foto\u2019s.',
 ]
 
-OMGEVING_KOP = ['Uw loodgieter voor al het loodgieterswerk in {n}', 'Loodgieter in {n} en omgeving', 'Waarvoor u ons in {n} kunt bellen', 'Een loodgieter voor elke klus in {n}']
-OMGEVING_SLOT = [
-    'We zoeken eerst uit waar het probleem begint en bespreken met u welke reparatie nodig is. Ook voor een nieuwe kraan, een toilet of leidingwerk bij een verbouwing kunt u ons bellen.',
-    'Bij elk probleem kijken we eerst naar de oorzaak. Daarna hoort u wat er moet gebeuren en wat dat kost. Ook gepland werk doen we: een kraan vervangen, sanitair plaatsen of leidingen verleggen.',
-    'Of het nu om een oud huis of om nieuwbouw gaat, we beginnen met kijken waar het misgaat. U hoort daarna wat we voorstellen. Voor sanitair en leidingwerk bij een verbouwing maken we een afspraak die u past.',
+OMGEVING_KOP = ['Uw loodgieter in {n}', 'Loodgieter in {n} voor spoed en gepland werk', 'Ravenberg, uw loodgieter in {n}']
+# Eerste tekstblok: twee alinea's, samen rond de honderd woorden; de eigen alinea van de plaats komt ervoor.
+OMGEVING_TEKST = [
+    ['Als loodgieter in {n} doen wij al het werk aan water, afvoer en verwarming. U belt ons voor een lekkage, een verstopte afvoer of een cv-ketel die uitvalt, en ook voor gepland werk zoals een nieuwe kraan, een toilet of leidingen bij een verbouwing.',
+     'Ravenberg bestaat sinds 1987. Aan de telefoon vragen we wat er aan de hand is en hoort u wanneer de loodgieter bij u kan zijn. Ter plekke zoekt hij eerst de oorzaak en noemt hij de prijs. Pas na uw akkoord gaat hij aan het werk. Na afloop ontvangt u een werkbon met foto\u2019s, en op het uitgevoerde werk krijgt u garantie.'],
+    ['Ravenberg Loodgieters werkt in {n} voor huiseigenaren, huurders, verenigingen van eigenaren en bedrijven. Onze loodgieters verhelpen lekkages, ontstoppen afvoeren en riolen, repareren en vervangen cv-ketels en plaatsen sanitair.',
+     'U kunt ons dag en nacht bellen, ook in het weekend. Bij spoed hoort u aan de telefoon wat u zelf alvast kunt doen om schade te beperken. De loodgieter stelt vast wat de oorzaak is en bespreekt de oplossing en de prijs met u voordat hij begint. Zo weet u vooraf waar u aan toe bent. Het werk leggen we vast op een werkbon met foto\u2019s.'],
+    ['Een goede loodgieter in {n} is bereikbaar wanneer u hem nodig heeft en vertelt vooraf wat de reparatie kost. Zo werkt Ravenberg sinds 1987.',
+     'U kunt ons inschakelen voor spoed, zoals een gesprongen leiding of een toilet dat overloopt, en voor werk dat u vooruit plant, zoals onderhoud aan de cv-ketel of het vervangen van sanitair. De loodgieter onderzoekt eerst waar het probleem vandaan komt, zodat de reparatie de oorzaak wegneemt. U krijgt een werkbon met foto\u2019s en garantie op het werk. Twijfelt u of iets kan wachten? Bel ons, dan denken we met u mee.'],
+    ['Heeft u in {n} een loodgieter nodig, dan wilt u snel weten waar u aan toe bent. Bij Ravenberg hoort u aan de telefoon wanneer we kunnen komen en ter plekke wat de reparatie kost.',
+     'Onze gecertificeerde loodgieters doen het hele vak: lekkages opsporen en dichten, afvoeren en riolen ontstoppen, cv-ketels onderhouden, repareren en vervangen, en kranen, toiletten en leidingen plaatsen. We werken voor particulieren en voor bedrijven. Na elke klus ontvangt u een werkbon met foto\u2019s van het werk. Is er later toch iets niet in orde, dan komen we terug: op ons werk zit garantie.'],
 ]
+SPOED_KOP = ['Met spoed een loodgieter in {n} nodig?', 'Spoed loodgieter {n}, 24/7 bereikbaar', 'Spoed? Onze loodgieter is dag en nacht bereikbaar']
+DIENSTEN_KOP = ['Onze loodgietersdiensten', 'Onze loodgietersdiensten in {n}', 'Waarvoor u ons kunt inschakelen']
+REVIEWS_KOP = ['Wat klanten over Ravenberg vertellen', 'Wat klanten zeggen', 'Ervaringen van klanten']
+SLOT_KOP = ['Direct een loodgieter nodig?', 'Loodgieter nodig in {n}?', 'Een loodgieter nodig in {n}?']
 
 SPOED_TEKST = [
     'Een gesprongen leiding of een toilet dat overloopt, geeft in korte tijd veel waterschade. Daarom is ons nummer in {n} dag en nacht bereikbaar, ook in het weekend en op feestdagen.',
@@ -85,7 +95,7 @@ DIENSTEN = [
       'Nieuw sanitair is pas goed als het goed is aangesloten. We monteren kranen, toiletten, wastafels en douches en testen elke koppeling. Moeten er leidingen worden verlegd of bijgelegd, dan doen we dat erbij. U hoort vooraf wat het werk inhoudt en wat het kost.']),
 ]
 
-LOKAAL_KOP = ['Grond, bouwjaar en leidingen in {n}', 'Wat de ondergrond in {n} met leidingen doet', 'De grond en de huizen in {n}']
+LOKAAL_KOP = ['Veelvoorkomende loodgietersproblemen in {n}', 'Loodgietersproblemen die we in {n} vaak zien', 'Wat we in {n} vaak tegenkomen']
 LOKAAL_INTRO = ['De grond en de bouwjaren bepalen wat er met leidingen en afvoeren gebeurt.', 'Aan de ondergrond en het bouwjaar is vaak al te zien welke problemen een huis krijgt.', 'Elke plaats heeft zijn eigen grond en zijn eigen soort huizen. Dat merkt u aan de leidingen.']
 LOKAAL_SLOT = [
     'Lopen meerdere afvoeren steeds langzamer leeg, of komt dezelfde verstopping terug? Dan laat een inspectie van het riool zien of de buis verzakt, gescheurd of dichtgegroeid is. Daarna weet u of ontstoppen genoeg is of dat een stuk leiding vervangen moet worden.',
@@ -93,10 +103,10 @@ LOKAAL_SLOT = [
     'Twijfelt u of een probleem in uw huis met de grond of met de leeftijd van de leidingen te maken heeft? Bel ons, dan kijken we of het om slijtage gaat, om een verzakking of om iets wat eenvoudig te verhelpen is.',
 ]
 
-WIJKEN_KOP = ['Loodgieter in de wijken van {n}', 'Wijken en dorpen waar we komen', 'Waar we in {n} werken']
+WIJKEN_KOP = ['Loodgieterswerk in de wijken van {n}', 'Wijken waar we komen', 'In welke wijken van {n} werken wij?']
 WIJKEN_TEKST = ['We komen in alle wijken van {n}.', 'In elke wijk van {n} kunt u ons bellen.', 'Van het centrum tot de buitenwijken: we werken in heel {n}.']
 
-KOSTEN_KOP = ['Wat kost een loodgieter in {n}?', 'Kosten van een loodgieter in {n}', 'Tarieven voor loodgieterswerk in {n}']
+KOSTEN_KOP = ['Wat kost een loodgieter in {n}?', 'Wat kost een loodgieter?', 'Tarieven van onze loodgieters']
 KOSTEN_INTRO = ['U hoort de prijs altijd voordat we beginnen. Hieronder staan de bedragen waar een klus mee begint, exclusief btw.', 'Dit zijn de bedragen waar we mee rekenen, exclusief btw. De prijs voor uw klus hoort u voordat de loodgieter begint.', 'Geen rekening achteraf die u niet zag aankomen: u hoort eerst de prijs. De bedragen waar een klus mee begint, staan hieronder, exclusief btw.']
 KOSTEN = [('Voorrijkosten', 45, ''), ('Starttarief', 149, 'vanaf'), ('Ontstoppen', 139, 'vanaf'), ('Lekdetectie', 389, 'vanaf'),
           ('Onderhoud cv-ketel', 115, 'vanaf'), ('Toeslag avond', 75, 'vanaf'), ('Toeslag weekend', 125, 'vanaf'), ('Toeslag spoed', 75, 'vanaf')]
@@ -104,7 +114,7 @@ KOSTEN_SLOT = ['De prijs hangt af van wat we aantreffen: hoe diep een verstoppin
                'Wat een klus kost, hangt af van de tijd en het materiaal. Daarom kijkt de loodgieter eerst en noemt hij dan de prijs. Voor groter werk spreken we een vaste prijs af. U beslist daarna of we beginnen.',
                'Elke klus is anders. Een leiding achter een wand kost meer tijd dan een koppeling onder het aanrecht. U hoort de prijs ter plekke, en bij groter werk krijgt u een vast bedrag. Zonder uw akkoord beginnen we niet.']
 
-WAAROM_KOP = ['Waarom mensen in {n} voor Ravenberg kiezen', 'Waarom Ravenberg in {n}', 'Wat u van Ravenberg kunt verwachten']
+WAAROM_KOP = ['Waarom kiezen voor Ravenberg?', 'Waarom Ravenberg?', 'Wat u van Ravenberg kunt verwachten']
 # twee formuleringen per reden; de zin over het lokale nummer krijgt het netnummer mee ({net})
 WAAROM = [(['Sinds 1987', 'Bijna veertig jaar ervaring'], ['We doen dit werk al bijna veertig jaar.', 'Ravenberg is in 1987 begonnen en doet sindsdien niets anders.']),
           (['Dag en nacht bereikbaar', '24/7 aan de telefoon'], ['Ook in het weekend en op feestdagen krijgt u iemand aan de lijn.', 'Ook midden in de nacht en op zondag neemt er iemand op.']),
@@ -112,9 +122,9 @@ WAAROM = [(['Sinds 1987', 'Bijna veertig jaar ervaring'], ['We doen dit werk al 
           (['Werkbon met foto\u2019s', 'U ziet wat er gedaan is'], ['U ziet achteraf wat er aan de hand was en wat er gedaan is.', 'Na afloop krijgt u een werkbon met foto\u2019s van het werk.']),
           (['Garantie op het werk', 'Garantie'], ['Tot zes maanden, afhankelijk van de klus.', 'Op ons werk zit garantie: tot zes maanden, afhankelijk van de klus.'])]
 
-WERKWIJZE_KOP = ['Zo gaan we in {n} te werk', 'Van telefoontje tot werkbon', 'Zo verloopt een klus in {n}']
+WERKWIJZE_KOP = ['Onze werkwijze', 'Zo werken wij', 'Van telefoontje tot werkbon']
 
-WERK_KOP = 'Ons werk in beeld'
+WERK_KOP = ['Onze loodgieters aan het werk', 'Ons werk in beeld']
 WERK_INTRO = ['Zo ziet het werk van onze loodgieters eruit. De foto\u2019s zijn van klussen uit het hele land.', 'Een indruk van het werk dat we doen. De foto\u2019s komen van klussen door heel Nederland.']
 WERK = [('werk-leiding', 'Lekkende koperen leiding', 'Een koppeling die losschiet, geeft in korte tijd veel water. Eerst de hoofdkraan dicht, dan repareren.'),
         ('werk-lekdetectie-2', 'Lek zoeken met een warmtecamera', 'Op het scherm is te zien waar het vocht in de muur zit, zonder dat er iets open hoeft.'),
@@ -129,7 +139,7 @@ WERK = [('werk-leiding', 'Lekkende koperen leiding', 'Een koppeling die losschie
 
 # Verstopt riool: algemene regel. Alleen voor Tiel zijn de stappen en het nummer bij de gemeente nagelezen
 # (zie pilot_tiel.py); voor andere gemeenten noemen we geen nummer en verwijzen we naar de gemeente zelf.
-RIOOL_KOP = ['Verstopt riool in {n}: belt u ons of de gemeente?', 'Riool verstopt in {n}: wie lost het op?', 'Van wie is het riool in {n}?']
+RIOOL_KOP = ['Van wie is het riool in {n}?', 'Verstopt riool in {n}: belt u ons of de gemeente?', 'Riool verstopt: wie lost het op?']
 RIOOL_INTRO = ['Het hoofdriool onder de straat is van de gemeente {g}. De leiding op uw eigen terrein, tot aan de erfgrens, is van de eigenaar van het huis. Wie de verstopping moet oplossen, hangt dus af van waar hij zit.',
                'Tot aan de erfgrens is het riool van de eigenaar van het huis. Daarna is het van de gemeente {g}. Waar de verstopping zit, bepaalt dus wie hem moet verhelpen.',
                'De gemeente {g} beheert het riool onder de straat. Het stuk op uw eigen grond is van uzelf. Daarom is de eerste vraag bij een verstopt riool altijd: waar zit de verstopping?']
@@ -147,8 +157,8 @@ RIOOL_STAPPEN = [
 ]
 RIOOL_SLOT = ['Weet u niet waar de verstopping zit? Bel ons, dan kijken we mee voordat u kosten maakt.', 'Twijfelt u aan welke kant van de erfgrens de verstopping zit? Bel ons, dan helpen we u dat eerst uit te zoeken.']
 
-BUURT_KOP = ['Loodgieter in de buurt van {n}', 'Ook in de plaatsen rond {n}', 'Rond {n}']
-VRAGEN_KOP = ['Veelgestelde vragen over een loodgieter in {n}', 'Wat mensen in {n} ons vragen', 'Vragen over loodgieterswerk in {n}']
+BUURT_KOP = ['Loodgieter in de buurt van {n}', 'Ook in de plaatsen rond {n}', 'Loodgieter in de omgeving']
+VRAGEN_KOP = ['Veelgestelde vragen in {n}', 'Veelgestelde vragen', 'Vragen over loodgieterswerk in {n}']
 
 META = ['Loodgieter in {n} nodig? Ravenberg helpt bij lekkage, verstopping, sanitair en cv-storingen. Dag en nacht bereikbaar. Bel {t}.',
         'Loodgieter {n}: hulp bij lekkage, verstopte afvoer, riool en cv-ketel. 24/7 bereikbaar, prijs vooraf. Bel {t}.',
