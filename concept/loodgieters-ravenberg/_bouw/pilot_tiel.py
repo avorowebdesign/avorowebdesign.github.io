@@ -105,4 +105,8 @@ WERK = [('werk-leiding', 'Lekkende koperen leiding', 'Een koppeling die losschie
         ('werk-doucheput', 'Doucheputje schoonmaken', 'Het rooster eruit en haar en zeepresten weg, tot het water weer doorloopt.'),
         ('werk-afvoer', 'Nieuwe afvoer in de grond', 'Een verzakte buis is vervangen, met een ontstoppingsstuk erbij voor later.'),
         ('werk-cvketel', 'Werk aan een cv-ketel', 'De aansluitingen onder de ketel worden nagelopen en waar nodig vervangen.'),
-        ('werk-dak', 'Reparatie op een plat dak', 'Een scheur in de dakbedekking wordt dichtgemaakt voordat er meer water naar binnen komt.')]
+        ('werk-dak', 'Reparatie op een plat dak', 'Een scheur in de dakbedekking wordt dichtgemaakt voordat er meer water naar binnen komt.'),
+        ('werk-wastafel', 'Afvoer van een wastafel', 'De sifon wordt opnieuw aangesloten en op lekken gecontroleerd.'),
+        ('werk-ketelopen', 'Storing in een cv-ketel', 'De ketel gaat open om te zien welk onderdeel de storing geeft.'),
+        ('werk-sifon', 'Verstopte gootsteen', 'De sifon gaat los, zodat vet en resten eruit kunnen.'),
+        ('werk-leidingwerk', 'Nieuwe leidingen', 'Koperen leidingen worden aangesloten naast het expansievat.')]
