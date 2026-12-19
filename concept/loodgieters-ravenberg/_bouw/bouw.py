@@ -521,7 +521,7 @@ def home():
     kort = ''.join(f'<article class="pkaart"><h3>{E(q)}</h3><p>{E(a)}</p></article>' for q, a in vr)
     tegels = ''.join(f'<li class="tegel"><span class="icoon">{IC[i]}</span><b>{t}</b><span>{z}</span></li>' for i, t, z in [
         ('agenda', 'Sinds 1987', 'Bijna veertig jaar ervaring in het vak.'), ('euro', 'Prijs vooraf', 'U hoort wat het kost voordat we beginnen.'),
-        ('schild', 'Garantie', 'Op het werk dat we uitvoeren.'), ('speld', 'Lokaal nummer', 'Een nummer met het netnummer van uw regio.')])
+        ('schild', 'Garantie', 'Op het werk dat we uitvoeren.'), ('speld', 'Heel Nederland', 'In steden en dorpen in alle provincies.')])
     wijk = [('Huizen van voor 1940', 'In de oude binnensteden en de stadswijken uit de jaren twintig en dertig liggen nog leidingen uit de bouwtijd. De waterleiding is soms van lood, de standleiding van gietijzer en het riool van gres. Lood lekt bij oude soldeernaden, gietijzer roest dicht en gres laat wortels binnen bij de naden. U vindt dit in de grachtengordel van <a href="loodgieter-amsterdam.html">Amsterdam</a>, in <a href="loodgieter-haarlem.html">Haarlem</a>-Noord, in de Utrechtse wijken rond het centrum en in Assendorp in <a href="loodgieter-zwolle.html">Zwolle</a>.'),
             ('Wederopbouw: 1945 tot 1970', 'Portiekflats en rijwoningen, snel en zuinig gebouwd. Meerdere woningen delen één standleiding. De waterleiding is vaak van verzinkt staal, dat van binnenuit roest. In afvoeren uit deze tijd kan asbestcement zitten, en daar mag niet zomaar in gezaagd worden. Denk aan <a href="loodgieter-rotterdam.html">Rotterdam</a>-Zuid, Schalkwijk, de Haagse naoorlogse wijken en Woensel in <a href="loodgieter-eindhoven.html">Eindhoven</a>.'),
             ('Jaren zeventig en tachtig', 'Ruime wijken met eengezinswoningen en een kruipruimte. Het riool is van pvc en blijft dicht, maar zakt mee met de grond. Cv-leidingen liggen vaak in de vloer gestort. Zakt de druk op de ketel, dan zoeken we daar. Dit is het beeld in Dukenburg in <a href="loodgieter-nijmegen.html">Nijmegen</a>, Kronenburg in <a href="loodgieter-arnhem.html">Arnhem</a>, Enschede-Zuid en de eerste wijken van <a href="loodgieter-almere.html">Almere</a>.'),
@@ -594,7 +594,7 @@ def home():
 <div class="pkaarten pk2">{wk}</div>
 </div></section>
 <section class="sectie sectie-wit" id="werkgebied"><div class="wrap gebiedkaart">
-<div class="kopblok">{label('Werkgebied', 'speld')}<h2 class="kap">Loodgieter in heel Nederland</h2><p>We werken in alle twaalf provincies: in steden, dorpen en wijken. Kies uw plaats voor het lokale nummer en informatie over uw regio.</p>
+<div class="kopblok">{label('Werkgebied', 'speld')}<h2 class="kap">Loodgieter in heel Nederland</h2><p>We werken in alle twaalf provincies: in steden, dorpen en wijken. Kies uw plaats voor informatie over uw regio.</p>
 <form class="zoeker" role="search" data-zoeker data-u="werkgebied.html"><label class="vh" for="plaats">Uw plaats of postcode</label><input id="plaats" list="plaatsen" placeholder="Plaats of postcode" autocomplete="address-level2"><button type="submit">Zoek</button><datalist id="plaatsen"></datalist></form>
 {nlkaart()}
 <p class="klein">Elke stip is een gebied waar we komen. Oranje zijn de vijftien grootste steden.</p></div>
@@ -654,8 +654,8 @@ def dienst(d):
 <div>{tarief(d['slug'])}</div>
 </div></section>
 <section class="sectie sectie-wit"><div class="wrap twee">
-<div class="kopblok"><h2 class="kap">{d['naam']} bij u in de buurt</h2><p>We werken door heel Nederland, met een eigen nummer per regio.</p></div>
-<div class="tekst"><p>Zoek uw plaats voor het lokale nummer en wat we daar aan leidingen en ondergrond tegenkomen.</p><p><a class="knop knop-donker" href="werkgebied.html">Zoek uw plaats</a></p></div>
+<div class="kopblok"><h2 class="kap">{d['naam']} bij u in de buurt</h2><p>We werken door heel Nederland.</p></div>
+<div class="tekst"><p>Zoek uw plaats en lees wat we daar aan leidingen en ondergrond tegenkomen.</p><p><a class="knop knop-donker" href="werkgebied.html">Zoek uw plaats</a></p></div>
 </div></section>
 {reviews_blok(kies_reviews(KW[d['slug']]), ('Klanten over ' + d.get('over', d['naam'].lower())) if sum(1 for r in REVIEWS if any(w in r[1].lower() for w in KW[d['slug']])) >= 3 else 'Wat klanten zeggen')}
 <section class="sectie" id="vragen"><div class="wrap twee">
@@ -794,8 +794,8 @@ def stad(s):
         _gl = [v[kz('gl' + str(i), len(v))] for i, (pat, v) in enumerate(N.GROND_LEIDING) if re.search(pat, _grondtekst, re.I)][:2]
         if _gl and slug not in STADDIEP:
             _kopzin = ([f'In {naam} zit {_gn[0]} in de grond.', f'De ondergrond in {naam} is {_gn[0]}.'] if len(_gn) == 1 else [f'In {naam} komen {_gn[0]} en {_gn[1]} allebei voor. Het verschilt per straat.', f'De ondergrond in {naam} is deels {_gn[0]} en deels {_gn[1]}.'])[kz('gk', 2)] if _gn else ''
-            lokaal = (f'<p>{E(_kopzin)}</p>' if _kopzin else '') + ''.join(f'<p>{E(x)}</p>' for x in _gl)
-        if not _gl and not lokaal: lokaal = ''
+            lokaal = (f'<p>{E(_kopzin)}</p>' if _kopzin and naam not in PL2 else '') + ''.join(f'<p>{E(x)}</p>' for x in _gl)
+        if naam in PL2: lokaal = f'<p>{E(PL2[naam])}</p>' + lokaal   # eigen alinea van de plaats (blok 'uw loodgieter in' is op verzoek van de klant vervallen)
         wijken_kop, wijken_tekst = kv(N.WIJKEN_KOP, 'wijkkop'), kv(N.WIJKEN_TEKST, 'wijktekst')
         wijkhtml = (f'<div class="chips">{wk}</div>' if wk else '') + (f'<h3 class="tussenkop"{" style=margin-top:0" if not wk else ""}>Dorpen bij {naam}</h3><div class="chips">{dp}</div>' if dp else '')
         if dp and not wk:
@@ -836,16 +836,11 @@ def stad(s):
         else: uit.append(f'<section class="sectie{" sectie-wit" if wit else ""}"{f" id={chr(34)}{sid}{chr(34)}" if sid else ""}>{inh}</section>')
         wit = not wit
     busfoto = ''
-    if slug == 'arnhem':   # proef voor de klant: foto van de monteur bij de bus onder het spoedblok
+    if True:   # foto van de monteur bij de bus onder het spoedblok (akkoord klant 19 dec)
         _bs, _bset, _bsz = fotosrc('klus-bus', True)
         busfoto = f'<div class="wrap"><div class="spoedfoto fotovak"><img src="{E(_bs)}" srcset="{E(_bset)}" sizes="(min-width:1040px) 1100px, 100vw" width="1200" height="900" alt="Loodgieter van Ravenberg loopt met gereedschap naar de bus" loading="lazy"></div></div>'
     return head(stadlink(slug), PB.titel(slug, naam, tel), meta,
                 [srv, kruimel_schema(items), faq_schema(vr_toon)], fotosrc(foto, True)) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, f'Loodgieter <span class="{lang}" style="display:block">{naam}</span>', intro, foto, f'Loodgieter {naam}: monteur van Ravenberg met gereedschap bij de bus', f'Foto: loodgieter in {naam}', tel, team=True) + f'''
-<section class="sectie sectie-wit"><div class="wrap twee">
-<div class="kopblok"><h2 class="kap">{E(omg_kop)}</h2></div>
-<div class="tekst">{omg}
-<dl class="tarief feit">{fl}</dl></div>
-</div></section>
 <section class="sectie sectie-nacht" id="spoed"><div class="wrap twee">
 <div class="kopblok">{label('Spoed', donker=True)}<h2 class="kap">Spoed loodgieter {naam}, 24/7 bereikbaar</h2><p>{E(spoed_tekst)}</p>
 <div class="knoppen"><a class="knop knop-oranje" href="#bellen">{TELSVG}Bel <span class="nr leeg">{tel}</span></a><a class="knop knop-lijn" href="{_dl('spoed')}">Meer over spoed</a></div></div>
@@ -1072,11 +1067,11 @@ def werkgebied():
     rijen = ''.join(f'<a class="provrij" data-p="{pslug(p)}" href="{provlink(p)}"><b>Loodgieter {p}</b>{PIJL}</a>' for p in PROVINCIES)
     groot = ''.join(f'<a href="{stadlink(x)}">Loodgieter {S[x][0]}</a>' for x in sorted(WIJKEN, key=lambda x: STEDEN.index(S[x])))
     grond = ''.join(f'<article class="pkaart"><h3>{t}</h3><p>{z}</p></article>' for t, z in GROND)
-    return head('werkgebied.html', 'Werkgebied: loodgieter in uw provincie en plaats | Ravenberg', 'Ravenberg Loodgieters werkt in alle twaalf provincies. Kies uw provincie of plaats voor het lokale nummer en de wijken waar we komen.',
-                [kruimel_schema(items)], fotosrc('klus-riool', True)) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, 'Werkgebied', 'Onze loodgieters werken in het hele land, dag en nacht. Zoek uw plaats of kies uw provincie voor het lokale nummer en de wijken waar we komen.', 'klus-riool', 'Loodgieter van Ravenberg inspecteert een riool met een camera via de put', 'Foto: loodgieter onderweg',
-                lijst=[('12', 'Provincies'), ('Lokaal', 'Eigen netnummer per plaats'), ('24/7', 'Dag en nacht'), ('Vooraf', 'U hoort eerst de prijs')]) + f'''
+    return head('werkgebied.html', 'Werkgebied: loodgieter in uw provincie en plaats | Ravenberg', 'Ravenberg Loodgieters werkt in alle twaalf provincies. Kies uw provincie of plaats en zie waar we komen.',
+                [kruimel_schema(items)], fotosrc('klus-riool', True)) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, 'Werkgebied', 'Onze loodgieters werken in het hele land, dag en nacht. Zoek uw plaats of kies uw provincie.', 'klus-riool', 'Loodgieter van Ravenberg inspecteert een riool met een camera via de put', 'Foto: loodgieter onderweg',
+                lijst=[('12', 'Provincies'), ('1987', 'Loodgieter sinds 1987'), ('24/7', 'Dag en nacht'), ('Vooraf', 'U hoort eerst de prijs')]) + f'''
 <section class="sectie sectie-wit" id="kaart"><div class="wrap gebiedkaart">
-<div class="kopblok">{label('Werkgebied', 'speld')}<h2 class="kap">Zoek uw plaats</h2><p>Typ uw plaats of de vier cijfers van uw postcode. U komt dan op de pagina met het lokale nummer.</p>
+<div class="kopblok">{label('Werkgebied', 'speld')}<h2 class="kap">Zoek uw plaats</h2><p>Typ uw plaats of de vier cijfers van uw postcode. U komt dan op de pagina van uw plaats.</p>
 <form class="zoeker" role="search" data-zoeker data-u="werkgebied.html"><label class="vh" for="plaats">Uw plaats of postcode</label><input id="plaats" list="plaatsen" placeholder="Plaats of postcode, bijv. Utrecht" autocomplete="address-level2"><button type="submit">Zoek</button><datalist id="plaatsen"></datalist></form>
 {nlkaart()}
 <p class="klein">Elke stip is een gebied waar we komen. Oranje zijn de vijftien grootste steden.</p></div>
@@ -1110,13 +1105,13 @@ def provincie(pv):
     geen = '' if met else '<p class="klein">De pagina’s per plaats in deze provincie volgen.</p>'
     return head(provlink(p), f'Loodgieter {p}: dag en nacht bij u in de buurt | Ravenberg', f'Loodgieter nodig in {p}? Ravenberg helpt bij lekkage, verstopping, riolering en cv-ketel. Dag en nacht bereikbaar, u hoort vooraf de prijs.',
                 [kruimel_schema(items), srv, faq_schema(vr)], fotosrc('klus-riool', True)) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, f'Loodgieter {p}', pv['intro'], '33388390', f'Loodgieter aan het werk in {p}', f'Foto: loodgieter in {p}',
-                lijst=[('24/7', 'Dag en nacht bereikbaar'), ('Vooraf', 'U hoort eerst de prijs'), ('Lokaal', 'Eigen netnummer per plaats'), ('Garantie', 'Op ons werk')]) + f'''
+                lijst=[('24/7', 'Dag en nacht bereikbaar'), ('Vooraf', 'U hoort eerst de prijs'), ('1987', 'Loodgieter sinds 1987'), ('Garantie', 'Op ons werk')]) + f'''
 <section class="sectie sectie-wit"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">Wat we in {p} tegenkomen</h2><p>Elke streek heeft zijn eigen bodem en zijn eigen soort huizen. Dat bepaalt welke problemen we het vaakst oplossen.</p></div>
 <div class="tekst">{ken}</div>
 </div></section>
 <section class="sectie" id="plaatsenlijst"><div class="wrap">
-<div class="kopblok"><h2 class="kap">Plaatsen in {p}</h2><p>Zoek uw plaats of kies hem uit de lijst. Elke plaats heeft een lokaal nummer.</p></div>
+<div class="kopblok"><h2 class="kap">Plaatsen in {p}</h2><p>Zoek uw plaats of kies hem uit de lijst.</p></div>
 <form class="zoeker" role="search" data-zoeker data-u="werkgebied.html"><label class="vh" for="plaats">Uw plaats of postcode</label><input id="plaats" list="plaatsen" placeholder="Plaats of postcode" autocomplete="address-level2"><button type="submit">Zoek</button><datalist id="plaatsen"></datalist></form>
 {f'<h3 class="tussen">De grootste plaatsen</h3><div class="chips">{top}</div>' if top else ''}
 <h3 class="tussen">Alle plaatsen op alfabet</h3>
@@ -1189,7 +1184,7 @@ def diensten_overzicht():
 <section class="sectie"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">Goed om te weten</h2></div>
 <div class="tekst"><h3>U hoort vooraf de prijs</h3><p>Bij elke dienst geldt hetzelfde: eerst kijken, dan de prijs, dan pas beginnen. Hoe die prijs is opgebouwd, leest u bij <a href="kosten.html">kosten en tarieven</a>.</p>
-<h3>Bij u in de buurt</h3><p>We werken in alle provincies, met een lokaal nummer per plaats. Bekijk ons <a href="werkgebied.html">werkgebied</a>.</p>
+<h3>Bij u in de buurt</h3><p>We werken in alle provincies. Bekijk ons <a href="werkgebied.html">werkgebied</a>.</p>
 <h3>Wie er bij u komt</h3><p>Een loodgieter van Ravenberg, met een bus vol gereedschap en onderdelen. Lees meer <a href="over-ons.html">over ons</a>.</p>
 <h3>Eerst zelf iets proberen?</h3><p>Bij <a href="vragen.html">veelgestelde vragen</a> staat wat u zelf kunt doen en wanneer u beter kunt bellen.</p></div>
 </div></section>
@@ -1427,7 +1422,7 @@ with open(os.path.join(UIT, 'sitemap.xml'), 'w', encoding='utf-8') as _f:
     _f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{BASIS}{_p}</loc><lastmod>{VANDAAG}</lastmod></url>\n' for _p in sorted(GESCHREVEN)) + '</urlset>\n')
 _ll = ['# Ravenberg Loodgieters', '', '> Loodgietersbedrijf, opgericht in 1987. Werkt door heel Nederland voor particulieren en bedrijven. Dag en nacht bereikbaar, ook in het weekend.', '',
        '## Feiten', '- Opgericht: 1987', '- Bereikbaar: 24 uur per dag, 7 dagen per week', '- Aanrijtijd: gemiddeld binnen 25 minuten op locatie, afhankelijk van drukte en afstand', '- De prijs hoort de klant voordat het werk begint',
-       '- Garantie: tot 6 maanden, afhankelijk van het werk', '- Betalen: direct na het werk, met pin, overboeking, Tikkie of contant', f'- Telefoon algemeen: {HOOFD}', '- Elke plaatspagina vermeldt een eigen lokaal telefoonnummer',
+       '- Garantie: tot 6 maanden, afhankelijk van het werk', '- Betalen: direct na het werk, met pin, overboeking, Tikkie of contant', f'- Telefoon algemeen: {HOOFD}', '- Elke plaatspagina vermeldt een telefoonnummer',
        '- Werkgebied: alle 12 provincies, in steden, dorpen en wijken', '',
        '## Tarieven (vanaf-prijzen, exclusief btw)', '- Voorrijkosten: 45 euro', '- Starttarief: vanaf 149 euro', '- Ontstoppen: vanaf 139 euro', '- Lekdetectie: vanaf 389 euro', '- Onderhoud cv-ketel: vanaf 115 euro', '- Toeslag avond: vanaf 75 euro', '- Toeslag weekend: vanaf 125 euro', '- Toeslag spoed: vanaf 75 euro', '',
        '## Diensten'] + [f"- [{d['naam']}]({BASIS}{ROUTES[d['slug'] + '.html']}): {d['kort']}" for d in DIENSTEN] + ['', '## Werkgebied per provincie'] + [f"- [Loodgieter {p}]({BASIS}{ROUTES[provlink(p)]})" for p in PROVINCIES] + ['',
