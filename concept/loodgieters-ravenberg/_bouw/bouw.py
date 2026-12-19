@@ -858,7 +858,7 @@ def stad(s):
 <div><ul class="signalen">{''.join(f'<li>{E(x)}</li>' for x in spoed_lijst)}</ul><p class="spoed-slot">{E(spoed_slot)}</p></div>
 </div>{busfoto}</section>
 {chr(10).join(uit)}
-{slot(E(kv(N.SLOT_KOP, 'slotkop')), tel)}
+{slot(E(f(N.SLOT_KOP[1]) if (kv(N.SPOED_KOP, 'spoedkop').startswith('Direct') and kv(N.SLOT_KOP, 'slotkop').startswith('Direct')) else kv(N.SLOT_KOP, 'slotkop')), tel)}
 </main>
 ''' + voet()
 
