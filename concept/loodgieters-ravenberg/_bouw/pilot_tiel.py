@@ -87,11 +87,11 @@ RIOOL = [
     'Het hoofdriool onder de straat is van de gemeente Tiel. De leiding op uw eigen terrein, tot aan de erfgrens, is van de eigenaar van het huis. Wie de verstopping moet oplossen, hangt dus af van waar hij zit.',
 ]
 RIOOL_STAPPEN = [
-    ('Huurt u de woning?', 'Bel dan eerst uw verhuurder of de woningcorporatie. Die is verantwoordelijk voor de riolering van het huis en bepaalt wie er komt.'),
-    ('Hebben de buren ook last?', 'Loopt het water bij meerdere huizen niet weg, dan zit de verstopping waarschijnlijk in het riool van de gemeente.'),
-    ('Kijk in het ontstoppingsstuk', 'Volgens de gemeente is dat een putje op de grens van uw perceel, op ongeveer 70 centimeter diepte. Daar is te zien of de verstopping op uw eigen terrein zit of in de grond van de gemeente.'),
-    ('Verstopping in gemeentegrond', 'Meld het bij de bel- en herstellijn van de gemeente Tiel: 0344 63 71 11 of belherstel@tiel.nl.'),
-    ('Verstopping op eigen terrein', 'Dan schakelt u zelf een loodgieter in. Bel ons, dan maken we de leiding vrij en zoeken we de oorzaak.'),
+    ('Huurt u de woning?', 'Neem dan contact op met uw verhuurder. Die handelt de melding verder af.'),
+    ('Kijk in het ontstoppingsputje', 'Het putje ligt meestal op de erfgrens van uw perceel, op ongeveer 70 centimeter diepte.'),
+    ('Is het putje leeg?', 'Dan zit de verstopping waarschijnlijk op uw eigen terrein. U kunt hem zelf proberen te verhelpen of een loodgieter inschakelen. Bel ons, dan maken we de leiding vrij en zoeken we de oorzaak.'),
+    ('Staat het putje vol?', 'Dan zit de verstopping waarschijnlijk in het riool van de gemeente. Meld het direct bij de gemeente Tiel: online of via 0344 63 71 11.'),
+    ('Kunt u het putje niet vinden?', 'Neem contact op met de gemeente. Mogelijk heeft die een tekening waarop staat waar het putje ligt.'),
 ]
 RIOOL_SLOT = 'De precieze stappen staan op de website van de gemeente: <a href="https://www.tiel.nl/verstopt-riool" rel="noopener">Verstopt riool, gemeente Tiel</a>. Weet u niet waar de verstopping zit? Bel ons, dan kijken we mee voordat u kosten maakt.'
 
