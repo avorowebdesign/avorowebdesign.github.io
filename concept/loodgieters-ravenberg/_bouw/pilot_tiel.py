@@ -60,7 +60,7 @@ LOKAAL = [
 ]
 LOKAAL_SLOT = 'Lopen meerdere afvoeren steeds langzamer leeg, of komt dezelfde verstopping terug? Dan laat een inspectie van het riool zien of de buis verzakt, gescheurd of dichtgegroeid is. Daarna weet u of ontstoppen genoeg is of dat een stuk leiding vervangen moet worden.'
 
-WIJKEN_TEKST = 'We komen in alle wijken van Tiel en in de dorpen van de gemeente.'
+WIJKEN_TEKST = 'Ravenberg Loodgieters is actief in alle wijken van Tiel. U kunt bij ons terecht voor het verhelpen van lekkages, het ontstoppen van afvoeren, cv-ketelreparaties en het aanleggen van nieuw leidingwerk.'
 WIJKEN = [('Binnenstad', 'Oudere panden, vaak met winkels beneden en woningen erboven. Leidingen lopen hier door meerdere verdiepingen.'),
           ('Tiel-West', 'Rijtjeshuizen en flats uit de jaren zestig en zeventig, met leidingen en afvoeren van die leeftijd.'),
           ('Passewaaij', 'Woningen vanaf 1995 op opgehoogde grond. Het huis blijft staan, de tuin en de afvoer zakken.'),

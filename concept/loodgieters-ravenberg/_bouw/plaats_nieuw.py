@@ -35,7 +35,7 @@ SPOED_TEKST = [
     'Sommige problemen kunnen niet tot morgen blijven liggen. Voor die gevallen is ons nummer in {n} ook buiten werktijd bereikbaar, zeven dagen per week.',
 ]
 SPOED_LIJST = ['Een gesprongen of lekkende waterleiding', 'Water dat door het plafond of langs de muur komt', 'Een toilet dat overloopt',
-               'Rioolwater dat omhoog komt in de douche of de gootsteen', 'Een daklekkage tijdens regen', 'Een cv-ketel die uitvalt terwijl het vriest',
+               'Rioolwater dat omhoogkomt in de douche of de gootsteen', 'Een daklekkage tijdens regen', 'Een cv-ketel die uitvalt terwijl het vriest',
                'Een kraan die niet meer dicht wil', 'Een afvoer waar het water uit terugkomt', 'Een lek bij de meterkast']
 SPOED_SLOT = [
     'Geef aan de telefoon uw postcode door en vertel wat er aan de hand is. U hoort dan wanneer we er kunnen zijn, welke toeslag er buiten werktijd geldt en wat u in de tussentijd zelf kunt doen. Bij een lek is dat de hoofdkraan dichtdraaien.',
@@ -60,7 +60,7 @@ DIENSTEN = [
     (['Riool ontstoppen', 'Riool ontstoppen in {n}', 'Verstopt riool', 'Problemen met het riool'],
      [('Riool ontstoppen', 'riolering')],
      ['Borrelt het toilet als de wasmachine leegloopt, of lopen meerdere afvoeren tegelijk slecht door? Dan zit de verstopping meestal in het riool onder of rond het huis. We maken de leiding vrij en kijken waardoor hij dichtzat. Komt dezelfde verstopping telkens terug, dan is de buis vaak verzakt of gescheurd.',
-      'Als het water op de begane grond omhoog komt terwijl u boven doortrekt, zit het riool dicht. De oorzaak is meestal vet, doekjes of wortels die in de buis zijn gegroeid. We ontstoppen het riool en gaan na of de leiding zelf nog in orde is. Is hij verzakt, dan hoort u wat de opties zijn.',
+      'Als het water op de begane grond omhoogkomt terwijl u boven doortrekt, zit het riool dicht. De oorzaak is meestal vet, doekjes of wortels die in de buis zijn gegroeid. We ontstoppen het riool en gaan na of de leiding zelf nog in orde is. Is hij verzakt, dan hoort u wat de opties zijn.',
       'Een rioollucht in huis, afvoeren die borrelen en water dat traag wegloopt: samen wijzen ze op een verstopping in het riool. We maken de leiding schoon tot aan de erfgrens. Blijkt de buis gebroken of verzakt, dan bespreken we of een stuk vervangen moet worden.',
       'Loopt het water in huis nergens meer goed weg, dan ligt het zelden aan één afvoer. Het probleem zit dan verderop, in de leiding naar de straat. We halen de verstopping weg en zoeken uit hoe hij is ontstaan, zodat u er niet over een paar maanden opnieuw mee zit.']),
     (['Afvoer en wc ontstoppen', 'Verstopte wc of afvoer', 'Wc of afvoer verstopt in {n}', 'Toilet en afvoer ontstoppen'],
@@ -90,7 +90,7 @@ DIENSTEN = [
     (['Sanitair en waterleidingen', 'Sanitair plaatsen en leidingen aanleggen', 'Kranen, toiletten en leidingwerk', 'Sanitair in {n}'],
      [('Sanitair', 'kranen-sanitair')],
      ['Een nieuwe kraan, een hangend toilet, een wastafel of een douche: we sluiten het aan en controleren alle koppelingen op lekken. Bij een verbouwing van de badkamer of de keuken leggen we de waterleidingen en afvoeren opnieuw aan of verleggen we ze. In oudere huizen vervangen we dan ook leidingen die aan het einde van hun tijd zijn, zodat ze niet in de nieuwe muur gaan lekken.',
-      'Een kraan die blijft druppelen, een stortbak die doorloopt of een toilet dat los zit: het zijn kleine klussen die veel water kosten als u ze laat zitten. We repareren of vervangen ze. Voor een nieuwe badkamer of keuken leggen we de leidingen aan en sluiten we het sanitair aan.',
+      'Een kraan die blijft druppelen, een stortbak die doorloopt of een toilet dat loszit: het zijn kleine klussen die veel water kosten als u ze laat zitten. We repareren of vervangen ze. Voor een nieuwe badkamer of keuken leggen we de leidingen aan en sluiten we het sanitair aan.',
       'Wilt u een toilet vervangen, een extra wastafel of een buitenkraan? We plaatsen het en zorgen dat aanvoer en afvoer kloppen. Bij een verbouwing denken we mee over waar de leidingen het best kunnen lopen. Verouderde leidingen vervangen we op uw verzoek door nieuwe.',
       'Nieuw sanitair is pas goed als het goed is aangesloten. We monteren kranen, toiletten, wastafels en douches en testen elke koppeling. Moeten er leidingen worden verlegd of bijgelegd, dan doen we dat erbij. U hoort vooraf wat het werk inhoudt en wat het kost.']),
 ]
