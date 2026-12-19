@@ -93,7 +93,8 @@ _schrap()
 _TRIV = re.compile(r"\bA\d{1,2}\b|snelweg|Betuweroute|hogesnelheidslijn|\bHSL\b|museum|corso|festival|toerist|bezoekers|hunebed|Van Gogh|bombardement|vuurtoren|walvisvaarders|Hanzestad|Hanzetijd|beroemd|bekend om|bekend van|is (in de \w+ eeuw )?ontstaan|eeuw ontstaan|eeuw begonnen|gesticht|Oogstfeest|carnaval|kermis|Spinoza|begraafplaats|pretpark|wielerronde|windmolens|bekendste|langste en oudste|bakermat|Market Garden|Abel Tasman|basiliek|\bborg\b|Stelling van|kazerne|oefenterrein|bekend is van|kampeerterrein|jachthaven|Muiderslot|veiling|gasopslag|Kleefs|met de punter|kerktoren")
 _NUT = re.compile(r"leiding|riool|afvoer|\bput|grondwater|klei\b|kleigrond|zand|\bveen|löss|verzak|fundering|palen|kelder|kruipruimte|woningen|huizen|flats|panden|bouw|dak|water|vorst|sanitair|ketel|wijk", re.I)
 _WEG = re.compile(r",? (en )?(vlak |direct )?(aan|bij|langs|onder) (de afslag van |het knooppunt van |de brug van )?de A\d{1,2}((,| en) de A\d{1,2})*(?=[,.]| en | met )")
-_VERB = [('lang en dun, langs', 'lang en smal, langs'), ('In 1953 stond het onder water. ', ''), ('De huizen zijn oud of van de herbouw.', 'De huizen zijn oud of na 1953 herbouwd.'),
+_VERB = [('Achter het lint is na 1960 gebouwd. ', ''), ('De stad is na de oorlog grotendeels herbouwd; De Schooten en Julianadorp zijn van later.', 'De stad is na de oorlog grotendeels herbouwd.'), ('Wijk ligt aan de Lek, op een oeverwal.', 'Wijk ligt aan de Lek.'),
+         ('lang en dun, langs', 'lang en smal, langs'), ('In 1953 stond het onder water. ', ''), ('De huizen zijn oud of van de herbouw.', 'De huizen zijn oud of na 1953 herbouwd.'),
          ('In die wijken liggen de leidingen van één generatie.', 'In die wijken zijn de leidingen even oud en verslijten ze tegelijk.'), ('De bodem is afgegraven.', 'Het veen is hier afgegraven.'), ('De afstand tot de stad is groot. ', ''),
          ('Het water is hard.', 'Het water is hard, wat kalkaanslag geeft in kranen en ketels.'), ('Daar zien we vooral vragen over', 'Daar krijgen we vooral vragen over'), ('in de Peelrand', 'aan de rand van de Peel'),
          ('In de zomer verdubbelt het aantal mensen door de vakantieparken.', 'Er staan veel recreatiewoningen.'), ('Voor het riool onder de straat en het drinkwater is in Amsterdam Waternet de partij.', 'Het riool onder de straat en het drinkwater zijn in Amsterdam van Waternet.'),
@@ -970,40 +971,73 @@ def wijk(slug, w):
     dn = ''.join(f'<a href="{dslink(d["slug"], slug) if slug in WIJKEN and d["slug"] in DS else d["slug"] + ".html"}">{d["naam"]}</a>' for d in DIENSTEN) + '<a href="kosten.html">Kosten en tarieven</a>'
     andere = ''.join(f'<a href="{wijklink(slug, x[0])}">{x[0]}</a>' for x in WIJKEN[slug] if x[0] != wn) + f'<a href="{stadlink(slug)}">Heel {stadn}</a>'
     bl = ''.join(f'<li><a href="{bloglink(s)}">{E(BL[s]["titel"])}</a></li>' for s in blogs)
-    vr = [(f'Komen jullie in heel {wt}?', f'Ja, in alle buurten van {wt}, waaronder {opsom(buurten[:4])}.' if len(buurten) > 1 else f'Ja, in heel {wt}.'),
+    vr = [(f'Werkt Ravenberg in heel {wt}?', f'Ja, in alle buurten van {wt}, waaronder {opsom(buurten[:4])}.' if len(buurten) > 1 else f'Ja, in heel {wt}.'),
           (f'Bij wie meld ik een verstopt riool in {wt}?', f'Zit de verstopping in uw eigen afvoer, dan belt u ons. Ligt het probleem onder de straat, dan meldt u dat bij de gemeente {gem}. In een portiek of appartement gaat het vaak via de VvE of de verhuurder.')]
     if soort in ('oud', 'vooroorlogs'): vr.append(('Ligt er in mijn huis nog lood?', f'In huizen van voor 1960 kan dat, en in {wt} staan er veel. Kijk in de meterkast: lood is dofgrijs, zacht en loopt in flauwe bochten. Twijfelt u, dan komen we kijken.'))
-    feiten = [('Telefoon', f'<span class="leeg">{tel}</span>'), ('Stad', f'<a href="{stadlink(slug)}">{stadn}</a>'), ('Gemeente', E(gem)), ('Bouwperiode', kopje)]
-    if wb: feiten.append(('Drinkwater', wb))
-    fl = ''.join(f'<div><dt>{k}</dt><dd>{v}</dd></div>' for k, v in feiten)
     srv = {"@type": "Service", "@id": BASIS + key + '#dienst', "name": f"Loodgieter {vol}", "serviceType": "Loodgieter", "provider": {"@id": BASIS + "#bedrijf"},
            "areaServed": {"@type": "Place", "name": vol, "containedInPlace": {"@type": "City", "name": stadn}}, "availableChannel": kanaal(tel), "url": BASIS + key}
     foto = 'klus-bus'
+    # zelfde opbouw en koppen als de plaatspagina's (advies klant 19 dec), in de compacte vorm
+    import plaats_nieuw as N
+    gemn = {"'s-Gravenhage": 'Den Haag', "'s-Hertogenbosch": 'Den Bosch'}.get(gem, re.sub(r' \(.*\)$', '', gem))
+    def kz(zout, n): return zlib.crc32((key + '|' + zout).encode()) % n
+    def f(t): return t.replace('{n}', wt).replace('{g}', gemn).replace('{t}', tel).replace('{net}', p['net'])
+    def kv(lijst, zout): return f(lijst[kz(zout, len(lijst))])
+    _dl = lambda ds: dslink(ds, slug) if slug in WIJKEN and ds in DS else ds + '.html'
+    omg = ''.join(f'<p>{E(f(x))}</p>' for x in N.OMGEVING_TEKST[kz('omgtekst', len(N.OMGEVING_TEKST))])
+    _b = kz('spoedlijst', len(N.SPOED_LIJST)); spoed_lijst = [N.SPOED_LIJST[(_b + i) % len(N.SPOED_LIJST)] for i in range(4)]
+    diensten = [(f(k[kz('dk' + str(i), len(k))]), f(t[kz('dt' + str(i), len(t))]), l) for i, (k, l, t) in enumerate(N.DIENSTEN_KORT)]
+    dblok = ''.join(f'<article class="pkaart"><h3>{E(h)}</h3><p>{E(t)}</p><p class="pk-links">' + ''.join(f'<a href="{_dl(ds)}">{E(lt)}{PIJL}</a>' for lt, ds in ls) + '</p></article>' for h, t, ls in diensten)
+    eur = lambda b: ('€ ' + f'{b:.2f}'.replace('.', ',')).replace(',00', '')
+    kosten = ''.join(f'<tr><th scope="row">{E(o)}</th><td>{v + " " if v else ""}{eur(b)}</td></tr>' for o, b, v in N.KOSTEN)
+    stappen_l, riool_slot = rioolblok(gem, gemn, kz)
+    stappen = ''.join(f'<li><b>{E(h)}</b><span>{E(t)}</span></li>' for h, t in stappen_l)
+    _bs, _bset, _bsz = fotosrc('klus-bus', True)
+    busfoto = f'<div class="wrap"><div class="spoedfoto fotovak"><img src="{E(_bs)}" srcset="{E(_bset)}" sizes="(min-width:1040px) 1100px, 100vw" width="1200" height="900" alt="Loodgieter van Ravenberg loopt met gereedschap naar de bus" loading="lazy"></div></div>'
+    _spoedkop = kv(N.SPOED_KOP, 'spoedkop'); _slotkop = kv(N.SLOT_KOP, 'slotkop')
+    if _spoedkop.startswith(('Direct', 'Loodgieter met spoed')) and _slotkop.startswith('Direct'): _slotkop = f(N.SLOT_KOP[1])
     return head(key, PB.titel(key, vol, tel), (lambda m: m + f' Bel {tel}.' if len(m) + len(tel) + 6 <= 160 else m)(f'Loodgieter nodig in {vol}? Ravenberg helpt bij lekkage, verstopping en cv-storingen. Dag en nacht, prijs vooraf.'),
                 [srv, kruimel_schema(items), faq_schema(vr)], TEAMLCP) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, f'Loodgieter <span class="{lang}" style="display:block">{vol}</span>', zin, foto, f'Loodgieter {vol}: monteur van Ravenberg met gereedschap bij de bus', f'Foto: loodgieter in {wn}', tel, team=True) + f'''
 <section class="sectie sectie-wit"><div class="wrap twee">
-<div class="kopblok"><h2 class="kap">Wat we in {wt} tegenkomen</h2><p>{kopje}. De bouwperiode bepaalt welke leidingen er liggen en wat er het vaakst stukgaat.</p></div>
-<div class="tekst"><p>{E(W2[slug][wn])}</p>{pt}
-<dl class="tarief feit">{fl}</dl>{''.join(f'<h3>{E(h)}</h3><p>{E(x)}</p>' for h, x in W3.get(slug, {}).get(wn, []))}</div>
+<div class="kopblok"><h2 class="kap">{E(kv(N.OMGEVING_KOP, 'omgkop'))}</h2></div>
+<div class="tekst">{omg}</div>
 </div></section>
-<section class="sectie"><div class="wrap twee">
-<div class="kopblok"><h2 class="kap">Buurten in {wt}</h2><p>We komen in alle buurten, dag en nacht.</p></div>
-<div class="chips">{bu}</div>
+<section class="sectie sectie-nacht" id="spoed"><div class="wrap twee">
+<div class="kopblok">{label('Spoed', donker=True)}<h2 class="kap">{E(_spoedkop)}</h2><p>{E(kv(N.SPOED_TEKST, 'spoed'))}</p>
+<div class="knoppen"><a class="knop knop-oranje" href="#bellen">{TELSVG}Bel <span class="nr leeg">{tel}</span></a><a class="knop knop-lijn" href="{_dl('spoed')}">Meer over spoed</a></div></div>
+<div><ul class="signalen">{''.join(f'<li>{E(x)}</li>' for x in spoed_lijst)}</ul><p class="spoed-slot">{E(kv(N.SPOED_SLOT, 'spoedslot'))}</p></div>
+</div>{busfoto}</section>
+<section class="sectie" id="diensten"><div class="wrap">
+<div class="kopblok">{label("Diensten")}<h2 class="kap">{E(kv(N.DIENSTEN_KOP, 'dienstkop'))}</h2><p>Per dienst leest u wat er aan de hand kan zijn en wat we eraan doen.</p></div>
+<div class="pkaarten pk-2">{dblok}</div>
 </div></section>
 <section class="sectie sectie-wit"><div class="wrap twee">
-<div class="kopblok"><h2 class="kap">Diensten in {wt}</h2></div>
-<div class="chips">{dn}</div>
+<div class="kopblok"><h2 class="kap">{E(kv(N.LOKAAL_KOP, 'lokkop'))}</h2><p>{kopje}. De bouwperiode bepaalt welke leidingen er liggen en wat er het vaakst stukgaat.</p></div>
+<div class="tekst"><p>{E(W2[slug][wn])}</p>{pt}{''.join(f'<h3>{E(h)}</h3><p>{E(x)}</p>' for h, x in W3.get(slug, {}).get(wn, []))}</div>
 </div></section>
+<section class="sectie"><div class="wrap twee">
+<div class="kopblok"><h2 class="kap">Buurten in {wt}</h2><p>We komen in alle buurten van {wt}.</p></div>
+<div class="chips">{bu}</div>
+</div></section>
+<section class="sectie sectie-wit" id="kosten"><div class="wrap twee">
+<div class="kopblok"><h2 class="kap">{E(kv(N.KOSTEN_KOP, 'kostkop'))}</h2><p>{E(kv(N.KOSTEN_INTRO, 'kostintro'))}</p></div>
+<div><div class="prijsvak"><table class="prijs"><thead><tr><th scope="col">Onderdeel</th><th scope="col">Prijs excl. btw</th></tr></thead><tbody>{kosten}</tbody></table></div>
+<p>{E(kv(N.KOSTEN_SLOT, 'kostslot'))}</p><p class="klein">Alle tarieven staan op de <a href="kosten.html">tarievenpagina</a>.</p></div>
+</div></section>
+<section class="sectie" id="riool"><div class="wrap twee">
+<div class="kopblok"><h2 class="kap">{E(kv(N.RIOOL_KOP, 'rioolkop'))}</h2><p>{E(kv(N.RIOOL_INTRO, 'rioolintro'))}</p></div>
+<div><ol class="rioolstappen">{stappen}</ol><p>{riool_slot}</p></div>
+</div></section>
+{reviews_blok(kies_reviews([], 3, zlib.crc32(key.encode()) % 40), kv(N.REVIEWS_KOP, 'revkop'), wit=True)}
 <section class="sectie"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">Andere delen van {stadn}</h2></div>
 <div class="chips">{andere}</div>
 </div></section>
-<section class="sectie sectie-wit"><div class="wrap twee"><div class="kopblok"><h2 class="kap">Zelf eerst kijken?</h2><p>Uitleg die past bij woningen uit deze periode. Meer in het <a href="blog.html">blog</a>.</p></div><ul class="vraaglijst leeslijst">{bl}</ul></div></section>
-<section class="sectie" id="vragen"><div class="wrap twee">
-<div class="kopblok"><h2 class="kap">Vragen uit {wt}</h2></div>
+<section class="sectie sectie-wit" id="vragen"><div class="wrap twee">
+<div class="kopblok"><h2 class="kap">{E(kv(N.VRAGEN_KOP, 'vraagkop'))}</h2></div>
 {vragen_html(vr)}
 </div></section>
-{slot(f'Loodgieter nodig in {wt}?', tel)}
+{slot(E(_slotkop), tel)}
 </main>
 ''' + voet()
 
