@@ -1,0 +1,2603 @@
+{
+"GEM|Aalten|0": [
+0
+],
+"GEM|Achtkarspelen|0": [
+1
+],
+"GEM|Albrandswaard|0": [
+1
+],
+"GEM|Baarn|0": [
+1
+],
+"GEM|Beek|0": [
+2
+],
+"GEM|Bergen (L.)|1": [
+1,
+3
+],
+"GEM|Berkelland|1": [
+2
+],
+"GEM|Bernheze|1": [
+2
+],
+"GEM|Bladel|0": [
+2
+],
+"GEM|Bladel|1": [
+0
+],
+"GEM|Borne|0": [
+0,
+1
+],
+"GEM|Boxtel|1": [
+1,
+2
+],
+"GEM|De Ronde Venen|1": [
+0
+],
+"GEM|Deurne|1": [
+2
+],
+"GEM|Deventer|0": [
+1
+],
+"GEM|Doetinchem|0": [
+1,
+2
+],
+"GEM|Druten|0": [
+2
+],
+"GEM|Eemsdelta|1": [
+2
+],
+"GEM|Emmen|1": [
+0
+],
+"GEM|Gennep|1": [
+1,
+2
+],
+"GEM|Goeree-Overflakkee|0": [
+1,
+2
+],
+"GEM|Groningen|0": [
+1
+],
+"GEM|Gulpen-Wittem|0": [
+3
+],
+"GEM|Haarlemmermeer|0": [
+3
+],
+"GEM|Harlingen|0": [
+1
+],
+"GEM|Heeze-Leende|1": [
+1
+],
+"GEM|Hilvarenbeek|1": [
+2
+],
+"GEM|Hoeksche Waard|0": [
+2
+],
+"GEM|Hof van Twente|1": [
+0
+],
+"GEM|Horst aan de Maas|0": [
+1,
+2
+],
+"GEM|Kaag en Braassem|1": [
+1
+],
+"GEM|Kerkrade|0": [
+0,
+1
+],
+"GEM|Laarbeek|1": [
+0
+],
+"GEM|Land van Cuijk|0": [
+1
+],
+"GEM|Land van Cuijk|1": [
+3
+],
+"GEM|Leeuwarden|0": [
+1
+],
+"GEM|Leidschendam-Voorburg|0": [
+1
+],
+"GEM|Leidschendam-Voorburg|1": [
+0
+],
+"GEM|Maasdriel|0": [
+2
+],
+"GEM|Maasgouw|1": [
+2,
+3
+],
+"GEM|Maassluis|0": [
+2
+],
+"GEM|Midden-Drenthe|1": [
+1
+],
+"GEM|Moerdijk|1": [
+0,
+1
+],
+"GEM|Montferland|1": [
+2
+],
+"GEM|Montfoort|0": [
+0
+],
+"GEM|Mook en Middelaar|0": [
+1
+],
+"GEM|Neder-Betuwe|1": [
+0,
+1
+],
+"GEM|Noord-Beveland|0": [
+1,
+2
+],
+"GEM|Noordenveld|1": [
+0
+],
+"GEM|Oirschot|1": [
+0,
+1
+],
+"GEM|Oldambt|1": [
+3
+],
+"GEM|Oldebroek|1": [
+0
+],
+"GEM|Oss|0": [
+1
+],
+"GEM|Oude IJsselstreek|0": [
+0,
+1
+],
+"GEM|Overbetuwe|1": [
+0
+],
+"GEM|Pekela|0": [
+1
+],
+"GEM|Reimerswaal|0": [
+1
+],
+"GEM|Renkum|1": [
+0,
+1
+],
+"GEM|Renswoude|0": [
+0,
+1
+],
+"GEM|Roerdalen|1": [
+1,
+3
+],
+"GEM|Roosendaal|1": [
+1
+],
+"GEM|Rozendaal|0": [
+1
+],
+"GEM|Schagen|0": [
+1
+],
+"GEM|Schouwen-Duiveland|-1": [
+0
+],
+"GEM|Schouwen-Duiveland|0": [
+0,
+1
+],
+"GEM|Sittard-Geleen|1": [
+3
+],
+"GEM|Sluis|0": [
+0
+],
+"GEM|Soest|0": [
+1
+],
+"GEM|Someren|0": [
+1
+],
+"GEM|Son en Breugel|0": [
+2
+],
+"GEM|Steenbergen|1": [
+0,
+1
+],
+"GEM|Steenwijkerland|1": [
+2
+],
+"GEM|Stein|0": [
+2
+],
+"GEM|Terneuzen|1": [
+2,
+3
+],
+"GEM|Texel|1": [
+1
+],
+"GEM|Tholen|0": [
+0,
+1,
+2
+],
+"GEM|Tubbergen|1": [
+2
+],
+"GEM|Utrecht|0": [
+2
+],
+"GEM|Utrecht|1": [
+1
+],
+"GEM|Veere|0": [
+1,
+2
+],
+"GEM|Venlo|0": [
+1,
+2
+],
+"GEM|Venlo|1": [
+1
+],
+"GEM|Venray|1": [
+2
+],
+"GEM|Vlieland|0": [
+1
+],
+"GEM|Vlissingen|0": [
+0,
+1
+],
+"GEM|Vlissingen|1": [
+1
+],
+"GEM|Voerendaal|1": [
+3
+],
+"GEM|Waterland|0": [
+1
+],
+"GEM|West Betuwe|1": [
+2
+],
+"GEM|West Maas en Waal|0": [
+2
+],
+"GEM|Westerveld|1": [
+0
+],
+"GEM|Westerwolde|0": [
+1
+],
+"GEM|Westerwolde|1": [
+0
+],
+"GEM|Wijchen|1": [
+2
+],
+"GEM|Wijk bij Duurstede|1": [
+1
+],
+"GEM|Woensdrecht|1": [
+2
+],
+"GEM|Zwartewaterland|0": [
+2
+],
+"PL2|'s-Gravenmoer|0": [
+1
+],
+"PL2|'s-Heer-Arendskerke|0": [
+0,
+1,
+2
+],
+"PL2|'t Goy|0": [
+1
+],
+"PL2|Aagtekerke|0": [
+1,
+2
+],
+"PL2|Aardenburg|0": [
+0,
+1,
+2
+],
+"PL2|Aarle-Rixtel|0": [
+1
+],
+"PL2|Abbenbroek|0": [
+1,
+2
+],
+"PL2|Achterveld|0": [
+1
+],
+"PL2|Aduard|0": [
+0,
+1
+],
+"PL2|Akkrum|0": [
+1
+],
+"PL2|Albergen|0": [
+1
+],
+"PL2|Almen|0": [
+1
+],
+"PL2|America|0": [
+1
+],
+"PL2|Amstenrade|0": [
+0
+],
+"PL2|Anloo|0": [
+0
+],
+"PL2|Anna Paulowna|0": [
+1
+],
+"PL2|Annen|0": [
+0
+],
+"PL2|Arcen|0": [
+1,
+2
+],
+"PL2|Arkel|0": [
+1
+],
+"PL2|Asten|0": [
+2
+],
+"PL2|Augustinusga|0": [
+1
+],
+"PL2|Axel|0": [
+0,
+1
+],
+"PL2|Baak|0": [
+0,
+1
+],
+"PL2|Bad Nieuweschans|0": [
+2
+],
+"PL2|Baexem|0": [
+0
+],
+"PL2|Baflo|0": [
+1
+],
+"PL2|Bakel|0": [
+0
+],
+"PL2|Bakhuizen|0": [
+2
+],
+"PL2|Bakkeveen|0": [
+1
+],
+"PL2|Balkbrug|0": [
+2
+],
+"PL2|Barger-Compascuum|0": [
+0,
+1
+],
+"PL2|Bedum|0": [
+2
+],
+"PL2|Beesel|0": [
+1
+],
+"PL2|Beilen|0": [
+2
+],
+"PL2|Bergen aan Zee|0": [
+1,
+2
+],
+"PL2|Beringe|0": [
+1
+],
+"PL2|Best|0": [
+1
+],
+"PL2|Beugen|0": [
+1
+],
+"PL2|Bierum|0": [
+3
+],
+"PL2|Biezenmortel|0": [
+1
+],
+"PL2|Blauwhuis|0": [
+0
+],
+"PL2|Bleskensgraaf|0": [
+1
+],
+"PL2|Blitterswijck|0": [
+1
+],
+"PL2|Blokker|0": [
+1
+],
+"PL2|Blokzijl|0": [
+1
+],
+"PL2|Borger|0": [
+0,
+2
+],
+"PL2|Born|0": [
+0,
+3
+],
+"PL2|Borssele|0": [
+0,
+1
+],
+"PL2|Bosschenhoofd|0": [
+0
+],
+"PL2|Bourtange|0": [
+0
+],
+"PL2|Bovenkarspel|0": [
+0,
+1
+],
+"PL2|Boxmeer|0": [
+2
+],
+"PL2|Bredevoort|0": [
+0
+],
+"PL2|Breskens|0": [
+1
+],
+"PL2|Breugel|0": [
+1
+],
+"PL2|Britsum|0": [
+1,
+2
+],
+"PL2|Broekhuizenvorst|0": [
+1
+],
+"PL2|Broekhuizen|0": [
+1
+],
+"PL2|Brouwershaven|0": [
+1
+],
+"PL2|Bruinisse|0": [
+2
+],
+"PL2|Budel|0": [
+3
+],
+"PL2|Buitenpost|0": [
+0,
+1
+],
+"PL2|Bunde|0": [
+2
+],
+"PL2|Burgh-Haamstede|0": [
+1
+],
+"PL2|Buurmalsen|0": [
+2
+],
+"PL2|Colijnsplaat|0": [
+2
+],
+"PL2|Dalen|0": [
+0,
+1,
+2
+],
+"PL2|De Knipe|0": [
+1
+],
+"PL2|De Lutte|0": [
+1
+],
+"PL2|De Westereen|0": [
+0,
+1
+],
+"PL2|Deinum|0": [
+0
+],
+"PL2|Delden|0": [
+2
+],
+"PL2|Den Bommel|0": [
+2
+],
+"PL2|Den Dolder|0": [
+1
+],
+"PL2|Den Oever|0": [
+1
+],
+"PL2|Denekamp|0": [
+1
+],
+"PL2|Diessen|0": [
+1
+],
+"PL2|Diever|0": [
+0,
+2
+],
+"PL2|Dinteloord|0": [
+2
+],
+"PL2|Dinxperlo|0": [
+0
+],
+"PL2|Dirksland|0": [
+2
+],
+"PL2|Doezum|0": [
+1
+],
+"PL2|Doornenburg|0": [
+1,
+3
+],
+"PL2|Dreischor|0": [
+1
+],
+"PL2|Dronryp|0": [
+1,
+2
+],
+"PL2|Druten|0": [
+3
+],
+"PL2|Dussen|0": [
+1
+],
+"PL2|Dwingeloo|0": [
+0,
+1,
+2
+],
+"PL2|Easterein|0": [
+0
+],
+"PL2|Echtenerbrug|0": [
+1
+],
+"PL2|Eefde|0": [
+1
+],
+"PL2|Eenrum|0": [
+0,
+2
+],
+"PL2|Egmond-Binnen|0": [
+0
+],
+"PL2|Eijsden|0": [
+1
+],
+"PL2|Ellewoutsdijk|0": [
+1,
+2
+],
+"PL2|Elsendorp|0": [
+1
+],
+"PL2|Elsloo|0": [
+1
+],
+"PL2|Empe|0": [
+0
+],
+"PL2|Enter|0": [
+1
+],
+"PL2|Epen|0": [
+1
+],
+"PL2|Ezinge|0": [
+1
+],
+"PL2|Feanwâlden|0": [
+0
+],
+"PL2|Ferwert|0": [
+1
+],
+"PL2|Fijnaart|0": [
+1
+],
+"PL2|Fleringen|0": [
+1
+],
+"PL2|Frederiksoord|0": [
+2
+],
+"PL2|Gameren|0": [
+3
+],
+"PL2|Garmerwolde|0": [
+0
+],
+"PL2|Gasselte|0": [
+1
+],
+"PL2|Geertruidenberg|0": [
+0
+],
+"PL2|Geesteren|0": [
+1
+],
+"PL2|Geldermalsen|0": [
+0
+],
+"PL2|Geleen|0": [
+0
+],
+"PL2|Genderen|0": [
+2
+],
+"PL2|Gendringen|0": [
+2
+],
+"PL2|Genemuiden|0": [
+1,
+2
+],
+"PL2|Gennep|0": [
+1
+],
+"PL2|Gerkesklooster|0": [
+1,
+2
+],
+"PL2|Geulle|0": [
+2
+],
+"PL2|Geysteren|0": [
+2
+],
+"PL2|Glane|0": [
+1
+],
+"PL2|Gorredijk|0": [
+1
+],
+"PL2|Goudswaard|0": [
+2
+],
+"PL2|Grathem|0": [
+1
+],
+"PL2|Grijpskerk|0": [
+0,
+1
+],
+"PL2|Gronsveld|0": [
+1
+],
+"PL2|Grootschermer|0": [
+1
+],
+"PL2|Grou|0": [
+1
+],
+"PL2|Gulpen|0": [
+2
+],
+"PL2|Haaren|0": [
+0
+],
+"PL2|Haarzuilens|0": [
+1
+],
+"PL2|Haastrecht|0": [
+1
+],
+"PL2|Haelen|0": [
+1
+],
+"PL2|Halfweg|0": [
+0,
+1
+],
+"PL2|Hallum|0": [
+1
+],
+"PL2|Hall|0": [
+0
+],
+"PL2|Hapert|0": [
+0
+],
+"PL2|Harich|0": [
+1
+],
+"PL2|Harkema|0": [
+0,
+1
+],
+"PL2|Harreveld|0": [
+0
+],
+"PL2|Hedel|0": [
+1,
+2
+],
+"PL2|Heenvliet|0": [
+2
+],
+"PL2|Heerlen|0": [
+0
+],
+"PL2|Hegebeintum|0": [
+2
+],
+"PL2|Hei- en Boeicop|0": [
+2
+],
+"PL2|Heijen|0": [
+1
+],
+"PL2|Heiligerlee|0": [
+0,
+2
+],
+"PL2|Heinkenszand|0": [
+3
+],
+"PL2|Heino|0": [
+1
+],
+"PL2|Hengevelde|0": [
+1
+],
+"PL2|Herkenbosch|0": [
+1
+],
+"PL2|Herkingen|0": [
+1,
+2,
+3
+],
+"PL2|Hernen|0": [
+0
+],
+"PL2|Herten|0": [
+1
+],
+"PL2|Hertme|0": [
+0
+],
+"PL2|Heythuysen|0": [
+1
+],
+"PL2|Holtum|0": [
+1
+],
+"PL2|Holwierde|0": [
+1
+],
+"PL2|Hoogeloon|0": [
+1
+],
+"PL2|Hoogerheide|0": [
+3
+],
+"PL2|Hoogkarspel|0": [
+0
+],
+"PL2|Horn|0": [
+2
+],
+"PL2|Huijbergen|0": [
+1
+],
+"PL2|Huizinge|0": [
+1
+],
+"PL2|Hulsberg|0": [
+2
+],
+"PL2|Hulst|0": [
+0
+],
+"PL2|IJzendijke|0": [
+0,
+1,
+2
+],
+"PL2|Jorwert|0": [
+0,
+1
+],
+"PL2|Jubbega|0": [
+1
+],
+"PL2|Kantens|0": [
+1
+],
+"PL2|Kapelle|0": [
+1,
+2
+],
+"PL2|Kerkdriel|0": [
+2
+],
+"PL2|Kerkwijk|0": [
+1
+],
+"PL2|Kessel|0": [
+1
+],
+"PL2|Klimmen|0": [
+1
+],
+"PL2|Kloetinge|0": [
+0
+],
+"PL2|Kloosterburen|0": [
+0,
+1
+],
+"PL2|Kloosterhaar|0": [
+2
+],
+"PL2|Klundert|0": [
+1
+],
+"PL2|Kolham|0": [
+1
+],
+"PL2|Kollum|0": [
+1
+],
+"PL2|Koningsbosch|0": [
+1
+],
+"PL2|Kootstertille|0": [
+1,
+2
+],
+"PL2|Kootwijk|0": [
+1
+],
+"PL2|Kornwerderzand|0": [
+1,
+2
+],
+"PL2|Kortgene|0": [
+2,
+3
+],
+"PL2|Krabbendijke|0": [
+0,
+2
+],
+"PL2|Kruiningen|0": [
+1
+],
+"PL2|Kwadendamme|0": [
+1
+],
+"PL2|Laag-Keppel|0": [
+1
+],
+"PL2|Landgraaf|0": [
+0
+],
+"PL2|Lathum|0": [
+1
+],
+"PL2|Lauwersoog|0": [
+1,
+2
+],
+"PL2|Leens|0": [
+1
+],
+"PL2|Leerdam|0": [
+1
+],
+"PL2|Leersum|0": [
+1
+],
+"PL2|Lemelerveld|0": [
+2
+],
+"PL2|Lepelstraat|0": [
+2
+],
+"PL2|Lettele|0": [
+1
+],
+"PL2|Leur|0": [
+0
+],
+"PL2|Leuth|0": [
+3
+],
+"PL2|Lieren|0": [
+1
+],
+"PL2|Lieshout|0": [
+0,
+1
+],
+"PL2|Liessel|0": [
+1
+],
+"PL2|Lievelde|0": [
+0,
+1
+],
+"PL2|Limbricht|0": [
+0
+],
+"PL2|Loon op Zand|0": [
+2
+],
+"PL2|Loosdrecht|0": [
+1
+],
+"PL2|Lopik|0": [
+0
+],
+"PL2|Loppersum|0": [
+1
+],
+"PL2|Lunteren|0": [
+1
+],
+"PL2|Lutjebroek|0": [
+0
+],
+"PL2|Luttenberg|0": [
+1
+],
+"PL2|Luyksgestel|0": [
+0
+],
+"PL2|Maarheeze|0": [
+0,
+1
+],
+"PL2|Maarsbergen|0": [
+1
+],
+"PL2|Maasland|0": [
+1
+],
+"PL2|Makkum|0": [
+2
+],
+"PL2|Mantgum|0": [
+0,
+2
+],
+"PL2|Margraten|0": [
+1
+],
+"PL2|Marken|0": [
+2
+],
+"PL2|Marsum|0": [
+1
+],
+"PL2|Marum|0": [
+1
+],
+"PL2|Mechelen|0": [
+1,
+2
+],
+"PL2|Meerlo|0": [
+1
+],
+"PL2|Meerssen|0": [
+1
+],
+"PL2|Megchelen|0": [
+2,
+3
+],
+"PL2|Meijel|0": [
+1
+],
+"PL2|Melissant|0": [
+2
+],
+"PL2|Meppel|0": [
+2
+],
+"PL2|Merkelbeek|0": [
+1
+],
+"PL2|Metslawier|0": [
+2
+],
+"PL2|Middelaar|0": [
+1
+],
+"PL2|Middelharnis|0": [
+2
+],
+"PL2|Midwolde|0": [
+1
+],
+"PL2|Mill|0": [
+1
+],
+"PL2|Moddergat|0": [
+0,
+1,
+2
+],
+"PL2|Moerdijk|0": [
+1,
+2
+],
+"PL2|Montfort|0": [
+0,
+1,
+2
+],
+"PL2|Mook|0": [
+1
+],
+"PL2|Munnekezijl|0": [
+1
+],
+"PL2|Nederhemert|0": [
+1,
+2
+],
+"PL2|Neeritter|0": [
+1
+],
+"PL2|Niebert|0": [
+1
+],
+"PL2|Niehove|0": [
+2
+],
+"PL2|Nieuw-Amsterdam|0": [
+1
+],
+"PL2|Nieuw-Beijerland|0": [
+2
+],
+"PL2|Nieuw-Schoonebeek|0": [
+1
+],
+"PL2|Nieuw-Vossemeer|0": [
+1,
+2
+],
+"PL2|Nieuwdorp|0": [
+2
+],
+"PL2|Nieuwe-Tonge|0": [
+0
+],
+"PL2|Nieuwer-Ter-Aa|0": [
+1
+],
+"PL2|Nieuwerkerk|0": [
+0,
+1
+],
+"PL2|Nieuwkuijk|0": [
+1
+],
+"PL2|Nieuwlande|0": [
+0
+],
+"PL2|Nieuwleusen|0": [
+1
+],
+"PL2|Nieuwolda|0": [
+2
+],
+"PL2|Nieuwpoort|0": [
+1
+],
+"PL2|Nij Beets|0": [
+1
+],
+"PL2|Nijverdal|0": [
+1
+],
+"PL2|Nisse|0": [
+1,
+2
+],
+"PL2|Nistelrode|0": [
+1
+],
+"PL2|Noordbroek|0": [
+0
+],
+"PL2|Noordhorn|0": [
+1
+],
+"PL2|Noordlaren|0": [
+1
+],
+"PL2|Noordscheschut|0": [
+1
+],
+"PL2|Norg|0": [
+1,
+2
+],
+"PL2|Nuth|0": [
+1,
+2
+],
+"PL2|Obdam|0": [
+1
+],
+"PL2|Ochten|0": [
+1
+],
+"PL2|Odoorn|0": [
+1,
+2
+],
+"PL2|Oene|0": [
+1
+],
+"PL2|Oirlo|0": [
+1
+],
+"PL2|Oldeberkoop|0": [
+0
+],
+"PL2|Olst|0": [
+1
+],
+"PL2|Ommel|0": [
+0
+],
+"PL2|Ooltgensplaat|0": [
+1
+],
+"PL2|Oost-Souburg|0": [
+1
+],
+"PL2|Oostburg|0": [
+1
+],
+"PL2|Oosterbeek|0": [
+2
+],
+"PL2|Oosterland|0": [
+1
+],
+"PL2|Oosternijkerk|0": [
+1
+],
+"PL2|Oosthuizen|0": [
+1
+],
+"PL2|Oostrum|0": [
+1,
+2
+],
+"PL2|Opheusden|0": [
+1,
+2
+],
+"PL2|Oploo|0": [
+1,
+2
+],
+"PL2|Opperdoes|0": [
+2
+],
+"PL2|Oranjewoud|0": [
+0
+],
+"PL2|Oud-Vossemeer|0": [
+1,
+2,
+3
+],
+"PL2|Oude-Tonge|0": [
+0,
+1,
+3
+],
+"PL2|Oudenbosch|0": [
+0,
+1
+],
+"PL2|Oudenhoorn|0": [
+2
+],
+"PL2|Ouderkerk aan den IJssel|0": [
+2
+],
+"PL2|Oudeschans|0": [
+1
+],
+"PL2|Oudeschild|0": [
+1
+],
+"PL2|Oudkarspel|0": [
+1
+],
+"PL2|Oudorp|0": [
+1
+],
+"PL2|Ouwerkerk|0": [
+0,
+1,
+2,
+3
+],
+"PL2|Overloon|0": [
+0,
+1
+],
+"PL2|Pannerden|0": [
+2
+],
+"PL2|Philippine|0": [
+1,
+2
+],
+"PL2|Plasmolen|0": [
+1
+],
+"PL2|Poeldijk|0": [
+1
+],
+"PL2|Poortvliet|0": [
+1,
+2
+],
+"PL2|Posterholt|0": [
+1,
+2
+],
+"PL2|Prinsenbeek|0": [
+0
+],
+"PL2|Puiflijk|0": [
+1
+],
+"PL2|Raamsdonk|0": [
+0
+],
+"PL2|Renswoude|0": [
+1
+],
+"PL2|Retranchement|0": [
+1
+],
+"PL2|Rhoon|0": [
+0
+],
+"PL2|Rietmolen|0": [
+1
+],
+"PL2|Rijen|0": [
+1
+],
+"PL2|Rijpwetering|0": [
+1,
+2
+],
+"PL2|Rilland|0": [
+1,
+2
+],
+"PL2|Rinsumageast|0": [
+1
+],
+"PL2|Rolde|0": [
+1
+],
+"PL2|Roodeschool|0": [
+0,
+2
+],
+"PL2|Rozendaal|0": [
+0
+],
+"PL2|Rucphen|0": [
+0
+],
+"PL2|Ruinen|0": [
+2
+],
+"PL2|Ruurlo|0": [
+0
+],
+"PL2|Sas van Gent|0": [
+1
+],
+"PL2|Schalkwijk|0": [
+2
+],
+"PL2|Scharsterbrug|0": [
+1,
+2
+],
+"PL2|Schermerhorn|0": [
+2
+],
+"PL2|Scherpenisse|0": [
+1,
+2
+],
+"PL2|Schin op Geul|0": [
+1
+],
+"PL2|Schoonebeek|0": [
+0
+],
+"PL2|Schoonoord|0": [
+1,
+2
+],
+"PL2|Sellingen|0": [
+1,
+2
+],
+"PL2|Sevenum|0": [
+0,
+1
+],
+"PL2|Sint Annaland|0": [
+2,
+3
+],
+"PL2|Sint Annaparochie|0": [
+1
+],
+"PL2|Sint Jacobiparochie|0": [
+1
+],
+"PL2|Sint Maartensdijk|0": [
+2
+],
+"PL2|Sint Maarten|0": [
+1
+],
+"PL2|Sint Nicolaasga|0": [
+2
+],
+"PL2|Sint Odiliënberg|0": [
+1
+],
+"PL2|Sint Philipsland|0": [
+1
+],
+"PL2|Sint Willebrord|0": [
+0
+],
+"PL2|Slagharen|0": [
+0,
+2
+],
+"PL2|Sleen|0": [
+0
+],
+"PL2|Slijk-Ewijk|0": [
+1
+],
+"PL2|Slochteren|0": [
+0,
+1
+],
+"PL2|Sluiskil|0": [
+2
+],
+"PL2|Sluis|0": [
+1,
+2,
+3
+],
+"PL2|Smilde|0": [
+2
+],
+"PL2|Sommelsdijk|0": [
+2
+],
+"PL2|Son|0": [
+1
+],
+"PL2|Spaarndam|0": [
+1
+],
+"PL2|Spanbroek|0": [
+1
+],
+"PL2|Spankeren|0": [
+1
+],
+"PL2|Spierdijk|0": [
+1
+],
+"PL2|Stad aan 't Haringvliet|0": [
+1
+],
+"PL2|Standdaarbuiten|0": [
+2
+],
+"PL2|Staphorst|0": [
+2
+],
+"PL2|Stavenisse|0": [
+1,
+2,
+3
+],
+"PL2|Stavoren|0": [
+1
+],
+"PL2|Stedum|0": [
+1
+],
+"PL2|Steenbergen|0": [
+1
+],
+"PL2|Stellendam|0": [
+1,
+2
+],
+"PL2|Stevensweert|0": [
+1
+],
+"PL2|Stiens|0": [
+2
+],
+"PL2|Stolwijk|0": [
+0,
+1
+],
+"PL2|Stompetoren|0": [
+1
+],
+"PL2|Stramproy|0": [
+1
+],
+"PL2|Surhuisterveen|0": [
+1
+],
+"PL2|Swalmen|0": [
+1
+],
+"PL2|Swolgen|0": [
+2
+],
+"PL2|Ter Apel|0": [
+0
+],
+"PL2|Terherne|0": [
+1,
+2
+],
+"PL2|Teuge|0": [
+0
+],
+"PL2|Thesinge|0": [
+1
+],
+"PL2|Tholen|0": [
+2
+],
+"PL2|Tienray|0": [
+0,
+1
+],
+"PL2|Tijnje|0": [
+1
+],
+"PL2|Tolbert|0": [
+2
+],
+"PL2|Tubbergen|0": [
+0,
+1
+],
+"PL2|Tuitjenhorn|0": [
+1
+],
+"PL2|Tzum|0": [
+0,
+3
+],
+"PL2|Uithuizen|0": [
+0,
+1
+],
+"PL2|Uithuizermeeden|0": [
+1
+],
+"PL2|Ulestraten|0": [
+1
+],
+"PL2|Ulft|0": [
+0,
+1
+],
+"PL2|Varik|0": [
+2
+],
+"PL2|Varsseveld|0": [
+0
+],
+"PL2|Veenhuizen|0": [
+1
+],
+"PL2|Veere|0": [
+2
+],
+"PL2|Velsen-Noord|0": [
+1
+],
+"PL2|Venhorst|0": [
+1
+],
+"PL2|Venray|0": [
+1
+],
+"PL2|Vledder|0": [
+1,
+2
+],
+"PL2|Vleuten|0": [
+1
+],
+"PL2|Voerendaal|0": [
+2
+],
+"PL2|Vollenhove|0": [
+1,
+3
+],
+"PL2|Vorden|0": [
+0
+],
+"PL2|Vorstenbosch|0": [
+1
+],
+"PL2|Vries|0": [
+0,
+2
+],
+"PL2|Waarder|0": [
+3
+],
+"PL2|Warns|0": [
+1
+],
+"PL2|Weerselo|0": [
+0,
+1,
+2
+],
+"PL2|Weesp|0": [
+1
+],
+"PL2|Well|0": [
+2
+],
+"PL2|Werkhoven|0": [
+1
+],
+"PL2|Wervershoof|0": [
+1
+],
+"PL2|Wessem|0": [
+1
+],
+"PL2|Westdorpe|0": [
+2
+],
+"PL2|Westerbork|0": [
+1
+],
+"PL2|Westkapelle|0": [
+1,
+2
+],
+"PL2|Wezep|0": [
+0
+],
+"PL2|Wieringerwerf|0": [
+1,
+2
+],
+"PL2|Wierum|0": [
+1,
+2
+],
+"PL2|Wijckel|0": [
+1
+],
+"PL2|Wijk en Aalburg|0": [
+2
+],
+"PL2|Wijlre|0": [
+1,
+2
+],
+"PL2|Wijnaldum|0": [
+1
+],
+"PL2|Wijnandsrade|0": [
+0
+],
+"PL2|Wijster|0": [
+1
+],
+"PL2|Willemsoord|0": [
+2
+],
+"PL2|Wilsum|0": [
+1
+],
+"PL2|Winsum|0": [
+1
+],
+"PL2|Wissenkerke|0": [
+1,
+3
+],
+"PL2|Woensdrecht|0": [
+2,
+3
+],
+"PL2|Woldendorp|0": [
+1
+],
+"PL2|Wolfheze|0": [
+1
+],
+"PL2|Woltersum|0": [
+1
+],
+"PL2|Wommels|0": [
+1
+],
+"PL2|Workum|0": [
+0
+],
+"PL2|Wormerveer|0": [
+1
+],
+"PL2|Wouw|0": [
+1,
+2
+],
+"PL2|Wytgaard|0": [
+1
+],
+"PL2|Yde|0": [
+1
+],
+"PL2|Ysselsteyn|0": [
+1
+],
+"PL2|Zalk|0": [
+1
+],
+"PL2|Zandeweer|0": [
+1
+],
+"PL2|Zeerijp|0": [
+0
+],
+"PL2|Zegge|0": [
+0,
+1
+],
+"PL2|Zelhem|0": [
+1
+],
+"PL2|Zevenbergschen Hoek|0": [
+0,
+1
+],
+"PL2|Zieuwent|0": [
+0
+],
+"PL2|Zoelmond|0": [
+0
+],
+"PL2|Zoutkamp|0": [
+1,
+2
+],
+"PL2|Zuid-Beijerland|0": [
+2
+],
+"PL2|Zuidbroek|0": [
+0,
+1
+],
+"PL2|Zuidland|0": [
+1,
+2
+],
+"PL2|Zwammerdam|0": [
+1
+],
+"PL2|Zwanenburg|0": [
+2
+],
+"PL2|Zweeloo|0": [
+0
+],
+"SD|aalten|1": [
+0
+],
+"SD|alblasserdam|0": [
+1,
+2,
+3
+],
+"SD|alkmaar|0": [
+3
+],
+"SD|almelo|1": [
+0,
+2
+],
+"SD|alphen-aan-den-rijn|1": [
+0,
+2
+],
+"SD|amersfoort|3": [
+1
+],
+"SD|appingedam|0": [
+0
+],
+"SD|arnhem|1": [
+0
+],
+"SD|assen|1": [
+0,
+2
+],
+"SD|baarn|2": [
+0,
+1
+],
+"SD|badhoevedorp|1": [
+1,
+2
+],
+"SD|barneveld|1": [
+0
+],
+"SD|beekbergen|0": [
+1
+],
+"SD|beek|1": [
+1
+],
+"SD|beilen|0": [
+1
+],
+"SD|bergen-op-zoom|1": [
+3
+],
+"SD|bergen|1": [
+0,
+1
+],
+"SD|best|1": [
+0,
+1,
+2
+],
+"SD|best|2": [
+2
+],
+"SD|bolsward|0": [
+2
+],
+"SD|borne|1": [
+1
+],
+"SD|boxtel|1": [
+0,
+1
+],
+"SD|brielle|-1": [
+0
+],
+"SD|brielle|2": [
+1
+],
+"SD|broek-op-langedijk|0": [
+1,
+2
+],
+"SD|brunssum|-1": [
+0
+],
+"SD|brunssum|1": [
+1
+],
+"SD|bunschoten-spakenburg|0": [
+2
+],
+"SD|burgum|1": [
+0,
+1
+],
+"SD|bussum|1": [
+0
+],
+"SD|bussum|2": [
+0
+],
+"SD|capelle-aan-den-ijssel|1": [
+0,
+1,
+2
+],
+"SD|coevorden|-1": [
+0
+],
+"SD|coevorden|0": [
+0,
+1,
+2
+],
+"SD|cuijk|0": [
+1
+],
+"SD|cuijk|1": [
+0,
+1,
+2
+],
+"SD|de-bilt|1": [
+0,
+1
+],
+"SD|de-lier|1": [
+1
+],
+"SD|delft|2": [
+3
+],
+"SD|delfzijl|0": [
+1
+],
+"SD|den-helder|2": [
+0
+],
+"SD|deurne|1": [
+1,
+2
+],
+"SD|diepenveen|1": [
+0
+],
+"SD|doetinchem|0": [
+0
+],
+"SD|dokkum|0": [
+0,
+2
+],
+"SD|domburg|0": [
+1,
+2
+],
+"SD|dongen|1": [
+0
+],
+"SD|dordrecht|1": [
+1,
+2
+],
+"SD|driebergen-rijsenburg|1": [
+1
+],
+"SD|drunen|1": [
+0,
+1
+],
+"SD|duivendrecht|1": [
+2
+],
+"SD|echt|1": [
+0,
+1
+],
+"SD|eemnes|1": [
+1
+],
+"SD|eibergen|1": [
+0,
+2,
+3
+],
+"SD|elburg|-1": [
+0
+],
+"SD|elburg|0": [
+0
+],
+"SD|elburg|1": [
+1
+],
+"SD|elst|1": [
+0,
+1,
+3
+],
+"SD|emmeloord|0": [
+1,
+2
+],
+"SD|emmen|1": [
+2
+],
+"SD|enkhuizen|-1": [
+0
+],
+"SD|enkhuizen|0": [
+1
+],
+"SD|enkhuizen|2": [
+1
+],
+"SD|epe|2": [
+0
+],
+"SD|etten-leur|1": [
+0
+],
+"SD|etten-leur|2": [
+2
+],
+"SD|franeker|0": [
+1,
+2
+],
+"SD|franeker|2": [
+1
+],
+"SD|geldrop|1": [
+0,
+1,
+3
+],
+"SD|geleen|0": [
+0,
+1,
+2
+],
+"SD|gemert|-1": [
+0
+],
+"SD|gemert|1": [
+0,
+1,
+2
+],
+"SD|goes|0": [
+0
+],
+"SD|goor|1": [
+0
+],
+"SD|gorinchem|0": [
+0
+],
+"SD|groenlo|-1": [
+0
+],
+"SD|groenlo|0": [
+1
+],
+"SD|groenlo|2": [
+0,
+1
+],
+"SD|haaksbergen|1": [
+0,
+1
+],
+"SD|haren|2": [
+0
+],
+"SD|heemskerk|1": [
+0
+],
+"SD|heerhugowaard|0": [
+2
+],
+"SD|heerlen|-1": [
+0
+],
+"SD|heerlen|1": [
+0,
+1
+],
+"SD|heeze|-1": [
+0
+],
+"SD|heeze|1": [
+0,
+1,
+2
+],
+"SD|hellendoorn|1": [
+0,
+1
+],
+"SD|hellevoetsluis|0": [
+0,
+1
+],
+"SD|hengelo|1": [
+2
+],
+"SD|hoenderloo|0": [
+2
+],
+"SD|hoensbroek|0": [
+0,
+1
+],
+"SD|hoensbroek|2": [
+2
+],
+"SD|hoofddorp|2": [
+2
+],
+"SD|hoogeveen|0": [
+1
+],
+"SD|hoogeveen|1": [
+0,
+1
+],
+"SD|hoogezand|1": [
+0
+],
+"SD|hoorn|0": [
+0
+],
+"SD|horst|2": [
+0
+],
+"SD|houten|0": [
+1
+],
+"SD|hulst|-1": [
+0
+],
+"SD|hulst|0": [
+0,
+1
+],
+"SD|ijmuiden|0": [
+2
+],
+"SD|ijmuiden|2": [
+0,
+1
+],
+"SD|ijsselstein|0": [
+1
+],
+"SD|joure|1": [
+0,
+1,
+2
+],
+"SD|kerkrade|0": [
+0,
+1,
+2
+],
+"SD|kerkrade|1": [
+1
+],
+"SD|klarenbeek|0": [
+0,
+1
+],
+"SD|klarenbeek|1": [
+0,
+1
+],
+"SD|klazienaveen|1": [
+0
+],
+"SD|koog-aan-de-zaan|1": [
+0
+],
+"SD|krommenie|-1": [
+0
+],
+"SD|krommenie|1": [
+0,
+1
+],
+"SD|landgraaf|0": [
+0,
+1
+],
+"SD|landgraaf|1": [
+1
+],
+"SD|laren|1": [
+2
+],
+"SD|leek|0": [
+1
+],
+"SD|lelystad|2": [
+1
+],
+"SD|lisse|1": [
+0,
+1
+],
+"SD|maastricht|0": [
+1
+],
+"SD|maastricht|2": [
+4
+],
+"SD|medemblik|0": [
+2
+],
+"SD|meerssen|0": [
+1
+],
+"SD|meerssen|1": [
+0
+],
+"SD|middelburg|0": [
+0,
+1,
+2
+],
+"SD|middelburg|1": [
+2,
+3
+],
+"SD|monster|1": [
+0,
+2
+],
+"SD|naaldwijk|0": [
+1,
+2
+],
+"SD|naarden|-1": [
+0
+],
+"SD|naarden|0": [
+0
+],
+"SD|naarden|1": [
+2
+],
+"SD|nieuwegein|0": [
+2
+],
+"SD|nieuwerkerk-aan-den-ijssel|1": [
+0,
+1,
+2
+],
+"SD|nijkerk|1": [
+0,
+1,
+2
+],
+"SD|nijverdal|0": [
+3
+],
+"SD|nijverdal|1": [
+1
+],
+"SD|nuenen|1": [
+0,
+1
+],
+"SD|numansdorp|0": [
+1
+],
+"SD|nunspeet|1": [
+2
+],
+"SD|oegstgeest|2": [
+1
+],
+"SD|oldenzaal|1": [
+0,
+1,
+2
+],
+"SD|oostburg|0": [
+0,
+1
+],
+"SD|oosterhout|1": [
+0
+],
+"SD|oss|1": [
+0
+],
+"SD|oud-beijerland|1": [
+2
+],
+"SD|putten|-1": [
+0
+],
+"SD|putten|1": [
+0,
+1,
+2
+],
+"SD|puttershoek|1": [
+0,
+1
+],
+"SD|raalte|1": [
+0,
+1
+],
+"SD|raamsdonksveer|1": [
+0,
+1,
+2
+],
+"SD|renesse|0": [
+1,
+2
+],
+"SD|reusel|1": [
+0,
+1
+],
+"SD|rhenen|1": [
+0,
+1,
+2
+],
+"SD|ridderkerk|2": [
+3
+],
+"SD|rijen|0": [
+3
+],
+"SD|rijen|1": [
+0,
+1
+],
+"SD|roermond|0": [
+2
+],
+"SD|roermond|1": [
+0,
+2
+],
+"SD|roermond|2": [
+0,
+2
+],
+"SD|roosendaal|1": [
+0,
+2
+],
+"SD|s-gravendeel|0": [
+1
+],
+"SD|s-gravendeel|1": [
+0
+],
+"SD|s-gravenzande|0": [
+1
+],
+"SD|sassenheim|1": [
+0,
+1
+],
+"SD|schagen|0": [
+2
+],
+"SD|schalkhaar|1": [
+0
+],
+"SD|schijndel|1": [
+0,
+1
+],
+"SD|schoonhoven|0": [
+1
+],
+"SD|simpelveld|1": [
+0,
+1
+],
+"SD|sint-michielsgestel|1": [
+0,
+1,
+2
+],
+"SD|sint-oedenrode|0": [
+3
+],
+"SD|sint-oedenrode|1": [
+0,
+1,
+2
+],
+"SD|sittard|1": [
+0
+],
+"SD|sittard|2": [
+2
+],
+"SD|someren|1": [
+0,
+1
+],
+"SD|stadskanaal|2": [
+2
+],
+"SD|steenwijk|-1": [
+0
+],
+"SD|steenwijk|1": [
+0,
+1,
+2
+],
+"SD|stein|1": [
+0
+],
+"SD|strijen|1": [
+0,
+1
+],
+"SD|susteren|-1": [
+0
+],
+"SD|susteren|0": [
+0,
+1
+],
+"SD|tegelen|0": [
+0,
+1
+],
+"SD|terneuzen|0": [
+1,
+2
+],
+"SD|terneuzen|1": [
+1
+],
+"SD|tiel|0": [
+1,
+2,
+3
+],
+"SD|twello|1": [
+1
+],
+"SD|uden|2": [
+2
+],
+"SD|urk|0": [
+0
+],
+"SD|urk|1": [
+0
+],
+"SD|vaassen|1": [
+0
+],
+"SD|valkenburg|0": [
+1,
+2,
+3
+],
+"SD|valkenburg|1": [
+1
+],
+"SD|valkenswaard|1": [
+0
+],
+"SD|veenendaal|1": [
+0,
+1
+],
+"SD|veghel|1": [
+0,
+1,
+2
+],
+"SD|veghel|2": [
+2
+],
+"SD|venlo|0": [
+2
+],
+"SD|venlo|1": [
+0,
+1,
+2
+],
+"SD|venlo|2": [
+2
+],
+"SD|venray|1": [
+0,
+1,
+2
+],
+"SD|vianen|0": [
+0,
+1
+],
+"SD|vianen|1": [
+2,
+3
+],
+"SD|vlaardingen|0": [
+0
+],
+"SD|vlissingen|1": [
+0,
+1
+],
+"SD|voorschoten|1": [
+0,
+1
+],
+"SD|vriezenveen|1": [
+0,
+1
+],
+"SD|wageningen|1": [
+0,
+2
+],
+"SD|weert|1": [
+0,
+1
+],
+"SD|weesp|2": [
+1
+],
+"SD|wehl|0": [
+1
+],
+"SD|wehl|1": [
+0
+],
+"SD|wijk-bij-duurstede|0": [
+0,
+1
+],
+"SD|winschoten|1": [
+0,
+1,
+2
+],
+"SD|winterswijk|1": [
+0,
+2
+],
+"SD|woerden|1": [
+0,
+1,
+2
+],
+"SD|wolvega|1": [
+0,
+1
+],
+"SD|zaandam|1": [
+0,
+1
+],
+"SD|zandvoort|2": [
+0,
+2
+],
+"SD|zeist|1": [
+0,
+1
+],
+"SD|zevenaar|1": [
+0,
+2
+],
+"SD|zevenaar|2": [
+2
+],
+"SD|zevenbergen|1": [
+1,
+2
+],
+"SD|zevenbergen|2": [
+2
+],
+"SD|zierikzee|1": [
+0,
+1
+],
+"SD|zoetermeer|-1": [
+0
+],
+"SD|zuid-scharwoude|1": [
+1
+],
+"SD|zutphen|0": [
+0
+],
+"SD|zwijndrecht|0": [
+1,
+2
+]
+}
