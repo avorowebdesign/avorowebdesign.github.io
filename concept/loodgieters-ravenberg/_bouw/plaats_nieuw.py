@@ -5,33 +5,33 @@
 # lokaal nummer, werkbon met foto's, garantie tot zes maanden afhankelijk van het werk.
 
 INTRO = [
-    'Loodgieter nodig in {n}? Ravenberg Loodgieters verhelpt lekkages, verstoppingen en storingen aan de cv-ketel, bij particulieren en bedrijven. We zijn dag en nacht bereikbaar en u hoort de prijs voordat we beginnen.',
-    'Ravenberg Loodgieters is sinds 1987 uw loodgieter in {n}. U kunt bij ons terecht voor spoed en voor gepland werk, van een lekkende leiding tot een nieuwe cv-ketel. De prijs spreken we vooraf met u af.',
-    'Voor een lekkage, een verstopte afvoer of een cv-storing in {n} belt u Ravenberg Loodgieters. Onze gecertificeerde loodgieters zijn dag en nacht bereikbaar. U weet vooraf wat het kost en krijgt garantie op het werk.',
-    'Zoekt u een vakkundige loodgieter in {n}? Ravenberg Loodgieters lost lekkages, verstoppingen en cv-storingen op en plaatst sanitair. U belt, hoort wanneer we er kunnen zijn en krijgt vooraf een duidelijke prijs.',
-    'In {n} staat Ravenberg Loodgieters dag en nacht voor u klaar. Wij verhelpen lekkages, ontstoppen afvoeren en riolen en repareren cv-ketels. U hoort de prijs vooraf en ontvangt na afloop een werkbon met foto\u2019s.',
+    'Ravenberg Loodgieters verhelpt in {n} lekkages, verstoppingen en storingen aan de cv-ketel, bij particulieren en bedrijven. U hoort de prijs voordat we beginnen.',
+    'Ravenberg Loodgieters bestaat sinds 1987 en werkt ook in {n}. U kunt bij ons terecht met een lekkende leiding, een verstopte afvoer of een cv-ketel die vervangen moet worden.',
+    'Voor een lekkage, een verstopte afvoer of een cv-storing in {n} belt u Ravenberg Loodgieters. Onze gecertificeerde loodgieters zoeken de oorzaak en lossen het probleem op.',
+    'Zoekt u een vakkundige loodgieter in {n}? Ravenberg Loodgieters lost lekkages, verstoppingen en cv-storingen op en plaatst sanitair. De prijs hoort u vooraf.',
+    'In {n} kunt u Ravenberg Loodgieters dag en nacht bellen. Wij verhelpen lekkages, ontstoppen afvoeren en riolen en repareren cv-ketels.',
 ]
 
-OMGEVING_KOP = ['Uw loodgieter in {n}', 'Loodgieter in {n} voor spoed en gepland werk', 'Ravenberg, uw loodgieter in {n}', 'Een loodgieter in {n} voor elke klus', 'Loodgieterswerk in {n} door Ravenberg']
+OMGEVING_KOP = ['Uw loodgieter in {n}', 'Loodgieter in {n} voor reparatie en onderhoud', 'Ravenberg, uw loodgieter in {n}', 'Een loodgieter in {n} voor elke klus', 'Loodgieterswerk in {n} door Ravenberg']
 # Eerste tekstblok: twee alinea's, samen rond de honderd woorden; de eigen alinea van de plaats komt ervoor.
 OMGEVING_TEKST = [
     ['Als loodgieter in {n} doen wij al het werk aan water, afvoer en verwarming. U belt ons voor een lekkage, een verstopte afvoer of een cv-ketel die uitvalt, en ook voor gepland werk zoals een nieuwe kraan, een toilet of leidingen bij een verbouwing.',
      'Ravenberg bestaat sinds 1987. Aan de telefoon vragen we wat er aan de hand is en hoort u wanneer de loodgieter bij u kan zijn. Ter plekke zoekt hij eerst de oorzaak en noemt hij de prijs. Pas na uw akkoord gaat hij aan het werk. Na afloop ontvangt u een werkbon met foto\u2019s, en op het uitgevoerde werk krijgt u garantie.'],
     ['Ravenberg Loodgieters werkt in {n} voor huiseigenaren, huurders, verenigingen van eigenaren en bedrijven. Onze loodgieters verhelpen lekkages, ontstoppen afvoeren en riolen, repareren en vervangen cv-ketels en plaatsen sanitair.',
-     'U kunt ons dag en nacht bellen, ook in het weekend. Bij spoed hoort u aan de telefoon wat u zelf alvast kunt doen om schade te beperken. De loodgieter stelt vast wat de oorzaak is en bespreekt de oplossing en de prijs met u voordat hij begint. Zo weet u vooraf waar u aan toe bent. Het werk leggen we vast op een werkbon met foto\u2019s.'],
+     'De loodgieter stelt vast wat de oorzaak is en bespreekt de oplossing en de prijs met u voordat hij begint. Zo weet u vooraf waar u aan toe bent. Het werk leggen we vast op een werkbon met foto\u2019s, en op de reparatie krijgt u garantie. Voor gepland werk, zoals een nieuwe badkamer of het vervangen van een cv-ketel, maken we een afspraak op een moment dat u past.'],
     ['Een goede loodgieter in {n} is bereikbaar wanneer u hem nodig heeft en vertelt vooraf wat de reparatie kost. Zo werkt Ravenberg sinds 1987.',
-     'U kunt ons inschakelen voor spoed, zoals een gesprongen leiding of een toilet dat overloopt, en voor werk dat u vooruit plant, zoals onderhoud aan de cv-ketel of het vervangen van sanitair. De loodgieter onderzoekt eerst waar het probleem vandaan komt, zodat de reparatie de oorzaak wegneemt. U krijgt een werkbon met foto\u2019s en garantie op het werk. Twijfelt u of iets kan wachten? Bel ons, dan denken we met u mee.'],
+     'U kunt ons inschakelen voor spoed en voor werk dat u vooruit plant, zoals onderhoud aan de cv-ketel, een nieuwe kraan of het vervangen van sanitair. De loodgieter onderzoekt eerst waar het probleem vandaan komt, zodat de reparatie de oorzaak wegneemt. U krijgt een werkbon met foto\u2019s en garantie op het werk. Twijfelt u of iets kan wachten? Bel ons, dan denken we met u mee.'],
     ['Heeft u in {n} een loodgieter nodig, dan wilt u snel weten waar u aan toe bent. Bij Ravenberg hoort u aan de telefoon wanneer we kunnen komen en ter plekke wat de reparatie kost.',
-     'Onze gecertificeerde loodgieters doen het hele vak: lekkages opsporen en dichten, afvoeren en riolen ontstoppen, cv-ketels onderhouden, repareren en vervangen, en kranen, toiletten en leidingen plaatsen. We werken voor particulieren en voor bedrijven. Na elke klus ontvangt u een werkbon met foto\u2019s van het werk. Is er later toch iets niet in orde, dan komen we terug: op ons werk zit garantie.'],
+     'Onze gecertificeerde loodgieters sporen lekkages op en dichten ze, ontstoppen afvoeren en riolen, onderhouden, repareren en vervangen cv-ketels en plaatsen kranen, toiletten en leidingen. We werken voor particulieren en voor bedrijven. Na elke klus ontvangt u een werkbon met foto\u2019s van het werk. Op ons werk zit garantie, tot zes maanden afhankelijk van de klus.'],
 ]
 SPOED_KOP = ['Met spoed een loodgieter in {n} nodig?', 'Spoedloodgieter in {n} nodig?', 'Direct een loodgieter nodig in {n}?', 'Loodgieter met spoed nodig in {n}?', 'Spoedservice van onze loodgieter in {n}']
 DIENSTEN_KOP = ['Onze loodgietersdiensten']
 REVIEWS_KOP = ['Wat klanten over Ravenberg vertellen', 'Wat klanten zeggen', 'Ervaringen van klanten']
-SLOT_KOP = ['Direct een loodgieter nodig?', 'Loodgieter nodig in {n}?', 'Een loodgieter nodig in {n}?']
+SLOT_KOP = ['Direct een loodgieter nodig?', 'Bel Ravenberg in {n}', 'Een afspraak maken in {n}?']
 
 SPOED_TEKST = [
     'Een gesprongen leiding of een toilet dat overloopt, geeft in korte tijd veel waterschade. Daarom is ons nummer in {n} dag en nacht bereikbaar, ook in het weekend en op feestdagen.',
-    'Loopt er water ergens waar het niet hoort, dan wordt de schade met het uur groter. In {n} kunt u ons daarom ook \u2019s nachts en in het weekend bellen.',
+    'Loopt er ergens water waar het niet hoort, dan wordt de schade met het uur groter. In {n} kunt u ons daarom ook \u2019s nachts en in het weekend bellen.',
     'Sommige problemen kunnen niet tot morgen blijven liggen. Voor die gevallen is ons nummer in {n} ook buiten werktijd bereikbaar, zeven dagen per week.',
 ]
 SPOED_LIJST = ['Een gesprongen of lekkende waterleiding', 'Water dat door het plafond of langs de muur komt', 'Een toilet dat overloopt',
@@ -95,7 +95,7 @@ DIENSTEN = [
       'Nieuw sanitair is pas goed als het goed is aangesloten. We monteren kranen, toiletten, wastafels en douches en testen elke koppeling. Moeten er leidingen worden verlegd of bijgelegd, dan doen we dat erbij. U hoort vooraf wat het werk inhoudt en wat het kost.']),
 ]
 
-LOKAAL_KOP = ['Veelvoorkomende loodgietersproblemen in {n}', 'Loodgietersproblemen die we in {n} vaak zien', 'Wat we in {n} vaak tegenkomen']
+LOKAAL_KOP = ['Veelvoorkomende loodgietersproblemen in {n}', 'Loodgietersproblemen in {n} en hun oorzaak', 'Leidingen en afvoeren in {n}: waar u op let']
 LOKAAL_INTRO = ['De grond en de bouwjaren bepalen wat er met leidingen en afvoeren gebeurt.', 'Aan de ondergrond en het bouwjaar is vaak al te zien welke problemen een huis krijgt.', 'Elke plaats heeft zijn eigen grond en zijn eigen soort huizen. Dat merkt u aan de leidingen.']
 LOKAAL_SLOT = [
     'Lopen meerdere afvoeren steeds langzamer leeg, of komt dezelfde verstopping terug? Dan laat een inspectie van het riool zien of de buis verzakt, gescheurd of dichtgegroeid is. Daarna weet u of ontstoppen genoeg is of dat een stuk leiding vervangen moet worden.',
@@ -192,9 +192,9 @@ DIENSTEN_KORT = [
 GROND_LEIDING = [
     (r'\b(rivierklei|zeeklei|klei|kleigrond|komgrond)\b', ['Klei krimpt in een droge zomer en zwelt in een natte winter. Leidingen in de grond bewegen mee, en een afvoer die een paar centimeter zakt, slibt sneller dicht.',
                                                                'Kleigrond werkt: hij krimpt bij droogte en zwelt bij regen. Een afvoer in de grond kan daardoor verzakken, wat u merkt aan een verstopping die steeds terugkomt.']),
-    (r'\b(veen|veengrond|laagveen|hoogveen)\b', ['Veen zakt langzaam in. Het huis blijft op zijn fundering staan, maar de afvoer buiten zakt mee met de grond en kan bij de gevel knikken of losschieten.',
-                                                          'Op veen daalt de bodem elk jaar een beetje. Leidingen en afvoeren in de tuin dalen mee, terwijl het huis blijft staan. Bij de gevel ontstaat dan spanning op de buis.']),
-    (r'\b(zand|zandgrond|zandrug|zandhoogte|zandkop|dekzand|stuwwal|duinzand)\b', ['Zandgrond is stabiel en droog. Leidingen blijven er goed liggen, maar boomwortels vinden makkelijk de naden van een oud riool en groeien de buis in.',
+    (r'\b(veen|veengrond|laagveen|hoogveen)\b', ['Veen zakt langzaam in. Een huis op palen blijft staan, maar de afvoer buiten zakt mee met de grond en kan bij de gevel knikken of losschieten.',
+                                                          'Op veen daalt de bodem elk jaar een beetje. Leidingen en afvoeren in de tuin dalen mee, terwijl een huis op palen blijft staan. Bij de gevel ontstaat dan spanning op de buis.']),
+    (r'\b(zand|zandgrond|zandrug|zandhoogte|zandkop|dekzand|stuwwal|duinzand)\b', ['Zandgrond is stabiel. Leidingen blijven er goed liggen, maar boomwortels vinden makkelijk de naden van een oud riool en groeien de buis in.',
                                                                     'Op zand verzakt een leiding niet snel. Verstoppingen in het riool komen hier vaker door wortels die via een naad de buis in groeien.']),
     (r'\b(löss|helling|hellingen)\b', ['Op hellingen stroomt regenwater snel naar het laagste punt. Putten en afvoeren onderaan krijgen dan in korte tijd veel water te verwerken.']),
 ]

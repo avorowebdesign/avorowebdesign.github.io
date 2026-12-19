@@ -422,11 +422,11 @@
   "huurder": false,
   "naam_putje": null,
   "online": false,
-  "opmerking": "Geen aparte verstoppingspagina gevonden; dit is de algemene pagina 'Riool'. Bij verstopping: zelf een gespecialiseerd bedrijf inschakelen. Ligt de oorzaak buiten het eigen erf, dan bewijs (filmpje) laten maken en daarmee vergoeding bij gemeente aanvragen. Hebben meerdere panden naast elkaar last (hoofdriool), dan gemeente bellen. Nummer is het algemene gemeentenummer. Huurder wordt alleen genoemd bij de rioolheffing.",
+  "opmerking": "Zelf gespecialiseerd bedrijf inschakelen; bij defect buiten eigen terrein filmpje als bewijs vragen voor vergoeding; gemeente bellen (0251 256 256) als hoofdriool meerdere percelen treft.",
   "putje": "geen",
   "tel_niet_gecontroleerd": "0251 256 256",
-  "url": null,
-  "zeker": "twijfel"
+  "url": "https://www.beverwijk.nl/riool",
+  "zeker": "ja"
  },
  "Bladel": {
   "buren": true,
@@ -829,11 +829,11 @@
   "huurder": false,
   "naam_putje": null,
   "online": false,
-  "opmerking": "Geen aparte pagina over rioolverstopping gevonden; korte passage 'Rioolonderhoud' op de pagina Rioolaansluiting. Eigenaar/gebruiker onderzoekt waar de verstopping zit (eventueel via een bedrijf); eigen terrein = eigen kosten, gemeentelijk deel = contact opnemen met de gemeente. 14 0162 is het algemene nummer. Verstopt hoofdriool buiten openingstijden geldt als calamiteit (apart spoednummer op de meldpagina).",
+  "opmerking": "Zelf onderzoeken waar de verstopping zit; op eigen terrein zelf betalen, in gemeentelijk deel contact opnemen (14 0162).",
   "putje": "geen",
   "tel_niet_gecontroleerd": "14 0162",
-  "url": null,
-  "zeker": "twijfel"
+  "url": "https://www.dongen.nl/inwoner/vergunning-of-melding/rioolaansluiting",
+  "zeker": "ja"
  },
  "Dordrecht": {
   "buren": false,
@@ -961,11 +961,11 @@
   "huurder": false,
   "naam_putje": null,
   "online": false,
-  "opmerking": "Geen aparte pagina over rioolverstopping gevonden; dit is de pagina met storingsnummers. Nummer is van het ontstoppingsbedrijf (JVL) dat in opdracht van de gemeente op gemeentegrond werkt. Gemeentegrond = kosten gemeente, particuliere grond = eigenaar; ander bedrijf kiezen mag.",
+  "opmerking": "Kopje Rioolverstopping op storingenpagina: gemeentegrond = kosten gemeente, particuliere grond = eigenaar; vaste aannemer JVL (06 17500103) of eigen ontstopper.",
   "putje": "geen",
   "tel_niet_gecontroleerd": "(06)17500103",
-  "url": null,
-  "zeker": "twijfel"
+  "url": "https://www.eersel.nl/telefoonnummers-bij-storingen-en-calamiteiten",
+  "zeker": "ja"
  },
  "Eijsden-Margraten": {
   "buren": false,
@@ -1344,13 +1344,13 @@
  "Heerenveen": {
   "buren": false,
   "huurder": false,
-  "naam_putje": null,
-  "online": null,
-  "opmerking": "Geen pagina over rioolverstopping gevonden op heerenveen.nl (alleen algemene meldpagina en rioolaansluiting); zoekbudget raakte op vóór een derde poging.",
-  "putje": null,
+  "naam_putje": "ontstoppingsputje",
+  "online": false,
+  "opmerking": "Inwoner moet ontstoppingsputje zelf vrijgraven; alleen telefonisch melden (14 0513); eventuele vergoeding als camerabeelden defect in gemeenteriool tonen.",
+  "putje": "vol_gemeente",
   "tel_niet_gecontroleerd": null,
-  "url": null,
-  "zeker": "nee"
+  "url": "https://www.heerenveen.nl/bouwen-en-vestigen/rioolaansluiting/",
+  "zeker": "ja"
  },
  "Heerlen": {
   "buren": true,
@@ -1465,13 +1465,13 @@
  "Hillegom": {
   "buren": false,
   "huurder": false,
-  "naam_putje": null,
-  "online": null,
-  "opmerking": "Niet onderzocht: zoekbudget was op en rechtstreeks proberen van hillegom.nl/rioolverstopping mislukte. Velden zijn onbekend, niet 'nee'.",
-  "putje": "geen",
+  "naam_putje": "ontstoppingsstuk",
+  "online": true,
+  "opmerking": "Droog ontstoppingsstuk = 'waarschijnlijk' eigen terrein; gemeentedeel lost Meerlanden op kosten van de gemeente op; zelf ingehuurde ontstopper wordt niet vergoed; spoed 06 53 89 35 25.",
+  "putje": "vol_gemeente",
   "tel_niet_gecontroleerd": null,
-  "url": null,
-  "zeker": "nee"
+  "url": "https://hillegom.nl/diensten-en-informatie/energie-milieu-duurzaamheid/milieu/riolering-problemen/",
+  "zeker": "ja"
  },
  "Hilvarenbeek": {
   "buren": false,
@@ -1795,13 +1795,13 @@
  "Lelystad": {
   "buren": false,
   "huurder": false,
-  "naam_putje": null,
-  "online": null,
-  "opmerking": "Alleen algemene pagina Riolering gevonden (lelystad.nl/riolering verwijst door naar gemeentelelystad.nl); geen uitleg over verstopping. 14 0320 is algemeen contactnummer; links naar contactformulier en Fixi zonder dat rioolverstopping genoemd wordt.",
-  "putje": "geen",
+  "naam_putje": "ontstoppingsputje",
+  "online": true,
+  "opmerking": "Bewoner moet bij verstopping op de grens zelf het ontstoppingsputje vrijgraven; melden via Fixi of 14 0320 (keuze 3), afhandeling binnen 24 uur; lelystad.nl verwijst door naar gemeentelelystad.nl.",
+  "putje": "genoemd",
   "tel_niet_gecontroleerd": "14 0320",
-  "url": null,
-  "zeker": "twijfel"
+  "url": "https://www.gemeentelelystad.nl/rioolonderhoud",
+  "zeker": "ja"
  },
  "Leudal": {
   "buren": false,
@@ -1839,13 +1839,13 @@
  "Lisse": {
   "buren": false,
   "huurder": false,
-  "naam_putje": null,
-  "online": null,
-  "opmerking": "Niet via zoekmachine kunnen zoeken (zoekbudget op); via de startpagina, 'Melding openbare ruimte' en 'Water' op lisse.nl geen pagina over rioolverstopping gevonden.",
-  "putje": null,
+  "naam_putje": "ontstoppingsstuk",
+  "online": true,
+  "opmerking": "Meerlanden verhelpt verstopping op gemeentegrond; zelf ingeschakelde ontstopper wordt niet vergoed; storingsdienst buiten kantoortijd.",
+  "putje": "vol_gemeente",
   "tel_niet_gecontroleerd": null,
-  "url": null,
-  "zeker": "nee"
+  "url": "https://www.lisse.nl/inwoners-en-ondernemers/milieu/riolering-problemen",
+  "zeker": "ja"
  },
  "Lochem": {
   "buren": true,
@@ -2422,13 +2422,13 @@
  "Ouder-Amstel": {
   "buren": false,
   "huurder": false,
-  "naam_putje": null,
-  "online": null,
-  "opmerking": "Geen aparte pagina over rioolverstopping gevonden; algemene pagina riolering. Telefoonnummer is het algemene nummer voor vragen, niet specifiek voor verstoppingen. Eigenaar verantwoordelijk tot erfgrens/ontstoppingstuk.",
+  "naam_putje": "ontstoppingsstuk",
+  "online": false,
+  "opmerking": "Algemene rioleringspagina: eigenaar verantwoordelijk tot erfgrens of ontstoppingstuk; geen stappenplan bij verstopping, contact via (020) 496 21 21 of e-mail.",
   "putje": "genoemd",
   "tel_niet_gecontroleerd": "(020) 496 21 21",
-  "url": null,
-  "zeker": "twijfel"
+  "url": "https://www.ouder-amstel.nl/Home/Wonen_en_leefomgeving/Riolering_en_wateroverlast",
+  "zeker": "ja"
  },
  "Oudewater": {
   "buren": false,
@@ -2620,13 +2620,13 @@
  "Rijswijk": {
   "buren": false,
   "huurder": false,
-  "naam_putje": null,
-  "online": null,
-  "opmerking": "Niet via zoekmachine kunnen zoeken (zoekbudget op); via de startpagina en meldpagina's van rijswijk.nl geen pagina over rioolverstopping gevonden. Meldpunt openbare ruimte (14 070) noemt riool niet.",
-  "putje": null,
+  "naam_putje": "erfgrensput",
+  "online": true,
+  "opmerking": "Eerst zelf ontstoppingsbedrijf inschakelen; gemeente vergoedt max. EUR 200 voor opgraven erfgrensput; inspectie binnen 1 werkdag, reparatie binnen 3 werkdagen.",
+  "putje": "vol_gemeente",
   "tel_niet_gecontroleerd": null,
-  "url": null,
-  "zeker": "nee"
+  "url": "https://www.rijswijk.nl/rioolverstopping",
+  "zeker": "ja"
  },
  "Roerdalen": {
   "buren": false,
@@ -2962,12 +2962,12 @@
   "buren": false,
   "huurder": true,
   "naam_putje": null,
-  "online": null,
-  "opmerking": "Geen aparte rioolpagina gevonden; korte passage over rioolproblemen op de pagina 'Iets melden'. Eigenaar laat eerst een loodgieter bepalen waar de verstopping zit; zit die in het gemeentelijke riool, dan gemeente bellen, die lost het op en betaalt. Pagina heeft een algemene knop 'Meld direct', niet specifiek voor riool.",
+  "online": false,
+  "opmerking": "Geen putje: eigenaar belt eerst zelf een loodgieter, die bepaalt of het in gemeenteriool zit; dan betaalt gemeente, melden via 14 0222.",
   "putje": "geen",
   "tel_niet_gecontroleerd": "14 0222",
-  "url": null,
-  "zeker": "twijfel"
+  "url": "https://www.texel.nl/direct-regelen/melding-klacht-of-bezwaar/klacht/iets-melden/",
+  "zeker": "ja"
  },
  "Teylingen": {
   "buren": false,
@@ -3073,11 +3073,11 @@
   "huurder": false,
   "naam_putje": "ontstoppingsstuk",
   "online": true,
-  "opmerking": "Algemene pagina riolering en wateroverlast; noemt ontstoppingsstuk op erfgrens, geen regel vol/leeg. Telefoonnummer is niet specifiek voor verstopping; online melding openbare ruimte genoemd voor wateroverlast.",
+  "opmerking": "Algemene rioleringspagina: gemeente neemt over vanaf ontstoppingsstuk op de erfgrens; probleem gemeenteriool melden via formulier melding openbare ruimte.",
   "putje": "genoemd",
   "tel_niet_gecontroleerd": "(0297) 513 111",
-  "url": null,
-  "zeker": "twijfel"
+  "url": "https://www.uithoorn.nl/Home/Leefomgeving/Riolering_en_wateroverlast",
+  "zeker": "ja"
  },
  "Urk": {
   "buren": false,

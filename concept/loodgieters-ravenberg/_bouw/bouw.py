@@ -100,6 +100,8 @@ _VERB = [('lang en dun, langs', 'lang en smal, langs'), ('In 1953 stond het onde
          ('tussen de duinen en West-Friesland', 'in West-Friesland'), (', mede door de medische-apparatenfabriek aan de rand', ''), ('Het dorp is in de oorlog verwoest en heeft een naoorlogs centrum.', 'Het dorp heeft een naoorlogs centrum.'),
          ('Dat zijn tienduizenden woningen met', 'Dat zijn veel woningen met'), ('Aan de noordkant ligt het Haagse Wateringse Veld', 'Daarnaast ligt het Haagse Wateringse Veld'), ('het bekendste waterdorp van het land', 'een waterdorp'), ('Het is het langste en oudste dorp van de Zaanstreek. ', ''),
          ('loften', 'lofts'), ('aan het Krabbenkreek', 'aan de Krabbenkreek'), ('Nergens staan zoveel portiekwoningen als hier.', 'Den Haag heeft veel portiekwoningen.'), ('een wc die niet meer wegloopt', 'een wc die niet meer doorspoelt'), ('Aan de randen liggen Nesselande en Carnisselande', 'Aan de rand ligt Nesselande'), ('Het Bergkwartier heeft bomen en wortels.', 'In het Bergkwartier staan veel oude bomen, met wortels die de riolering in groeien.'), ('Het grondwater in het dorp voelt dat verschil. ', ''), ('Zout en wind zitten hier overal in.', 'Zout en wind tasten hier alles aan wat buiten zit.')]
+_EIGEN = re.compile(r'leiding|riool|afvoer|grondwater|klei\b|kleigrond|zand|\bveen|löss|verzak|fundering|palen|kelder|kruipruimte|woningen|huizen|flats|panden|gebouwd|nieuwbouw|\bnat|kwel|\blaag\b|bodem|\bgrond\b|polder|dijk|vorst|water', re.I)
+_NIET = re.compile(r'beving|aardbeving|gesloopt|versterkt|katholiek|protestant|kerk|kasteel|standbeeld|geboortedorp|raadhuis|landgoed|museum', re.I)
 def _weetjes(t, eerste_blijft):
     t = _WEG.sub('', t.strip()); t = re.sub(r'\b(ligt|staat), ', r'\1 ', t)
     for _a, _b in _VERB: t = t.replace(_a.strip(), _b.strip())
@@ -280,8 +282,6 @@ def head(pad, titel, desc, schema, lcp=None):
             pre = f'<link rel="preconnect" href="https://images.pexels.com" crossorigin><link rel="preload" as="image" href="{E(lcp[0])}" imagesrcset="{E(lcp[1])}" imagesizes="{lcp[2]}" fetchpriority="high">'
         else:
             pre = f'<link rel="preload" as="image" href="{lcp[0]}" imagesrcset="{lcp[1]}" imagesizes="{lcp[2]}" fetchpriority="high">'
-    elif any(True for _ in [1]):
-        pre = '<link rel="preconnect" href="https://images.pexels.com" crossorigin>'
     return f'''<!DOCTYPE html>
 <html lang="nl"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -362,6 +362,7 @@ def fotosrc(i, groot=False):
         return px(i, 1200, 900), f'{px(i,640,480)} 640w, {px(i,960,720)} 960w, {px(i,1200,900)} 1200w', '(min-width:1040px) 45vw, 100vw'
     return px(i, 800, 500), f'{px(i,480,300)} 480w, {px(i,800,500)} 800w', '(min-width:1040px) 40vw, (min-width:700px) 40vw, 100vw'
 
+TEAMLCP = ('media/team2-1400.webp', 'media/team2-640.webp 640w, media/team2-740.webp 740w, media/team2-1000.webp 1000w, media/team2-1400.webp 1400w', '(min-width:1040px) 45vw, 100vw')
 def pkop(items, h1, zin, foto, alt, label, tel=TEL, lijst=None, team=False):
     if team: foto, alt = 'team2', 'Het team van Loodgieters Ravenberg bij de bus'
     src, srcset, sizes = fotosrc(foto, True) if foto.isdigit() or foto.startswith('klus-') else (f'media/{foto}-1400.webp', f'media/{foto}-640.webp 640w, media/{foto}-740.webp 740w, media/{foto}-1000.webp 1000w, media/{foto}-1400.webp 1400w', '(min-width:1040px) 45vw, 100vw')
@@ -721,7 +722,9 @@ def stad(s):
         k = [q for q in PL if q['naam'] == b]
         k.sort(key=lambda q: q['prov'] != prov)
         return k[0]['slug'] if k else None
-    buur = ''.join(f'<a href="{stadlink(slugvan(b))}">Loodgieter {b} <small>{p["burenkm"].get(b, "")} km</small></a>' for b in buren if slugvan(b))
+    # plaatsen uit de eigen gemeente eerst; geen kilometers, want die zijn hemelsbreed en kloppen niet over water
+    _bv = sorted([b for b in buren if slugvan(b)], key=lambda b: PX[slugvan(b)]['gem'] != gem)
+    buur = ''.join(f'<a href="{stadlink(slugvan(b))}">Loodgieter {b}</a>' for b in _bv)
     _dorpen = {x.lower() for x in p['dorpen']}
     wk = ''.join(f'<a href="{wijklink(slug, w)}">{w}</a>' if (slug, w) in WIJKPAGINAS else f'<span>{w}</span>' for w in wijken if w.lower() not in _dorpen)
     dp = ''.join(f'<a href="{stadlink(slugvan(d))}">{d}</a>' if slugvan(d) else f'<span>{d}</span>' for d in p['dorpen'])
@@ -755,7 +758,11 @@ def stad(s):
         z, delen = GEMDIEP[gem]
         sdiep = f'<section class="sectie"><div class="wrap twee"><div class="kopblok"><h2 class="kap">{PB.kop(slug, 'grondgem', naam)}</h2><p>{naam} ligt in de gemeente {re.sub(r' \(.*\)$', '', gem)}. {E(z)}</p></div><div class="tekst">' + ''.join(f'<h3>{E(h)}</h3><p>{E(x)}</p>' for h, x in delen) + '</div></div></section>\n'
     for _a, _b in _VERB: zin = zin.replace(_a.strip(), _b.strip())
-    eigen = (f'<p>{E(PL2[naam])}</p>' if naam in PL2 else '') + (f'<p>{E(zin)}</p>' if zin else '')
+    _pz = [z for z in re.split(r'(?<=[.!?])\s+', PL2.get(naam, '')) if z and _EIGEN.search(z) and not _NIET.search(z)]
+    eigen_grond = ' '.join(_pz)
+    if eigen_grond and not re.search(r'\b' + re.escape(naam) + r'\b', eigen_grond): eigen_grond = re.sub(r'^(Het dorp|Het stadje|De stad|De plaats|Het) ', naam + ' ', eigen_grond, count=1) if re.match(r'(Het dorp|Het stadje|De stad|De plaats|Het) (ligt|staat|is|heeft)\b', eigen_grond) else eigen_grond
+    if eigen_grond and not re.search(r'\b' + re.escape(naam) + r'\b', eigen_grond): eigen_grond = re.sub(r'^De (bodem|grond) (is|bestaat)\b', lambda m: f'De {m.group(1)} in {naam} {m.group(2)}', eigen_grond, count=1)
+    eigen = f'<p>{E(zin)}</p>' if zin else ''
     wijkblok = (f'<div class="kopblok"><h2 class="kap">Wijken in {naam}</h2></div><div class="chips">{wk}</div>' if wk else '') + (f'<div class="kopblok"{" style=margin-top:28px" if wk else ""}><h2 class="kap">Dorpen bij {naam}</h2></div><div class="chips">{dp}</div>' if dp else '')
     # --- vaste opbouw plaatspagina (19 dec 2026), teksten uit plaats_nieuw.py; Tiel heeft eigen teksten in pilot_tiel.py ---
     import plaats_nieuw as N, zlib
@@ -801,7 +808,8 @@ def stad(s):
         _gl = [v[kz('gl' + str(i), len(v))] for i, (pat, v) in enumerate(N.GROND_LEIDING) if re.search(pat, _grondtekst, re.I)][:2]
         if _gl and slug not in STADDIEP:
             _kopzin = ([f'In {naam} zit {_gn[0]} in de grond.', f'De ondergrond in {naam} is {_gn[0]}.'] if len(_gn) == 1 else [f'In {naam} komen {_gn[0]} en {_gn[1]} allebei voor. Het verschilt per straat.', f'De ondergrond in {naam} is deels {_gn[0]} en deels {_gn[1]}.'])[kz('gk', 2)] if _gn else ''
-            lokaal = (f'<p>{E(_kopzin)}</p>' if _kopzin else '') + ''.join(f'<p>{E(x)}</p>' for x in _gl)
+            lokaal = (f'<p>{E(eigen_grond)}</p>' if eigen_grond else f'<p>{E(_kopzin)}</p>' if _kopzin else '') + ''.join(f'<p>{E(x)}</p>' for x in _gl)
+        elif slug not in STADDIEP and eigen_grond and len(eigen_grond.split()) >= 12: lokaal = f'<p>{E(eigen_grond)}</p>'
         if not _gl and not lokaal: lokaal = ''
         wijken_kop, wijken_tekst = kv(N.WIJKEN_KOP, 'wijkkop'), kv(N.WIJKEN_TEKST, 'wijktekst')
         wijkhtml = (f'<div class="chips">{wk}</div>' if wk else '') + (f'<h3 class="tussenkop"{" style=margin-top:0" if not wk else ""}>Dorpen bij {naam}</h3><div class="chips">{dp}</div>' if dp else '')
@@ -847,7 +855,7 @@ def stad(s):
         _bs, _bset, _bsz = fotosrc('klus-bus', True)
         busfoto = f'<div class="wrap"><div class="spoedfoto fotovak"><img src="{E(_bs)}" srcset="{E(_bset)}" sizes="(min-width:1040px) 1100px, 100vw" width="1200" height="900" alt="Loodgieter van Ravenberg loopt met gereedschap naar de bus" loading="lazy"></div></div>'
     return head(stadlink(slug), PB.titel(slug, naam, tel), meta,
-                [srv, kruimel_schema(items), faq_schema(vr_toon)], fotosrc(foto, True)) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, f'Loodgieter <span class="{lang}" style="display:block">{naam}</span>', intro, foto, f'Loodgieter {naam}: monteur van Ravenberg met gereedschap bij de bus', f'Foto: loodgieter in {naam}', tel, team=True) + f'''
+                [srv, kruimel_schema(items), faq_schema(vr_toon)], TEAMLCP) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, f'Loodgieter <span class="{lang}" style="display:block">{naam}</span>', intro, foto, f'Loodgieter {naam}: monteur van Ravenberg met gereedschap bij de bus', f'Foto: loodgieter in {naam}', tel, team=True) + f'''
 <section class="sectie sectie-wit"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">{E(omg_kop)}</h2></div>
 <div class="tekst">{omg}</div>
@@ -858,7 +866,7 @@ def stad(s):
 <div><ul class="signalen">{''.join(f'<li>{E(x)}</li>' for x in spoed_lijst)}</ul><p class="spoed-slot">{E(spoed_slot)}</p></div>
 </div>{busfoto}</section>
 {chr(10).join(uit)}
-{slot(E(f(N.SLOT_KOP[1]) if (kv(N.SPOED_KOP, 'spoedkop').startswith('Direct') and kv(N.SLOT_KOP, 'slotkop').startswith('Direct')) else kv(N.SLOT_KOP, 'slotkop')), tel)}
+{slot(E(f(N.SLOT_KOP[1]) if (kv(N.SPOED_KOP, 'spoedkop').startswith(('Direct', 'Loodgieter met spoed')) and kv(N.SLOT_KOP, 'slotkop').startswith('Direct')) else kv(N.SLOT_KOP, 'slotkop')), tel)}
 </main>
 ''' + voet()
 
@@ -972,7 +980,7 @@ def wijk(slug, w):
            "areaServed": {"@type": "Place", "name": vol, "containedInPlace": {"@type": "City", "name": stadn}}, "availableChannel": kanaal(tel), "url": BASIS + key}
     foto = 'klus-bus'
     return head(key, PB.titel(key, vol, tel), (lambda m: m + f' Bel {tel}.' if len(m) + len(tel) + 6 <= 160 else m)(f'Loodgieter nodig in {vol}? Ravenberg helpt bij lekkage, verstopping en cv-storingen. Dag en nacht, prijs vooraf.'),
-                [srv, kruimel_schema(items), faq_schema(vr)], fotosrc(foto, True)) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, f'Loodgieter <span class="{lang}" style="display:block">{vol}</span>', zin, foto, f'Loodgieter {vol}: monteur van Ravenberg met gereedschap bij de bus', f'Foto: loodgieter in {wn}', tel, team=True) + f'''
+                [srv, kruimel_schema(items), faq_schema(vr)], TEAMLCP) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, f'Loodgieter <span class="{lang}" style="display:block">{vol}</span>', zin, foto, f'Loodgieter {vol}: monteur van Ravenberg met gereedschap bij de bus', f'Foto: loodgieter in {wn}', tel, team=True) + f'''
 <section class="sectie sectie-wit"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">Wat we in {wt} tegenkomen</h2><p>{kopje}. De bouwperiode bepaalt welke leidingen er liggen en wat er het vaakst stukgaat.</p></div>
 <div class="tekst"><p>{E(W2[slug][wn])}</p>{pt}
@@ -1115,7 +1123,7 @@ def provincie(pv):
            "areaServed": {"@type": "AdministrativeArea", "name": p}, "url": BASIS + provlink(p)}
     geen = '' if met else '<p class="klein">De pagina’s per plaats in deze provincie volgen.</p>'
     return head(provlink(p), f'Loodgieter {p}: dag en nacht bij u in de buurt | Ravenberg', f'Loodgieter nodig in {p}? Ravenberg helpt bij lekkage, verstopping, riolering en cv-ketel. Dag en nacht bereikbaar, u hoort vooraf de prijs.',
-                [kruimel_schema(items), srv, faq_schema(vr)], fotosrc('klus-riool', True)) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, f'Loodgieter {p}', pv['intro'], '33388390', f'Loodgieter aan het werk in {p}', f'Foto: loodgieter in {p}',
+                [kruimel_schema(items), srv, faq_schema(vr)], TEAMLCP) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, f'Loodgieter {p}', pv['intro'], 'team2', f'Loodgieter aan het werk in {p}', f'Foto: loodgieter in {p}', team=True,
                 lijst=[('24/7', 'Dag en nacht bereikbaar'), ('Vooraf', 'U hoort eerst de prijs'), ('1987', 'Loodgieter sinds 1987'), ('Garantie', 'Op ons werk')]) + f'''
 <section class="sectie sectie-wit"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">Wat we in {p} tegenkomen</h2><p>Elke streek heeft zijn eigen bodem en zijn eigen soort huizen. Dat bepaalt welke problemen we het vaakst oplossen.</p></div>
