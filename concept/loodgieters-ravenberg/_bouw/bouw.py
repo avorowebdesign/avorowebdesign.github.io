@@ -680,16 +680,20 @@ def stad(s):
 <div class="kopblok">{label('Werkwijze')}<h2 class="kap">Zo gaan we in {naam} te werk</h2><p>Van het eerste telefoontje tot de werkbon.</p></div>
 {werkwijze_html()}
 </div></section>
-<section class="sectie" id="riool"><div class="wrap twee">
+<section class="sectie" id="werk"><div class="wrap">
+<div class="kopblok">{label('Ons werk')}<h2 class="kap">{E(T.WERK_KOP)}</h2><p>{E(T.WERK_INTRO)}</p></div>
+<div class="werkfotos">{''.join(f'<figure><img src="media/{f}.webp" width="480" height="480" alt="{E(h)}" loading="lazy" decoding="async"><figcaption><b>{E(h)}</b>{E(t)}</figcaption></figure>' for f, h, t in T.WERK)}</div>
+</div></section>
+<section class="sectie sectie-wit" id="riool"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">{E(T.RIOOL_KOP)}</h2><p>{E(T.RIOOL[0])}</p></div>
 <div><ol class="rioolstappen">{stappen}</ol><p>{T.RIOOL_SLOT}</p></div>
 </div></section>
-{reviews_blok(kies_reviews([], 6, STEDEN.index(s) * 3), 'Wat klanten zeggen', wit=True)}
-<section class="sectie"><div class="wrap twee">
+{reviews_blok(kies_reviews([], 6, STEDEN.index(s) * 3), 'Wat klanten zeggen', wit=False)}
+<section class="sectie sectie-wit"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">Loodgieter in de buurt van {naam}</h2><p>Ook rond {naam} zijn we dag en nacht bereikbaar.</p></div>
 <div class="chips">{buur}<a href="{provlink(prov)}">Heel {prov}</a></div>
 </div></section>
-<section class="sectie sectie-wit" id="vragen"><div class="wrap twee">
+<section class="sectie" id="vragen"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">Veelgestelde vragen over een loodgieter in {naam}</h2></div>
 {vragen_html(vr)}
 </div></section>

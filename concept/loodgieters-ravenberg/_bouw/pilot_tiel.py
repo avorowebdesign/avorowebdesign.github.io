@@ -96,3 +96,13 @@ RIOOL_STAPPEN = [
 RIOOL_SLOT = 'De precieze stappen staan op de website van de gemeente: <a href="https://www.tiel.nl/verstopt-riool" rel="noopener">Verstopt riool, gemeente Tiel</a>. Weet u niet waar de verstopping zit? Bel ons, dan kijken we mee voordat u kosten maakt.'
 
 META = 'Loodgieter in Tiel nodig? Ravenberg helpt bij lekkage, verstopping, sanitair en cv-storingen. Dag en nacht bereikbaar. Bel {tel}.'
+
+# Werk in beeld: algemene foto's van het werk, bewust zonder plaatsnaam (het zijn geen klussen uit Tiel)
+WERK_KOP = 'Ons werk in beeld'
+WERK_INTRO = 'Zo ziet het werk van onze loodgieters eruit. De foto\u2019s zijn van klussen uit het hele land.'
+WERK = [('werk-leiding', 'Lekkende koperen leiding', 'Een koppeling die losschiet, geeft in korte tijd veel water. Eerst de hoofdkraan dicht, dan repareren.'),
+        ('werk-lekdetectie', 'Lek zoeken met een warmtecamera', 'Op het scherm is te zien waar het vocht in de muur zit, zonder dat er iets open hoeft.'),
+        ('werk-doucheput', 'Doucheputje schoonmaken', 'Het rooster eruit en haar en zeepresten weg, tot het water weer doorloopt.'),
+        ('werk-afvoer', 'Nieuwe afvoer in de grond', 'Een verzakte buis is vervangen, met een ontstoppingsstuk erbij voor later.'),
+        ('werk-cvketel', 'Werk aan een cv-ketel', 'De aansluitingen onder de ketel worden nagelopen en waar nodig vervangen.'),
+        ('werk-dak', 'Reparatie op een plat dak', 'Een scheur in de dakbedekking wordt dichtgemaakt voordat er meer water naar binnen komt.')]
