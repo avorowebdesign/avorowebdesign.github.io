@@ -6,7 +6,7 @@
 
 INTRO = ('Zoekt u een loodgieter in Tiel voor een lekkage, een verstopte afvoer of een cv-ketel die uitvalt? '
          'Ravenberg Loodgieters werkt in Tiel en de dorpen eromheen, bij spoed en voor werk dat u vooruit plant. '
-         'U belt het lokale nummer en hoort de prijs voordat we beginnen.')
+         'U hoort de prijs voordat we beginnen.')
 
 OMGEVING = [
     'Een appartement in de binnenstad, een gezinswoning in Passewaaij of een bedrijfspand op Westroijen: leidingen en afvoeren kunnen overal problemen geven. De oorzaak verschilt wel per wijk en per bouwjaar.',
@@ -78,7 +78,6 @@ WAAROM_KOP = 'Waarom mensen in Tiel voor Ravenberg kiezen'
 WAAROM = [('Sinds 1987', 'We doen dit werk al bijna veertig jaar.'),
           ('Dag en nacht bereikbaar', 'Ook in het weekend en op feestdagen krijgt u iemand aan de lijn.'),
           ('De prijs vooraf', 'U hoort wat het kost voordat de loodgieter begint.'),
-          ('Een lokaal nummer', 'U belt een nummer uit Tiel, met het netnummer 0344.'),
           ('Werkbon met foto\u2019s', 'U ziet achteraf wat er aan de hand was en wat er gedaan is.'),
           ('Garantie op het werk', 'Tot zes maanden, afhankelijk van de klus.')]
 

@@ -101,6 +101,15 @@ a{color:inherit}
 .pkop .knoppen{display:grid;gap:10px;margin-top:24px}
 .pkop-foto{position:relative}
 .pkop-foto img{width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--nacht-2)}
+@media (max-width:1039px){
+.pkop-team{padding-top:0;isolation:isolate;overflow:hidden}
+.pkop-team .pkop-foto{position:absolute;left:0;right:0;top:0;height:min(104vw,480px);z-index:-2}
+.pkop-team .pkop-foto img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:50% 22%}
+.pkop-team .pkop-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,17,31,.42) 0%,rgba(7,17,31,.12) 22%,rgba(7,17,31,.25) 50%,rgba(7,17,31,.9) 80%,var(--hero-bg) 100%)}
+.pkop-team .pkop-in{padding-top:min(66vw,290px)}
+.pkop-team .kruimel{position:absolute;top:14px;left:var(--pad);right:var(--pad);text-shadow:0 1px 6px rgba(7,17,31,.9)}
+.pkop-team h1,.pkop-team .hero-zin{text-shadow:0 2px 14px rgba(7,17,31,.75)}
+}
 .pkop-lijst{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--hero-lijn)}
 .pkop-lijst li{padding:16px 14px 16px 0;font-size:14px;line-height:1.4;color:var(--hero-zacht);border-bottom:1px solid var(--hero-lijn)}
 .pkop-lijst li:nth-child(even){padding-left:14px;border-left:1px solid var(--hero-lijn)}
@@ -199,6 +208,9 @@ body:has(.artikel) .pkop h1{font-size:clamp(28px,6.4vw,46px)}
 .rioolstappen span{grid-column:2}
 .rioolstappen+p a{color:var(--staal);font-weight:600;text-decoration:underline;text-underline-offset:3px}
 .spoed-slot{margin-top:18px;color:var(--hero-zacht)}
+.spoedfoto{margin-top:30px}
+.spoedfoto img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:50% 40%}
+@media (min-width:768px){.spoedfoto{margin-top:44px}.spoedfoto img{aspect-ratio:21/9}}
 .pkaart{background:var(--wit);border:1px solid var(--lijn);border-top:3px solid var(--staal);padding:20px 20px 22px;display:grid;gap:8px;align-content:start}
 .pkaart h3{font:700 19px/1.28 var(--body);letter-spacing:-.005em;color:var(--inkt)}
 .pkaart p{font-size:16px;line-height:1.62}

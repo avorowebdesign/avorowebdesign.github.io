@@ -7,7 +7,7 @@ def k(slug, zout, n): return zlib.crc32(f'{slug}:{zout}'.encode()) % n
 def getal(x): return f'{x:,}'.replace(',', '.')
 
 SPOED = [
- "Een gesprongen leiding of een wc die overloopt wacht niet tot maandag. In {n} belt u het lokale nummer {t}, ook 's nachts en op feestdagen. Aan de telefoon hoort u wat u zelf meteen kunt doen, zoals de hoofdkraan dichtdraaien, en wanneer de loodgieter bij u is.",
+ "Een gesprongen leiding of een wc die overloopt wacht niet tot maandag. In {n} belt u {t}, ook 's nachts en op feestdagen. Aan de telefoon hoort u wat u zelf meteen kunt doen, zoals de hoofdkraan dichtdraaien, en wanneer de loodgieter bij u is.",
  "Water op de vloer om drie uur 's nachts: ook dan neemt er iemand op. U belt {t}, vertelt wat er aan de hand is en hoort hoe u de schade klein houdt tot we er zijn. Buiten kantoortijd geldt een toeslag. Die hoort u vooraf.",
  "Bij spoed in {n} telt elke minuut dat het water doorloopt. Draai eerst de hoofdkraan dicht; die zit meestal in de meterkast. Bel daarna {t}. We zeggen eerlijk hoe laat we er kunnen zijn.",
  "Een gesprongen leiding of geen warm water midden in de winter: daarvoor zijn we in {n} dag en nacht bereikbaar op {t}. U hoort aan de telefoon wat het gaat kosten en wanneer we er zijn.",
@@ -125,7 +125,7 @@ def vragen(slug, n, g, t):
     v.append((f'Wat kost een loodgieter in {n}?', [
         "De voorrijkosten zijn € 45 en het starttarief is vanaf € 149, exclusief btw. 's Avonds, in het weekend en bij spoed komt daar een toeslag bij. U hoort het bedrag altijd voordat we beginnen. Alle prijzen staan op de pagina met tarieven.",
         "Dat hangt af van het werk en het tijdstip. U betaalt voorrijkosten van € 45 en een starttarief vanaf € 149, exclusief btw. Buiten kantoortijd geldt een toeslag. De prijs noemen we vooraf.",
-        "Voor een bezoek rekenen we € 45 voorrijkosten en een starttarief vanaf € 149, exclusief btw. Ontstoppen is er vanaf € 139. Avond, weekend en spoed kosten meer. De prijs voor uw klus hoort u voordat we beginnen."][k(slug, 'vkost', 3)]))
+        "Voor een bezoek rekenen we € 45 voorrijkosten en een starttarief vanaf € 149, exclusief btw. Ontstoppen kost vanaf € 139. Avond, weekend en spoed kosten meer. De prijs voor uw klus hoort u voordat we beginnen."][k(slug, 'vkost', 3)]))
     v.append((f"Komt er ook 's nachts of in het weekend een loodgieter naar {n}?", [
         f"Ja, we zijn dag en nacht bereikbaar op {t}, ook op feestdagen. Voor avond, weekend en spoed geldt een toeslag. Die hoort u aan de telefoon, voordat de loodgieter vertrekt.",
         f"Ja. U belt {t} en hoort wanneer we er kunnen zijn. Kan het probleem veilig tot de volgende werkdag wachten, dan zeggen we dat ook. Dat scheelt u de toeslag."][k(slug, 'vnacht', 2)]))
@@ -143,7 +143,7 @@ def vragen(slug, n, g, t):
 
 # ---------- variatie in titels en tussenkoppen (17 dec): niet op elke plaats dezelfde kop ----------
 KOPPEN = {
- 'eigen': ["Uw loodgieter in {n}", "Loodgieter in {n} en omgeving", "Loodgieter {n}: bel het lokale nummer", "{n}: dag en nacht een loodgieter", "Loodgieter {n} in het kort"],
+ 'eigen': ["Uw loodgieter in {n}", "Loodgieter in {n} en omgeving", "{n}: dag en nacht een loodgieter", "Loodgieter {n} in het kort"],
  'spoed': ["Spoed in {n}", "Met spoed een loodgieter in {n}", "Dag en nacht in {n}", "Bij spoed in {n}"],
  'grond': ["Leidingen en ondergrond in {n}", "Grond en leidingen in {n}", "Wat er in {n} onder de grond ligt", "Bodem en bouw in {n}"],
  'grondgem': ["Grond en leidingen rond {n}", "De ondergrond rond {n}", "Bodem en leidingen rond {n}", "Rond {n}: grond en leidingen"],
@@ -172,7 +172,7 @@ def titel(slug, n, t):
     return x if len(x) <= 60 else TITELS[2].format(n=n, t=t)
 METAS = ["Loodgieter nodig in {n}? Ravenberg helpt bij lekkage, verstopping en cv-storingen. Dag en nacht bereikbaar, u hoort vooraf de prijs. Bel {t}.",
          "Lekkage, verstopping of een cv-storing in {n}? Bel {t}. Loodgieter sinds 1987, dag en nacht bereikbaar, met de prijs vooraf.",
-         "Loodgieter in {n} voor spoed en gepland werk. Lokaal nummer {t}, dag en nacht bereikbaar. U hoort de prijs voordat we beginnen.",
+         "Loodgieter in {n} voor spoed en gepland werk. Bel {t}, dag en nacht bereikbaar. U hoort de prijs voordat we beginnen.",
          "Een loodgieter in {n} nodig? Van een verstopte afvoer tot een lekkende leiding. Bel {t}, ook 's avonds en in het weekend."]
 def meta(slug, n, t):
     m = METAS[k(slug, 'meta', len(METAS))].format(n=n, t=t)
