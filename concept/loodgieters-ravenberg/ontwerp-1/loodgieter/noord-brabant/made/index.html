@@ -167,6 +167,31 @@ body:has(.artikel) .pkop h1{font-size:clamp(28px,6.4vw,46px)}
 }
 @media (min-width:480px) and (max-width:699px){.lid{grid-template-columns:38% minmax(0,1fr);grid-template-rows:none}.lid img{height:100%;aspect-ratio:auto}.lid>div{border-top:0;border-left:3px solid var(--staal)}}
 .pkaarten{display:grid;gap:14px}
+.pk-links{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:4px}
+.pk-links a{display:inline-flex;align-items:center;gap:6px;color:var(--staal);font-weight:700;text-decoration:none}
+.pk-links a:hover{text-decoration:underline;text-underline-offset:3px}
+.pk-links svg{width:16px;height:16px}
+@media (min-width:760px){.pk-2{grid-template-columns:repeat(2,minmax(0,1fr))}.pk-3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1040px){.pk-3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.tarief.wijkrij div{display:block;padding:14px 0}
+.tarief.wijkrij dt{font-weight:700;font-size:17px;color:var(--inkt);margin-bottom:4px}
+.tarief.wijkrij dt a{color:var(--staal);text-decoration:underline;text-underline-offset:3px}
+.tarief.wijkrij dd{text-align:left;font-weight:400;font-size:16px;line-height:1.6;color:inherit}
+.tussenkop{font:700 19px/1.3 var(--body);color:var(--inkt);margin:28px 0 12px}
+.prijsvak{overflow-x:auto;border-top:2px solid var(--inkt);margin-bottom:18px}
+.prijs{width:100%;border-collapse:collapse;font-size:16px}
+.prijs th,.prijs td{padding:13px 10px 13px 0;border-bottom:1px solid var(--lijn);text-align:left;vertical-align:top}
+.prijs thead th{font:600 14px/1.3 var(--body);color:var(--grijs)}
+.prijs tbody th{font-weight:600;color:var(--inkt)}
+.prijs td{white-space:nowrap;font-variant-numeric:tabular-nums}
+.prijs td:last-child{font-weight:700;color:var(--inkt)}
+.rioolstappen{counter-reset:rs;border-top:2px solid var(--inkt);margin-bottom:18px}
+.rioolstappen li{counter-increment:rs;display:grid;grid-template-columns:34px minmax(0,1fr);column-gap:12px;padding:14px 0;border-bottom:1px solid var(--lijn)}
+.rioolstappen li::before{content:counter(rs);grid-row:1/span 2;width:34px;height:34px;display:grid;place-items:center;background:var(--inkt);color:var(--wit);font:700 16px/1 var(--body)}
+.rioolstappen b{color:var(--inkt)}
+.rioolstappen span{grid-column:2}
+.rioolstappen+p a{color:var(--staal);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.spoed-slot{margin-top:18px;color:var(--hero-zacht)}
 .pkaart{background:var(--wit);border:1px solid var(--lijn);border-top:3px solid var(--staal);padding:20px 20px 22px;display:grid;gap:8px;align-content:start}
 .pkaart h3{font:700 19px/1.28 var(--body);letter-spacing:-.005em;color:var(--inkt)}
 .pkaart p{font-size:16px;line-height:1.62}

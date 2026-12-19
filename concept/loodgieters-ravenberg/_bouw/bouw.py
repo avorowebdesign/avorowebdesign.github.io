@@ -634,6 +634,68 @@ def stad(s):
         sdiep = f'<section class="sectie"><div class="wrap twee"><div class="kopblok"><h2 class="kap">{PB.kop(slug, 'grondgem', naam)}</h2><p>{naam} ligt in de gemeente {re.sub(r' \(.*\)$', '', gem)}. {E(z)}</p></div><div class="tekst">' + ''.join(f'<h3>{E(h)}</h3><p>{E(x)}</p>' for h, x in delen) + '</div></div></section>\n'
     eigen = (f'<p>{E(PL2[naam])}</p>' if naam in PL2 else '') + (f'<p>{E(zin)}</p>' if zin else '') + (f'<p>{E(plaatszinnen(p))}</p>' if plaatszinnen(p) else '')
     wijkblok = (f'<div class="kopblok"><h2 class="kap">Wijken in {naam}</h2></div><div class="chips">{wk}</div>' if wk else '') + (f'<div class="kopblok"{" style=margin-top:28px" if wk else ""}><h2 class="kap">Dorpen bij {naam}</h2></div><div class="chips">{dp}</div>' if dp else '')
+    if slug == 'tiel':
+        import pilot_tiel as T
+        eur = lambda b: ('€ ' + f'{b:.2f}'.replace('.', ',')).replace(',00', '')
+        dblok = ''.join(f'<article class="pkaart"><h3>{E(h)}</h3><p>{E(t)}</p><p class="pk-links">' + ''.join(f'<a href="{_dl(ds)}">{E(lt)}{PIJL}</a>' for lt, ds in ls) + '</p></article>' for h, t, ls in T.DIENSTEN)
+        lokaal = ''.join(f'<h3>{E(h)}</h3><p>{E(t)}</p>' for h, t in T.LOKAAL)
+        wijkrij = ''.join(f'<div><dt>{(f"<a href={chr(34)}{wijklink(slug, w)}{chr(34)}>{w}</a>" if (slug, w) in WIJKPAGINAS else w)}</dt><dd>{E(t)}</dd></div>' for w, t in T.WIJKEN)
+        kosten = ''.join(f'<tr><th scope="row">{E(o)}</th><td>{v + " " if v else ""}{eur(b)}</td><td>{v + " " if v else ""}{eur(round(b * 1.21, 2))}</td></tr>' for o, b, v in T.KOSTEN)
+        waarom = ''.join(f'<article class="pkaart"><h3>{E(h)}</h3><p>{E(t)}</p></article>' for h, t in T.WAAROM)
+        stappen = ''.join(f'<li><b>{E(h)}</b><span>{E(t)}</span></li>' for h, t in T.RIOOL_STAPPEN)
+        return head(stadlink(slug), PB.titel(slug, naam, tel), T.META.format(tel=tel),
+                    [srv, kruimel_schema(items), faq_schema(vr)], fotosrc(foto, True)) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, f'Loodgieter <span class="{lang}" style="display:block">{naam}</span>', T.INTRO, foto, f'Loodgieter {naam}: monteur van Ravenberg met gereedschap bij de bus', f'Foto: loodgieter in {naam}', tel) + f'''
+<section class="sectie sectie-wit"><div class="wrap twee">
+<div class="kopblok"><h2 class="kap">Uw loodgieter voor al het loodgieterswerk in {naam}</h2></div>
+<div class="tekst">{''.join(f'<p>{E(x)}</p>' for x in T.OMGEVING)}
+<dl class="tarief feit">{fl}</dl></div>
+</div></section>
+<section class="sectie sectie-nacht" id="spoed"><div class="wrap twee">
+<div class="kopblok">{label('Spoed', donker=True)}<h2 class="kap">Spoed loodgieter {naam}, 24/7 bereikbaar</h2><p>{E(T.SPOED_TEKST)}</p>
+<div class="knoppen"><a class="knop knop-oranje" href="#bellen">{TELSVG}Bel <span class="nr leeg">{tel}</span></a><a class="knop knop-lijn" href="{_dl('spoed')}">Meer over spoed</a></div></div>
+<div><ul class="signalen">{''.join(f'<li>{E(x)}</li>' for x in T.SPOED_LIJST)}</ul><p class="spoed-slot">{E(T.SPOED_SLOT)}</p></div>
+</div></section>
+<section class="sectie" id="diensten"><div class="wrap">
+<div class="kopblok">{label('Diensten')}<h2 class="kap">Onze loodgietersdiensten in {naam}</h2><p>Per dienst leest u wat er aan de hand kan zijn en wat we eraan doen.</p></div>
+<div class="pkaarten pk-2">{dblok}</div>
+</div></section>
+<section class="sectie sectie-wit"><div class="wrap twee">
+<div class="kopblok"><h2 class="kap">{E(T.LOKAAL_KOP)}</h2><p>De grond en de bouwjaren bepalen wat er met leidingen en afvoeren gebeurt.</p></div>
+<div class="tekst">{lokaal}<p>{E(T.LOKAAL_SLOT)}</p></div>
+</div></section>
+<section class="sectie"><div class="wrap twee">
+<div class="kopblok"><h2 class="kap">Loodgieter in de wijken van {naam}</h2><p>{E(T.WIJKEN_TEKST)}</p></div>
+<div><dl class="tarief wijkrij">{wijkrij}</dl>{f'<h3 class="tussenkop">Dorpen bij {naam}</h3><div class="chips">{dp}</div>' if dp else ''}</div>
+</div></section>
+<section class="sectie sectie-wit" id="kosten"><div class="wrap twee">
+<div class="kopblok"><h2 class="kap">{E(T.KOSTEN_KOP)}</h2><p>{E(T.KOSTEN_INTRO)}</p></div>
+<div><div class="prijsvak"><table class="prijs"><thead><tr><th scope="col">Onderdeel</th><th scope="col">Excl. btw</th><th scope="col">Incl. btw</th></tr></thead><tbody>{kosten}</tbody></table></div>
+<p>{E(T.KOSTEN_SLOT)}</p><p class="klein">Alle tarieven staan op de <a href="kosten.html">tarievenpagina</a>.</p></div>
+</div></section>
+<section class="sectie"><div class="wrap">
+<div class="kopblok"><h2 class="kap">{E(T.WAAROM_KOP)}</h2></div>
+<div class="pkaarten pk-3">{waarom}</div>
+</div></section>
+<section class="sectie sectie-wit"><div class="wrap">
+<div class="kopblok">{label('Werkwijze')}<h2 class="kap">Zo gaan we in {naam} te werk</h2><p>Van het eerste telefoontje tot de werkbon.</p></div>
+{werkwijze_html()}
+</div></section>
+<section class="sectie" id="riool"><div class="wrap twee">
+<div class="kopblok"><h2 class="kap">{E(T.RIOOL_KOP)}</h2><p>{E(T.RIOOL[0])}</p></div>
+<div><ol class="rioolstappen">{stappen}</ol><p>{T.RIOOL_SLOT}</p></div>
+</div></section>
+{reviews_blok(kies_reviews([], 6, STEDEN.index(s) * 3), 'Wat klanten zeggen', wit=True)}
+<section class="sectie"><div class="wrap twee">
+<div class="kopblok"><h2 class="kap">Loodgieter in de buurt van {naam}</h2><p>Ook rond {naam} zijn we dag en nacht bereikbaar.</p></div>
+<div class="chips">{buur}<a href="{provlink(prov)}">Heel {prov}</a></div>
+</div></section>
+<section class="sectie sectie-wit" id="vragen"><div class="wrap twee">
+<div class="kopblok"><h2 class="kap">Veelgestelde vragen over een loodgieter in {naam}</h2></div>
+{vragen_html(vr)}
+</div></section>
+{slot(f'Loodgieter nodig in {naam}?', tel)}
+</main>
+''' + voet()
     return head(stadlink(slug), PB.titel(slug, naam, tel), PB.meta(slug, naam, tel),
                 [srv, kruimel_schema(items), faq_schema(vr)], fotosrc(foto, True)) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, f'Loodgieter <span class="{lang}" style="display:block">{naam}</span>', [f'Lekkage, verstopping of een cv-storing in {naam}? Bel het lokale nummer. Onze loodgieters komen dag en nacht, en u hoort vooraf wat het kost.', f'Een lek, een verstopte afvoer of geen warm water in {naam}? We zijn dag en nacht bereikbaar op het lokale nummer. De prijs hoort u vooraf.', f'Heeft u in {naam} een loodgieter nodig? Bel ons, ook in de avond en het weekend. U weet vooraf wat het kost.'][kies(p, 3) - 2], foto, f'Loodgieter {naam}: monteur van Ravenberg met gereedschap bij de bus', f'Foto: loodgieter in {naam}', tel) + f'''
 <section class="sectie sectie-wit"><div class="wrap twee">
