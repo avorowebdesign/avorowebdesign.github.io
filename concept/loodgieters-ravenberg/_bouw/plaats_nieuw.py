@@ -24,7 +24,7 @@ OMGEVING_TEKST = [
     ['Ravenberg Loodgieters werkt in {n} voor huiseigenaren, huurders, verenigingen van eigenaren en bedrijven. U schakelt ons in voor een spoedreparatie, voor onderhoud aan de cv-ketel en voor installatiewerk, zoals een nieuwe badkamer, een keukenaansluiting of het vervangen van oude leidingen.',
      '{wijkzin}',
      'U weet bij ons vooraf waar u aan toe bent. De loodgieter legt uit wat er aan de hand is, welke mogelijkheden er zijn en wat de kosten zijn. Na uw akkoord gaat hij aan het werk. Achteraf ontvangt u een werkbon met foto\u2019s en garantie op het werk.'],
-    ['Loodgieterswerk vraagt om iemand die eerst de oorzaak zoekt en daarna pas repareert. Zo werken de gecertificeerde loodgieters van Ravenberg in {n} sinds 1987. Wij verhelpen lekkages en verstoppingen, repareren cv-ketels en plaatsen kranen, toiletten en leidingen.',
+    ['Loodgieterswerk vraagt om iemand die eerst de oorzaak zoekt en daarna pas repareert. Zo werken de gecertificeerde loodgieters van Ravenberg al sinds 1987, ook in {n}. Wij verhelpen lekkages en verstoppingen, repareren cv-ketels en plaatsen kranen, toiletten en leidingen.',
      '{wijkzin}',
      'Aan de telefoon hoort u wanneer de loodgieter bij u kan zijn. Ter plekke bespreekt hij de oorzaak, de oplossing en de prijs. Pas als u akkoord bent, begint hij. U ontvangt een werkbon met foto\u2019s, en op het uitgevoerde werk zit garantie.'],
 ]
@@ -49,9 +49,9 @@ SPOED_TEKST = [
 # tweede alinea van het spoedblok: wat de loodgieter doet
 SPOED_TEKST2 = [
     'De loodgieter beperkt eerst de schade: hij stopt het water, maakt de afvoer vrij of stelt de ketel veilig. Daarna zoekt hij de oorzaak en bespreekt hij met u wat nodig is voor een definitief herstel en wat dat kost.',
-    'Na de spoedreparatie ontvangt u een werkbon met foto\u2019s. Daarop staat wat er aan de hand was en wat er is gedaan. Is er vervolgwerk nodig, zoals het vervangen van een stuk leiding, dan krijgt u daarvoor vooraf een prijs.',
+    'Ook bij spoed hoort u de prijs voordat de loodgieter begint. Na afloop ontvangt u een werkbon met foto\u2019s. Is er daarna vervolgwerk nodig, zoals het vervangen van een stuk leiding, dan krijgt u daarvoor apart een prijs.',
     'Spoed betekent voor ons eerst de schade stoppen en daarna pas herstellen. De loodgieter sluit het water af of maakt de afvoer vrij, controleert of de situatie veilig is en bespreekt dan met u het verdere herstel.',
-    'Ook bij spoed werken we met een prijs vooraf. De loodgieter bekijkt de situatie, legt uit wat hij gaat doen en noemt het bedrag. Na uw akkoord begint hij, en na afloop krijgt u een werkbon met foto\u2019s.',
+    'De loodgieter bekijkt de situatie, legt uit wat hij gaat doen en noemt het bedrag. Na uw akkoord begint hij. Wat er aan de hand was en wat er is gedaan, leest u terug op de werkbon met foto\u2019s.',
 ]
 SPOED_LIJST = ['Een gesprongen of lekkende waterleiding', 'Water dat door het plafond of langs de muur komt', 'Een toilet dat overloopt',
                'Rioolwater dat omhoogkomt in de douche of de gootsteen', 'Een daklekkage tijdens regen', 'Een cv-ketel die uitvalt terwijl het vriest',
@@ -68,7 +68,7 @@ DIENSTEN = [
      [('Lekkage', 'lekkage')],
      ['Een natte plek op het plafond, een kraan die blijft druppelen of een watermeter die doorloopt terwijl alle kranen dicht zijn: het zijn tekenen van een lek. Vaak zit de oorzaak in een oude verbinding, een leiding in de muur of de aansluiting van de douche. We zoeken uit waar het water vandaan komt, repareren het lek en controleren daarna of de leiding droog blijft. Sluit bij een lek altijd eerst de hoofdkraan.',
       'Water zoekt de makkelijkste weg. Een lek in de badkamer ziet u daardoor soms pas als vlek in de kamer eronder. We volgen het spoor terug naar de bron, of dat nu een koppeling, een leiding of een afvoer is. Daarna maken we het lek dicht en kijken we of er nog meer zwakke plekken zitten. Zet een emmer onder het lek en draai de hoofdkraan dicht tot we er zijn.',
-      'Loopt uw watermeter terwijl niemand water gebruikt? Dan lekt er ergens een leiding, ook als u nog niets ziet. Andere tekenen zijn een muffe geur, bladderende verf of een hogere rekening. We sporen het lek op en repareren het. Kleine lekken verhelpen we meestal meteen, bij grotere hoort u eerst wat er nodig is en wat het kost.',
+      'Loopt uw watermeter terwijl niemand water gebruikt? Dan lekt er ergens een leiding, ook als u nog niets ziet. Andere tekenen zijn een muffe geur, bladderende verf of een hogere rekening. We sporen het lek op en repareren het. U hoort eerst wat er nodig is en wat het kost. Een klein lek verhelpen we daarna meestal in hetzelfde bezoek.',
       'Een lekkage begint vaak klein: een druppel bij een koppeling of een vochtige rand onder de wastafel. Wacht er niet mee, want hout, stucwerk en vloeren nemen het water op. We vervangen de kapotte koppeling of het stuk leiding en testen of alles weer dicht is. Bij water in de buurt van stopcontacten zet u eerst de stroom van die groep uit.']),
     (['Lekdetectie in {n}', 'Een lek dat u niet kunt vinden', 'Lekdetectie', 'Verborgen lekkage opsporen'],
      [('Lekdetectie', 'lekdetectie')],

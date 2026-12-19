@@ -363,6 +363,9 @@ def fotosrc(i, groot=False):
         return px(i, 1200, 900), f'{px(i,640,480)} 640w, {px(i,960,720)} 960w, {px(i,1200,900)} 1200w', '(min-width:1040px) 45vw, 100vw'
     return px(i, 800, 500), f'{px(i,480,300)} 480w, {px(i,800,500)} 800w', '(min-width:1040px) 40vw, (min-width:700px) 40vw, 100vw'
 
+def lidw(w):
+    if re.match(r"(De|Het|'t|Den) ", w): return w
+    return ('het ' + w) if re.search(r'(kwartier|district|veld|park|kwadrant)$', w) else ('de ' + w) if re.search(r'(wijk|buurt|stad|waard|polder|laan|hof|wijken)$', w) else w
 TEAMLCP = ('media/team2-1400.webp', 'media/team2-640.webp 640w, media/team2-740.webp 740w, media/team2-1000.webp 1000w, media/team2-1400.webp 1400w', '(min-width:1040px) 45vw, 100vw')
 def pkop(items, h1, zin, foto, alt, label, tel=TEL, lijst=None, team=False):
     if team: foto, alt = 'team2', 'Het team van Loodgieters Ravenberg bij de bus'
@@ -766,7 +769,7 @@ def stad(s):
         sdiep = f'<section class="sectie"><div class="wrap twee"><div class="kopblok"><h2 class="kap">{PB.kop(slug, 'grondgem', naam)}</h2><p>{naam} ligt in de gemeente {re.sub(r' \(.*\)$', '', gem)}. {E(z)}</p></div><div class="tekst">' + ''.join(f'<h3>{E(h)}</h3><p>{E(x)}</p>' for h, x in delen) + '</div></div></section>\n'
     for _a, _b in _VERB: zin = zin.replace(_a.strip(), _b.strip())
     _klein = slug not in WIJKEN   # de vijftien steden met stadsdelen houden hun eigen dieptetekst
-    _bron = PL2.get(naam, '') + ((' ' + ' '.join(x for h, x in STADDIEP[slug][1])) if (_klein and slug in STADDIEP) else '')
+    _bron = PL2.get(naam, '') or (' '.join(x for h, x in STADDIEP[slug][1]) if (_klein and slug in STADDIEP) else '')
     _pz = []
     for z in re.split(r'(?<=[.!?])\s+', _bron):
         if z and _EIGEN.search(z) and not _NIET.search(z) and not _TRIV.search(z) and z not in _pz and not re.match(r'(Dan|Daar\w*|Die|Dat|Ze|Hier\w*|Er|Het|Hij|Zo|Ook|Wel|Maar|En)\b', z) and not re.search(r'\b(dan|daardoor|daarom|dus)\b', z) and len(z.split()) >= 5: _pz.append(z)
@@ -801,8 +804,10 @@ def stad(s):
         buurt_kop, vragen_kop, meta = f'Loodgieter in de buurt van {naam}', f'Veelgestelde vragen in {naam}', T.META.format(tel=tel)
     else:
         intro, omg_kop = (f(N.INTRO[0]) if slug == 'arnhem' else f(N.INTRO[1 + kz('intro', len(N.INTRO) - 1)])), kv(N.OMGEVING_KOP, 'omgkop')
+        _sd = _eigw if len(_eigw) >= 2 else [_wn(w) for w in _wl]
+        if slug in STADPROB and slug != 'arnhem' and len(_sd) >= 2: intro = ' '.join(re.split(r'(?<=[.?])\s+', intro)[:2]) + f' Wij komen in alle stadsdelen van {naam}, van {lidw(_sd[0])} tot {lidw(_sd[-1])}.'
         _wz = ('Of u nu in een karakteristieke woning in het Spijkerkwartier woont of in een moderne woning in Schuytgraaf, wij stemmen onze werkzaamheden af op uw woning en installatie.' if slug == 'arnhem'
-               else kv(N.WIJKZIN, 'wijkzin').replace('{w1}', _eigw[0]).replace('{w2}', _eigw[-1]) if len(_eigw) >= 2 else kv(N.WIJKZIN_ALG, 'wijkzin'))
+               else (lambda z: z[0].upper() + z[1:])(kv(N.WIJKZIN, 'wijkzin').replace('{w1}', lidw(_eigw[0])).replace('{w2}', lidw(_eigw[-1]))) if len(_eigw) >= 2 else kv(N.WIJKZIN_ALG, 'wijkzin'))
         omg = ''.join(f'<p>{E(f(x).replace("{wijkzin}", _wz))}</p>' for x in N.OMGEVING_TEKST[0 if slug == 'arnhem' else 1 + kz('omgtekst', len(N.OMGEVING_TEKST) - 1)])   # tekst 1 is de tekst van de klant voor Arnhem
         spoed_tekst, spoed_slot = kv(N.SPOED_TEKST, 'spoed') + '</p><p>' + kv(N.SPOED_TEKST2, 'spoed2'), kv(N.SPOED_SLOT, 'spoedslot')
         _b = kz('spoedlijst', len(N.SPOED_LIJST)); spoed_lijst = [N.SPOED_LIJST[(_b + i) % len(N.SPOED_LIJST)] for i in range(4 if niveau == 'dorp' else 6)]
@@ -818,12 +823,12 @@ def stad(s):
             # geen gemeentetekst over andere dorpen: alleen de grond van de plaats zelf telt
             _pl = PL2.get(naam, '')
             _gz = ' '.join(z for h, x in (GEMDIEP.get(gem) or ('', []))[1] for z in re.split(r'(?<=[.!?])\s+', x) if re.search(r'\b' + re.escape(naam) + r'\b', z))
-            _grondtekst = _pl if any(re.search(pat, _pl, re.I) for pat, v in N.GROND_LEIDING) else (eigen_grond if slug in STADDIEP else _gz)
+            _grondtekst = eigen_grond if any(re.search(pat, eigen_grond, re.I) for pat, v in N.GROND_LEIDING) else _pl if any(re.search(pat, _pl, re.I) for pat, v in N.GROND_LEIDING) else (eigen_grond if slug in STADDIEP else _gz)
             if _grondtekst is _gz and re.search(r'\blaag\b|kwel|drassig|\bnat\b|zavel', _pl): _grondtekst = ''   # eigen alinea zegt iets anders dan de streektekst
         _gn = [nm for nm, (pat, v) in zip(('klei', 'veen', 'zand', ''), N.GROND_LEIDING) if nm and re.search(pat, _grondtekst, re.I)][:2]
         _gl = [v[kz('gl' + str(i), len(v))] for i, (pat, v) in enumerate(N.GROND_LEIDING) if re.search(pat, _grondtekst, re.I)][:2]
         if _gl and _klein:
-            _kopzin = ([f'In {naam} zit {_gn[0]} in de grond.', f'De ondergrond in {naam} is {_gn[0]}.'] if len(_gn) == 1 else [f'In {naam} komen {_gn[0]} en {_gn[1]} allebei voor. Het verschilt per straat.', f'De ondergrond in {naam} is deels {_gn[0]} en deels {_gn[1]}.'])[kz('gk', 2)] if _gn else ''
+            _kopzin = ([f'{naam} ligt op {_gn[0]}grond.', f'De ondergrond in {naam} is {_gn[0]}.'] if len(_gn) == 1 else [f'In {naam} komen {_gn[0]} en {_gn[1]} allebei voor. Het verschilt per straat.', f'De ondergrond in {naam} is deels {_gn[0]} en deels {_gn[1]}.'])[kz('gk', 2)] if _gn else ''
             _heeftnaam = bool(re.search(r'\b' + re.escape(naam) + r'\b', eigen_grond))
             lokaal = (f'<p>{E(_kopzin)}</p>' if _kopzin and not _heeftnaam else '') + (f'<p>{E(eigen_grond)}</p>' if eigen_grond else '') + ''.join(f'<p>{E(x)}</p>' for x in _gl)
         elif _klein: lokaal = ''   # zonder gevolg voor leidingen geen blok over lokale problemen
@@ -833,7 +838,7 @@ def stad(s):
         wijkhtml = f'<div class="chips">{wk}</div>' if wk else ''
         if slug == 'arnhem': wijken_tekst = 'Ravenberg Loodgieters is actief in alle wijken van Arnhem. Van de karakteristieke woningen in het Spijkerkwartier en Klarendal tot de moderne nieuwbouwwoningen in Schuytgraaf. U kunt bij ons terecht voor het verhelpen van lekkages, het ontstoppen van afvoeren, cv-ketelreparaties en het aanleggen van nieuw leidingwerk. Zowel voor spoedgevallen als geplande werkzaamheden staan wij voor u klaar.'
         elif wk:
-            _van = f', van {_eigw[0]} tot {_eigw[-1]}' if len(_eigw) >= 2 else ''
+            _van = f', van {lidw(_eigw[0])} tot {lidw(_eigw[-1])}' if len(_eigw) >= 2 else ''
             wijken_tekst = kv([f'Ravenberg Loodgieters is actief in alle wijken van {naam}{_van}. U kunt bij ons terecht voor het verhelpen van lekkages, het ontstoppen van afvoeren, cv-ketelreparaties en het aanleggen van nieuw leidingwerk. Voor spoed en voor gepland werk staan wij voor u klaar.',
                                f'Onze loodgieters werken in alle wijken van {naam}{_van}. Wij verhelpen lekkages, ontstoppen afvoeren en riolen, repareren cv-ketels en leggen nieuw leidingwerk aan. U kunt ons bellen voor spoed en voor werk dat u vooruit plant.',
                                f'In elke wijk van {naam} kunt u Ravenberg Loodgieters inschakelen{_van}. Voor een lekkage, een verstopte afvoer, een storing aan de cv-ketel of nieuw leidingwerk komen wij bij u langs, bij spoed en op afspraak.'], 'wijktekst2')
@@ -989,6 +994,7 @@ def wijk(slug, w):
     # algemene namen (Centrum, Noord, West) krijgen in de tekst de stad erbij
     wt = vol if wn in ('Centrum', 'Binnenstad', 'Noord', 'Oost', 'Zuid', 'West', 'Midden', 'Zuid-West', 'Zuid-Oost', 'Nieuw-West', 'Oud-West', 'Oud-Noord', 'Oud-Zuid', 'Noordoost', 'Noordwest', 'Zuidwest', 'Zuidoost', 'Oude Wijken') else wn
     key = wijklink(slug, wn)
+    wt = lidw(wt)
     items = [('Home', 'index.html'), ('Werkgebied', 'werkgebied.html'), (prov, provlink(prov)), (stadn, stadlink(slug)), (wn, key)]
     kopje, alle, blogs = SOORT[soort]
     # drie van de vijf punten, per wijk een andere combinatie
@@ -1035,10 +1041,11 @@ def wijk(slug, w):
     stappen = ''.join(f'<li><b>{E(h)}</b><span>{E(t)}</span></li>' for h, t in stappen_l)
     _bs, _bset, _bsz = fotosrc('klus-bus', True)
     busfoto = f'<div class="wrap"><div class="spoedfoto fotovak"><img src="{E(_bs)}" srcset="{E(_bset)}" sizes="(min-width:1040px) 1100px, 100vw" width="1200" height="900" alt="Loodgieter van Ravenberg loopt met gereedschap naar de bus" loading="lazy"></div></div>'
+    _buurtblok = f'<section class="sectie"><div class="wrap twee">\n<div class="kopblok"><h2 class="kap">Buurten in {wt}</h2><p>We komen in alle buurten van {wt}.</p></div>\n<div class="chips">{bu}</div>\n</div></section>' if len(buurten) >= 2 else ''
     _spoedkop = kv(N.SPOED_KOP, 'spoedkop'); _slotkop = kv(N.SLOT_KOP, 'slotkop')
     if _spoedkop.startswith(('Direct', 'Loodgieter met spoed')) and _slotkop.startswith('Direct'): _slotkop = f(N.SLOT_KOP[1])
     return head(key, PB.titel(key, vol, tel), (lambda m: m + f' Bel {tel}.' if len(m) + len(tel) + 6 <= 160 else m)(f'Loodgieter nodig in {vol}? Ravenberg helpt bij lekkage, verstopping en cv-storingen. Dag en nacht, prijs vooraf.'),
-                [srv, kruimel_schema(items), faq_schema(vr)], TEAMLCP) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, f'Loodgieter <span class="{lang}" style="display:block">{vol}</span>', zin, foto, f'Loodgieter {vol}: monteur van Ravenberg met gereedschap bij de bus', f'Foto: loodgieter in {wn}', tel, team=True) + f'''
+                [srv, kruimel_schema(items), faq_schema(vr)], TEAMLCP) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, f'Loodgieter <span class="{lang}" style="display:block">{vol}</span>', E(f(N.INTRO[1 + kz('intro', len(N.INTRO) - 1)])), foto, f'Loodgieter {vol}: monteur van Ravenberg met gereedschap bij de bus', f'Foto: loodgieter in {wn}', tel, team=True) + f'''
 <section class="sectie sectie-wit"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">{E(kv(N.OMGEVING_KOP, 'omgkop'))}</h2></div>
 <div class="tekst">{omg}</div>
@@ -1056,10 +1063,7 @@ def wijk(slug, w):
 <div class="kopblok"><h2 class="kap">{E(kv(N.LOKAAL_KOP, 'lokkop'))}</h2><p>{kopje}. De bouwperiode bepaalt welke leidingen er liggen en wat er het vaakst stukgaat.</p></div>
 <div class="tekst"><p>{E(_wtekst(W2[slug][wn]))}</p>{pt}{''.join(f'<h3>{E(h)}</h3><p>{E(x)}</p>' for h, x in _w3)}</div>
 </div></section>
-<section class="sectie"><div class="wrap twee">
-<div class="kopblok"><h2 class="kap">Buurten in {wt}</h2><p>We komen in alle buurten van {wt}.</p></div>
-<div class="chips">{bu}</div>
-</div></section>
+{_buurtblok}
 <section class="sectie sectie-wit" id="kosten"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">{E(kv(N.KOSTEN_KOP, 'kostkop'))}</h2><p>{E(kv(N.KOSTEN_INTRO, 'kostintro'))}</p></div>
 <div><div class="prijsvak"><table class="prijs"><thead><tr><th scope="col">Onderdeel</th><th scope="col">Prijs excl. btw</th></tr></thead><tbody>{kosten}</tbody></table></div>
