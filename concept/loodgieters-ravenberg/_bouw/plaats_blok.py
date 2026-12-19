@@ -137,7 +137,7 @@ def vragen(slug, n, g, t):
         "Kijk in de meterkast naar de leiding bij de watermeter. Lood is grijs, buigt in ronde bochten en klinkt dof als u erop tikt. Het zit alleen nog in huizen van voor 1960. Koper is roodbruin, kunststof wit of grijs.",
         "In huizen van voor 1960 kan nog lood zitten: een grijze, dikke leiding die dof klinkt. Het riool is in oudere huizen van gres en in nieuwere van pvc. Bij een verbouwing is het verstandig om oude stukken meteen te vervangen."][k(slug, 'voud', 2)]))
     v.append(('Krijg ik garantie op het werk?', [
-        "Ja, tot zes maanden, afhankelijk van het soort werk. De termijn hoort u vooraf. Op onderdelen geldt daarnaast de garantie van de fabrikant.",
+        "Ja, tot zes maanden, afhankelijk van het soort werk. De termijn hoort u vooraf.",
         "Op het werk dat we uitvoeren zit garantie, tot zes maanden. Hoe lang precies hangt af van de klus en hoort u voordat we beginnen."][k(slug, 'vgar', 2)]))
     return v
 

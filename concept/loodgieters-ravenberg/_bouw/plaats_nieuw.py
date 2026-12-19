@@ -41,7 +41,7 @@ SLOT_KOP = ['Direct een loodgieter nodig?', 'Bel Ravenberg in {n}', 'Een afspraa
 
 SPOED_TEKST = [
     'Een gesprongen leiding, een toilet dat overloopt of rioolwater dat omhoogkomt: bij zulke problemen telt elk uur. Hoe langer het water blijft lopen, hoe groter de schade aan vloeren, plafonds en meubels. In {n} kunt u ons daarom dag en nacht bellen, ook in het weekend en op feestdagen.',
-    'Sommige problemen kunnen niet wachten tot de volgende ochtend. Lekt er water door het plafond, staat de keuken blank of valt de cv-ketel uit terwijl het vriest, dan wilt u direct iemand aan de lijn. Ons nummer in {n} wordt ook \u2019s nachts en in het weekend opgenomen.',
+    'Sommige problemen kunnen niet wachten tot de volgende ochtend. Lekt er water door het plafond, staat de keuken blank of valt de cv-ketel uit terwijl het vriest, dan wilt u direct iemand aan de lijn. In {n} kunt u ons ook \u2019s nachts en in het weekend bellen; er wordt altijd opgenomen.',
     'Water dat op de verkeerde plek terechtkomt, richt in korte tijd veel schade aan. Dat geldt voor een lekkende leiding in de meterkast en ook voor een afvoer waar het water uit terugkomt. Voor spoed in {n} zijn onze loodgieters daarom zeven dagen per week bereikbaar, overdag en \u2019s nachts.',
     'Bij een lekkage, een verstopt riool of een ketel die het midden in de winter opgeeft, heeft u snel een loodgieter nodig. In {n} belt u Ravenberg op elk moment van de dag. Er neemt altijd iemand op, ook \u2019s nachts, in het weekend en op feestdagen.',
     'Een spoedgeval herkent u meestal direct: er loopt water waar het niet hoort, de afvoer loopt over of er is geen verwarming meer. Wacht in dat geval niet af. Onze loodgieters zijn voor {n} dag en nacht bereikbaar, het hele jaar door.',
@@ -115,7 +115,7 @@ DIENSTEN = [
 ]
 
 LOKAAL_KOP = ['Veelvoorkomende loodgietersproblemen in {n}', 'Loodgietersproblemen in {n} en hun oorzaak', 'Leidingen en afvoeren in {n}: waar u op let']
-LOKAAL_INTRO = ['De grond en de bouwjaren bepalen wat er met leidingen en afvoeren gebeurt.', 'Aan de ondergrond en het bouwjaar is vaak al te zien welke problemen een huis krijgt.', 'Elke plaats heeft zijn eigen grond en zijn eigen soort huizen. Dat merkt u aan de leidingen.']
+LOKAAL_INTRO = ['De grond en de bouwjaren bepalen wat er met leidingen en afvoeren gebeurt.', 'Welke problemen een woning krijgt, hangt samen met de leidingen, de afvoer en eerdere verbouwingen.', 'Elke plaats heeft zijn eigen grond en zijn eigen soort huizen. Dat merkt u aan de leidingen.']
 LOKAAL_SLOT = [
     'Lopen meerdere afvoeren steeds langzamer leeg, of komt dezelfde verstopping terug? Dan laat een inspectie van het riool zien of de buis verzakt, gescheurd of dichtgegroeid is. Daarna weet u of ontstoppen genoeg is of dat een stuk leiding vervangen moet worden.',
     'Keert een probleem steeds terug, dan zit de oorzaak meestal dieper dan de plek waar u het merkt. We kijken dan naar de leiding zelf: ligt hij nog goed, is hij heel en loopt hij af naar de straat? Pas dan weet u wat een blijvende oplossing is.',
@@ -129,8 +129,8 @@ KOSTEN_KOP = ['Wat kost een loodgieter in {n}?', 'Kosten van een loodgieter in {
 KOSTEN_INTRO = ['U hoort de prijs altijd voordat we beginnen. Hieronder staan de bedragen waar een klus mee begint, exclusief btw.', 'Dit zijn de bedragen waar we mee rekenen, exclusief btw. De prijs voor uw klus hoort u voordat de loodgieter begint.', 'Geen rekening achteraf die u niet zag aankomen: u hoort eerst de prijs. De bedragen waar een klus mee begint, staan hieronder, exclusief btw.']
 KOSTEN = [('Voorrijkosten', 45, ''), ('Starttarief', 149, 'vanaf'), ('Ontstoppen', 139, 'vanaf'), ('Lekdetectie', 389, 'vanaf'),
           ('Onderhoud cv-ketel', 115, 'vanaf'), ('Toeslag avond', 75, 'vanaf'), ('Toeslag weekend', 125, 'vanaf'), ('Toeslag spoed', 75, 'vanaf')]
-KOSTEN_SLOT = ['De prijs hangt af van wat we aantreffen: hoe diep een verstopping zit, of een leiding bereikbaar is en welk materiaal nodig is. Bij grotere klussen krijgt u een vaste prijs. Pas na uw akkoord gaan we aan het werk.',
-               'Wat een klus kost, hangt af van de tijd en het materiaal. Daarom kijkt de loodgieter eerst en noemt hij dan de prijs. Voor groter werk spreken we een vaste prijs af. U beslist daarna of we beginnen.',
+KOSTEN_SLOT = ['De prijs hangt af van wat we aantreffen: hoe diep een verstopping zit, of een leiding bereikbaar is en welk materiaal nodig is. Pas na uw akkoord gaan we aan het werk.',
+               'Wat een klus kost, hangt af van de tijd en het materiaal. Daarom kijkt de loodgieter eerst en noemt hij dan de prijs. U beslist daarna of we beginnen.',
                'Elke klus is anders. Een leiding achter een wand kost meer tijd dan een koppeling onder het aanrecht. U hoort de prijs ter plekke, en bij groter werk krijgt u een vast bedrag. Zonder uw akkoord beginnen we niet.']
 
 WAAROM_KOP = ['Waarom kiezen voor Ravenberg?']
@@ -146,7 +146,7 @@ WERKWIJZE_KOP = ['Onze werkwijze']
 WERK_KOP = ['Onze loodgieters aan het werk', 'Ons werk in beeld']
 WERK_INTRO = ['Zo ziet het werk van onze loodgieters eruit. De foto\u2019s zijn van klussen uit het hele land.', 'Een indruk van het werk dat we doen. De foto\u2019s komen van klussen door heel Nederland.']
 WERK = [('werk-leiding', 'Lekkende koperen leiding', 'Een koppeling die losschiet, geeft in korte tijd veel water. Eerst de hoofdkraan dicht, dan repareren.'),
-        ('werk-lekdetectie-2', 'Lek zoeken met een warmtecamera', 'Op het scherm is te zien waar het vocht in de muur zit, zonder dat er iets open hoeft.'),
+        ('werk-lekdetectie-2', 'Een verborgen lek opsporen', 'Eerst de plek bepalen, dan pas openmaken.'),
         ('werk-doucheput', 'Doucheputje schoonmaken', 'Het rooster eruit en haar en zeepresten weg, tot het water weer doorloopt.'),
         ('werk-afvoer', 'Nieuwe afvoer in de grond', 'Een verzakte buis is vervangen, met een ontstoppingsstuk erbij voor later.'),
         ('werk-cvketel', 'Werk aan een cv-ketel', 'De aansluitingen onder de ketel worden nagelopen en waar nodig vervangen.'),
@@ -174,7 +174,7 @@ RIOOL_STAPPEN = [
      ('Ligt het aan het riool van de gemeente?', 'Geef het door aan de gemeente {g}. Hoe u een melding doet, staat op de website van de gemeente.'),
      ('Ligt het op uw eigen grond?', 'Dan is het aan u als eigenaar. Bel ons, dan ontstoppen we de leiding en kijken we waardoor hij dichtzat.')],
 ]
-RIOOL_SLOT = ['Weet u niet waar de verstopping zit? Bel ons, dan kijken we mee voordat u kosten maakt.', 'Twijfelt u aan welke kant van de erfgrens de verstopping zit? Bel ons, dan helpen we u dat eerst uit te zoeken.']
+RIOOL_SLOT = ['Weet u niet waar de verstopping zit? Bel ons, dan helpen we u aan de telefoon uitzoeken aan welke kant van de erfgrens het zit.', 'Twijfelt u aan welke kant van de erfgrens de verstopping zit? Bel ons, dan helpen we u dat eerst uit te zoeken.']
 
 BUURT_KOP = ['Loodgieter in de buurt van {n}', 'Ook in de plaatsen rond {n}', 'Loodgieter in de omgeving']
 VRAGEN_KOP = ['Veelgestelde vragen in {n}']
@@ -187,7 +187,7 @@ META = ['Loodgieter in {n} nodig? Ravenberg helpt bij lekkage, verstopping, sani
 DIENSTEN_KORT = [
     (['Lekkage en lekdetectie', 'Lekkage in {n}', 'Een lek laten opsporen en repareren'],
      [('Lekkage', 'lekkage'), ('Lekdetectie', 'lekdetectie'), ('Daklekkage', 'daklekkage')],
-     ['Een natte plek, een druppelende koppeling of een watermeter die doorloopt: we zoeken waar het water vandaan komt en repareren het lek. Ziet u wel schade maar geen lek, dan sporen we de plek eerst op voordat er iets open gaat. Draai bij een lek de hoofdkraan dicht.',
+     ['Een natte plek, een druppelende koppeling of een watermeter die doorloopt: we zoeken waar het water vandaan komt en repareren het lek. Ziet u wel schade maar geen lek, dan sporen we de plek eerst op voordat er iets opengaat. Draai bij een lek de hoofdkraan dicht.',
       'Water komt vaak ergens anders tevoorschijn dan waar het lekt. We volgen het spoor terug naar de leiding, het dak of de afvoer en maken het lek dicht. Bij een verborgen lek zoeken we eerst en breken we pas daarna, zodat de schade klein blijft.',
       'Of het nu om een leiding, een kraan of het dak gaat: bij een lek telt elk uur. We repareren wat lek is en kijken of er meer zwakke plekken zitten. Is het lek niet te zien, dan zoeken we het op met lekdetectie.']),
     (['Riool, wc en afvoer ontstoppen', 'Verstopping in {n}', 'Ontstoppen van riool en afvoer'],

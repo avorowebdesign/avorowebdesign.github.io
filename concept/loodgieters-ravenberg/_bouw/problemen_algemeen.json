@@ -1,7 +1,7 @@
 {
  "inleiding": [
   "In {n} staan woningen van verschillende leeftijden, en elke woning heeft zijn eigen leidingwerk en afvoer. Het bouwjaar, eerdere verbouwingen en de ligging van de leidingen kunnen bepalen waar een lekkage of verstopping ontstaat. Hieronder leest u welke problemen wij vaak tegenkomen.",
-  "Vrijwel elk huis in {n} heeft een eigen installatie. Een oudere woning kan nog leidingen uit de bouwtijd hebben, terwijl een nieuwer huis vaker kampt met storingen aan de verwarming. Dit zijn problemen waarvoor onze loodgieters geregeld worden gebeld.",
+  "Vrijwel elk huis in {n} heeft een eigen installatie. Een oudere woning kan nog leidingen uit de bouwtijd hebben. Dit zijn problemen waarvoor onze loodgieters geregeld worden gebeld.",
   "Welke klacht een woning in {n} krijgt, hangt vaak samen met de leeftijd van het huis en met wat er in de loop der jaren is verbouwd. Leidingen en afvoeren slijten, ook als u er niets van ziet. Een aantal problemen komt geregeld terug.",
   "Een lekkage of verstopping heeft meestal een oorzaak die al langer speelt. Denk aan oude leidingen, een afvoer die zwaarder wordt belast dan bedoeld of een aansluiting die is gaan schuiven. Deze problemen verhelpen onze loodgieters in {n} regelmatig.",
   "Of u nu in een ouder huis woont of in een nieuwbouwwoning, in {n} kan elke installatie op den duur klachten geven. Materiaal veroudert, afdichtingen drogen uit en afvoeren slibben dicht. De volgende problemen lossen wij vaak op.",
@@ -10,8 +10,7 @@
  "problemen": [
   {
    "kop": [
-    "Verouderde waterleidingen in oudere woningen",
-    "Oude waterleidingen in {n}"
+    "Verouderde waterleidingen in oudere woningen"
    ],
    "tekst": [
     "In woningen van voor 1970 kunnen nog stalen of koperen waterleidingen uit de bouwtijd liggen. Staal kan van binnenuit roesten, waardoor de waterdruk afneemt en er op den duur een lek ontstaat. Onze loodgieters zoeken de zwakke plek op en bespreken met u of repareren volstaat of vervangen verstandiger is.",
@@ -21,8 +20,7 @@
   },
   {
    "kop": [
-    "Loden leidingen in huizen van voor 1960",
-    "Loden waterleidingen in {n}"
+    "Loden leidingen in huizen van voor 1960"
    ],
    "tekst": [
     "In huizen van voor 1960 kunnen nog loden waterleidingen zitten, vaak op plekken die u niet ziet, zoals in de meterkast of onder de vloer. Lood kan in het drinkwater terechtkomen en dat is ongezond. Onze loodgieters kijken welke leidingen van lood zijn en vervangen die door een veilig materiaal.",
@@ -92,7 +90,7 @@
    ],
    "tekst": [
     "Een cv-ketel die elke paar weken moet worden bijgevuld, verliest ergens water. De oorzaak kan liggen bij een lekkende radiatorkraan, een versleten expansievat of een overstortventiel dat doorlaat. Onze loodgieters lopen de installatie na, vervangen het defecte onderdeel en brengen de druk weer op het juiste niveau.",
-    "Zakt de waterdruk van uw cv-installatie telkens onder de 1 bar, dan kan de ketel op storing gaan en blijft het huis koud. Blijven bijvullen brengt steeds vers water in het systeem, wat roest in de hand werkt. De loodgieter zoekt in {n} naar het lek en dicht het.",
+    "Zakt de waterdruk van uw cv-installatie telkens onder de 1 bar, dan kan de ketel op storing gaan en blijft het huis koud. Blijven bijvullen brengt steeds vers water in het systeem, wat roest in de hand werkt. Onze loodgieter zoekt het lek in uw installatie op en dicht het.",
     "Drukverlies in de verwarming is lang niet altijd zichtbaar. Een leiding in de vloer of achter een koof kan langzaam lekken zonder dat u een plas ziet. In woningen met een oudere cv-installatie komt daar slijtage van het expansievat bij. Wij stellen vast waar het water verdwijnt en bespreken de reparatie vooraf."
    ]
   },
@@ -131,8 +129,7 @@
   },
   {
    "kop": [
-    "Kalkaanslag in kranen en boiler",
-    "Kalkproblemen in {n}"
+    "Kalkaanslag in kranen en boiler"
    ],
    "tekst": [
     "Waar het leidingwater hard is, slaat kalk neer op plekken waar water wordt verwarmd of blijft staan. Perlators kunnen dichtslibben, thermostaatkranen gaan zwaar en een boiler levert minder warm water. Onze loodgieters ontkalken of vervangen de aangetaste onderdelen en kijken of de boiler nog goed opwarmt.",
@@ -142,8 +139,7 @@
   },
   {
    "kop": [
-    "Gedeelde standleiding in appartementen",
-    "Afvoerproblemen in appartementen in {n}"
+    "Gedeelde standleiding in appartementen"
    ],
    "tekst": [
     "In een appartementengebouw lozen meerdere woningen op dezelfde standleiding. Raakt die onderin verstopt, dan kan afvalwater van de buren bij u in de douche of gootsteen omhoogkomen. Onze loodgieters maken de standleiding vrij en stemmen het werk af met de VvE of de verhuurder als de leiding gemeenschappelijk is.",
@@ -164,7 +160,7 @@
   },
   {
    "kop": [
-    "Stankoverlast door een leeg sifon of de ontluchting",
+    "Stankoverlast door een lege sifon of de ontluchting",
     "Rioollucht in huis in {n}"
    ],
    "tekst": [

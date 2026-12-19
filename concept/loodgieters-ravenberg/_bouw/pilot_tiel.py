@@ -14,7 +14,7 @@ OMGEVING = [
     'We zoeken eerst uit waar het probleem begint en bespreken met u welke reparatie nodig is. Ook voor een nieuwe kraan, een toilet of leidingwerk bij een verbouwing kunt u ons bellen.',
 ]
 
-SPOED_TEKST = ('Een gesprongen leiding of een toilet dat overloopt, geeft in korte tijd veel waterschade. Daarom is ons nummer in Tiel dag en nacht bereikbaar, ook in het weekend en op feestdagen.')
+SPOED_TEKST = ('Een gesprongen leiding of een toilet dat overloopt, geeft in korte tijd veel waterschade. Daarom zijn wij in Tiel dag en nacht bereikbaar, ook in het weekend en op feestdagen.')
 SPOED_LIJST = ['Een gesprongen of lekkende waterleiding', 'Water dat door het plafond of langs de muur komt', 'Een toilet dat overloopt',
                'Rioolwater dat omhoog komt in de douche of de gootsteen', 'Een daklekkage tijdens regen', 'Een cv-ketel die uitvalt terwijl het vriest']
 SPOED_SLOT = ('Geef aan de telefoon uw postcode door en vertel wat er aan de hand is. U hoort dan wanneer we er kunnen zijn, welke toeslag er buiten werktijd geldt en wat u in de tussentijd zelf kunt doen, zoals de hoofdkraan dichtdraaien.')
@@ -92,7 +92,7 @@ RIOOL_STAPPEN = [
     ('Staat het putje vol?', 'Dan zit de verstopping waarschijnlijk in het riool van de gemeente. Meld het direct bij de gemeente Tiel: online of via 0344 63 71 11.'),
     ('Kunt u het putje niet vinden?', 'Neem contact op met de gemeente. Mogelijk heeft die een tekening waarop staat waar het putje ligt.'),
 ]
-RIOOL_SLOT = 'De precieze stappen staan op de website van de gemeente: <a href="https://www.tiel.nl/verstopt-riool" rel="noopener">Verstopt riool, gemeente Tiel</a>. Weet u niet waar de verstopping zit? Bel ons, dan kijken we mee voordat u kosten maakt.'
+RIOOL_SLOT = 'De precieze stappen staan op de website van de gemeente: <a href="https://www.tiel.nl/verstopt-riool" rel="noopener">Verstopt riool, gemeente Tiel</a>. Weet u niet waar de verstopping zit? Bel ons, dan helpen we u aan de telefoon uitzoeken aan welke kant van de erfgrens het zit.'
 
 META = 'Loodgieter in Tiel nodig? Ravenberg helpt bij lekkage, verstopping, sanitair en cv-storingen. Dag en nacht bereikbaar. Bel {tel}.'
 
@@ -100,7 +100,7 @@ META = 'Loodgieter in Tiel nodig? Ravenberg helpt bij lekkage, verstopping, sani
 WERK_KOP = 'Ons werk in beeld'
 WERK_INTRO = 'Zo ziet het werk van onze loodgieters eruit. De foto\u2019s zijn van klussen uit het hele land.'
 WERK = [('werk-leiding', 'Lekkende koperen leiding', 'Een koppeling die losschiet, geeft in korte tijd veel water. Eerst de hoofdkraan dicht, dan repareren.'),
-        ('werk-lekdetectie-2', 'Lek zoeken met een warmtecamera', 'Op het scherm is te zien waar het vocht in de muur zit, zonder dat er iets open hoeft.'),
+        ('werk-lekdetectie-2', 'Een verborgen lek opsporen', 'Eerst de plek bepalen, dan pas openmaken.'),
         ('werk-doucheput', 'Doucheputje schoonmaken', 'Het rooster eruit en haar en zeepresten weg, tot het water weer doorloopt.'),
         ('werk-afvoer', 'Nieuwe afvoer in de grond', 'Een verzakte buis is vervangen, met een ontstoppingsstuk erbij voor later.'),
         ('werk-cvketel', 'Werk aan een cv-ketel', 'De aansluitingen onder de ketel worden nagelopen en waar nodig vervangen.'),

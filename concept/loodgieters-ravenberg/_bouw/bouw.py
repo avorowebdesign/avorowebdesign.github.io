@@ -364,8 +364,11 @@ def fotosrc(i, groot=False):
     return px(i, 800, 500), f'{px(i,480,300)} 480w, {px(i,800,500)} 800w', '(min-width:1040px) 40vw, (min-width:700px) 40vw, 100vw'
 
 def lidw(w):
+    # alleen waar het lidwoord zeker is; namen als Schalkwijk of Zuidwijk krijgen er geen
     if re.match(r"(De|Het|'t|Den) ", w): return w
-    return ('het ' + w) if re.search(r'(kwartier|district|veld|park|kwadrant)$', w) else ('de ' + w) if re.search(r'(wijk|buurt|stad|waard|polder|laan|hof|wijken)$', w) else w
+    if re.search(r'(kwartier|district)$', w): return 'het ' + w
+    if w in ('Merenwijk', 'Burgemeesterswijk', 'Rivierenwijk', 'Schilderswijk', 'Haagse Beemden', 'Vogelwijk', 'Bomenbuurt', 'Bloemenbuurt', 'Indische Buurt', 'Benedenstad', 'Binnenstad') or re.search(r'buurt$', w): return 'de ' + w
+    return w
 TEAMLCP = ('media/team2-1400.webp', 'media/team2-640.webp 640w, media/team2-740.webp 740w, media/team2-1000.webp 1000w, media/team2-1400.webp 1400w', '(min-width:1040px) 45vw, 100vw')
 def pkop(items, h1, zin, foto, alt, label, tel=TEL, lijst=None, team=False):
     if team: foto, alt = 'team2', 'Het team van Loodgieters Ravenberg bij de bus'
@@ -425,6 +428,12 @@ TARIEF = tarief('riolering')
 GESCHREVEN = []
 STADPROB = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'stad_problemen.json'), encoding='utf-8'))
 CORRECTIES = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'correcties.json'), encoding='utf-8'))
+def _uvorm(q):
+    for a, b in (('Kunnen jullie', 'Kunt u'), ('kunnen jullie', 'kunt u'), ('Zijn jullie', 'Bent u'), ('zijn jullie', 'bent u'), ('Doen jullie', 'Doet u'), ('doen jullie', 'doet u'), ('Maken jullie', 'Maakt u'), ('maken jullie', 'maakt u'),
+                 ('Repareren jullie', 'Repareert u'), ('repareren jullie', 'repareert u'), ('Werken jullie', 'Werkt u'), ('werken jullie', 'werkt u'), ('Komen jullie', 'Komt u'), ('komen jullie', 'komt u'), ('Hebben jullie', 'Heeft u'), ('hebben jullie', 'heeft u'),
+                 ('Plaatsen jullie', 'Plaatst u'), ('plaatsen jullie', 'plaatst u'), ('Vervangen jullie', 'Vervangt u'), ('vervangen jullie', 'vervangt u'), ('Rekenen jullie', 'Rekent u'), ('rekenen jullie', 'rekent u'), ('tot jullie er zijn', 'tot u er bent'), ('Geven jullie', 'Geeft u'), ('geven jullie', 'geeft u'), ('Nemen jullie', 'Neemt u'), ('nemen jullie', 'neemt u'), ('Noemen jullie', 'Noemt u'), ('noemen jullie', 'noemt u')):
+        q = q.replace(a, b)
+    return q
 OFFERTE = {}
 def schrijf(naam, inhoud):
     # in de gemeente Amsterdam beheert Waternet het riool; meldingen gaan daarheen
@@ -443,6 +452,8 @@ def schrijf(naam, inhoud):
     if _m and _sl in PX:
         OFFERTE[_sl] = [PX[_sl]['naam'], _nr]
         uit = uit.replace(f'href="{ROOT}contact/"', f'href="{ROOT}contact/?plaats={_sl}"')
+    uit = uit.replace('aan Den Hoef', 'aan den Hoef')
+    uit = re.sub(r'(<summary>|"name":")([^<"]*\bjullie\b[^<"]*)', lambda m: m.group(1) + _uvorm(m.group(2)), uit)
     for _a, _b in CORRECTIES.get(ROUTES[naam], []):   # losse punten uit de leesrondes, per pagina
         uit = uit.replace(E(_a) + ' ', E(_b) + ' ' if _b else '').replace(E(_a), E(_b))
     uit = re.sub(r'<p>\s*</p>', '', uit); uit = re.sub(r'<h3>[^<]*</h3>(?=\s*(<h3>|</div>))', '', uit)
@@ -738,9 +749,10 @@ def stad(s):
     _alg = ('Centrum', 'Binnenstad', 'Noord', 'Oost', 'Zuid', 'West', 'Midden', 'Zuid-West', 'Zuid-Oost', 'Nieuw-West', 'Oud-West', 'Oud-Noord', 'Oud-Zuid', 'Noordoost', 'Noordwest', 'Zuidwest', 'Zuidoost')
     _wn = lambda w: f'{naam}-{w}' if w in _alg else w
     _wl = [w for w in wijken if w.lower() not in _dorpen]
+    _plaatsnamen = {q['naam'] for q in PL}
+    _wl = [w for w in _wl if w not in _plaatsnamen or (slug, w) in WIJKPAGINAS]   # dorpen horen niet in de wijkenlijst
     wk = ''.join(f'<a href="{wijklink(slug, w)}">{_wn(w)}</a>' if (slug, w) in WIJKPAGINAS else f'<span>{_wn(w)}</span>' for w in _wl)
     if len(_wl) < 2: wk = ''
-    _plaatsnamen = {q['naam'] for q in PL}
     _eigw = [w for w in _wl if w not in _alg and w not in _plaatsnamen]   # een dorp dat als wijk in de lijst staat, telt niet mee in 'van … tot …'
     dp = ''.join(f'<a href="{stadlink(slugvan(d))}">{d}</a>' if slugvan(d) else f'<span>{d}</span>' for d in p['dorpen'])
     dn = ''.join(f'<a href="{dslink(d["slug"], slug) if slug in WIJKEN and d["slug"] in DS else d["slug"] + ".html"}">{d["naam"]}</a>' for d in DIENSTEN) + '<a href="kosten.html">Kosten en tarieven</a>'
@@ -842,6 +854,7 @@ def stad(s):
             while __import__('math').gcd(_st, _np) != 1: _st += 1
             for _i in range(3):
                 _pr = N.PROBLEMEN[(_a + _i * _st) % _np]
+                if niveau == 'dorp' and 'appartement' in _pr['kop'][0].lower(): _pr = N.PROBLEMEN[(_a + 3 * _st) % _np]
                 lokaal += f'<h3>{E(f(_pr["kop"][kz("pk" + str(_i), len(_pr["kop"]))]))}</h3><p>{E(f(_pr["tekst"][kz("pt" + str(_i), len(_pr["tekst"]))]))}</p>'
             lokaal_intro = kv(N.PROB_INLEIDING, 'probintro')
         if not _gl and not lokaal: lokaal = ''
@@ -1006,7 +1019,7 @@ def wijk(slug, w):
     # algemene namen (Centrum, Noord, West) krijgen in de tekst de stad erbij
     wt = vol if wn in ('Centrum', 'Binnenstad', 'Noord', 'Oost', 'Zuid', 'West', 'Midden', 'Zuid-West', 'Zuid-Oost', 'Nieuw-West', 'Oud-West', 'Oud-Noord', 'Oud-Zuid', 'Noordoost', 'Noordwest', 'Zuidwest', 'Zuidoost', 'Oude Wijken') else wn
     key = wijklink(slug, wn)
-    wt = lidw(wt)
+    wt = f'de binnenstad van {stadn}' if wn == 'Binnenstad' else f'het centrum van {stadn}' if wn == 'Centrum' else lidw(wt) if wt == wn else wt
     items = [('Home', 'index.html'), ('Werkgebied', 'werkgebied.html'), (prov, provlink(prov)), (stadn, stadlink(slug)), (wn, key)]
     kopje, alle, blogs = SOORT[soort]
     # drie van de vijf punten, per wijk een andere combinatie
@@ -1045,7 +1058,7 @@ def wijk(slug, w):
     _dl = lambda ds: dslink(ds, slug) if slug in WIJKEN and ds in DS else ds + '.html'
     omg = ''.join(f'<p>{E(f(x).replace("{wijkzin}", kv(N.WIJKZIN_ALG, "wijkzin")))}</p>' for x in N.OMGEVING_TEKST[kz('omgtekst', len(N.OMGEVING_TEKST))])
     _b = kz('spoedlijst', len(N.SPOED_LIJST)); spoed_lijst = [N.SPOED_LIJST[(_b + i) % len(N.SPOED_LIJST)] for i in range(4)]
-    diensten = [(f(k[kz('dk' + str(i), len(k))]), f(t[kz('dt' + str(i), len(t))]), l) for i, (k, l, t) in enumerate(N.DIENSTEN)]
+    diensten = [(f(k[kz('dk' + str(i), len(k))]).replace(f' in {wt}', '') if wt.startswith(('de binnenstad', 'het centrum')) else f(k[kz('dk' + str(i), len(k))]), f(t[kz('dt' + str(i), len(t))]), l) for i, (k, l, t) in enumerate(N.DIENSTEN)]
     dblok = ''.join(f'<article class="pkaart"><h3>{E(h)}</h3><p>{E(t)}</p><p class="pk-links">' + ''.join(f'<a href="{_dl(ds)}">{E(lt)}{PIJL}</a>' for lt, ds in ls) + '</p></article>' for h, t, ls in diensten)
     eur = lambda b: ('€ ' + f'{b:.2f}'.replace('.', ',')).replace(',00', '')
     kosten = ''.join(f'<tr><th scope="row">{E(o)}</th><td>{v + " " if v else ""}{eur(b)}</td></tr>' for o, b, v in N.KOSTEN)
