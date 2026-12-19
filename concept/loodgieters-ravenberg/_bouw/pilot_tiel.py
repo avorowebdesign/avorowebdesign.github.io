@@ -89,7 +89,7 @@ RIOOL = [
 RIOOL_STAPPEN = [
     ('Huurt u de woning?', 'Bel dan eerst uw verhuurder of de woningcorporatie. Die is verantwoordelijk voor de riolering van het huis en bepaalt wie er komt.'),
     ('Hebben de buren ook last?', 'Loopt het water bij meerdere huizen niet weg, dan zit de verstopping waarschijnlijk in het riool van de gemeente.'),
-    ('Kijk in het ontstoppingsputje', 'Bij veel huizen zit bij de erfgrens een putje of ontstoppingsstuk in de afvoer. Staat daar water in, dan zit de verstopping verderop, in de richting van de straat. Is het leeg, dan zit hij tussen het putje en uw huis.'),
+    ('Kijk in het ontstoppingsstuk', 'Volgens de gemeente is dat een putje op de grens van uw perceel, op ongeveer 70 centimeter diepte. Daar is te zien of de verstopping op uw eigen terrein zit of in de grond van de gemeente.'),
     ('Verstopping in gemeentegrond', 'Meld het bij de bel- en herstellijn van de gemeente Tiel: 0344 63 71 11 of belherstel@tiel.nl.'),
     ('Verstopping op eigen terrein', 'Dan schakelt u zelf een loodgieter in. Bel ons, dan maken we de leiding vrij en zoeken we de oorzaak.'),
 ]
