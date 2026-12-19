@@ -69,7 +69,7 @@ WIJKEN = [('Binnenstad', 'Oudere panden, vaak met winkels beneden en woningen er
 
 # (omschrijving, exclusief btw in euro, toelichting)
 KOSTEN_KOP = 'Wat kost een loodgieter in Tiel?'
-KOSTEN_INTRO = 'U hoort de prijs altijd voordat we beginnen. Hieronder staan de bedragen waar een klus mee begint, zonder en met btw.'
+KOSTEN_INTRO = 'U hoort de prijs altijd voordat we beginnen. Hieronder staan de bedragen waar een klus mee begint, exclusief btw.'
 KOSTEN = [('Voorrijkosten', 45, ''), ('Starttarief', 149, 'vanaf'), ('Ontstoppen', 139, 'vanaf'), ('Lekdetectie', 389, 'vanaf'),
           ('Onderhoud cv-ketel', 115, 'vanaf'), ('Toeslag avond', 75, 'vanaf'), ('Toeslag weekend', 125, 'vanaf'), ('Toeslag spoed', 75, 'vanaf')]
 KOSTEN_SLOT = 'De prijs hangt af van wat we aantreffen: hoe diep een verstopping zit, of een leiding bereikbaar is en welk materiaal nodig is. Bij grotere klussen krijgt u een vaste prijs. Pas na uw akkoord gaan we aan het werk.'

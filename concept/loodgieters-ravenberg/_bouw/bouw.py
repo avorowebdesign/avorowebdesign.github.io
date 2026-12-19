@@ -640,7 +640,7 @@ def stad(s):
         dblok = ''.join(f'<article class="pkaart"><h3>{E(h)}</h3><p>{E(t)}</p><p class="pk-links">' + ''.join(f'<a href="{_dl(ds)}">{E(lt)}{PIJL}</a>' for lt, ds in ls) + '</p></article>' for h, t, ls in T.DIENSTEN)
         lokaal = ''.join(f'<h3>{E(h)}</h3><p>{E(t)}</p>' for h, t in T.LOKAAL)
         wijkrij = ''.join(f'<div><dt>{(f"<a href={chr(34)}{wijklink(slug, w)}{chr(34)}>{w}</a>" if (slug, w) in WIJKPAGINAS else w)}</dt><dd>{E(t)}</dd></div>' for w, t in T.WIJKEN)
-        kosten = ''.join(f'<tr><th scope="row">{E(o)}</th><td>{v + " " if v else ""}{eur(b)}</td><td>{v + " " if v else ""}{eur(round(b * 1.21, 2))}</td></tr>' for o, b, v in T.KOSTEN)
+        kosten = ''.join(f'<tr><th scope="row">{E(o)}</th><td>{v + " " if v else ""}{eur(b)}</td></tr>' for o, b, v in T.KOSTEN)
         waarom = ''.join(f'<article class="pkaart"><h3>{E(h)}</h3><p>{E(t)}</p></article>' for h, t in T.WAAROM)
         stappen = ''.join(f'<li><b>{E(h)}</b><span>{E(t)}</span></li>' for h, t in T.RIOOL_STAPPEN)
         return head(stadlink(slug), PB.titel(slug, naam, tel), T.META.format(tel=tel),
@@ -669,7 +669,7 @@ def stad(s):
 </div></section>
 <section class="sectie sectie-wit" id="kosten"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">{E(T.KOSTEN_KOP)}</h2><p>{E(T.KOSTEN_INTRO)}</p></div>
-<div><div class="prijsvak"><table class="prijs"><thead><tr><th scope="col">Onderdeel</th><th scope="col">Excl. btw</th><th scope="col">Incl. btw</th></tr></thead><tbody>{kosten}</tbody></table></div>
+<div><div class="prijsvak"><table class="prijs"><thead><tr><th scope="col">Onderdeel</th><th scope="col">Prijs excl. btw</th></tr></thead><tbody>{kosten}</tbody></table></div>
 <p>{E(T.KOSTEN_SLOT)}</p><p class="klein">Alle tarieven staan op de <a href="kosten.html">tarievenpagina</a>.</p></div>
 </div></section>
 <section class="sectie"><div class="wrap">
