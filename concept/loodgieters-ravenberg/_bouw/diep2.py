@@ -41,7 +41,7 @@ DIEP2 = {
    ('Het waterslot', 'In elk putje blijft een laagje water staan. Dat sluit de leiding af, zodat rioollucht niet naar boven komt. Is dat water weg of vervuild, dan ruikt u het.'),
    ('Klokputje', 'Het klassieke ronde putje met een omgekeerde beker in het midden. Rooster eraf, beker eruit trekken, schoonmaken, terugzetten. De beker moet er weer in, anders hebt u geen waterslot.'),
    ('Douchegoot', 'Een lange smalle goot met een sifon aan één kant of in het midden. Het rooster licht u eruit. Het sifondeel kunt u er meestal uit trekken of draaien. Haar verzamelt zich over de hele lengte.')]),
-  ('Wat er in zit', 'De prop in een douche is bijna altijd dezelfde mix.', [
+  ('Wat erin zit', 'De prop in een douche is bijna altijd dezelfde mix.', [
    ('Haar', 'Haar spoelt niet weg. Het blijft achter het rooster en in de eerste bocht hangen en vangt daar de rest op.'),
    ('Zeep en verzorgingsproducten', 'Zeepresten, conditioner en scrub hechten aan het haar en aan de wand van de buis. Samen met kalk wordt het een grijze, taaie laag.'),
    ('Zand en bouwstof', 'Na een strandvakantie of een verbouwing ligt er zand of tegellijm in de sifon. Dat spoelt niet weg en moet eruit geschept worden.')]),
@@ -87,7 +87,7 @@ DIEP2 = {
    ('De gevel', 'Slagregen op een poreuze muur of een slechte voeg trekt naar binnen en komt onder de dakrand uit. De plek zit dan aan de kant waar de wind vandaan komt.')]),
   ('Wat u doet bij storm en regen', 'Veiligheid eerst, het dak komt daarna.', [
    ('Binnen', 'Vang het water op, verplaats spullen en prik een bol plafond op het laagste punt door met een emmer eronder. Schakel de stroom uit als water bij een lamp of stopcontact komt.'),
-   ('Niet het dak op', 'Een nat dak is glad en bij wind onvoorspelbaar. Laat het aan iemand met valbeveiliging. Vanaf zolder kunt u vaak al zien waar het binnenkomt. Maak daar een foto van.'),
+   ('Niet het dak op', 'Een nat dak is glad en bij wind onvoorspelbaar. Laat het over aan iemand met valbeveiliging. Vanaf zolder kunt u vaak al zien waar het binnenkomt. Maak daar een foto van.'),
    ('Tijdelijk dicht', 'Bij aanhoudende regen dekken we de plek eerst af. De blijvende reparatie doen we op een droog dak, want lijm en brandwerk hechten niet op een natte ondergrond.')]),
  ],
  'cv-ketel-onderhoud': [
@@ -119,7 +119,7 @@ DIEP2 = {
    ('Appartement', 'In een flat voert de ketel vaak af op een gezamenlijk kanaal. Niet elke ketel mag daarop. De VvE of de verhuurder weet welk systeem er zit. Vraag het na voordat u kiest.')]),
   ('Ketel, hybride of warmtepomp?', 'Een vraag die we bij bijna elke vervanging krijgen.', [
    ('Alleen een ketel', 'De eenvoudigste en goedkoopste vervanging. Past in elk huis dat nu een ketel heeft. U blijft volledig afhankelijk van gas.'),
-   ('Hybride', 'Een kleine warmtepomp neemt het grootste deel van het verwarmen over. De ketel springt bij als het vriest en voor warm water. Daarvoor is ruimte buiten nodig voor een buitenunit en een redelijk geïsoleerd huis.'),
+   ('Hybride', 'Een kleine warmtepomp neemt het grootste deel van het verwarmen over. De ketel springt bij als het vriest en voor warm water. Daarvoor is buiten ruimte nodig voor een buitenunit, en het huis moet redelijk geïsoleerd zijn.'),
    ('Ons advies', 'We kijken naar uw huis, uw verbruik en uw plannen. Wilt u over een paar jaar isoleren of verhuizen, dan weegt dat mee. Voor subsidies verwijzen we u naar de actuele regeling van de overheid.')]),
  ],
 }

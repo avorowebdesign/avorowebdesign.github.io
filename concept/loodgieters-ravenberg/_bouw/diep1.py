@@ -114,7 +114,7 @@ DIEP1 = {
  ],
  'kranen-sanitair': [
   ('Kraan repareren of vervangen', 'Een druppelende kraan hoeft niet meteen weg.', [
-   ('Hoe een kraan dicht gaat', 'Oude kranen sluiten met een rubber leertje dat u dichtdraait. Moderne mengkranen hebben keramische schijven in een binnenwerk. Een leertje kost bijna niets. Een keramisch binnenwerk is duurder, maar nog altijd goedkoper dan een nieuwe kraan.'),
+   ('Hoe een kraan dichtgaat', 'Oude kranen sluiten met een rubber leertje dat u dichtdraait. Moderne mengkranen hebben keramische schijven in een binnenwerk. Een leertje kost bijna niets. Een keramisch binnenwerk is duurder, maar nog altijd goedkoper dan een nieuwe kraan.'),
    ('Wanneer vervangen', 'Als het huis van de kraan is aangetast door kalk, als onderdelen niet meer te krijgen zijn of als de kraan aan de voet lekt. Bij een thermostaatkraan die niet meer regelt is een nieuw element vaak genoeg.'),
    ('Wat een druppel kost', 'Een kraan die elke seconde druppelt, verspilt duizenden liters per jaar. Bij een warmwaterkraan betaalt u ook het gas of de stroom om dat water te verwarmen.')]),
   ('Het toilet', 'De meeste klachten zitten in de stortbak, niet in de pot.', [

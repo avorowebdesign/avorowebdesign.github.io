@@ -367,7 +367,7 @@ def lidw(w):
     # alleen waar het lidwoord zeker is; namen als Schalkwijk of Zuidwijk krijgen er geen
     if re.match(r"(De|Het|'t|Den) ", w): return w
     if re.search(r'(kwartier|district)$', w): return 'het ' + w
-    if w in ('Merenwijk', 'Burgemeesterswijk', 'Rivierenwijk', 'Schilderswijk', 'Haagse Beemden', 'Vogelwijk', 'Bomenbuurt', 'Bloemenbuurt', 'Indische Buurt', 'Benedenstad', 'Binnenstad') or re.search(r'buurt$', w): return 'de ' + w
+    if w in ('Merenwijk', 'Burgemeesterswijk', 'Rivierenwijk', 'Schilderswijk', 'Haagse Beemden', 'Reeshof', 'Vogelwijk', 'Bomenbuurt', 'Bloemenbuurt', 'Indische Buurt', 'Benedenstad', 'Binnenstad') or re.search(r'buurt$', w): return 'de ' + w
     return w
 TEAMLCP = ('media/team2-1400.webp', 'media/team2-640.webp 640w, media/team2-740.webp 740w, media/team2-1000.webp 1000w, media/team2-1400.webp 1400w', '(min-width:1040px) 45vw, 100vw')
 def pkop(items, h1, zin, foto, alt, label, tel=TEL, lijst=None, team=False):
@@ -431,7 +431,7 @@ CORRECTIES = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file_
 def _uvorm(q):
     for a, b in (('Kunnen jullie', 'Kunt u'), ('kunnen jullie', 'kunt u'), ('Zijn jullie', 'Bent u'), ('zijn jullie', 'bent u'), ('Doen jullie', 'Doet u'), ('doen jullie', 'doet u'), ('Maken jullie', 'Maakt u'), ('maken jullie', 'maakt u'),
                  ('Repareren jullie', 'Repareert u'), ('repareren jullie', 'repareert u'), ('Werken jullie', 'Werkt u'), ('werken jullie', 'werkt u'), ('Komen jullie', 'Komt u'), ('komen jullie', 'komt u'), ('Hebben jullie', 'Heeft u'), ('hebben jullie', 'heeft u'),
-                 ('Plaatsen jullie', 'Plaatst u'), ('plaatsen jullie', 'plaatst u'), ('Vervangen jullie', 'Vervangt u'), ('vervangen jullie', 'vervangt u'), ('Rekenen jullie', 'Rekent u'), ('rekenen jullie', 'rekent u'), ('tot jullie er zijn', 'tot u er bent'), ('Geven jullie', 'Geeft u'), ('geven jullie', 'geeft u'), ('Nemen jullie', 'Neemt u'), ('nemen jullie', 'neemt u'), ('Noemen jullie', 'Noemt u'), ('noemen jullie', 'noemt u')):
+                 ('Plaatsen jullie', 'Plaatst u'), ('plaatsen jullie', 'plaatst u'), ('Vervangen jullie', 'Vervangt u'), ('vervangen jullie', 'vervangt u'), ('Rekenen jullie', 'Rekent u'), ('rekenen jullie', 'rekent u'), ('tot jullie er zijn', 'tot u er bent'), ('Geven jullie', 'Geeft u'), ('geven jullie', 'geeft u'), ('Nemen jullie', 'Neemt u'), ('nemen jullie', 'neemt u'), ('Noemen jullie', 'Noemt u'), ('noemen jullie', 'noemt u'), ('zijn jullie er', 'bent u er'), ('doen jullie', 'doet u')):
         q = q.replace(a, b)
     return q
 OFFERTE = {}
@@ -454,6 +454,7 @@ def schrijf(naam, inhoud):
         uit = uit.replace(f'href="{ROOT}contact/"', f'href="{ROOT}contact/?plaats={_sl}"')
     uit = uit.replace('aan Den Hoef', 'aan den Hoef')
     uit = re.sub(r'(<summary>|"name":")([^<"]*\bjullie\b[^<"]*)', lambda m: m.group(1) + _uvorm(m.group(2)), uit)
+    if ROUTES[naam].startswith('vragen'): uit = re.sub(r'>([^<]*\bjullie\b[^<]*)<', lambda m: '>' + _uvorm(m.group(1)) + '<', uit)
     for _a, _b in CORRECTIES.get(ROUTES[naam], []):   # losse punten uit de leesrondes, per pagina
         uit = uit.replace(E(_a) + ' ', E(_b) + ' ' if _b else '').replace(E(_a), E(_b))
     uit = re.sub(r'<p>\s*</p>', '', uit); uit = re.sub(r'<h3>[^<]*</h3>(?=\s*(<h3>|</div>))', '', uit)
@@ -685,7 +686,7 @@ def dienst(d):
 <div class="kopblok"><h2 class="kap">{d['naam']} bij u in de buurt</h2><p>We werken door heel Nederland.</p></div>
 <div class="tekst"><p>Zoek uw plaats en lees wat we daar aan leidingen en ondergrond tegenkomen.</p><p><a class="knop knop-donker" href="werkgebied.html">Zoek uw plaats</a></p></div>
 </div></section>
-{reviews_blok(kies_reviews(KW[d['slug']]), ('Klanten over ' + d.get('over', d['naam'].lower())) if sum(1 for r in REVIEWS if any(w in r[1].lower() for w in KW[d['slug']])) >= 3 else 'Wat klanten zeggen')}
+{reviews_blok(kies_reviews(KW[d['slug']]), 'Wat klanten zeggen' if True else 'Wat klanten zeggen')}
 <section class="sectie" id="vragen"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">Vragen over {d.get('over', d['naam'].lower())}</h2><p>Staat uw vraag er niet bij? Kijk bij <a href="vragen.html">alle vragen</a>.</p></div>
 {vragen_html(d['vragen'])}
@@ -751,6 +752,7 @@ def stad(s):
     _wl = [w for w in wijken if w.lower() not in _dorpen]
     _plaatsnamen = {q['naam'] for q in PL}
     _wl = [w for w in _wl if w not in _plaatsnamen or (slug, w) in WIJKPAGINAS]   # dorpen horen niet in de wijkenlijst
+    _wl = [w for w in _wl if (slug, w) in WIJKPAGINAS or not (w.endswith(' kern') or any(d in _plaatsnamen and d != naam for d in re.split(r'[- ]', w)) or any(q != w and q != naam and w.startswith(q + ' ') for q in _plaatsnamen))]   # ook geen CBS-namen als 'Lochem kern' of 'Almen-Harfsen'
     wk = ''.join(f'<a href="{wijklink(slug, w)}">{_wn(w)}</a>' if (slug, w) in WIJKPAGINAS else f'<span>{_wn(w)}</span>' for w in _wl)
     if len(_wl) < 2: wk = ''
     _eigw = [w for w in _wl if w not in _alg and w not in _plaatsnamen]   # een dorp dat als wijk in de lijst staat, telt niet mee in 'van … tot …'
@@ -845,7 +847,7 @@ def stad(s):
         _gn = [nm for nm, (pat, v) in zip(('klei', 'veen', 'zand', ''), N.GROND_LEIDING) if nm and re.search(pat, _grondtekst, re.I)][:2]
         _gl = [v[kz('gl' + str(i), len(v))] for i, (pat, v) in enumerate(N.GROND_LEIDING) if re.search(pat, _grondtekst, re.I)][:2]
         if _gl and _klein:
-            _kopzin = ([f'{naam} ligt op {_gn[0]}grond.', f'De ondergrond in {naam} is {_gn[0]}.'] if len(_gn) == 1 else [f'In {naam} komen {_gn[0]} en {_gn[1]} allebei voor. Het verschilt per straat.', f'De ondergrond in {naam} is deels {_gn[0]} en deels {_gn[1]}.'])[kz('gk', 2)] if _gn else ''
+            _kopzin = ([f'{naam} ligt op {_gn[0]}grond.', f'De ondergrond in {naam} is {_gn[0]}.'] if len(_gn) == 1 else [f'In {naam} komen {_gn[0]} en {_gn[1]} allebei voor.', f'De ondergrond in {naam} is deels {_gn[0]} en deels {_gn[1]}.'])[kz('gk', 2)] if _gn else ''
             _heeftnaam = bool(re.search(r'\b' + re.escape(naam) + r'\b', eigen_grond))
             lokaal = (f'<p>{E(_kopzin)}</p>' if _kopzin else '') + ''.join(f'<p>{E(x)}</p>' for x in _gl)   # geen losse zinnen over de plaats meer: alleen grond en gevolg voor de leidingen
         elif _klein: lokaal = ''
@@ -1024,7 +1026,7 @@ def wijk(slug, w):
     # algemene namen (Centrum, Noord, West) krijgen in de tekst de stad erbij
     wt = vol if wn in ('Centrum', 'Binnenstad', 'Noord', 'Oost', 'Zuid', 'West', 'Midden', 'Zuid-West', 'Zuid-Oost', 'Nieuw-West', 'Oud-West', 'Oud-Noord', 'Oud-Zuid', 'Noordoost', 'Noordwest', 'Zuidwest', 'Zuidoost', 'Oude Wijken') else wn
     key = wijklink(slug, wn)
-    wt = f'de binnenstad van {stadn}' if wn == 'Binnenstad' else f'het centrum van {stadn}' if wn == 'Centrum' else lidw(wt) if wt == wn else wt
+    wt = f'de binnenstad van {stadn}' if wn == 'Binnenstad' else f'het centrum van {stadn}' if wn == 'Centrum' else f'de oude wijken van {stadn}' if wn == 'Oude Wijken' else lidw(wt) if wt == wn else wt
     items = [('Home', 'index.html'), ('Werkgebied', 'werkgebied.html'), (prov, provlink(prov)), (stadn, stadlink(slug)), (wn, key)]
     kopje, alle, blogs = SOORT[soort]
     # drie van de vijf punten, per wijk een andere combinatie
@@ -1043,7 +1045,7 @@ def wijk(slug, w):
     bl = ''.join(f'<li><a href="{bloglink(s)}">{E(BL[s]["titel"])}</a></li>' for s in blogs)
     gemn = {"'s-Gravenhage": 'Den Haag', "'s-Hertogenbosch": 'Den Bosch'}.get(gem, re.sub(r' \(.*\)$', '', gem))
     _heel = ('de hele ' + wt[3:]) if wt.startswith('de ') else ('het hele ' + wt[4:]) if wt.startswith('het ') else 'heel ' + wt
-    vr = [(f'Werkt Ravenberg in {_heel}?', f'Ja, in alle buurten van {wt}, waaronder {opsom(buurten[:4])}.' if len(buurten) > 1 else f'Ja, in {_heel}.'),
+    vr = [(f'Werkt Ravenberg in {_heel}?', f'Ja, in alle buurten van {wt}, waaronder {opsom(buurten[:4])}.' if len(buurten) > 1 and not all(b in wn for b in buurten) else f'Ja, in {_heel}.'),
           (f'Bij wie meld ik een verstopt riool in {wt}?', f'Zit de verstopping in uw eigen afvoer, dan belt u ons. Ligt het probleem onder de straat, dan meldt u dat bij de gemeente {gemn}. In een portiek of appartement gaat het vaak via de VvE of de verhuurder.')]
     if soort in ('oud', 'vooroorlogs'): vr.append(('Ligt er in mijn huis nog lood?', f'In huizen van voor 1960 kan dat, en in {wt} staan er veel. Kijk in de meterkast: lood is dofgrijs, zacht en loopt in flauwe bochten. Twijfelt u, dan komen we kijken.'))
     srv = {"@type": "Service", "@id": BASIS + key + '#dienst', "name": f"Loodgieter {vol}", "serviceType": "Loodgieter", "provider": {"@id": BASIS + "#bedrijf"},
@@ -1054,7 +1056,7 @@ def wijk(slug, w):
     for h, x in W3.get(slug, {}).get(wn, []):
         x = ' '.join(z for z in re.split(r'(?<=[.!?])\s+', _wtekst(x)) if z and not _NIET.search(z) and not _TRIV.search(z))
         if re.search(r'leiding|riool|afvoer|lood|gres|gietijzer|kruipruimte|fundering|standleiding|verstop|lek|ketel|vloerverwarming', x, re.I) and len(x.split()) >= 14: _w3.append((h, x))
-    _w3 = _w3[:2]
+    _w3 = []   # 20 dec: losse wijkblokken vervallen (ligging en geschiedenis zonder gevolg voor het werk)
     # zelfde opbouw en koppen als de plaatspagina's (advies klant 19 dec), in de compacte vorm
     import plaats_nieuw as N
     gemn = {"'s-Gravenhage": 'Den Haag', "'s-Hertogenbosch": 'Den Bosch'}.get(gem, re.sub(r' \(.*\)$', '', gem))
@@ -1065,6 +1067,16 @@ def wijk(slug, w):
     omg = ''.join(f'<p>{E(f(x).replace("{wijkzin}", kv(N.WIJKZIN_ALG, "wijkzin")))}</p>' for x in N.OMGEVING_TEKST[kz('omgtekst', len(N.OMGEVING_TEKST))])
     _b = kz('spoedlijst', len(N.SPOED_LIJST)); spoed_lijst = [N.SPOED_LIJST[(_b + i) % len(N.SPOED_LIJST)] for i in range(4)]
     diensten = [(f(k[kz('dk' + str(i), len(k))]).replace(f' in {wt}', '') if wt.startswith(('de binnenstad', 'het centrum')) else f(k[kz('dk' + str(i), len(k))]), f(t[kz('dt' + str(i), len(t))]), l) for i, (k, l, t) in enumerate(N.DIENSTEN)]
+    _sv = bool(re.search(r'stadsverwarming|warmtenet|stadswarmte', (W2[slug][wn] + ' ' + zin).lower()))
+    _d2 = []
+    for _i, (_k, _t, _l) in enumerate(diensten):
+        _lnk = str(N.DIENSTEN[_i][1]).lower()
+        if _sv and 'cv-ketel' in _lnk:
+            _k, _t = 'Verwarming en cv-ketel', f'Heeft uw woning een eigen cv-ketel, dan verhelpen wij storingen en doen wij het onderhoud. Heeft u stadsverwarming, dan belt u bij een storing aan de afleverset de warmteleverancier. Voor de leidingen en radiatoren daarachter belt u ons.'
+        if soort in ('jaren70', 'nieuwbouw') and 'loden' in _t.lower():
+            _t = f(next(x for x in N.DIENSTEN[_i][2] if 'loden' not in x.lower() and 'lood' not in x.lower()))
+        _d2.append((_k, _t, _l))
+    diensten = _d2
     dblok = ''.join(f'<article class="pkaart"><h3>{E(h)}</h3><p>{E(t)}</p><p class="pk-links">' + ''.join(f'<a href="{_dl(ds)}">{E(lt)}{PIJL}</a>' for lt, ds in ls) + '</p></article>' for h, t, ls in diensten)
     eur = lambda b: ('€ ' + f'{b:.2f}'.replace('.', ',')).replace(',00', '')
     kosten = ''.join(f'<tr><th scope="row">{E(o)}</th><td>{v + " " if v else ""}{eur(b)}</td></tr>' for o, b, v in N.KOSTEN)
@@ -1091,7 +1103,7 @@ def wijk(slug, w):
 <div class="pkaarten pk-2">{dblok}</div>
 </div></section>
 <section class="sectie sectie-wit"><div class="wrap twee">
-<div class="kopblok"><h2 class="kap">{E(kv(N.LOKAAL_KOP, 'lokkop'))}</h2><p>{'De meeste panden hier zijn van voor 1900' if kopje.startswith('Panden') else 'De meeste woningen hier zijn gebouwd tussen ' + kopje.split('uit ')[-1].replace(' tot ', ' en ')}. De bouwperiode bepaalt welke leidingen er liggen en wat er het vaakst stukgaat.</p></div>
+<div class="kopblok"><h2 class="kap">{E(kv(N.LOKAAL_KOP, 'lokkop'))}</h2><p>{'De meeste panden hier zijn van voor 1900' if kopje.startswith('Panden') else 'De meeste woningen hier zijn van na 1990' if 'na 1990' in kopje else 'Hier staan oude en nieuwe woningen door elkaar' if kopje.startswith('Oud en nieuw') else 'De meeste woningen hier zijn gebouwd tussen ' + kopje.split('uit ')[-1].replace(' tot ', ' en ')}. De bouwperiode bepaalt welke leidingen er liggen en wat er het vaakst stukgaat.</p></div>
 <div class="tekst"><p>{E(_wtekst(W2[slug][wn]))}</p>{pt}{''.join(f'<h3>{E(h)}</h3><p>{E(x)}</p>' for h, x in _w3)}</div>
 </div></section>
 {_buurtblok}
@@ -1454,7 +1466,7 @@ def voorwaarden():
 <h2>Garantie</h2>
 <p>U krijgt tot zes maanden garantie op het werk dat we uitvoeren. De precieze termijn hangt af van het soort werk en hoort u vooraf. Op onderdelen geldt daarnaast de garantie van de fabrikant. Gaat er binnen die tijd iets mis met ons werk, dan komen we terug en lossen we het op.</p>
 <h2>Een afspraak verzetten of afzeggen</h2>
-<p>Afzeggen kan kosteloos zolang de monteur nog niet onderweg is. Is de monteur al bijna bij u, dan betaalt u de voorrijkosten van € 45 en € 50 annuleringskosten.</p>
+<p>Afzeggen kan kosteloos zolang de monteur nog niet onderweg is. Is de monteur al onderweg, dan betaalt u de voorrijkosten van € 45.</p>
 <h2>Huurwoning, VvE of verzekering</h2>
 <p>De opdrachtgever is degene die ons belt, tenzij we iets anders afspreken. Huurt u, dan is uw verhuurder vaak verantwoordelijk voor de reparatie: bel die eerst. Meer daarover staat bij <a href="vragen.html">veelgestelde vragen</a> en in het blog over <a href="{bloglink('waterschade-verzekering')}">waterschade en de verzekering</a>.</p>
 <h2>Niet tevreden?</h2>

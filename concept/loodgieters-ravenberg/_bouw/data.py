@@ -37,7 +37,7 @@ DIENSTEN = [
       signalen=['Water komt omhoog uit de put of de doucheafvoer','Rioollucht in huis of in de tuin','Meerdere afvoeren tegelijk zijn traag of verstopt','Natte plekken of verzakking in de tuin of oprit','Ratten of muizen rond de rioolputten'],
       zelf=['Gebruik zo min mogelijk water tot het probleem is opgelost.','Kijk of de ontstoppingsput (vaak bij de erfgrens) vol water staat. Dan zit de verstopping verderop.','Giet geen vet, frituurolie of doekjes door de afvoer. Dat maakt het erger.','Bel ons. We komen met een ontstoppingsmachine en camera.'],
       aanpak=[('Camera-inspectie','We schuiven een camera door de leiding en zien op het scherm waar het probleem zit en wat het is: vet, wortels, een breuk of een verzakking.'),
-              ('Ontstoppen en reinigen','Met hogedruk reinigen we de leiding van binnen. Vet, kalk en vuil zijn daarna weg en het water loopt weer vrij.'),
+              ('Ontstoppen en reinigen','Met hoge druk reinigen we de leiding van binnen. Vet, kalk en vuil zijn daarna weg en het water loopt weer vrij.'),
               ('Herstel op de juiste plek','Is een stuk leiding kapot of verzakt, dan herstellen we alleen dat stuk. Omdat we precies weten waar het zit, hoeft er niet onnodig gegraven te worden.')],
       vragen=[('Tot waar ben ik verantwoordelijk voor het riool?','Meestal tot de erfgrens of de ontstoppingsput. Daarna is de gemeente verantwoordelijk. We kijken met de camera waar het probleem zit.'),
               ('Wat kost een camera-inspectie?','U hoort de prijs vooraf. Vaak kunnen we inspectie en ontstoppen in één bezoek doen.'),
