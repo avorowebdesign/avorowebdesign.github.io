@@ -113,7 +113,7 @@ KOSTEN_OPBOUW = [
  ('Voorrijkosten','Een vast bedrag voor het komen. Daarin zitten de reistijd en de bus met gereedschap en onderdelen.'),
  ('Starttarief','Het bedrag waarmee een klus begint. Wat er voor uw klus bij komt, hoort u voordat we beginnen.'),
  ('Materiaal','Onderdelen zoals een koppeling, een kraan of een stuk leiding. Die staan apart op de werkbon.'),
- ('Tijdstip','’s Avonds, ’s nachts en in het weekend geldt een toeslag. Kan het wachten tot de volgende werkdag, dan zeggen we dat.'),
+ ('Tijdstip','Buiten werktijd en bij spoed geldt een toeslag. De bedragen staan in de tabel hierboven. Kan het wachten tot de volgende werkdag, dan zeggen we dat.'),
 ]
 KOSTEN_WIE = [
  ('U heeft een koopwoning','Leidingen en afvoeren in huis en op uw eigen terrein zijn van u, tot aan de erfgrens. Wat daarna komt, is van de gemeente of het waterbedrijf.'),
