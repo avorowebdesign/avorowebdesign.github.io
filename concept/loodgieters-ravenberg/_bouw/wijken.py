@@ -36,7 +36,7 @@ WIJKEN = {
   ('Leidschenveen-Ypenburg', 'nieuwbouw', 'Ypenburg en Leidschenveen zijn vanaf eind jaren negentig gebouwd, op een voormalig vliegveld en in de polder. Bijna alles is hier eengezinswoning met vloerverwarming of stadsverwarming.', ['Ypenburg', 'Leidschenveen', 'Forepark', 'Hoornwijk']),
  ],
  'utrecht': [
-  ('Binnenstad', 'oud', 'De Utrechtse binnenstad heeft werfkelders aan de grachten en panden uit de middeleeuwen. Afvoeren lopen er door kelders die lager liggen dan de straat.', ['Domplein', 'Wijk C', 'Museumkwartier', 'Nobelstraat en omgeving']),
+  ('Binnenstad', 'oud', 'De Utrechtse binnenstad heeft werfkelders aan de grachten en panden uit de middeleeuwen. Afvoeren lopen er door kelders die lager liggen dan de straat.', ['Domplein', 'Wijk C', 'Museumkwartier']),
   ('Oost', 'vooroorlogs', 'Wittevrouwen en Oudwijk zijn van rond 1900, met hoge herenhuizen en souterrains. Rijnsweerd is van later datum en ligt naast het Science Park.', ['Wittevrouwen', 'Oudwijk', 'Buiten Wittevrouwen', 'Rijnsweerd', 'Sterrenwijk']),
   ('Noordoost', 'vooroorlogs', 'Tuindorp, de Vogelenbuurt en Tuinwijk zijn in de jaren twintig en dertig gebouwd. Voordorp is van de jaren negentig. Veel jaren-dertigwoningen hebben nog de oorspronkelijke afvoer.', ['Tuindorp', 'Vogelenbuurt', 'Tuinwijk', 'Voordorp', 'Lauwerecht']),
   ('Noordwest', 'vooroorlogs', 'Zuilen, Ondiep en Pijlsweerd zijn gebouwd als arbeiderswijken tussen 1910 en 1940. Een deel is vernieuwd, maar de afvoer naar de straat is vaak nog de oorspronkelijke.', ['Zuilen', 'Ondiep', 'Pijlsweerd', 'Elinkwijk', 'Geuzenwijk']),

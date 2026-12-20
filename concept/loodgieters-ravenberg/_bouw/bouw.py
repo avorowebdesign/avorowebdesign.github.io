@@ -174,6 +174,10 @@ from diep2 import DIEP2
 DIEP = {**DIEP1, **DIEP2}
 from dienststad4 import DS4, P4, INTRO4, VR4, E4
 DS.update(DS4); P2.update(P4); INTRO2.update(INTRO4); VR2.update(VR4); EIGEN.update(E4)
+# 20 dec: gemeente per plaats nagelopen; deze stonden bij de verkeerde gemeente
+GEMFIX = {'leiderdorp': 'Leiderdorp', 'drunen': 'Heusden', 'hoenderloo': 'Apeldoorn', 'kerk-avezaath': 'Buren'}
+for _p in PL:
+    if _p['slug'] in GEMFIX: _p['gem'] = GEMFIX[_p['slug']]
 for _p in PL:
     if _p['slug'] in WIJKEN: _p['wijken'] = [w[0] for w in WIJKEN[_p['slug']]]
 STEDEN = [(p['naam'], p['slug'], p['prov'], p['net'], p['wijken'], p['buren'], p['zin']) for p in PL]
@@ -367,11 +371,11 @@ def lidw(w):
     # alleen waar het lidwoord zeker is; namen als Schalkwijk of Zuidwijk krijgen er geen
     if re.match(r"(De|Het|'t|Den) ", w): return w
     if re.search(r'(kwartier|district)$', w): return 'het ' + w
-    if w in ('Merenwijk', 'Burgemeesterswijk', 'Rivierenwijk', 'Schilderswijk', 'Haagse Beemden', 'Reeshof', 'Vogelwijk', 'Bomenbuurt', 'Bloemenbuurt', 'Indische Buurt', 'Benedenstad', 'Binnenstad') or re.search(r'buurt$', w): return 'de ' + w
+    if w in ('Merenwijk', 'Burgemeesterswijk', 'Rivierenwijk', 'Schilderswijk', 'Haagse Beemden', 'Reeshof', 'Vogelwijk', 'Bomenbuurt', 'Bloemenbuurt', 'Indische Buurt', 'Benedenstad', 'Binnenstad', 'Oude Binnenstad') or re.search(r'buurt$', w): return 'de ' + w
     return w
 TEAMLCP = ('media/team2-1400.webp', 'media/team2-640.webp 640w, media/team2-740.webp 740w, media/team2-1000.webp 1000w, media/team2-1400.webp 1400w', '(min-width:1040px) 45vw, 100vw')
 def pkop(items, h1, zin, foto, alt, label, tel=TEL, lijst=None, team=False):
-    if team: foto, alt = 'team2', 'Het team van Loodgieters Ravenberg bij de bus'
+    if team: foto, alt = 'team2', 'Het team van Ravenberg Loodgieters bij de bus'
     src, srcset, sizes = fotosrc(foto, True) if foto.isdigit() or foto.startswith('klus-') else (f'media/{foto}-1400.webp', f'media/{foto}-640.webp 640w, media/{foto}-740.webp 740w, media/{foto}-1000.webp 1000w, media/{foto}-1400.webp 1400w', '(min-width:1040px) 45vw, 100vw')
     l = lijst or [('24/7', 'Dag en nacht bereikbaar'), ('Vooraf', 'U hoort eerst de prijs'), ('1987', 'Loodgieter sinds 1987'), ('Garantie', 'Op ons werk')]
     return f'''<section class="pkop{' pkop-team' if team else ''}"><div class="wrap pkop-in">
@@ -626,7 +630,7 @@ def home():
 <div class="kopblok">{label('Werkgebied', 'speld')}<h2 class="kap">Loodgieter in heel Nederland</h2><p>We werken in alle twaalf provincies: in steden, dorpen en wijken. Kies uw plaats voor informatie over uw regio.</p>
 <form class="zoeker" role="search" data-zoeker data-u="werkgebied.html"><label class="vh" for="plaats">Uw plaats of postcode</label><input id="plaats" list="plaatsen" placeholder="Plaats of postcode" autocomplete="address-level2"><button type="submit">Zoek</button><datalist id="plaatsen"></datalist></form>
 {nlkaart()}
-<p class="klein">Elke stip is een gebied waar we komen. Oranje zijn vijftien grote steden.</p></div>
+<p class="klein">Elke stip is een gebied waar we komen. Oranje zijn de grote steden.</p></div>
 <div class="provs"><h3 class="tussen">Kies uw provincie</h3>{provs}<p class="onder"><a class="knop knop-wit" href="werkgebied.html">Bekijk het hele werkgebied{PIJL}</a></p></div>
 </div></section>
 <section class="sectie"><div class="wrap"><div class="kopblok">{label('Blog')}<h2 class="kap">Uit ons blog</h2><p>Eerst zelf kijken wat er aan de hand is? Onze loodgieters leggen het uit. <a href="blog.html">Alle artikelen</a>.</p></div>{blogkaarten([BL['wc-verstopt'], BL['lekkage-in-de-muur-herkennen'], BL['cv-ketel-bijvullen']])}</div></section>
@@ -750,6 +754,11 @@ def stad(s):
     _alg = ('Centrum', 'Binnenstad', 'Noord', 'Oost', 'Zuid', 'West', 'Midden', 'Zuid-West', 'Zuid-Oost', 'Nieuw-West', 'Oud-West', 'Oud-Noord', 'Oud-Zuid', 'Noordoost', 'Noordwest', 'Zuidwest', 'Zuidoost')
     _wn = lambda w: f'{naam}-{w}' if w in _alg else w
     _wl = [w for w in wijken if w.lower() not in _dorpen]
+    # 20 dec: statistische buurtnamen horen niet in de tekst; een paar namen krijgen de gewone schrijfwijze
+    _WNAAM = {'Indische buurt-Noord': 'Indische Buurt-Noord', 'Lentemorgen Ⅱ': 'Lentemorgen II', 'De Eng Noord West': 'De Eng Noordwest', 'Noetsele I': 'Noetsele', 'Velp-Noord boven spoorlijn': 'Velp-Noord', 'Velp-Zuid beneden spoorlijn': 'Velp-Zuid', 'Nieuw Namen': 'Nieuw-Namen', 's-Heerenbroek': "'s-Heerenbroek"}
+    _WWEG = {'diepenveen': None, 'hulst': None, 'vianen': {'Zederik'}, 'goes': {'Eindewege', 'Oud-Sabbinge'}, 'coevorden': {'Vlieghuis en Padhuis', 'Steenwijksmoer'}, 'waddinxveen': {'Peter Zuidlaan en Horstenbuurt'}, 'badhoevedorp': {'Luchthaven Schiphol', 'Schiphol'}}
+    _wl = [_WNAAM.get(w, w) for w in _wl if not re.search(r"\d|\(|/| - |Verspr|Schil rondom|gebied$|^Dorp$|^Dorpscentrum$|P\.H\.W|Uiterwaarden|Stationsomgeving|^Omgeving|Havens$|west van de|Luchthaven|-kern$| II en III$", w)]
+    if slug in _WWEG: _wl = [] if _WWEG[slug] is None else [w for w in _wl if w not in _WWEG[slug]]
     _plaatsnamen = {q['naam'] for q in PL}
     _wl = [w for w in _wl if w not in _plaatsnamen or (slug, w) in WIJKPAGINAS]   # dorpen horen niet in de wijkenlijst
     _wl = [w for w in _wl if (slug, w) in WIJKPAGINAS or not (w.endswith(' kern') or any(d in _plaatsnamen and d != naam for d in re.split(r'[- ]', w)) or any(q != w and q != naam and w.startswith(q + ' ') for q in _plaatsnamen))]   # ook geen CBS-namen als 'Lochem kern' of 'Almen-Harfsen'
@@ -868,7 +877,7 @@ def stad(s):
         wijken_kop, wijken_tekst = kv(N.WIJKEN_KOP, 'wijkkop'), kv(N.WIJKEN_TEKST, 'wijktekst')
         # alleen tekst en wijken; de dorpen eromheen staan onderaan bij 'in de buurt' (wens klant 19 dec)
         wijkhtml = f'<div class="chips">{wk}</div>' if wk else ''
-        if slug == 'arnhem': wijken_tekst = 'Ravenberg Loodgieters is actief in alle wijken van Arnhem. Van de karakteristieke woningen in het Spijkerkwartier en Klarendal tot de moderne nieuwbouwwoningen in Schuytgraaf. U kunt bij ons terecht voor het verhelpen van lekkages, het ontstoppen van afvoeren, cv-ketelreparaties en het aanleggen van nieuw leidingwerk. Zowel voor spoedgevallen als geplande werkzaamheden staan wij voor u klaar.'
+        if slug == 'arnhem': wijken_tekst = 'Ravenberg Loodgieters is actief in alle wijken van Arnhem, van de karakteristieke woningen in het Spijkerkwartier en Klarendal tot de moderne nieuwbouwwoningen in Schuytgraaf. U kunt bij ons terecht voor het verhelpen van lekkages, het ontstoppen van afvoeren, cv-ketelreparaties en het aanleggen van nieuw leidingwerk. Zowel voor spoedgevallen als geplande werkzaamheden staan wij voor u klaar.'
         elif wk:
             _van = f', van {lidw(_eigw[0])} tot {lidw(_eigw[-1])}' if len(_eigw) >= 2 else ''
             wijken_tekst = kv([f'Ravenberg Loodgieters is actief in alle wijken van {naam}{_van}. U kunt bij ons terecht voor het verhelpen van lekkages, het ontstoppen van afvoeren, cv-ketelreparaties en het aanleggen van nieuw leidingwerk. Voor spoed en voor gepland werk staan wij voor u klaar.',
@@ -1215,11 +1224,11 @@ def werkgebied():
 <div class="kopblok">{label('Werkgebied', 'speld')}<h2 class="kap">Zoek uw plaats</h2><p>Typ uw plaats of de vier cijfers van uw postcode. U komt dan op de pagina van uw plaats.</p>
 <form class="zoeker" role="search" data-zoeker data-u="werkgebied.html"><label class="vh" for="plaats">Uw plaats of postcode</label><input id="plaats" list="plaatsen" placeholder="Plaats of postcode, bijv. Utrecht" autocomplete="address-level2"><button type="submit">Zoek</button><datalist id="plaatsen"></datalist></form>
 {nlkaart()}
-<p class="klein">Elke stip is een gebied waar we komen. Oranje zijn vijftien grote steden.</p></div>
+<p class="klein">Elke stip is een gebied waar we komen. Oranje zijn de grote steden.</p></div>
 <div class="provrijen"><h3 class="tussen">Of kies uw provincie</h3>{rijen}</div>
 </div></section>
 <section class="sectie"><div class="wrap twee">
-<div class="kopblok"><h2 class="kap">Vijftien grote steden</h2><p>In deze steden kennen we ook de stadsdelen, met de leidingen en de bouwperiode van elke buurt.</p></div>
+<div class="kopblok"><h2 class="kap">Grote steden</h2><p>In deze steden kennen we ook de stadsdelen, met de leidingen en de bouwperiode van elke buurt.</p></div>
 <div class="chips">{groot}</div>
 </div></section>
 <section class="sectie sectie-wit"><div class="wrap">
@@ -1374,7 +1383,7 @@ def over():
 {leden_html()}
 </div></section>
 <section class="sectie sectie-wit"><div class="wrap">
-<div class="kopblok"><h2 class="kap">Zo werken we</h2><p>Bij elke klus hetzelfde, overdag en 's nachts.</p></div>
+<div class="kopblok"><h2 class="kap">Zo werken we</h2><p>Dat doen we bij elke klus hetzelfde, overdag en 's nachts.</p></div>
 {werkwijze_html()}
 </div></section>
 {reviews_blok(REVIEWS, 'Alle reviews', alle=True)}

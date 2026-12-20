@@ -1,10 +1,10 @@
 {
  "arnhem": {
-  "intro": "Van karakteristieke herenhuizen in het Spijkerkwartier tot moderne woningen in Schuytgraaf. Iedere woning heeft zijn eigen leidingwerk en afvoersysteem. De leeftijd van de woning, eerdere verbouwingen en de bodemgesteldheid kunnen invloed hebben op het ontstaan van lekkages, verstoppingen en rioolproblemen.",
+  "intro": "Van karakteristieke herenhuizen in het Spijkerkwartier tot moderne woningen in Schuytgraaf: iedere woning heeft zijn eigen leidingwerk en afvoersysteem. De leeftijd van de woning, eerdere verbouwingen en de bodemgesteldheid kunnen invloed hebben op het ontstaan van lekkages, verstoppingen en rioolproblemen.",
   "blokken": [
    [
     "Wateroverlast in Arnhem-Noord",
-    "Door de hoogteverschillen in Arnhem-Noord kan bij hevige regenval water naar lagergelegen woningen stromen. Bladeren, zand en ander vuil kunnen regenpijpen en afvoeren verstoppen. Onze loodgieters controleren de hemelwaterafvoer, verwijderen verstoppingen en herstellen beschadigde leidingen."
+    "Door de hoogteverschillen in Arnhem-Noord kan bij hevige regenval water naar lager gelegen woningen stromen. Bladeren, zand en ander vuil kunnen regenpijpen en afvoeren verstoppen. Onze loodgieters controleren de hemelwaterafvoer, verwijderen verstoppingen en herstellen beschadigde leidingen."
    ],
    [
     "Verouderde waterleidingen in het centrum",
@@ -21,7 +21,7 @@
   ]
  },
  "amsterdam": {
-  "intro": "Van smalle grachtenpanden in de Jordaan tot flats in de Bijlmer en nieuwbouw op IJburg. Elk type woning in Amsterdam heeft zijn eigen leidingwerk. De ondergrond van veen en klei, gedeelde leidingen en de leeftijd van de installatie kunnen een rol spelen bij lekkages, verstoppingen en breuken in de afvoer.",
+  "intro": "Van smalle grachtenpanden in de Jordaan tot flats in de Bijlmer en nieuwbouw op IJburg: elk type woning in Amsterdam heeft zijn eigen leidingwerk. De ondergrond van veen en klei, gedeelde leidingen en de leeftijd van de installatie kunnen een rol spelen bij lekkages, verstoppingen en breuken in de afvoer.",
   "blokken": [
    [
     "Gebroken afvoeren op de Amsterdamse veengrond",

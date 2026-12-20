@@ -16,7 +16,7 @@ GEM_LB = {
  ('Maas', 'Kessel en Baarlo liggen aan de Maas, op het rivierterras. Bij hoog water staat de rivier tot aan de dorpsrand.'),
  ('Peel', 'Panningen, Helden, Maasbree, Beringe en Grashoek liggen op zand. Meijel ligt tegen de Peel aan, waar tot in de vorige eeuw turf is gestoken. Tuinbouw en veehouderij hebben hier eigen installaties en drukriolering.')]),
 'Venray': ('Maasdorpen en Peeldorpen rond Venray.', [
- ('Aan de Maas', 'Blitterswijck, Wanssum en Geysteren liggen bij de Maas. Bij Wanssum is een oude rivierarm weer opengemaakt als hoogwatergeul. Wanssum heeft een binnenhaven.'),
+ ('Aan de Maas', 'Blitterswijck, Wanssum en Geijsteren liggen bij de Maas. Bij Wanssum is een oude rivierarm weer opengemaakt als hoogwatergeul. Wanssum heeft een binnenhaven.'),
  ('In de Peel', 'Ysselsteyn is in 1921 gesticht als ontginningsdorp. Merselo, Leunen, Oostrum en Oirlo liggen op zand. In 1944 is in de hele streek gevochten en veel herbouwd.')]),
 'Maasgouw': ('Dorpen aan de Maasplassen.', [
  ('Grind en water', 'De Maasplassen zijn ontstaan door grindwinning. Thorn, Wessem, Heel, Stevensweert en Ohé en Laak liggen aan of tussen het water. De grond is grind en klei.'),

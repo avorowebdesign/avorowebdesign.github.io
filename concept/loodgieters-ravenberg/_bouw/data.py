@@ -71,7 +71,7 @@ DIENSTEN = [
       titel='Lekdetectie zonder onnodig breekwerk', meta='Verborgen lek in vloer, muur of leiding? Ravenberg vindt het met warmtecamera, vochtmeting en druktest, zonder onnodig breekwerk. Rapport voor de verzekering.',
       intro='Een verborgen lek merkt u aan vocht, een hogere waterrekening of een cv-druk die steeds zakt. Met meetapparatuur vinden we het, zonder onnodig te breken.',
       signalen=['De watermeter loopt door terwijl alles dicht is','Vochtplekken zonder duidelijke oorzaak','De cv-druk zakt steeds, zonder zichtbaar lek','Warme plekken in de vloer bij vloerverwarming','Opbollende vloer, tegels of behang'],
-      zelf=['Draai alle kranen dicht en kijk of de watermeter blijft lopen. Dan is er waarschijnlijk een lek.','Noteer wanneer het vocht erger wordt: na douchen, na regen of juist altijd.','Maak foto’s van de vochtplekken.','Bel ons voor lekdetectie. Vaak is de verzekering bereid dit te vergoeden.'],
+      zelf=['Draai alle kranen dicht en kijk of de watermeter blijft lopen. Loopt hij door, dan is er waarschijnlijk een lek.','Noteer wanneer het vocht erger wordt: na douchen, na regen of juist altijd.','Maak foto’s van de vochtplekken.','Bel ons voor lekdetectie. Vaak is de verzekering bereid dit te vergoeden.'],
       aanpak=[('Meten in plaats van gokken','Met een warmtecamera zien we warme leidingen in vloer en muur. Met vochtmeting en een druktest bepalen we precies waar het lek zit.'),
               ('Rapport voor de verzekering','U krijgt een verslag met foto’s en meetwaarden. Daarmee meldt u de schade makkelijk bij uw verzekeraar.'),
               ('Meteen repareren','Als het kan, maken we het lek meteen dicht. Zo blijft het breekwerk zo klein mogelijk.')],

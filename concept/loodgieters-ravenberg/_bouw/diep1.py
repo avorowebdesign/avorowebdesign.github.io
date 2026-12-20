@@ -11,7 +11,7 @@ DIEP1 = {
    ('Vastleggen', 'Maak foto\'s en een korte video voordat u gaat opruimen. De verzekeraar vraagt erom. Schrijf op hoe laat u het ontdekte.')]),
   ('Na het spoedbezoek', 'Een spoedreparatie stopt het probleem. Soms is er daarna nog werk.', [
    ('Noodreparatie of definitief', 'Als het kan, maken we het in één keer goed. Bij een gesprongen leiding in een muur zetten we soms eerst een klem en komen we terug als de muur droog is. U hoort vooraf welke van de twee het wordt en wat het vervolg kost.'),
-   ('Drogen', 'Een natte vloer of muur heeft weken nodig. Ventileer en stook licht door. Bij veel water is een bouwdroger nodig. Te snel dichtmaken geeft schimmel achter het stucwerk.'),
+   ('Drogen', 'Een natte vloer of muur heeft weken nodig om te drogen. Ventileer en stook licht door. Bij veel water is een bouwdroger nodig. Te snel dichtmaken geeft schimmel achter het stucwerk.'),
    ('Verzekering', 'Meld de schade zo snel mogelijk, liefst dezelfde dag. Onze werkbon met oorzaak en foto\'s kunt u meesturen. Of de schade en de reparatie vergoed worden, hangt af van uw polis.')]),
   ('Spoed in een huurwoning of appartement', 'Wie belt u, en wie betaalt?', [
    ('Huurder', 'Stop eerst de schade: hoofdkraan dicht, water opvangen. Bel daarna uw verhuurder of de storingsdienst van de woningcorporatie. Die hebben vaak een eigen loodgieter. Krijgt u niemand te pakken en loopt de schade op, dan mag u zelf hulp inschakelen. Bewaar de rekening en leg vast dat u de verhuurder hebt geprobeerd te bereiken.'),
@@ -40,7 +40,7 @@ DIEP1 = {
   ('Waar komt een verstopping vandaan?', 'Bijna elke prop heeft één van deze drie oorzaken.', [
    ('Wat erin gaat', 'Vet uit de keuken, haar en zeep uit de badkamer, vochtige doekjes in de wc. Het spoelt weg uit het zicht en blijft een meter verder hangen. Dit is de oorzaak die u zelf kunt voorkomen.'),
    ('Wat zich opbouwt', 'Ook bij normaal gebruik zet zich een laag af op de wand van de buis: zeepresten, kalk, urinesteen. De buis wordt elk jaar iets nauwer. Op een dag blijft er iets achter haken en zit hij dicht.'),
-   ('De leiding zelf', 'Te weinig afschot, een verzakking, een scherpe bocht of een buis die te smal is voor wat erop is aangesloten. Dan komt de verstopping steeds op dezelfde plek terug, hoe voorzichtig u ook bent.')]),
+   ('De leiding zelf', 'Soms heeft de leiding te weinig afschot, een verzakking of een scherpe bocht, of is de buis te smal voor wat erop is aangesloten. Dan komt de verstopping steeds op dezelfde plek terug, hoe voorzichtig u ook bent.')]),
   ('Zo vindt u zelf waar het zit', 'Met een paar waarnemingen weet u al veel.', [
    ('Eén afvoer traag', 'Loopt alleen de wastafel of alleen de douche slecht weg, dan zit de prop dichtbij: in de sifon of het eerste stuk leiding. Vaak krijgt u die zelf los.'),
    ('Meerdere afvoeren tegelijk', 'Borrelt de douche als u de wc doortrekt, of komt er water omhoog in het laagste putje? Dan zit de prop in de verzamelleiding of het riool. Daar komt u met een ontstopper niet bij.'),
@@ -76,7 +76,7 @@ DIEP1 = {
  'cv-ketel': [
   ('De meest voorkomende storingen', 'Vier klachten zijn samen goed voor het grootste deel van onze bezoeken.', [
    ('Druk te laag', 'Onder 1 bar valt de ketel uit. Bijvullen lost het op, maar zakt de druk binnen weken opnieuw, dan lekt er water weg of is het expansievat leeg. Dat vat vangt het uitzetten van het water op. Zonder werkend vat schommelt de druk bij elke stookbeurt.'),
-   ('Wel verwarming, geen warm water', 'Of andersom. De driewegklep stuurt het water naar de radiatoren of naar de kraan. Blijft hij hangen, dan werkt één van de twee niet. Een bekend onderdeel dat we vaak kunnen vervangen zonder de ketel leeg te laten lopen.'),
+   ('Wel verwarming, geen warm water', 'Of andersom. De driewegklep stuurt het water naar de radiatoren of naar de kraan. Blijft hij hangen, dan werkt één van de twee niet. Het is een bekend onderdeel dat we vaak kunnen vervangen zonder de ketel leeg te laten lopen.'),
    ('Ketel start en stopt', 'De ketel slaat aan, tikt en valt weer uit. Vaak is de ontsteking of de ionisatiepen vervuild, of krijgt de ketel te weinig lucht. Soms zit de condensafvoer dicht en loopt de ketel vol water.'),
    ('Storingscode', 'Schrijf de code op voordat u reset. Hij vertelt ons waar we moeten zoeken. Eén keer resetten mag. Komt de code terug, laat de ketel dan uit.')]),
   ('Repareren of vervangen?', 'Een eerlijke afweging hangt af van drie dingen.', [

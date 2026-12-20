@@ -96,11 +96,11 @@ DIEP2 = {
    ('Lager verbruik', 'Een vervuilde warmtewisselaar geeft zijn warmte slechter af aan het water. De ketel stookt langer voor dezelfde temperatuur. Schoon brandt zuiniger.'),
    ('Veiligheid en garantie', 'Een slechte verbranding of een lekke afvoer kan koolmonoxide geven. Dat meet u niet zelf. Veel fabrikanten stellen periodiek onderhoud bovendien als voorwaarde voor de garantie.')]),
   ('Hoe vaak, en wanneer?', 'Er is geen wettelijke termijn voor eigenaren. Dit is wat verstandig is.', [
-   ('De richtlijn', 'Fabrikanten raden onderhoud elke één tot twee jaar aan. Een nieuwe ketel kan met tweejaarlijks toe. Boven de tien jaar, of bij intensief gebruik, is jaarlijks verstandiger.'),
+   ('De richtlijn', 'Fabrikanten raden aan de ketel eens per één tot twee jaar te laten onderhouden. Bij een nieuwe ketel is eens per twee jaar genoeg. Boven de tien jaar, of bij intensief gebruik, is jaarlijks verstandiger.'),
    ('Het beste moment', 'Het voorjaar en de zomer. De ketel hoeft dan niet te stoken, en u zit niet in de drukte van de eerste koude week waarin iedereen tegelijk belt.'),
    ('Huurders', 'In een huurwoning is de ketel van de verhuurder. Die regelt en betaalt het onderhoud. U zorgt dat de monteur erbij kan en meldt storingen op tijd.')]),
   ('Wat u er zelf van merkt', 'Signalen dat de ketel een beurt nodig heeft, ook als hij het nog doet.', [
-   ('Geluid', 'Tikken, borrelen of een fluittoon. Lucht in het systeem, kalk in de warmtewisselaar of een pomp die slijt.'),
+   ('Geluid', 'U hoort tikken, borrelen of een fluittoon. Dat komt door lucht in het systeem, kalk in de warmtewisselaar of een pomp die slijt.'),
    ('Warm water', 'Het duurt langer voor het warm wordt, of de temperatuur schommelt onder de douche. De platenwisselaar voor het tapwater slibt dicht met kalk.'),
    ('Druk', 'U moet vaker bijvullen dan een of twee keer per jaar. Er lekt ergens water weg of het expansievat houdt geen druk meer vast.')]),
  ],
@@ -118,7 +118,7 @@ DIEP2 = {
    ('Een andere plek', 'Wilt u de ketel van de keuken naar zolder, dan moeten gas, water, cv-leidingen en afvoer worden omgelegd. Dat kan, maar het is een grotere klus. We tekenen vooraf uit wat erbij komt kijken.'),
    ('Appartement', 'In een flat voert de ketel vaak af op een gezamenlijk kanaal. Niet elke ketel mag daarop. De VvE of de verhuurder weet welk systeem er zit. Vraag het na voordat u kiest.')]),
   ('Ketel, hybride of warmtepomp?', 'Een vraag die we bij bijna elke vervanging krijgen.', [
-   ('Alleen een ketel', 'De eenvoudigste en goedkoopste vervanging. Past in elk huis dat nu een ketel heeft. U blijft volledig afhankelijk van gas.'),
+   ('Alleen een ketel', 'Dit is de eenvoudigste en goedkoopste vervanging. Hij past in elk huis dat nu een ketel heeft. U blijft volledig afhankelijk van gas.'),
    ('Hybride', 'Een kleine warmtepomp neemt het grootste deel van het verwarmen over. De ketel springt bij als het vriest en voor warm water. Daarvoor is buiten ruimte nodig voor een buitenunit, en het huis moet redelijk geïsoleerd zijn.'),
    ('Ons advies', 'We kijken naar uw huis, uw verbruik en uw plannen. Wilt u over een paar jaar isoleren of verhuizen, dan weegt dat mee. Voor subsidies verwijzen we u naar de actuele regeling van de overheid.')]),
  ],

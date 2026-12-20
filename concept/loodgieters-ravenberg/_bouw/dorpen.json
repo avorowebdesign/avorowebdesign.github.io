@@ -7855,7 +7855,7 @@
 "Maashees",
 "Overloon",
 "Sambeek",
-"Geysteren",
+"Geijsteren",
 "Boxmeer",
 "Venray"
 ],
@@ -7863,7 +7863,7 @@
 "Maashees": 3,
 "Overloon": 5,
 "Sambeek": 5,
-"Geysteren": 6,
+"Geijsteren": 6,
 "Boxmeer": 6,
 "Venray": 7
 },
@@ -7886,7 +7886,7 @@
 "dorpen": [],
 "zin": "",
 "buren": [
-"Geysteren",
+"Geijsteren",
 "Vierlingsbeek",
 "Well",
 "Wanssum",
@@ -7894,7 +7894,7 @@
 "Venray"
 ],
 "burenkm": {
-"Geysteren": 2,
+"Geijsteren": 2,
 "Vierlingsbeek": 3,
 "Well": 4,
 "Wanssum": 5,
@@ -14091,7 +14091,7 @@
 "buren": [
 "Wanssum",
 "Blitterswijck",
-"Geysteren",
+"Geijsteren",
 "Wellerlooi",
 "Meerlo",
 "Maashees"
@@ -14099,7 +14099,7 @@
 "burenkm": {
 "Wanssum": 2,
 "Blitterswijck": 2,
-"Geysteren": 3,
+"Geijsteren": 3,
 "Wellerlooi": 4,
 "Meerlo": 4,
 "Maashees": 4
@@ -14244,8 +14244,8 @@
 "km": 48
 },
 {
-"naam": "Steijl",
-"slug": "steijl",
+"naam": "Steyl",
+"slug": "steyl",
 "prov": "Limburg",
 "gem": "Venlo",
 "net": "077",
@@ -14293,7 +14293,7 @@
 "dorpen": [],
 "zin": "",
 "buren": [
-"Steijl",
+"Steyl",
 "Baarlo",
 "Tegelen",
 "Reuver",
@@ -14301,7 +14301,7 @@
 "Venlo"
 ],
 "burenkm": {
-"Steijl": 2,
+"Steyl": 2,
 "Baarlo": 3,
 "Tegelen": 4,
 "Reuver": 4,
@@ -14331,7 +14331,7 @@
 "Beesel",
 "Belfeld",
 "Baarlo",
-"Steijl",
+"Steyl",
 "Swalmen"
 ],
 "burenkm": {
@@ -14339,7 +14339,7 @@
 "Beesel": 3,
 "Belfeld": 4,
 "Baarlo": 5,
-"Steijl": 6,
+"Steyl": 6,
 "Swalmen": 7
 },
 "nabij": "Eindhoven",
@@ -14429,7 +14429,7 @@
 "dorpen": [],
 "zin": "",
 "buren": [
-"Steijl",
+"Steyl",
 "Belfeld",
 "Tegelen",
 "Maasbree",
@@ -14437,7 +14437,7 @@
 "Kessel"
 ],
 "burenkm": {
-"Steijl": 2,
+"Steyl": 2,
 "Belfeld": 3,
 "Tegelen": 4,
 "Maasbree": 4,
@@ -14465,7 +14465,7 @@
 "buren": [
 "Baarlo",
 "Helden",
-"Steijl",
+"Steyl",
 "Panningen",
 "Sevenum",
 "Belfeld"
@@ -14473,7 +14473,7 @@
 "burenkm": {
 "Baarlo": 4,
 "Helden": 6,
-"Steijl": 6,
+"Steyl": 6,
 "Panningen": 6,
 "Sevenum": 6,
 "Belfeld": 7
@@ -14669,7 +14669,7 @@
 "buren": [
 "Well",
 "Blitterswijck",
-"Geysteren",
+"Geijsteren",
 "Meerlo",
 "Oirlo",
 "Oostrum"
@@ -14677,7 +14677,7 @@
 "burenkm": {
 "Well": 2,
 "Blitterswijck": 2,
-"Geysteren": 2,
+"Geijsteren": 2,
 "Meerlo": 3,
 "Oirlo": 4,
 "Oostrum": 4
@@ -14686,8 +14686,8 @@
 "km": 37
 },
 {
-"naam": "Geysteren",
-"slug": "geysteren",
+"naam": "Geijsteren",
+"slug": "geijsteren",
 "prov": "Limburg",
 "gem": "Venray",
 "net": "0478",
@@ -15079,7 +15079,7 @@
 "Meerlo",
 "Leunen",
 "Wanssum",
-"Geysteren",
+"Geijsteren",
 "Venray"
 ],
 "burenkm": {
@@ -15087,7 +15087,7 @@
 "Meerlo": 4,
 "Leunen": 4,
 "Wanssum": 4,
-"Geysteren": 4,
+"Geijsteren": 4,
 "Venray": 4
 },
 "nabij": "Nijmegen",
@@ -15145,7 +15145,7 @@
 "buren": [
 "Oirlo",
 "Venray",
-"Geysteren",
+"Geijsteren",
 "Leunen",
 "Wanssum",
 "Maashees"
@@ -15153,7 +15153,7 @@
 "burenkm": {
 "Oirlo": 2,
 "Venray": 3,
-"Geysteren": 3,
+"Geijsteren": 3,
 "Leunen": 3,
 "Wanssum": 4,
 "Maashees": 5
@@ -31384,7 +31384,7 @@
 "km": 6
 },
 {
-"naam": "Nieuw Vennep",
+"naam": "Nieuw-Vennep",
 "slug": "nieuw-vennep",
 "prov": "Noord-Holland",
 "gem": "Haarlemmermeer",
@@ -31438,7 +31438,7 @@
 "Aalsmeer",
 "Kudelstaart",
 "Leimuiden",
-"Nieuw Vennep",
+"Nieuw-Vennep",
 "Hoofddorp",
 "De Kwakel"
 ],
@@ -31446,7 +31446,7 @@
 "Aalsmeer": 4,
 "Kudelstaart": 4,
 "Leimuiden": 4,
-"Nieuw Vennep": 5,
+"Nieuw-Vennep": 5,
 "Hoofddorp": 6,
 "De Kwakel": 6
 },
@@ -31607,7 +31607,7 @@
 "buren": [
 "Lisse",
 "Abbenes",
-"Nieuw Vennep",
+"Nieuw-Vennep",
 "Hillegom",
 "Kaag",
 "De Zilk"
@@ -31615,7 +31615,7 @@
 "burenkm": {
 "Lisse": 1,
 "Abbenes": 3,
-"Nieuw Vennep": 4,
+"Nieuw-Vennep": 4,
 "Hillegom": 5,
 "Kaag": 5,
 "De Zilk": 5
