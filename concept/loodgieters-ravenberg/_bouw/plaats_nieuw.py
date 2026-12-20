@@ -119,7 +119,7 @@ LOKAAL_INTRO = ['De grond en de bouwjaren bepalen wat er met leidingen en afvoer
 LOKAAL_SLOT = [
     'Lopen meerdere afvoeren steeds langzamer leeg, of komt dezelfde verstopping terug? Dan laat een inspectie van het riool zien of de buis verzakt, gescheurd of dichtgegroeid is. Daarna weet u of ontstoppen genoeg is of dat een stuk leiding vervangen moet worden.',
     'Keert een probleem steeds terug, dan zit de oorzaak meestal dieper dan de plek waar u het merkt. We kijken dan naar de leiding zelf: ligt hij nog goed, is hij heel en loopt hij af naar de straat? Pas dan weet u wat een blijvende oplossing is.',
-    'Twijfelt u of een probleem in uw huis met de grond of met de leeftijd van de leidingen te maken heeft? Bel ons, dan kijken we of het om slijtage gaat, om een verzakking of om iets wat eenvoudig te verhelpen is.',
+    'Twijfelt u waar een probleem in uw huis vandaan komt? Bel ons, dan kijken we of het om slijtage gaat, om een verzakking of om iets wat eenvoudig te verhelpen is.',
 ]
 
 WIJKEN_KOP = ['Loodgieterswerk in de wijken van {n}', 'Loodgieter in de wijken van {n}', 'In welke wijken van {n} werken wij?']

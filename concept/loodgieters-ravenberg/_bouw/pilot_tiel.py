@@ -16,7 +16,7 @@ OMGEVING = [
 
 SPOED_TEKST = ('Een gesprongen leiding of een toilet dat overloopt, geeft in korte tijd veel waterschade. Daarom zijn wij in Tiel dag en nacht bereikbaar, ook in het weekend en op feestdagen.')
 SPOED_LIJST = ['Een gesprongen of lekkende waterleiding', 'Water dat door het plafond of langs de muur komt', 'Een toilet dat overloopt',
-               'Rioolwater dat omhoog komt in de douche of de gootsteen', 'Een daklekkage tijdens regen', 'Een cv-ketel die uitvalt terwijl het vriest']
+               'Rioolwater dat omhoogkomt in de douche of de gootsteen', 'Een daklekkage tijdens regen', 'Een cv-ketel die uitvalt terwijl het vriest']
 SPOED_SLOT = ('Geef aan de telefoon uw postcode door en vertel wat er aan de hand is. U hoort dan wanneer we er kunnen zijn, welke toeslag er buiten werktijd geldt en wat u in de tussentijd zelf kunt doen, zoals de hoofdkraan dichtdraaien.')
 
 # (kop, tekst, [(linktekst, slug)])

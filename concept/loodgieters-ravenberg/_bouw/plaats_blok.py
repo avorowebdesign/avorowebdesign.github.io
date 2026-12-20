@@ -131,7 +131,6 @@ def vragen(slug, n, g, t):
         f"Ja. U belt {t} en hoort wanneer we er kunnen zijn. Kan het probleem veilig tot de volgende werkdag wachten, dan zeggen we dat ook. Dat scheelt u de toeslag."][k(slug, 'vnacht', 2)]))
     huur = ["Lekkende leidingen en een kapotte cv-ketel zijn voor de verhuurder. Een verstopping door eigen gebruik, zoals vet of haren, is voor de huurder. Meld schade altijd eerst bij de verhuurder.",
             "Groot onderhoud aan leidingen en ketel hoort bij de verhuurder. Kleine dingen, zoals een verstopte afvoer door eigen gebruik of een nieuw kraanleertje, betaalt de huurder. Bel bij twijfel eerst uw verhuurder."][k(slug, 'vhuur', 2)]
-    if c and c['corp']: huur += f" In de gemeente {g} is {c['corp']}% van de woningen van een woningcorporatie."
     v.append((f'Ik huur een woning in {n}. Wie betaalt de loodgieter?', huur))
     v.append(('Hoe weet ik of er nog oude leidingen in mijn huis zitten?', [
         "Kijk in de meterkast naar de leiding bij de watermeter. Lood is grijs, buigt in ronde bochten en klinkt dof als u erop tikt. Het zit alleen nog in huizen van voor 1960. Koper is roodbruin, kunststof wit of grijs.",

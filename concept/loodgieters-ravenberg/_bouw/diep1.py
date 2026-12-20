@@ -2,8 +2,8 @@
 DIEP1 = {
  'spoed': [
   ('Wat is spoed en wat kan wachten?', 'Niet elk probleem hoeft midden in de nacht opgelost te worden. Zo maakt u het onderscheid.', [
-   ('Direct bellen', 'Water dat blijft stromen en dat u met de hoofdkraan niet stopt. Rioolwater dat omhoog komt in huis. Een gaslucht bij de ketel: dan gaat u eerst naar buiten en belt u het storingsnummer van de netbeheerder, 0800-9009. Ook een verstopte wc is spoed als het uw enige toilet is.'),
-   ('Kan tot de ochtend', 'Een lek dat stopt zodra de hoofdkraan dicht is. Een kraan die druppelt. Een ketel die uitvalt terwijl het buiten niet vriest. U zit dan een nacht zonder water of warmte, maar de schade wordt niet groter. Overdag bespaart u de toeslag.'),
+   ('Direct bellen', 'Water dat blijft stromen en dat u met de hoofdkraan niet stopt. Rioolwater dat omhoogkomt in huis. Een gaslucht bij de ketel: dan gaat u eerst naar buiten en belt u het storingsnummer van de netbeheerder, 0800-9009. Ook een verstopte wc is spoed als het uw enige toilet is.'),
+   ('Kan tot de ochtend', 'Een lek dat stopt zodra de hoofdkraan dicht is. Een kraan die druppelt. Een ketel die uitvalt terwijl het buiten niet vriest. U zit dan een nacht zonder water of warmte, maar de schade wordt niet groter. Overdag betaalt u geen toeslag voor avond of weekend.'),
    ('Twijfelt u?', 'Bel gerust. Aan de telefoon vragen we wat u ziet en hoort. Vaak kunt u met één handeling de nacht door, en dan zeggen we dat ook.')]),
   ('De eerste tien minuten', 'Wat u doet voordat de loodgieter er is, bepaalt hoe groot de schade wordt.', [
    ('Water afsluiten', 'De hoofdkraan zit meestal in de meterkast, bij de watermeter. In oudere huizen vindt u hem in de kelder of de kruipruimte, vlak achter de voordeur. Draai hem met de klok mee dicht. Zit hij vast, forceer hem dan niet: een afgebroken kraan maakt het erger.'),
@@ -12,7 +12,7 @@ DIEP1 = {
   ('Na het spoedbezoek', 'Een spoedreparatie stopt het probleem. Soms is er daarna nog werk.', [
    ('Noodreparatie of definitief', 'Als het kan, maken we het in één keer goed. Bij een gesprongen leiding in een muur zetten we soms eerst een klem en komen we terug als de muur droog is. U hoort vooraf welke van de twee het wordt en wat het vervolg kost.'),
    ('Drogen', 'Een natte vloer of muur heeft weken nodig. Ventileer en stook licht door. Bij veel water is een bouwdroger nodig. Te snel dichtmaken geeft schimmel achter het stucwerk.'),
-   ('Verzekering', 'Meld de schade binnen een paar dagen. Onze werkbon met oorzaak en foto\'s kunt u meesturen. Of de schade en de reparatie vergoed worden, hangt af van uw polis.')]),
+   ('Verzekering', 'Meld de schade zo snel mogelijk, liefst dezelfde dag. Onze werkbon met oorzaak en foto\'s kunt u meesturen. Of de schade en de reparatie vergoed worden, hangt af van uw polis.')]),
   ('Spoed in een huurwoning of appartement', 'Wie belt u, en wie betaalt?', [
    ('Huurder', 'Stop eerst de schade: hoofdkraan dicht, water opvangen. Bel daarna uw verhuurder of de storingsdienst van de woningcorporatie. Die hebben vaak een eigen loodgieter. Krijgt u niemand te pakken en loopt de schade op, dan mag u zelf hulp inschakelen. Bewaar de rekening en leg vast dat u de verhuurder hebt geprobeerd te bereiken.'),
    ('Appartement', 'Zit het lek in een leiding die alleen uw woning bedient, dan is het uw zaak. Een standleiding, het dak en het riool zijn van de VvE. Bij nood belt u eerst ons om de schade te stoppen en meldt u het daarna bij het bestuur of de beheerder.'),
@@ -106,7 +106,7 @@ DIEP1 = {
   ('Wanneer is lekdetectie zinvol?', 'Niet bij elk lek is meten nodig.', [
    ('Wel', 'De watermeter loopt en u ziet nergens water. De cv-druk zakt steeds en geen radiator lekt. Er is een vochtplek zonder duidelijke bron. Of er is een geschil met de buren of de VvE over waar het vandaan komt.'),
    ('Niet', 'U ziet het water uit een koppeling of sifon komen. Dan is het een gewone reparatie en betaalt u geen onderzoek. Dat zeggen we aan de telefoon als uw beschrijving daarop wijst.'),
-   ('Zelf vooraf testen', 'Noteer de meterstand, gebruik twee uur geen water en kijk opnieuw. Doe de test nog eens met de kraan van de wc-stortbak dicht. Verschil tussen beide testen wijst op een doorlopend toilet.')]),
+   ('Zelf vooraf testen', 'Noteer de meterstand, gebruik een uur geen water en kijk opnieuw. Doe de test nog eens met de kraan van de wc-stortbak dicht. Verschil tussen beide testen wijst op een doorlopend toilet.')]),
   ('Na de meting', 'Vinden is de helft. Daarna moet het dicht.', [
    ('Herstel', 'Zit het lek op een bereikbare plek, dan repareren we het vaak meteen. Ligt het diep in een vloer, dan bespreken we of openmaken of een nieuwe leiding omleggen de minste schade geeft.'),
    ('Drogen', 'De constructie is nat geworden. Afhankelijk van hoe lang het lekte, moet de vloer of muur weken drogen voordat u hem afwerkt. Meten met een vochtmeter laat zien wanneer het kan.'),
@@ -128,6 +128,6 @@ DIEP1 = {
   ('Kalk', 'Hard water is in grote delen van Nederland de stille oorzaak van slijtage.', [
    ('Wat kalk doet', 'Kalk zet zich af waar water wordt verwarmd of opdroogt: in de perlator, op de douchekop, in het binnenwerk van de kraan. De straal wordt dunner en de kraan gaat zwaar.'),
    ('Wat u zelf doet', 'Schroef de perlator van de kraan en leg hem een uur in schoonmaakazijn. Doe hetzelfde met de douchekop. Droog kranen na gebruik af als u in een gebied met hard water woont.'),
-   ('Hoe hard is uw water?', 'Uw waterbedrijf vermeldt de hardheid per postcode op zijn website. Op onze plaatspagina\'s staat welk waterbedrijf bij u levert.')]),
+   ('Hoe hard is uw water?', 'Uw waterbedrijf vermeldt de hardheid per postcode op zijn website.')]),
  ],
 }

@@ -665,7 +665,7 @@ def dienst(d):
            "areaServed": {"@type": "Country", "name": "Nederland"}, "url": BASIS + d['slug'] + '.html', "image": pxabs(d['foto'], 1200, 900)}
     return head(d['slug'] + '.html', f"{d['titel']} | Ravenberg", d['meta'], [srv, kruimel_schema(items), faq_schema(d['vragen'])], fotosrc(d['foto'], True)) + kop('diensten') + '<main id="inhoud">' + pkop(items, d['naam'], d['intro'], d['foto'], d['alt'], 'Foto: ' + d['naam'].lower()) + f'''
 <section class="sectie sectie-wit"><div class="wrap twee">
-<div class="kopblok"><h2 class="kap">Herkent u dit?</h2><p>Dit zijn de signalen die we het vaakst horen bij {d.get('over', d['naam'].lower())}.</p></div>
+<div class="kopblok"><h2 class="kap">Herkent u dit?</h2><p>Aan deze signalen merkt u dat het tijd is om te bellen.</p></div>
 <ul class="signalen">{''.join(f'<li>{E(x)}</li>' for x in d['signalen'])}</ul>
 </div></section>
 <section class="sectie"><div class="wrap twee">
@@ -840,22 +840,27 @@ def stad(s):
             # geen gemeentetekst over andere dorpen: alleen de grond van de plaats zelf telt
             _pl = PL2.get(naam, '')
             _gz = ' '.join(z for h, x in (GEMDIEP.get(gem) or ('', []))[1] for z in re.split(r'(?<=[.!?])\s+', x) if re.search(r'\b' + re.escape(naam) + r'\b', z))
-            _grondtekst = eigen_grond if any(re.search(pat, eigen_grond, re.I) for pat, v in N.GROND_LEIDING) else _pl if any(re.search(pat, _pl, re.I) for pat, v in N.GROND_LEIDING) else (eigen_grond if slug in STADDIEP else _gz)
-            if _grondtekst is _gz and re.search(r'\blaag\b|kwel|drassig|\bnat\b|zavel', _pl): _grondtekst = ''   # eigen alinea zegt iets anders dan de streektekst
+            # 20 dec: alleen de eigen tekst van de plaats bepaalt de grond; bij twijfel geen uitspraak
+            _grondtekst = '' if re.search(r'afgegraven|\bgeen (klei|veen|zand)|zavel', _pl) else _pl
         _gn = [nm for nm, (pat, v) in zip(('klei', 'veen', 'zand', ''), N.GROND_LEIDING) if nm and re.search(pat, _grondtekst, re.I)][:2]
         _gl = [v[kz('gl' + str(i), len(v))] for i, (pat, v) in enumerate(N.GROND_LEIDING) if re.search(pat, _grondtekst, re.I)][:2]
         if _gl and _klein:
             _kopzin = ([f'{naam} ligt op {_gn[0]}grond.', f'De ondergrond in {naam} is {_gn[0]}.'] if len(_gn) == 1 else [f'In {naam} komen {_gn[0]} en {_gn[1]} allebei voor. Het verschilt per straat.', f'De ondergrond in {naam} is deels {_gn[0]} en deels {_gn[1]}.'])[kz('gk', 2)] if _gn else ''
             _heeftnaam = bool(re.search(r'\b' + re.escape(naam) + r'\b', eigen_grond))
-            lokaal = (f'<p>{E(_kopzin)}</p>' if _kopzin and not _heeftnaam else '') + (f'<p>{E(eigen_grond)}</p>' if eigen_grond else '') + ''.join(f'<p>{E(x)}</p>' for x in _gl)
+            lokaal = (f'<p>{E(_kopzin)}</p>' if _kopzin else '') + ''.join(f'<p>{E(x)}</p>' for x in _gl)   # geen losse zinnen over de plaats meer: alleen grond en gevolg voor de leidingen
         elif _klein: lokaal = ''
         if _klein:   # elke plaats zonder eigen stadstekst: drie algemene probleemblokken, per plaats een andere keuze
             _np = len(N.PROBLEMEN); _a = kz('prob', _np); _st = 1 + kz('probstap', _np - 1)
             while __import__('math').gcd(_st, _np) != 1: _st += 1
-            for _i in range(3):
-                _pr = N.PROBLEMEN[(_a + _i * _st) % _np]
-                if niveau == 'dorp' and 'appartement' in _pr['kop'][0].lower(): _pr = N.PROBLEMEN[(_a + 3 * _st) % _np]
-                lokaal += f'<h3>{E(f(_pr["kop"][kz("pk" + str(_i), len(_pr["kop"]))]))}</h3><p>{E(f(_pr["tekst"][kz("pt" + str(_i), len(_pr["tekst"]))]))}</p>'
+            _dt = ' '.join(d[1] for d in diensten).lower()
+            def _mag(pr):
+                k = pr['kop'][0]
+                return not ((niveau == 'dorp' and 'appartement' in k.lower()) or ('zand' in _gn and 'Verzakte' in k) or ('Loden' in k and 'loden' in _dt))
+            _keus = [pr for pr in (N.PROBLEMEN[(_a + q * _st) % _np] for q in range(_np)) if _mag(pr)][:3]
+            for _i, _pr in enumerate(_keus):
+                _pk = _pr["kop"][kz("pk" + str(_i), len(_pr["kop"]))]
+                if '{n}' in _pk and ('in ' + E(naam)) in lokaal.split('<h3>', 1)[-1] and '<h3>' in lokaal: _pk = next((k for k in _pr["kop"] if '{n}' not in k), _pk.replace(' in {n}', ''))   # hoogstens één kop met de plaatsnaam
+                lokaal += f'<h3>{E(f(_pk))}</h3><p>{E(f(_pr["tekst"][kz("pt" + str(_i), len(_pr["tekst"]))]))}</p>'
             lokaal_intro = kv(N.PROB_INLEIDING, 'probintro')
         if not _gl and not lokaal: lokaal = ''
         wijken_kop, wijken_tekst = kv(N.WIJKEN_KOP, 'wijkkop'), kv(N.WIJKEN_TEKST, 'wijktekst')
@@ -959,7 +964,7 @@ def blog(b):
     woorden = len(' '.join([b['intro']] + [s[1] for s in b['secties']] + [b.get('bellen', '')] + [q + ' ' + a for q, a in b['vragen']]).split())
     minuten = max(2, round(woorden / 200))
     lijf = ''.join(f'<h2>{E(k)}</h2>{opmaak(t)}' for k, t in b['secties'])
-    bel = f'<div class="belblok"><h2>{"Bel ons gerust" if any(k == "Wanneer belt u een loodgieter?" for k, t in b["secties"]) else "Wanneer belt u een loodgieter?"}</h2>{opmaak(b["bellen"])}</div>' if b.get('bellen') else ''
+    bel = f'<div class="belblok"><h2>Wanneer belt u een loodgieter?</h2>{opmaak(b["bellen"])}</div>' if b.get('bellen') and not any(k == "Wanneer belt u een loodgieter?" for k, t in b["secties"]) else ''
     vr = [(q, re.sub(r'\[\[[a-z0-9:-]+\|([^\]]+)\]\]', r'\1', a)) for q, a in b['vragen']]
     vrhtml = vragen_html([(q, a) for q, a in vr])
     art = {"@type": "BlogPosting", "@id": BASIS + naam + '#artikel', "headline": b['titel'], "description": b['kort'], "inLanguage": "nl-NL", "datePublished": BLOGDATUM, "dateModified": BLOGDATUM,
@@ -1085,7 +1090,7 @@ def wijk(slug, w):
 <div class="pkaarten pk-2">{dblok}</div>
 </div></section>
 <section class="sectie sectie-wit"><div class="wrap twee">
-<div class="kopblok"><h2 class="kap">{E(kv(N.LOKAAL_KOP, 'lokkop'))}</h2><p>{kopje}. De bouwperiode bepaalt welke leidingen er liggen en wat er het vaakst stukgaat.</p></div>
+<div class="kopblok"><h2 class="kap">{E(kv(N.LOKAAL_KOP, 'lokkop'))}</h2><p>{'De meeste panden hier zijn van voor 1900' if kopje.startswith('Panden') else 'De meeste woningen hier zijn gebouwd tussen ' + kopje.split('uit ')[-1].replace(' tot ', ' en ')}. De bouwperiode bepaalt welke leidingen er liggen en wat er het vaakst stukgaat.</p></div>
 <div class="tekst"><p>{E(_wtekst(W2[slug][wn]))}</p>{pt}{''.join(f'<h3>{E(h)}</h3><p>{E(x)}</p>' for h, x in _w3)}</div>
 </div></section>
 {_buurtblok}

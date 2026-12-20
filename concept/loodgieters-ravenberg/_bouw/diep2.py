@@ -96,7 +96,7 @@ DIEP2 = {
    ('Meten', 'Met een meter in de rookgasafvoer controleren we de verbranding: hoeveel zuurstof, hoeveel koolmonoxide. Die waarden vertellen of de ketel veilig en zuinig brandt. Zo nodig stellen we hem bij.'),
    ('Controleren', 'Waterdruk, voordruk van het expansievat, de werking van de pomp en de driewegklep, de afdichtingen en de rookgasafvoer tot aan het dak of de gevel. Wat we vinden, hoort u.')]),
   ('Waarom het loont', 'Onderhoud kost geld. Dit krijgt u ervoor terug.', [
-   ('Minder storingen', 'De meeste winterstoringen komen van onderdelen die al maanden vervuild of versleten waren. Bij een beurt in het najaar vangen we die voordat het koud wordt.'),
+   ('Minder storingen', 'De meeste winterstoringen komen van onderdelen die al maanden vervuild of versleten waren. Bij een onderhoudsbeurt vinden we die voordat het koud wordt.'),
    ('Lager verbruik', 'Een vervuilde warmtewisselaar geeft zijn warmte slechter af aan het water. De ketel stookt langer voor dezelfde temperatuur. Schoon brandt zuiniger.'),
    ('Veiligheid en garantie', 'Een slechte verbranding of een lekke afvoer kan koolmonoxide geven. Dat meet u niet zelf. Veel fabrikanten stellen periodiek onderhoud bovendien als voorwaarde voor de garantie.')]),
   ('Hoe vaak, en wanneer?', 'Er is geen wettelijke termijn voor eigenaren. Dit is wat verstandig is.', [
