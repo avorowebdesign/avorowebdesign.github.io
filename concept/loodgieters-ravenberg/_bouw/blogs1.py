@@ -38,7 +38,7 @@ BLOGS1 = [
           ('Mag ik een chemische ontstopper gebruiken?', 'Liever niet. Het middel blijft in de sifon staan als het de prop niet oplost, en dan wordt openmaken gevaarlijk. In [[b:chemische-ontstopper|dit blog]] leest u waarom.')],
   verwant=['chemische-ontstopper', 'afvoer-stinkt', 'wc-verstopt']),
 
- dict(slug='kraan-druppelt', dienst='kranen-sanitair', titel='Kraan druppelt: zelf repareren of vervangen?', kort='Een druppende kraan kost per jaar al snel duizenden liters water. Zo vindt u de oorzaak en zo vervangt u zelf het kraanleertje.',
+ dict(slug='kraan-druppelt', dienst='kranen-sanitair', titel='Kraan druppelt: zelf repareren of vervangen?', kort='Een druppelende kraan kost per jaar al snel duizenden liters water. Zo vindt u de oorzaak en zo vervangt u zelf het kraanleertje.',
   intro='Een druppel per seconde lijkt weinig, maar over een jaar loopt dat op tot duizenden liters. Gelukkig is de oorzaak meestal klein: een versleten rubber of een beetje kalk. Welke reparatie nodig is, hangt af van het soort kraan.',
   secties=[
    ('Welke kraan heeft u?', '- Een draaikraan met twee knoppen die u meerdere slagen draait, heeft een kraanleertje. Dat is een rubber dat u zelf kunt vervangen.\n- Een kraan waarvan de knoppen maar een kwart of halve slag draaien, werkt met keramische schijven. Die slijten nauwelijks, maar kalk kan ze laten lekken. Dan vervangt u het hele binnenwerk.\n- Een mengkraan met één hendel heeft een cartouche. Lekt die, dan gaat de cartouche in zijn geheel eruit.'),

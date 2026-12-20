@@ -36,7 +36,7 @@ WIJKEN = {
   ('Leidschenveen-Ypenburg', 'nieuwbouw', 'Ypenburg en Leidschenveen zijn vanaf eind jaren negentig gebouwd, op een voormalig vliegveld en in de polder. Bijna alles is hier eengezinswoning met vloerverwarming of stadsverwarming.', ['Ypenburg', 'Leidschenveen', 'Forepark', 'Hoornwijk']),
  ],
  'utrecht': [
-  ('Binnenstad', 'oud', 'De Utrechtse binnenstad heeft werfkelders aan de grachten en panden uit de middeleeuwen. Afvoeren lopen er door kelders die lager liggen dan de straat.', ['Domplein', 'Wijk C', 'Lange Nieuwstraat', 'Hoog Catharijne', 'Nobelstraat']),
+  ('Binnenstad', 'oud', 'De Utrechtse binnenstad heeft werfkelders aan de grachten en panden uit de middeleeuwen. Afvoeren lopen er door kelders die lager liggen dan de straat.', ['Domplein', 'Wijk C', 'Museumkwartier', 'Nobelstraat en omgeving']),
   ('Oost', 'vooroorlogs', 'Wittevrouwen en Oudwijk zijn van rond 1900, met hoge herenhuizen en souterrains. Rijnsweerd is van later datum en ligt naast het Science Park.', ['Wittevrouwen', 'Oudwijk', 'Buiten Wittevrouwen', 'Rijnsweerd', 'Sterrenwijk']),
   ('Noordoost', 'vooroorlogs', 'Tuindorp, de Vogelenbuurt en Tuinwijk zijn in de jaren twintig en dertig gebouwd. Voordorp is van de jaren negentig. Veel jaren-dertigwoningen hebben nog de oorspronkelijke afvoer.', ['Tuindorp', 'Vogelenbuurt', 'Tuinwijk', 'Voordorp', 'Lauwerecht']),
   ('Noordwest', 'vooroorlogs', 'Zuilen, Ondiep en Pijlsweerd zijn gebouwd als arbeiderswijken tussen 1910 en 1940. Een deel is vernieuwd, maar de afvoer naar de straat is vaak nog de oorspronkelijke.', ['Zuilen', 'Ondiep', 'Pijlsweerd', 'Elinkwijk', 'Geuzenwijk']),
@@ -193,7 +193,7 @@ _EXTRA = {
                ('Betonnen vloeren', 'Afvoeren zijn in het beton gestort. Een toilet of douche verplaatsen kan daardoor niet zonder een verhoogde vloer.'),
                ('Vernieuwde blokken', 'Waar een blok is gerenoveerd, zijn de leidingen in de woning nieuw maar de standleiding soms niet. Daar ontstaat het lek.')],
  'jaren70': [('Woonerven', 'Huizen staan in hofjes met gedeelde paden. De rioolaansluiting loopt soms onder het pad of de tuin van de buren door.'),
-             ('Expansievat en radiatoren', 'Radiatoren uit de bouwtijd roesten van binnen. Het slib komt in de ketel en geeft geluid en storingen.'),
+             ('Radiatoren uit de bouwtijd', 'Radiatoren uit de bouwtijd roesten van binnen. Het slib komt in de ketel en geeft geluid en storingen.'),
              ('Dakdoorvoeren', 'De ontluchting van het riool gaat door het dak. Is die doorvoer verstopt of lek, dan ruikt u het in huis.')],
  'nieuwbouw': [('Verdelers', 'Vloerverwarming en soms ook de waterleiding komen samen in een verdeler. Daar zitten de afsluiters en de meeste koppelingen.'),
                ('Ventilatie en vocht', 'Nieuwe huizen zijn luchtdicht. Vocht van een klein lek kan niet weg en geeft snel schimmel. Wacht dus niet te lang.'),

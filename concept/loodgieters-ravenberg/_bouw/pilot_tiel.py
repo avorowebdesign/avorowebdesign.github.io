@@ -78,7 +78,7 @@ WAAROM_KOP = 'Waarom kiezen voor Ravenberg?'
 WAAROM = [('Sinds 1987', 'We doen dit werk al bijna veertig jaar.'),
           ('Dag en nacht bereikbaar', 'Ook in het weekend en op feestdagen krijgt u iemand aan de lijn.'),
           ('De prijs vooraf', 'U hoort wat het kost voordat de loodgieter begint.'),
-          ('Werkbon met foto\u2019s', 'U ziet achteraf wat er aan de hand was en wat er gedaan is.'),
+          ('Werkbon met foto\u2019s', 'Na afloop krijgt u een werkbon met foto\u2019s van de oorzaak en van het herstel.'),
           ('Garantie op het werk', 'Tot zes maanden, afhankelijk van de klus.')]
 
 RIOOL_KOP = 'Van wie is het riool in Tiel?'

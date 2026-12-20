@@ -16,9 +16,9 @@ TREFWOORD = {'wc-ontstoppen': ['toilet', 'wc', 'verstop'], 'doucheputje-ontstopp
              'cv-ketel-onderhoud': ['ketel', 'cv', 'onderhoud'], 'cv-ketel-installatie': ['ketel', 'cv', 'verwarming']}
 
 DIENSTEN3 = [
- dict(slug='wc-ontstoppen', naam='WC ontstoppen', over='een verstopte wc', foto='klus-wc', alt='Loodgieter van Ravenberg ontstopt een toilet met een ontstoppingsveer',
+ dict(slug='wc-ontstoppen', naam='Wc ontstoppen', over='een verstopte wc', foto='klus-wc', alt='Loodgieter van Ravenberg ontstopt een toilet met een ontstoppingsveer',
   kort='Wc verstopt of loopt hij bijna over? We maken hem vrij, ook als de prop diep zit.',
-  titel='WC ontstoppen: verstopt toilet snel verholpen',
+  titel='Wc ontstoppen: verstopt toilet snel verholpen',
   meta='Wc verstopt? Ravenberg ontstopt uw toilet, ook in de avond en het weekend. Ontstoppen vanaf € 139, de prijs hoort u vooraf.',
   intro='Het water komt omhoog in plaats van weg te lopen. Dat is schrikken, zeker als het uw enige toilet is. We maken de wc vrij en kijken of de prop in de pot zat of verder in de afvoer.',
   signalen=['Het water stijgt in de pot na het doortrekken', 'Het water zakt heel langzaam weg', 'Het borrelt in de wc als u de douche of wasmachine gebruikt', 'Er hangt een rioollucht in de wc-ruimte', 'De wc beneden is verstopt en boven niet'],

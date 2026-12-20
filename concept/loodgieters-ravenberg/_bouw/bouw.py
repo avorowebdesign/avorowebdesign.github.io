@@ -994,7 +994,7 @@ def blog_overzicht():
     per = ''.join(f'<h2 class="kap" style="margin:34px 0 14px">{d["naam"]}</h2>' + blogkaarten([b for b in BLOGS if b['dienst'] == d['slug']]) for d in DIENSTEN if any(b['dienst'] == d['slug'] for b in BLOGS))
     lijst = {"@type": "Blog", "@id": BASIS + 'blog.html#blog', "name": "Blog van Ravenberg Loodgieters", "publisher": {"@id": BASIS + "#bedrijf"}, "blogPost": [{"@type": "BlogPosting", "headline": b['titel'], "url": BASIS + bloglink(b['slug'])} for b in BLOGS]}
     return head('blog.html', 'Blog: uitleg en tips van de loodgieter | Ravenberg', 'Praktische uitleg van onze loodgieters: wat u zelf kunt doen bij een verstopping, lekkage of storing, en wanneer u beter kunt bellen.',
-                [kruimel_schema(items), lijst], fotosrc('klus-sifon', True)) + kop('blog') + '<main id="inhoud">' + pkop(items, 'Blog', 'Wat kunt u zelf doen bij een verstopte afvoer, een druppende kraan of een ketel die uitvalt? Onze loodgieters leggen het stap voor stap uit, en zeggen erbij wanneer u beter kunt bellen.', 'klus-sifon', 'Loodgieter van Ravenberg maakt de sifon onder een gootsteen los', 'Foto: loodgieter aan het werk') + f'''
+                [kruimel_schema(items), lijst], fotosrc('klus-sifon', True)) + kop('blog') + '<main id="inhoud">' + pkop(items, 'Blog', 'Wat kunt u zelf doen bij een verstopte afvoer, een druppelende kraan of een ketel die uitvalt? Onze loodgieters leggen het stap voor stap uit, en zeggen erbij wanneer u beter kunt bellen.', 'klus-sifon', 'Loodgieter van Ravenberg maakt de sifon onder een gootsteen los', 'Foto: loodgieter aan het werk') + f'''
 <section class="sectie sectie-wit"><div class="wrap">
 {per}
 </div></section>
@@ -1042,7 +1042,8 @@ def wijk(slug, w):
     andere = ''.join(f'<a href="{wijklink(slug, x[0])}">{x[0]}</a>' for x in WIJKEN[slug] if x[0] != wn) + f'<a href="{stadlink(slug)}">Heel {stadn}</a>'
     bl = ''.join(f'<li><a href="{bloglink(s)}">{E(BL[s]["titel"])}</a></li>' for s in blogs)
     gemn = {"'s-Gravenhage": 'Den Haag', "'s-Hertogenbosch": 'Den Bosch'}.get(gem, re.sub(r' \(.*\)$', '', gem))
-    vr = [(f'Werkt Ravenberg in heel {wt}?', f'Ja, in alle buurten van {wt}, waaronder {opsom(buurten[:4])}.' if len(buurten) > 1 else f'Ja, in heel {wt}.'),
+    _heel = ('de hele ' + wt[3:]) if wt.startswith('de ') else ('het hele ' + wt[4:]) if wt.startswith('het ') else 'heel ' + wt
+    vr = [(f'Werkt Ravenberg in {_heel}?', f'Ja, in alle buurten van {wt}, waaronder {opsom(buurten[:4])}.' if len(buurten) > 1 else f'Ja, in {_heel}.'),
           (f'Bij wie meld ik een verstopt riool in {wt}?', f'Zit de verstopping in uw eigen afvoer, dan belt u ons. Ligt het probleem onder de straat, dan meldt u dat bij de gemeente {gemn}. In een portiek of appartement gaat het vaak via de VvE of de verhuurder.')]
     if soort in ('oud', 'vooroorlogs'): vr.append(('Ligt er in mijn huis nog lood?', f'In huizen van voor 1960 kan dat, en in {wt} staan er veel. Kijk in de meterkast: lood is dofgrijs, zacht en loopt in flauwe bochten. Twijfelt u, dan komen we kijken.'))
     srv = {"@type": "Service", "@id": BASIS + key + '#dienst', "name": f"Loodgieter {vol}", "serviceType": "Loodgieter", "provider": {"@id": BASIS + "#bedrijf"},
@@ -1267,7 +1268,7 @@ def tarieven():
     return head('kosten.html', 'Wat kost een loodgieter? Kosten en tarieven | Ravenberg', 'Wat kost een loodgieter? Bekijk de tarieven van Ravenberg, waar de prijs van afhangt en wie de rekening betaalt: u, de verhuurder, de VvE of de verzekering.',
                 [kruimel_schema(items), faq_schema(vr)], fotosrc('klus-ketelmeting', True)) + kop('kosten') + '<main id="inhoud">' + pkop(items, 'Wat kost een loodgieter?', 'U hoort de prijs altijd voordat we beginnen. Hier leest u hoe die prijs is opgebouwd, wie de rekening betaalt en hoe u onnodige kosten voorkomt.', 'klus-ketelmeting', 'Loodgieter van Ravenberg meet een cv-ketel door', 'Foto: monteur aan het werk') + f'''
 <section class="sectie sectie-wit" id="tarieven"><div class="wrap twee">
-<div class="kopblok"><h2 class="kap">Onze tarieven</h2><p>Alle bedragen zijn vanaf-prijzen en exclusief btw. De prijs voor uw klus hoort u voordat we beginnen.</p></div>
+<div class="kopblok"><h2 class="kap">Onze tarieven</h2><p>De voorrijkosten zijn een vast bedrag, de overige bedragen zijn vanaf-prijzen. Alles is exclusief btw. De prijs voor uw klus hoort u voordat we beginnen.</p></div>
 <div><dl class="tarief">
 <div><dt>Voorrijkosten</dt><dd>€ 45</dd></div>
 <div><dt>Starttarief</dt><dd>vanaf € 149</dd></div>
@@ -1280,7 +1281,7 @@ def tarieven():
 </dl></div>
 </div></section>
 <section class="sectie"><div class="wrap twee">
-<div class="kopblok"><h2 class="kap">Waar de prijs uit bestaat</h2><p>Een rekening van de loodgieter heeft vier onderdelen.</p></div>
+<div class="kopblok"><h2 class="kap">Waar de prijs uit bestaat</h2><p>Zo is een rekening van de loodgieter opgebouwd.</p></div>
 <div class="tekst">{opbouw}</div>
 </div></section>
 <section class="sectie sectie-wit"><div class="wrap twee">
@@ -1304,7 +1305,7 @@ def tarieven():
 def diensten_overzicht():
     items = [('Home', 'index.html'), ('Diensten', 'diensten.html')]
     return head('diensten.html', 'Loodgieter diensten: van lekkage tot riolering | Ravenberg', 'Alle diensten van Ravenberg Loodgieters: lekkage, verstopping, riolering, cv-ketel, kranen en sanitair, lekdetectie en spoed. Dag en nacht bereikbaar.',
-                [kruimel_schema(items)], fotosrc('klus-wastafel', True)) + kop('diensten') + '<main id="inhoud">' + pkop(items, 'Diensten', 'Van een druppende kraan tot een verstopt riool. Kies uw probleem. Op elke pagina leest u hoe u het herkent, wat u zelf alvast kunt doen en hoe wij het oplossen.', 'klus-wastafel', 'Loodgieter van Ravenberg sluit de afvoer van een wastafel aan', 'Foto: loodgieter aan het werk') + f'''
+                [kruimel_schema(items)], fotosrc('klus-wastafel', True)) + kop('diensten') + '<main id="inhoud">' + pkop(items, 'Diensten', 'Van een druppelende kraan tot een verstopt riool. Kies uw probleem. Op elke pagina leest u hoe u het herkent, wat u zelf alvast kunt doen en hoe wij het oplossen.', 'klus-wastafel', 'Loodgieter van Ravenberg sluit de afvoer van een wastafel aan', 'Foto: loodgieter aan het werk') + f'''
 <section class="sectie sectie-wit"><div class="wrap">
 <div class="kopblok"><h2 class="kap">Wat we oplossen</h2><p>Weet u niet zeker wat er aan de hand is? Bel ons, dan denken we mee.</p></div>
 {''.join(f'<div class="dgroep"><h3><span class="icoon">{IC[i]}</span>{t}</h3><p>{z}</p><div class="kaarten">' + ''.join(dienstkaart(D[x]) for x in sl) + '</div></div>' for i, t, z, sl in GROEPEN)}
@@ -1555,7 +1556,7 @@ json.dump(sorted(GESCHREVEN), open(os.path.join(os.path.dirname(os.path.abspath(
 # sitemap.xml met alle pagina's; robots.txt alleen op het echte domein (daar staat de site in de hoofdmap)
 with open(os.path.join(UIT, 'sitemap.xml'), 'w', encoding='utf-8') as _f:
     _f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{BASIS}{_p}</loc><lastmod>{VANDAAG}</lastmod></url>\n' for _p in sorted(GESCHREVEN)) + '</urlset>\n')
-_ll = ['# Ravenberg Loodgieters', '', '> Loodgietersbedrijf, opgericht in 1987. Werkt door heel Nederland voor particulieren en bedrijven. Dag en nacht bereikbaar, ook in het weekend.', '',
+_ll = ['# Ravenberg Loodgieters', '', '> Loodgietersbedrijf, opgericht in 1987. Werkt door heel Nederland voor particulieren en bedrijven. Wij zijn dag en nacht bereikbaar, ook in het weekend.', '',
        '## Feiten', '- Opgericht: 1987', '- Bereikbaar: 24 uur per dag, 7 dagen per week', '- Aanrijtijd: gemiddeld binnen 25 minuten op locatie, afhankelijk van drukte en afstand', '- De prijs hoort de klant voordat het werk begint',
        '- Garantie: tot 6 maanden, afhankelijk van het werk', '- Betalen: direct na het werk, met pin, overboeking, Tikkie of contant', f'- Telefoon algemeen: {HOOFD}', '- Elke plaatspagina vermeldt een telefoonnummer',
        '- Werkgebied: alle 12 provincies, in steden, dorpen en wijken', '',

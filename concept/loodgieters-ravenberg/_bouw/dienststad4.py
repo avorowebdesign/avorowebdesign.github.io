@@ -5,7 +5,7 @@ def _vr(a, b): return [a, b]
 
 DS4 = {
  'wc-ontstoppen': dict(
-  h1='WC ontstoppen {s}', titel='WC ontstoppen {s} | Verstopt toilet verhelpen',
+  h1='Wc ontstoppen {s}', titel='Wc ontstoppen {s} | Verstopt toilet verhelpen',
   meta='Wc verstopt in {s}? Ravenberg maakt het toilet vrij en kijkt waar de prop zat. Dag en nacht bereikbaar, u hoort de prijs vooraf.',
   intro='Stijgt het water in de pot of loopt de wc niet meer leeg? In {s} maken we het toilet vrij en zoeken we uit waar het vastzat.',
   kop='Verstopte wc per stadsdeel',

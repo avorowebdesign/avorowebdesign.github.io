@@ -2,7 +2,7 @@
 DIEP1 = {
  'spoed': [
   ('Wat is spoed en wat kan wachten?', 'Niet elk probleem hoeft midden in de nacht opgelost te worden. Zo maakt u het onderscheid.', [
-   ('Direct bellen', 'Water dat blijft stromen en dat u met de hoofdkraan niet stopt. Rioolwater dat omhoogkomt in huis. Een gaslucht bij de ketel: dan gaat u eerst naar buiten en belt u het storingsnummer van de netbeheerder, 0800-9009. Ook een verstopte wc is spoed als het uw enige toilet is.'),
+   ('Direct bellen', 'Water dat blijft stromen en dat u met de hoofdkraan niet stopt. Rioolwater dat omhoogkomt in huis. Ook een verstopte wc is spoed als het uw enige toilet is.'),
    ('Kan tot de ochtend', 'Een lek dat stopt zodra de hoofdkraan dicht is. Een kraan die druppelt. Een ketel die uitvalt terwijl het buiten niet vriest. U zit dan een nacht zonder water of warmte, maar de schade wordt niet groter. Overdag betaalt u geen toeslag voor avond of weekend.'),
    ('Twijfelt u?', 'Bel gerust. Aan de telefoon vragen we wat u ziet en hoort. Vaak kunt u met één handeling de nacht door, en dan zeggen we dat ook.')]),
   ('De eerste tien minuten', 'Wat u doet voordat de loodgieter er is, bepaalt hoe groot de schade wordt.', [
@@ -16,7 +16,7 @@ DIEP1 = {
   ('Spoed in een huurwoning of appartement', 'Wie belt u, en wie betaalt?', [
    ('Huurder', 'Stop eerst de schade: hoofdkraan dicht, water opvangen. Bel daarna uw verhuurder of de storingsdienst van de woningcorporatie. Die hebben vaak een eigen loodgieter. Krijgt u niemand te pakken en loopt de schade op, dan mag u zelf hulp inschakelen. Bewaar de rekening en leg vast dat u de verhuurder hebt geprobeerd te bereiken.'),
    ('Appartement', 'Zit het lek in een leiding die alleen uw woning bedient, dan is het uw zaak. Een standleiding, het dak en het riool zijn van de VvE. Bij nood belt u eerst ons om de schade te stoppen en meldt u het daarna bij het bestuur of de beheerder.'),
-   ('De buren', 'Komt het water van boven en is er niemand thuis, dan kunnen we bij u de schade beperken. De woning erboven mogen we niet in zonder toestemming van de bewoner. Hebt u een telefoonnummer van de buren of de beheerder, houd dat bij de hand.')]),
+   ('De buren', 'Komt het water van boven en is er niemand thuis, dan kunnen we bij u de schade beperken. De woning erboven mogen we niet in zonder toestemming van de bewoner. Heeft u een telefoonnummer van de buren of de beheerder, houd dat bij de hand.')]),
  ],
  'riolering': [
   ('Hoe zit uw riool in elkaar?', 'Wie weet hoe de leidingen lopen, begrijpt sneller waar het vastzit.', [
@@ -47,9 +47,9 @@ DIEP1 = {
    ('Alleen beneden', 'Werkt boven alles en beneden niets, dan zit het in de leiding onder de vloer of richting straat. Gebruik boven dan zo min mogelijk water: het komt beneden omhoog.')]),
   ('Fouten die het erger maken', 'Wat we in de praktijk het vaakst tegenkomen.', [
    ('Chemische ontstopper', 'Het middel wordt heet en bijt. In een volle sifon blijft het staan en tast het rubbers en oude leidingen aan. Wie daarna de sifon losdraait, krijgt het over zijn handen. Meld het ons altijd als u het gebruikt hebt.'),
-   ('Kokend water', 'Heet kraanwater is prima. Kokend water uit de ketel kan pvc vervormen en porselein laten barsten. Bij een vetprop duwt het de prop bovendien alleen verder de leiding in, waar hij opnieuw stolt.'),
+   ('Kokend water', 'Heet kraanwater is prima. Kokend water uit de waterkoker kan pvc vervormen en porselein laten barsten. Bij een vetprop duwt het de prop bovendien alleen verder de leiding in, waar hij opnieuw stolt.'),
    ('Blijven doorspoelen', 'Elke keer doortrekken of de kraan laten lopen zet meer water in een leiding die al vol is. Dat komt er ergens weer uit, meestal op de laagste plek in huis.')]),
-  ('Voorkomen', 'Een paar gewoontes schelen de meeste verstoppingen.', [
+  ('Voorkomen', 'Met een paar gewoontes voorkomt u de meeste verstoppingen.', [
    ('In de keuken', 'Veeg pannen uit met keukenpapier voordat u ze afwast. Giet vet in een oude fles en lever het in. Draai de vaatwasser af en toe op een heet programma, zodat vet in de afvoer smelt en wegspoelt.'),
    ('In de badkamer', 'Leg een haarvanger op het putje en maak hem na het douchen leeg. Haal eens per maand het binnenwerk uit het putje en spoel het schoon.'),
    ('In de wc', 'Alleen wc-papier. Doekjes waar doorspoelbaar op staat lossen in de praktijk niet op. Zet een pedaalemmer naast de pot, dan is de verleiding kleiner.')]),
@@ -59,7 +59,7 @@ DIEP1 = {
    ('Waterleiding', 'Staat onder druk, dus lekt altijd, ook als niemand thuis is. U herkent het aan een watermeter die loopt terwijl alle kranen dicht zijn. De plek wordt gestaag groter.'),
    ('Afvoer', 'Lekt alleen als er water doorheen gaat. De vlek groeit na het douchen of na de was en droogt daarna weer op. Vaak zit het bij een verbinding of een gescheurde sifon.'),
    ('Verwarming', 'Een lek in een cv-leiding merkt u aan de druk op de ketel, die steeds zakt. Het water is vaak iets bruin of zwart. In de vloer geeft het een warme plek.'),
-   ('Van buiten', 'Dak, gevel, kozijn of kitnaad rond de douche. De plek wordt groter na regen of na gebruik van de badkamer. Dat is geen leidinglek, maar we zoeken het wel voor u uit.')]),
+   ('Geen leiding', 'Dak, gevel, kozijn of kitnaad rond de douche. De plek wordt groter na regen of na gebruik van de badkamer. Dat is geen leidinglek, maar we zoeken het wel voor u uit.')]),
   ('Het materiaal van uw leidingen', 'Het bouwjaar van het huis voorspelt wat er kan gaan lekken.', [
    ('Lood', 'In huizen van voor 1960 kan nog lood zitten. Het is zacht en grijs en u kunt er met een mes in krassen. Lood lekt bij oude soldeernaden en is ongezond in drinkwater. Vervangen is het advies, ook zonder lek.'),
    ('Staal en koper', 'Verzinkt staal uit de jaren vijftig tot zeventig roest van binnenuit. Eerst zakt de druk, dan komt er een speldenprik. Koper gaat lang mee, maar kan in beton of bij een slechte soldeerverbinding gaan lekken.'),
@@ -108,7 +108,7 @@ DIEP1 = {
    ('Niet', 'U ziet het water uit een koppeling of sifon komen. Dan is het een gewone reparatie en betaalt u geen onderzoek. Dat zeggen we aan de telefoon als uw beschrijving daarop wijst.'),
    ('Zelf vooraf testen', 'Noteer de meterstand, gebruik een uur geen water en kijk opnieuw. Doe de test nog eens met de kraan van de wc-stortbak dicht. Verschil tussen beide testen wijst op een doorlopend toilet.')]),
   ('Na de meting', 'Vinden is de helft. Daarna moet het dicht.', [
-   ('Herstel', 'Zit het lek op een bereikbare plek, dan repareren we het vaak meteen. Ligt het diep in een vloer, dan bespreken we of openmaken of een nieuwe leiding omleggen de minste schade geeft.'),
+   ('Herstel', 'Zit het lek op een bereikbare plek, dan repareren we het vaak meteen. Ligt het diep in een vloer, dan bespreken we of openmaken of een nieuwe leiding leggen de minste schade geeft.'),
    ('Drogen', 'De constructie is nat geworden. Afhankelijk van hoe lang het lekte, moet de vloer of muur weken drogen voordat u hem afwerkt. Meten met een vochtmeter laat zien wanneer het kan.'),
    ('Kosten verhalen', 'Veel opstalverzekeringen vergoeden de opsporing en het herstel van de gevolgschade. Stuur het rapport mee met uw melding. Wat u terugkrijgt bepaalt uw verzekeraar.')]),
  ],

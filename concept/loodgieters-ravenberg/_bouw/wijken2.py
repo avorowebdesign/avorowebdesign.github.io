@@ -46,7 +46,7 @@ W2 = {
  },
  'eindhoven': {
   'Centrum': 'In het centrum wonen mensen boven winkels en in verbouwde kantoren. Leidingen zijn daar bij de verbouwing verlegd en volgen de oude tekeningen niet meer. We meten eerst waar ze lopen.',
-  'Stratum': 'In de villa\'s van Den Elzent staan grote bomen dicht op de huizen. Hun wortels groeien op de zandgrond makkelijk een afvoer in. In de rijtjeshuizen langs de Heezerweg is het vaker de oude gresbuis zelf die het begeeft.',
+  'Stratum': 'Bij de villa\'s van Den Elzent staan grote bomen dicht op de huizen. Hun wortels groeien op de zandgrond makkelijk een afvoer in. In de rijtjeshuizen langs de Heezerweg is het vaker de oude gresbuis zelf die het begeeft.',
   'Tongelre': 'Rond \'t Hofke staan nog boerderijen en dorpshuizen met een lange afvoer naar de straat. In het Villapark zijn de huizen groot en de cv-installaties oud, met gietijzeren radiatoren die veel slib afgeven.',
   'Woensel-Zuid': 'De Philipswoningen in Oud-Woensel zijn klein, met de badkamer in een latere aanbouw. Stopkraantjes ontbreken vaak. Bij een lekkende kraan moet dan het hele huis zonder water; we zetten ze er meteen bij.',
   'Woensel-Noord': 'In de Tempel en Vaartbroek zijn de huizen van de jaren zestig en zeventig, met koperen leidingen in de vloer. In de Achtse Barrier en Blixembosch zijn ze jonger en van kunststof.',
@@ -56,7 +56,7 @@ W2 = {
  'groningen': {
   'Centrum': 'In de Groningse binnenstad zijn bijna alle bovenwoningen in kamers verdeeld. Per verdieping is een keukenblok en een douche bijgezet. De ene oude standleiding krijgt daardoor meer te verwerken dan waarvoor hij is gemaakt.',
   'Oude Wijken': 'In de Schildersbuurt en de Korrewegwijk wonen studenten in boven- en benedenwoningen uit de jaren twintig en dertig. Leidingen liggen onder houten vloeren. Een lek boven komt bij de benedenburen door het plafond.',
-  'Zuid': 'De portiekflats in De Wijert en Corpus den Hoorn worden gerenoveerd of vervangen. In Helpman staan ruime huizen met een eigen kelder, waar bij veel regen het grondwater in kan staan.',
+  'Zuid': 'In Helpman staan ruime huizen met een eigen kelder, waar bij veel regen het grondwater in kan staan.',
   'West': 'In Paddepoel, Selwerd en Vinkhuizen komt een warmtenet. Flats gaan daar van het gas af. Vraag voordat u een ketel of geiser vervangt bij de verhuurder of VvE na wat er voor uw blok gepland staat.',
   'Oost': 'Lewenborg en Beijum zijn gebouwd met woonerven en veel groen. Bomen staan dicht bij de huizen en het riool loopt onder paden door. In Meerstad is alles nieuw, met vloerverwarming en een gescheiden riool.',
  },
@@ -79,7 +79,7 @@ W2 = {
  'breda': {
   'Centrum': 'In de Bredase binnenstad staan panden op kelders uit de tijd van de vesting. De singels liggen dichtbij en het grondwater staat hoog. Een afvoer in de kelder heeft een terugslagklep of pomp nodig.',
   'Noord': 'De flats in de Hoge Vucht hangen aan het warmtenet en hebben een gezamenlijke standleiding. In het Belcrum staan jaren-dertigwoningen met een eigen ketel en leidingen onder houten vloeren.',
-  'Oost': 'In het Brabantpark wonen veel studenten in gedeelde huizen. Eén keuken en één douche voor vijf bewoners: afvoeren raken er sneller vol. In Heusdenhout zijn het gezinswoningen uit de jaren zeventig.',
+  'Oost': 'In het Brabantpark wonen veel studenten in gedeelde huizen. Eén keuken en één douche voor vijf bewoners: afvoeren raken er sneller vol. In Heusdenhout staan vooral gezinswoningen.',
   'Zuid-Oost': 'In het Ginneken staan villa\'s tegen het Mastbos, met oude bomen in elke tuin. Wortels in de afvoer zijn hier de eerste verdachte. De cv-installaties in deze huizen zijn groot en vaak in delen uitgebreid.',
   'Zuid': 'Boeimeer en het Ruitersbos zijn rustige wijken met jaren-dertighuizen en naoorlogse rijtjes door elkaar. In de oudere huizen ligt soms nog lood tussen de meter en de keuken.',
   'West': 'Princenhage was een eigen dorp en heeft nog panden van voor 1900 rond de markt. In Tuinzigt en Heuvel zijn de woningen uit de jaren vijftig, met stalen leidingen die nu dichtroesten.',
@@ -108,7 +108,7 @@ W2 = {
   'Noord': 'In Klarendal en de Burgemeesterswijk loopt de straat omhoog. Regenwater van de helling stroomt naar de laagste huizen. Buitenputjes slibben er dicht met zand en blad, en dan loopt het water het souterrain in.',
   'Presikhaaf': 'In Presikhaaf staan portiekflats uit de jaren vijftig naast nieuwbouw die ervoor in de plaats kwam. In de oude blokken zijn de waterleidingen van staal en de afvoeren van gietijzer of asbestcement.',
   'Malburgen': 'Malburgen ligt laag, tussen de Rijn en de dijk. Bij hoog water in de rivier stijgt het grondwater mee. In de vernieuwde delen ligt het leidingwerk in de vloer, in de oudere blokken in het zicht.',
-  'Arnhem-Zuid': 'Kronenburg, Elderveld en De Laar staan op rivierklei. De klei krimpt in droge zomers en zwelt in natte winters. Afvoeren in de grond bewegen mee en gaan lekken op de verbindingen.',
+  'Arnhem-Zuid': 'Kronenburg, Elderveld en De Laar staan op rivierklei. De klei krimpt in droge zomers en zwelt in natte winters. Afvoeren in de grond bewegen mee en gaan lekken bij de verbindingen.',
  },
  'enschede': {
   'Centrum': 'Binnen de singel staan stadswoningen en appartementen boven winkels. Leidingen zijn er vaak verlegd bij een verbouwing. In Lasonder en De Bothoven hebben de vooroorlogse huizen leidingen onder een houten vloer.',

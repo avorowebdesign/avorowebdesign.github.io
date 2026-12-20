@@ -60,7 +60,7 @@ W3A = {
 },
 'utrecht': {
  'Binnenstad': [('Werven en werfkelders', 'Langs de Oudegracht liggen werven op waterniveau, met kelders die onder de straat doorlopen tot onder de huizen. Dat is nergens anders zo. Leidingen lopen door die kelders, en lekkage van bovenaf is er een bekend probleem.'),
-  ('Oude panden', 'De binnenstad ligt op een stroomrug van de Rijn, op stevige grond. De panden zijn eeuwen oud. Afvoeren zijn later ingepast, en in studentenhuizen hangen er meer douches aan dan de leiding aankan.')],
+  ('Studentenhuizen', 'In studentenhuizen hangen er meer douches aan de afvoer dan de leiding aankan. Verstoppingen komen daar vaker terug.')],
  'Oost': [('Rond 1900', 'Wittevrouwen en Buiten Wittevrouwen zijn tussen 1880 en 1910 gebouwd. Oudwijk heeft villa\'s rond het Wilhelminapark. In die huizen zitten gresriolen en soms nog lood.'),
   ('Jonger', 'Rijnsweerd is van de jaren zeventig en tachtig, met vrijstaande huizen en flats bij de universiteit. Daar liggen stalen cv-leidingen in de vloer, die na vijftig jaar gaan lekken.')],
  'Noordoost': [('Tuindorp en Vogelenbuurt', 'De Vogelenbuurt is van rond 1900. Tuindorp is in de jaren dertig gebouwd, met rijen huizen met voortuin. Tuinwijk ligt ertussen.'),

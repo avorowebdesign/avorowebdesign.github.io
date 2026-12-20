@@ -106,7 +106,7 @@ DIENSTEN = [
       'Valt de verwarming uit of blijft de douche koud? Kijk eerst naar de waterdruk op de ketel. Staat die onder de 1 bar, dan moet er water bij. Helpt dat niet of zakt de druk steeds terug, dan komen we kijken. We repareren storingen, doen het jaarlijkse onderhoud en vervangen ketels die op zijn.',
       'Een cv-ketel geeft een storing meestal aan met een code op het scherm. Noteer die als u belt, dat scheelt zoektijd. We verhelpen de storing en lopen de ketel na. Een ketel die elk jaar een beurt krijgt, gaat langer mee en valt minder vaak uit op het moment dat het koud is.',
       'Tikkende leidingen, radiatoren die niet warm worden of een ketel die aan- en uitslaat: het zijn klachten die we vaak horen. Soms is ontluchten of bijvullen genoeg, soms is er een onderdeel versleten. We zoeken het uit, repareren het en adviseren eerlijk wanneer vervangen verstandiger is.']),
-    (['Sanitair en waterleidingen', 'Sanitair plaatsen en leidingen aanleggen', 'Kranen, toiletten en leidingwerk', 'Sanitair in {n}'],
+    (['Sanitair en waterleidingen', 'Sanitair en leidingwerk', 'Kranen, toiletten en leidingwerk', 'Sanitair in {n}'],
      [('Sanitair', 'kranen-sanitair')],
      ['Een nieuwe kraan, een hangend toilet, een wastafel of een douche: we sluiten het aan en controleren alle koppelingen op lekken. Bij een verbouwing van de badkamer of de keuken leggen we de waterleidingen en afvoeren opnieuw aan of verleggen we ze. In oudere huizen vervangen we dan ook leidingen die aan het einde van hun tijd zijn, zodat ze niet in de nieuwe muur gaan lekken.',
       'Een kraan die blijft druppelen, een stortbak die doorloopt of een toilet dat loszit: het zijn kleine klussen die veel water kosten als u ze laat zitten. We repareren of vervangen ze. Voor een nieuwe badkamer of keuken leggen we de leidingen aan en sluiten we het sanitair aan.',
@@ -114,7 +114,7 @@ DIENSTEN = [
       'Nieuw sanitair is pas goed als het goed is aangesloten. We monteren kranen, toiletten, wastafels en douches en testen elke koppeling. Moeten er leidingen worden verlegd of bijgelegd, dan doen we dat erbij. U hoort vooraf wat het werk inhoudt en wat het kost.']),
 ]
 
-LOKAAL_KOP = ['Veelvoorkomende loodgietersproblemen in {n}', 'Loodgietersproblemen in {n} en hun oorzaak', 'Leidingen en afvoeren in {n}: waar u op let']
+LOKAAL_KOP = ['Veelvoorkomende loodgietersproblemen in {n}', 'Loodgietersproblemen in {n} en hun oorzaak', 'Leidingen en afvoeren in {n}: dit gaat vaak mis']
 LOKAAL_INTRO = ['De grond en de bouwjaren bepalen wat er met leidingen en afvoeren gebeurt.', 'Welke problemen een woning krijgt, hangt samen met de leidingen, de afvoer en eerdere verbouwingen.', 'Elke plaats heeft zijn eigen grond en zijn eigen soort huizen. Dat merkt u aan de leidingen.']
 LOKAAL_SLOT = [
     'Lopen meerdere afvoeren steeds langzamer leeg, of komt dezelfde verstopping terug? Dan laat een inspectie van het riool zien of de buis verzakt, gescheurd of dichtgegroeid is. Daarna weet u of ontstoppen genoeg is of dat een stuk leiding vervangen moet worden.',
@@ -138,7 +138,7 @@ WAAROM_KOP = ['Waarom kiezen voor Ravenberg?']
 WAAROM = [(['Sinds 1987', 'Bijna veertig jaar ervaring'], ['We doen dit werk al bijna veertig jaar.', 'Ravenberg is in 1987 begonnen en doet sindsdien niets anders.']),
           (['Dag en nacht bereikbaar', '24/7 aan de telefoon'], ['Ook in het weekend en op feestdagen krijgt u iemand aan de lijn.', 'Ook midden in de nacht en op zondag neemt er iemand op.']),
           (['De prijs vooraf', 'Eerst de prijs, dan het werk'], ['U hoort wat het kost voordat de loodgieter begint.', 'De loodgieter noemt de prijs en begint pas na uw akkoord.']),
-          (['Werkbon met foto\u2019s', 'U ziet wat er gedaan is'], ['U ziet achteraf wat er aan de hand was en wat er gedaan is.', 'Na afloop krijgt u een werkbon met foto\u2019s van het werk.']),
+          (['Werkbon met foto\u2019s', 'U ziet wat er gedaan is'], ['Na afloop krijgt u een werkbon met foto\u2019s van de oorzaak en van het herstel.', 'Na afloop krijgt u een werkbon met foto\u2019s van het werk.']),
           (['Garantie op het werk', 'Garantie'], ['Tot zes maanden, afhankelijk van de klus.', 'Op ons werk zit garantie: tot zes maanden, afhankelijk van de klus.'])]
 
 WERKWIJZE_KOP = ['Onze werkwijze']

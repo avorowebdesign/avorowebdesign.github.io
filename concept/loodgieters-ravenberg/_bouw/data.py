@@ -75,7 +75,7 @@ DIENSTEN = [
       aanpak=[('Meten in plaats van gokken','Met een warmtecamera zien we warme leidingen in vloer en muur. Met vochtmeting en een druktest bepalen we precies waar het lek zit.'),
               ('Rapport voor de verzekering','U krijgt een verslag met foto’s en meetwaarden. Daarmee meldt u de schade makkelijk bij uw verzekeraar.'),
               ('Meteen repareren','Als het kan, maken we het lek meteen dicht. Zo blijft het breekwerk zo klein mogelijk.')],
-      vragen=[('Vergoedt de verzekering lekdetectie?','Veel opstalverzekeringen vergoeden het opsporen van een lek als er schade is. Check uw polis of vraag het uw verzekeraar.'),
+      vragen=[('Vergoedt de verzekering lekdetectie?','Veel opstalverzekeringen vergoeden het opsporen van een lek als er schade is. Kijk in uw polis of vraag het uw verzekeraar.'),
               ('Hoe lang duurt lekdetectie?','Meestal een paar uur, afhankelijk van de woning en het soort lek.'),
               ('Kunnen jullie ook een lek in de vloerverwarming vinden?','Ja. Met de warmtecamera zien we de leidingen in de vloer en vaak ook waar het lek zit.')]),
 ]

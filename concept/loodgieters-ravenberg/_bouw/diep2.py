@@ -91,16 +91,12 @@ DIEP2 = {
    ('Tijdelijk dicht', 'Bij aanhoudende regen dekken we de plek eerst af. De blijvende reparatie doen we op een droog dak, want lijm en brandwerk hechten niet op een natte ondergrond.')]),
  ],
  'cv-ketel-onderhoud': [
-  ('Wat we bij een beurt doen', 'Een onderhoudsbeurt is meer dan stofzuigen onder de kap.', [
-   ('Reinigen', 'We maken de brander en de warmtewisselaar schoon. Daar zet verbrandingsresidu zich af, en elke millimeter kost rendement. De sifon voor het condenswater spoelen we door. Als die dichtslibt, loopt de ketel vol.'),
-   ('Meten', 'Met een meter in de rookgasafvoer controleren we de verbranding: hoeveel zuurstof, hoeveel koolmonoxide. Die waarden vertellen of de ketel veilig en zuinig brandt. Zo nodig stellen we hem bij.'),
-   ('Controleren', 'Waterdruk, voordruk van het expansievat, de werking van de pomp en de driewegklep, de afdichtingen en de rookgasafvoer tot aan het dak of de gevel. Wat we vinden, hoort u.')]),
   ('Waarom het loont', 'Onderhoud kost geld. Dit krijgt u ervoor terug.', [
    ('Minder storingen', 'De meeste winterstoringen komen van onderdelen die al maanden vervuild of versleten waren. Bij een onderhoudsbeurt vinden we die voordat het koud wordt.'),
    ('Lager verbruik', 'Een vervuilde warmtewisselaar geeft zijn warmte slechter af aan het water. De ketel stookt langer voor dezelfde temperatuur. Schoon brandt zuiniger.'),
    ('Veiligheid en garantie', 'Een slechte verbranding of een lekke afvoer kan koolmonoxide geven. Dat meet u niet zelf. Veel fabrikanten stellen periodiek onderhoud bovendien als voorwaarde voor de garantie.')]),
   ('Hoe vaak, en wanneer?', 'Er is geen wettelijke termijn voor eigenaren. Dit is wat verstandig is.', [
-   ('De richtlijn', 'Fabrikanten raden elke één tot twee jaar aan. Een nieuwe ketel kan met tweejaarlijks toe. Boven de tien jaar, of bij intensief gebruik, is jaarlijks verstandiger.'),
+   ('De richtlijn', 'Fabrikanten raden onderhoud elke één tot twee jaar aan. Een nieuwe ketel kan met tweejaarlijks toe. Boven de tien jaar, of bij intensief gebruik, is jaarlijks verstandiger.'),
    ('Het beste moment', 'Het voorjaar en de zomer. De ketel hoeft dan niet te stoken, en u zit niet in de drukte van de eerste koude week waarin iedereen tegelijk belt.'),
    ('Huurders', 'In een huurwoning is de ketel van de verhuurder. Die regelt en betaalt het onderhoud. U zorgt dat de monteur erbij kan en meldt storingen op tijd.')]),
   ('Wat u er zelf van merkt', 'Signalen dat de ketel een beurt nodig heeft, ook als hij het nog doet.', [
