@@ -466,7 +466,7 @@ def schrijf(naam, inhoud):
             _w = next((x[0] for x in WIJKEN.get(_sl, []) if wijklink(_sl, x[0]) == naam), None)
             if _w:
                 _ok = naam[len('wijk-'):-len('.html')]
-                _on = _w if _w.startswith(_on) else f'{_on}-{_w}' if _w in ('Centrum', 'Binnenstad', 'Noord', 'Oost', 'Zuid', 'West', 'Midden', 'Zuid-West', 'Zuid-Oost', 'Nieuw-West', 'Oud-West', 'Oud-Noord', 'Oud-Zuid', 'Noordoost', 'Noordwest', 'Zuidwest', 'Zuidoost', 'Oude Wijken') else _w if _on in _w else f'{_w}, {_on}'
+                _on = _w if _w.startswith(_on) else (f'{_on} {_w}' if ('-' in _w or ' ' in _w or ' ' in _on) else f'{_on}-{_w}') if _w in ('Centrum', 'Binnenstad', 'Noord', 'Oost', 'Zuid', 'West', 'Midden', 'Zuid-West', 'Zuid-Oost', 'Nieuw-West', 'Oud-West', 'Oud-Noord', 'Oud-Zuid', 'Noordoost', 'Noordwest', 'Zuidwest', 'Zuidoost', 'Oude Wijken') else _w if _on in _w else f'{_w}, {_on}'
         OFFERTE[_ok] = [_on, _nr]
         uit = uit.replace(f'href="{ROOT}contact/"', f'href="{ROOT}contact/?plaats={_ok}"')
     uit = uit.replace('aan Den Hoef', 'aan den Hoef')
@@ -1052,11 +1052,11 @@ def wijk(slug, w):
     vol = wn if wn.startswith(stadn) else f'{stadn} {wn}'
     # algemene namen (Centrum, Noord, West) krijgen in de tekst de stad erbij
     _ALG = ('Centrum', 'Binnenstad', 'Noord', 'Oost', 'Zuid', 'West', 'Midden', 'Zuid-West', 'Zuid-Oost', 'Nieuw-West', 'Oud-West', 'Oud-Noord', 'Oud-Zuid', 'Noordoost', 'Noordwest', 'Zuidwest', 'Zuidoost', 'Oude Wijken')
-    _ln = lambda x: x if x.startswith(stadn) else f'{stadn}-{x}' if x in _ALG else x   # advies klant 21 dec: Arnhem-Noord, Arnhem-Centrum
+    _ln = lambda x: x if x.startswith(stadn) else (f'{stadn} {x}' if ('-' in x or ' ' in x or ' ' in stadn) else f'{stadn}-{x}') if x in _ALG else x   # advies klant 21 dec: Arnhem-Noord, Arnhem-Centrum
     wt = _ln(wn) if wn in _ALG else wn
     key = wijklink(slug, wn)
     wt = f'de binnenstad van {stadn}' if wn == 'Binnenstad' else f'het centrum van {stadn}' if wn == 'Centrum' else f'de oude wijken van {stadn}' if wn == 'Oude Wijken' else lidw(wt) if wt == wn else wt
-    h1naam = wt[0].upper() + wt[1:] if wn in _ALG else wn if stadn in wn else f'{wn}, {stadn}'   # 'Arnhem-Zuid' krijgt de stad niet nog een keer erachter
+    h1naam = _ln(wn) if wn in _ALG else wn if stadn in wn else f'{wn}, {stadn}'   # 'Arnhem-Zuid' krijgt de stad niet nog een keer erachter
     WP = WPROB.get(f'{slug}|{wn}')
     _pres = (slug, wn) == ('arnhem', 'Presikhaaf')
     items = [('Home', 'index.html'), ('Werkgebied', 'werkgebied.html'), (prov, provlink(prov)), (stadn, stadlink(slug)), (wn, key)]
