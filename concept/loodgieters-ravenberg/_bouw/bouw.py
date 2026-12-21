@@ -280,6 +280,9 @@ def faq_schema(vragen):
     return {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": v, "acceptedAnswer": {"@type": "Answer", "text": a}} for v, a in vragen]}
 
 def head(pad, titel, desc, schema, lcp=None):
+    # titels blijven binnen wat Google toont: bij een lange titel vervalt eerst ' | Ravenberg', dan ' | 24/7'
+    if len(titel) > 62 and titel.endswith(' | Ravenberg'): titel = titel[:-len(' | Ravenberg')]
+    if len(titel) > 62: titel = titel.replace(' | 24/7 | ', ' | ')
     graph = json.dumps({"@context": "https://schema.org", "@graph": [ORG, SITE] + schema}, ensure_ascii=False, separators=(',', ':'))
     pre = ''
     if lcp:
