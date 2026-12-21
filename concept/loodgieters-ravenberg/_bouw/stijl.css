@@ -640,3 +640,5 @@ details.prov>ul{padding:0 0 22px}
  .herokaart{padding:18px 0 22px;gap:16px 32px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.wgroep{margin:18px 0 0;border-top:1px solid var(--lijn)}.wgroep div{display:grid;grid-template-columns:minmax(120px,34%) 1fr;gap:14px;padding:12px 0;border-bottom:1px solid var(--lijn)}.wgroep dt{font-weight:700}.wgroep dd{margin:0;color:var(--grijs)}.wijk-stad{margin-top:16px}.wijk-stad a{font-weight:700;display:inline-flex;align-items:center;gap:6px}.wijk-stad svg{width:16px;height:16px;flex:none}
