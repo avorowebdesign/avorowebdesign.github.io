@@ -45,7 +45,7 @@ EXTRA_VRAGEN = {
   ('Wat gebeurt er met de oude ketel?', 'Die halen we weg en voeren we af. U hoeft daar zelf niets voor te regelen.'),
   ('Zit er garantie op een nieuwe ketel?', 'De fabrikant geeft garantie op de ketel, vaak op voorwaarde dat hij regelmatig onderhoud krijgt. Bewaar de papieren en de onderhoudsbonnen.')],
  'lekdetectie': [
-  ('Wat kost lekdetectie?', 'Lekdetectie begint bij € 389, exclusief btw en voorrijkosten. De prijs voor uw situatie hoort u voordat we beginnen.'),
+  ('Wat kost lekdetectie?', 'Dat hangt af van hoe lang het zoeken duurt en welke middelen nodig zijn. De prijs voor uw situatie hoort u voordat we beginnen, en het tarief staat op de tarievenpagina.'),
   ('Wanneer heb ik lekdetectie nodig?', 'Als u wel schade ziet maar het lek niet. Denk aan een natte plek zonder leiding in de buurt, of een ketel die steeds druk verliest. Druppelt een leiding die u kunt zien, dan is zoeken niet nodig.'),
   ('Moet er gebroken worden om het lek te vinden?', 'Meestal niet. We meten van buitenaf en maken alleen open op de plek waar het lek zit.')],
  'kranen-sanitair': [

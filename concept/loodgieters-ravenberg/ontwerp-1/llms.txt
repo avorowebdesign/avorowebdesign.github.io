@@ -13,15 +13,8 @@
 - Elke plaatspagina vermeldt een telefoonnummer
 - Werkgebied: alle 12 provincies, in steden, dorpen en wijken
 
-## Tarieven (vanaf-prijzen, exclusief btw; inclusief 21% btw tussen haakjes)
-- Voorrijkosten: 45 euro (54,45 euro incl. btw)
-- Starttarief: vanaf 149 euro (180,29 euro incl. btw)
-- Ontstoppen: vanaf 139 euro (168,19 euro incl. btw)
-- Lekdetectie: vanaf 389 euro (470,69 euro incl. btw)
-- Onderhoud cv-ketel: vanaf 115 euro (139,15 euro incl. btw)
-- Toeslag avond: vanaf 75 euro (90,75 euro incl. btw)
-- Toeslag weekend: vanaf 125 euro (151,25 euro incl. btw)
-- Toeslag spoed: vanaf 75 euro (90,75 euro incl. btw)
+## Tarieven
+- Alle tarieven staan op https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/kosten/. De prijs voor een klus hoort de klant vooraf.
 
 ## Diensten
 - [Spoed loodgieter](https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/diensten/spoed-loodgieter/): Water dat blijft stromen, een toilet dat overloopt of geen verwarming bij vorst. U kunt ons dag en nacht bellen.
@@ -32,7 +25,7 @@
 - [Gootsteen ontstoppen](https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/diensten/gootsteen-ontstoppen/): Staat het water in de spoelbak? We maken de keukenafvoer vrij, tot in de leiding in de muur.
 - [Lekkage](https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/diensten/lekkage/): Een natte plek, druppels of water op de vloer. We vinden het lek en maken het dicht.
 - [Daklekkage](https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/diensten/daklekkage/): Water door het plafond bij regen? We zoeken waar het dak lekt en dichten het.
-- [Cv-ketel onderhoud](https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/diensten/cv-ketel-onderhoud/): Onderhoud voorkomt storingen en houdt het gasverbruik laag. Vanaf € 115.
+- [Cv-ketel onderhoud](https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/diensten/cv-ketel-onderhoud/): Onderhoud voorkomt storingen en houdt het gasverbruik laag.
 - [Cv-ketel reparatie](https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/diensten/cv-ketel-reparatie/): Ketel in storing of geen warm water? We zoeken de oorzaak en repareren hem.
 - [Cv-ketel installatie](https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/diensten/cv-ketel-installatie/): Nieuwe ketel nodig? We adviseren, plaatsen en stellen af, en voeren de oude af.
 - [Lekdetectie](https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/diensten/lekdetectie/): Met warmtecamera en meetapparatuur vinden we verborgen lekken.

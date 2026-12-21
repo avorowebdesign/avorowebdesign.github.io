@@ -123,9 +123,9 @@ def vragen(slug, n, g, t):
     c = cbs(g)
     v = []
     v.append((f'Wat kost een loodgieter in {n}?', [
-        "De voorrijkosten zijn € 45 en het starttarief is vanaf € 149, exclusief btw. 's Avonds, in het weekend en bij spoed komt daar een toeslag bij. U hoort het bedrag altijd voordat we beginnen. Alle prijzen staan op de pagina met tarieven.",
-        "Dat hangt af van het werk en het tijdstip. U betaalt voorrijkosten van € 45 en een starttarief vanaf € 149, exclusief btw. Buiten kantoortijd geldt een toeslag. De prijs noemen we vooraf.",
-        "Voor een bezoek rekenen we € 45 voorrijkosten en een starttarief vanaf € 149, exclusief btw. Ontstoppen kost vanaf € 139. Avond, weekend en spoed kosten meer. De prijs voor uw klus hoort u voordat we beginnen."][k(slug, 'vkost', 3)]))
+        "U betaalt voorrijkosten en een starttarief. 's Avonds, in het weekend en bij spoed komt daar een toeslag bij. U hoort het bedrag altijd voordat we beginnen. Alle prijzen staan op de pagina met tarieven.",
+        "Dat hangt af van het werk en het tijdstip. U betaalt voorrijkosten en een starttarief, en buiten kantoortijd geldt een toeslag. De prijs noemen we vooraf. De bedragen staan op de tarievenpagina.",
+        "Voor een bezoek rekenen we voorrijkosten en een starttarief. Avond, weekend en spoed kosten meer. De prijs voor uw klus hoort u voordat we beginnen, en onze tarieven vindt u op de tarievenpagina."][k(slug, 'vkost', 3)]))
     v.append((f"Komt er ook 's nachts of in het weekend een loodgieter naar {n}?", [
         f"Ja, we zijn dag en nacht bereikbaar op {t}, ook op feestdagen. Voor avond, weekend en spoed geldt een toeslag. Die hoort u aan de telefoon, voordat de loodgieter vertrekt.",
         f"Ja. U belt {t} en hoort wanneer we er kunnen zijn. Kan het probleem veilig tot de volgende werkdag wachten, dan zeggen we dat ook. Dat scheelt u de toeslag."][k(slug, 'vnacht', 2)]))

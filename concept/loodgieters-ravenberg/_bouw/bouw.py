@@ -431,9 +431,9 @@ def _metincl(t):   # 'vanaf € 115' -> met het bedrag inclusief btw eronder (21
     m = re.search(r'€ (\d+)', t)
     return t + (f'<small class="incl">{inclbtw(int(m.group(1)))} incl. btw</small>' if m else '')
 def tarief(slug=None):
-    regels = _TARIEFREGELS.get(slug, ['voorrij', 'start'])
-    return ('<dl class="tarief">' + ''.join(f'<div><dt>{_TR[r][0]}</dt><dd>{_metincl(_TR[r][1])}</dd></div>' for r in regels)
-            + '</dl><p class="klein">Vanaf-prijzen, exclusief btw. Het bedrag inclusief 21% btw staat eronder. Alle tarieven staan op de <a href="kosten.html">tarievenpagina</a>.</p>')
+    # 21 dec: de klant wil de tarieven alleen op de tarievenpagina; hier staat dus geen bedrag meer
+    return ('<p>Wat een klus kost, hangt af van het werk, het materiaal en het moment waarop u ons nodig heeft. De loodgieter noemt de prijs voordat hij begint, en u beslist daarna of hij doorgaat.</p>'
+            '<p><a class="knop knop-wit" href="kosten.html">Bekijk onze tarieven</a></p>')
 TARIEF = tarief('riolering')
 
 GESCHREVEN = []
@@ -696,7 +696,7 @@ def dienst(d):
 </div></section>
 {diep}
 <section class="sectie" id="tarieven"><div class="wrap twee">
-<div class="kopblok"><h2 class="kap">Wat kost het?</h2><p>U hoort de prijs altijd voordat we beginnen. <a href="kosten.html">Alle kosten en tarieven</a></p></div>
+<div class="kopblok"><h2 class="kap">Wat kost het?</h2><p>U hoort de prijs altijd voordat we beginnen.</p></div>
 <div>{tarief(d['slug'])}</div>
 </div></section>
 <section class="sectie sectie-wit"><div class="wrap twee">
@@ -916,7 +916,7 @@ def stad(s):
     blokken = [('', f'<div class="wrap">\n<div class="kopblok">{label("Diensten")}<h2 class="kap">{E(kv(N.DIENSTEN_KOP, 'dienstkop'))}</h2><p>Per dienst leest u wat er aan de hand kan zijn en wat we eraan doen.</p></div>\n<div class="pkaarten pk-2">{dblok}</div>\n</div>', 'diensten')]
     if lokaal: blokken.append(('', f'<div class="wrap twee">\n<div class="kopblok"><h2 class="kap">{E(lokaal_kop)}</h2><p>{E(lokaal_intro)}</p></div>\n<div class="tekst">{lokaal}{f'<p>{E(lokaal_slot)}</p>' if (T or niveau == 'dorp') else ''}</div>\n</div>', ''))
     if wijkhtml: blokken.append(('', f'<div class="wrap twee">\n<div class="kopblok"><h2 class="kap">{E(wijken_kop)}</h2><p>{E(wijken_tekst)}</p></div>\n<div>{wijkhtml}</div>\n</div>', ''))
-    blokken += [('', f'<div class="wrap twee">\n<div class="kopblok"><h2 class="kap">{E(kosten_kop)}</h2><p>{E(kosten_intro)}</p></div>\n<div><div class="prijsvak"><table class="prijs"><thead><tr><th scope="col">Onderdeel</th><th scope="col">Prijs excl. en incl. btw</th></tr></thead><tbody>{kosten}</tbody></table></div>\n<p>{E(kosten_slot)}</p><p class="klein">Onder elk bedrag staat de prijs inclusief 21% btw. Alle tarieven staan op de <a href="kosten.html">tarievenpagina</a>.</p></div>\n</div>', 'kosten'),
+    blokken += [('', f'<div class="wrap twee">\n<div class="kopblok"><h2 class="kap">{E(kosten_kop)}</h2><p>{E(kv(N.KOSTEN_INTRO_ZT, "kostintro"))}</p></div>\n<div class="tekst"><p>{E(kosten_slot)}</p><p><a class="knop knop-wit" href="kosten.html">Bekijk onze tarieven</a></p></div>\n</div>', 'kosten'),
                 ('waarom', f'<div class="wrap">\n<div class="kopblok"><h2 class="kap">{E(waarom_kop)}</h2></div>\n<div class="pkaarten pk-3">{waaromhtml}</div>\n</div>', ''),
                 ('ww', f'<div class="wrap">\n<div class="kopblok">{label("Werkwijze")}<h2 class="kap">{E(ww_kop)}</h2><p>Van het eerste telefoontje tot de werkbon.</p></div>\n{werkwijze_html()}\n</div>', ''),
                 ('', f'<div class="wrap">\n<div class="kopblok">{label("Ons werk")}<h2 class="kap">{E(kv(N.WERK_KOP, 'werkkop'))}</h2><p>{E(werk_intro)}</p></div>\n<div class="werkfotos">{werkhtml}</div>\n</div>', 'werk'),
@@ -1158,9 +1158,8 @@ def wijk(slug, w):
 <div class="tekst">{_lokblok}</div>
 </div></section>
 <section class="sectie" id="kosten"><div class="wrap twee">
-<div class="kopblok"><h2 class="kap">{E(f('Wat kost een loodgieter in {n}?'))}</h2><p>{E(kv(N.KOSTEN_INTRO, 'kostintro'))}</p></div>
-<div><div class="prijsvak"><table class="prijs"><thead><tr><th scope="col">Onderdeel</th><th scope="col">Prijs excl. en incl. btw</th></tr></thead><tbody>{kosten}</tbody></table></div>
-<p>{E(kv(N.KOSTEN_SLOT, 'kostslot'))}</p><p class="klein">Onder elk bedrag staat de prijs inclusief 21% btw. Alle tarieven staan op de <a href="kosten.html">tarievenpagina</a>.</p></div>
+<div class="kopblok"><h2 class="kap">{E(f('Wat kost een loodgieter in {n}?'))}</h2><p>{E(kv(N.KOSTEN_INTRO_ZT, 'kostintro'))}</p></div>
+<div class="tekst"><p>{E(kv(N.KOSTEN_SLOT, 'kostslot'))}</p><p><a class="knop knop-wit" href="kosten.html">Bekijk onze tarieven</a></p></div>
 </div></section>
 <section class="sectie sectie-wit" id="riool"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">{E(f('Van wie is het riool in {n}?'))}</h2><p>{E(kv(N.RIOOL_INTRO, 'rioolintro'))}</p></div>
@@ -1520,7 +1519,7 @@ def voorwaarden():
 <h2>Garantie</h2>
 <p>U krijgt tot zes maanden garantie op het werk dat we uitvoeren. De precieze termijn hangt af van het soort werk en hoort u vooraf. Op onderdelen geldt daarnaast de garantie van de fabrikant. Gaat er binnen die tijd iets mis met ons werk, dan komen we terug en lossen we het op.</p>
 <h2>Een afspraak verzetten of afzeggen</h2>
-<p>Afzeggen kan kosteloos zolang de monteur nog niet onderweg is. Is de monteur al onderweg, dan betaalt u de voorrijkosten van € 45.</p>
+<p>Afzeggen kan kosteloos zolang de monteur nog niet onderweg is. Is de monteur al onderweg, dan betaalt u de voorrijkosten.</p>
 <h2>Huurwoning, VvE of verzekering</h2>
 <p>De opdrachtgever is degene die ons belt, tenzij we iets anders afspreken. Huurt u, dan is uw verhuurder vaak verantwoordelijk voor de reparatie: bel die eerst. Meer daarover staat bij <a href="vragen.html">veelgestelde vragen</a> en in het blog over <a href="{bloglink('waterschade-verzekering')}">waterschade en de verzekering</a>.</p>
 <h2>Niet tevreden?</h2>
@@ -1626,7 +1625,7 @@ _ll = ['# Ravenberg Loodgieters', '', '> Loodgietersbedrijf, opgericht in 1987. 
        '## Feiten', '- Opgericht: 1987', '- Bereikbaar: 24 uur per dag, 7 dagen per week', '- Aanrijtijd: gemiddeld binnen 25 minuten op locatie, afhankelijk van drukte en afstand', '- De prijs hoort de klant voordat het werk begint',
        '- Garantie: tot 6 maanden, afhankelijk van het werk', '- Betalen: direct na het werk, met pin, overboeking, Tikkie of contant', f'- Telefoon algemeen: {HOOFD}', '- Elke plaatspagina vermeldt een telefoonnummer',
        '- Werkgebied: alle 12 provincies, in steden, dorpen en wijken', '',
-       '## Tarieven (vanaf-prijzen, exclusief btw; inclusief 21% btw tussen haakjes)', '- Voorrijkosten: 45 euro (54,45 euro incl. btw)', '- Starttarief: vanaf 149 euro (180,29 euro incl. btw)', '- Ontstoppen: vanaf 139 euro (168,19 euro incl. btw)', '- Lekdetectie: vanaf 389 euro (470,69 euro incl. btw)', '- Onderhoud cv-ketel: vanaf 115 euro (139,15 euro incl. btw)', '- Toeslag avond: vanaf 75 euro (90,75 euro incl. btw)', '- Toeslag weekend: vanaf 125 euro (151,25 euro incl. btw)', '- Toeslag spoed: vanaf 75 euro (90,75 euro incl. btw)', '',
+       '## Tarieven', f'- Alle tarieven staan op {BASIS}kosten/. De prijs voor een klus hoort de klant vooraf.', '',
        '## Diensten'] + [f"- [{d['naam']}]({BASIS}{ROUTES[d['slug'] + '.html']}): {d['kort']}" for d in DIENSTEN] + ['', '## Werkgebied per provincie'] + [f"- [Loodgieter {p}]({BASIS}{ROUTES[provlink(p)]})" for p in PROVINCIES] + ['',
        '## Meer', f"- [Tarieven]({BASIS}{ROUTES['kosten.html']})", f"- [Veelgestelde vragen]({BASIS}{ROUTES['vragen.html']})", f"- [Blog]({BASIS}{ROUTES['blog.html']})", f"- [Contact en offerte]({BASIS}{ROUTES['contact.html']})", f"- [Alle pagina's]({BASIS}{ROUTES['overzicht.html']})", '']
 open(os.path.join(UIT, 'llms.txt'), 'w', encoding='utf-8').write('\n'.join(_ll))

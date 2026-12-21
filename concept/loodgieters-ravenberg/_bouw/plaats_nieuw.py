@@ -126,6 +126,13 @@ WIJKEN_KOP = ['Loodgieterswerk in de wijken van {n}', 'Loodgieter in de wijken v
 WIJKEN_TEKST = ['We komen in alle wijken van {n}.', 'In elke wijk van {n} kunt u ons bellen.', 'Van het centrum tot de buitenwijken: we werken in heel {n}.']
 
 KOSTEN_KOP = ['Wat kost een loodgieter in {n}?', 'Kosten van een loodgieter in {n}', 'Tarieven voor loodgieterswerk in {n}']
+# 21 dec: de klant wil de tarieven alleen op de tarievenpagina; op plaats- en wijkpagina's staat daarom geen bedrag meer
+KOSTEN_INTRO_ZT = ['U hoort de prijs altijd voordat we beginnen. Onze tarieven staan op de tarievenpagina.',
+                   'Geen rekening achteraf die u niet zag aankomen: u hoort eerst de prijs. De tarieven vindt u op onze tarievenpagina.',
+                   'Wie een loodgieter belt, wil weten waar hij aan toe is. Daarom noemt de loodgieter de prijs van uw klus voordat hij start.',
+                   'Over de kosten zijn we open. Onze tarieven staan op één pagina bij elkaar, en voor uw eigen klus krijgt u vooraf de prijs te horen.',
+                   'De prijs voor uw situatie hoort u van de loodgieter, en pas na uw akkoord gaat hij aan het werk.',
+                   'Wat uw klus kost, vertelt de loodgieter u ter plekke, voordat hij begint. De tarieven waar we mee rekenen, staan op de tarievenpagina.']
 KOSTEN_INTRO = ['U hoort de prijs altijd voordat we beginnen. Hieronder staan de bedragen waar een klus mee begint, exclusief btw.', 'Dit zijn de bedragen waar we mee rekenen, exclusief btw. De prijs voor uw klus hoort u voordat de loodgieter begint.', 'Geen rekening achteraf die u niet zag aankomen: u hoort eerst de prijs. De bedragen waar een klus mee begint, staan hieronder, exclusief btw.']
 KOSTEN = [('Voorrijkosten', 45, ''), ('Starttarief', 149, 'vanaf'), ('Ontstoppen', 139, 'vanaf'), ('Lekdetectie', 389, 'vanaf'),
           ('Onderhoud cv-ketel', 115, 'vanaf'), ('Toeslag avond', 75, 'vanaf'), ('Toeslag weekend', 125, 'vanaf'), ('Toeslag spoed', 75, 'vanaf')]
