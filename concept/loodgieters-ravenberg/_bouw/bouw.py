@@ -297,7 +297,7 @@ def head(pad, titel, desc, schema, lcp=None):
 <title>{E(titel)}</title>
 <meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{BASIS}{pad}">
-<meta property="og:type" content="website"><meta property="og:locale" content="nl_NL"><meta property="og:site_name" content="Ravenberg Loodgieters"><meta property="og:title" content="{E(titel)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{BASIS}{pad}"><meta property="og:image" content="{BASIS}media/team2-1400.webp">
+<meta property="og:type" content="website"><meta property="og:locale" content="nl_NL"><meta property="og:site_name" content="Ravenberg Loodgieters"><meta property="og:title" content="{E(titel)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{BASIS}{pad}"><meta property="og:image" content="{BASIS}media/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="Het team van Ravenberg Loodgieters bij de bus"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#07111f">
 <link rel="preload" href="media/archivo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 {pre}
