@@ -9,19 +9,19 @@
 - De prijs hoort de klant voordat het werk begint
 - Garantie: tot 6 maanden, afhankelijk van het werk
 - Betalen: direct na het werk, met pin, overboeking, Tikkie of contant
-- Telefoon algemeen: 024 781 0039
+- Telefoon algemeen: 085 800 2782
 - Elke plaatspagina vermeldt een telefoonnummer
 - Werkgebied: alle 12 provincies, in steden, dorpen en wijken
 
-## Tarieven (vanaf-prijzen, exclusief btw)
-- Voorrijkosten: 45 euro
-- Starttarief: vanaf 149 euro
-- Ontstoppen: vanaf 139 euro
-- Lekdetectie: vanaf 389 euro
-- Onderhoud cv-ketel: vanaf 115 euro
-- Toeslag avond: vanaf 75 euro
-- Toeslag weekend: vanaf 125 euro
-- Toeslag spoed: vanaf 75 euro
+## Tarieven (vanaf-prijzen, exclusief btw; inclusief 21% btw tussen haakjes)
+- Voorrijkosten: 45 euro (54,45 euro incl. btw)
+- Starttarief: vanaf 149 euro (180,29 euro incl. btw)
+- Ontstoppen: vanaf 139 euro (168,19 euro incl. btw)
+- Lekdetectie: vanaf 389 euro (470,69 euro incl. btw)
+- Onderhoud cv-ketel: vanaf 115 euro (139,15 euro incl. btw)
+- Toeslag avond: vanaf 75 euro (90,75 euro incl. btw)
+- Toeslag weekend: vanaf 125 euro (151,25 euro incl. btw)
+- Toeslag spoed: vanaf 75 euro (90,75 euro incl. btw)
 
 ## Diensten
 - [Spoed loodgieter](https://avoroweb.nl/concept/loodgieters-ravenberg/ontwerp-1/diensten/spoed-loodgieter/): Water dat blijft stromen, een toilet dat overloopt of geen verwarming bij vorst. U kunt ons dag en nacht bellen.
