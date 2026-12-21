@@ -392,9 +392,9 @@ details.prov>ul{padding:0 0 22px}
 .voet-onder{border-top:1px solid var(--lijn-d);margin-top:30px;padding-top:20px;font-size:14px}
 
 /* belbalk op telefoon: twee knoppen over de hele breedte */
-.belbalk{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);padding-bottom:env(safe-area-inset-bottom);background:var(--nacht);border-top:1px solid var(--hero-lijn)}
+.belbalk{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);padding-bottom:env(safe-area-inset-bottom);background:var(--nacht);border-top:1px solid var(--hero-lijn)}
 .belbalk .knop{min-height:56px;padding:0 12px;min-width:0;font-size:17px}
-.belbalk .knop-oranje{font-size:19px}
+.belbalk .knop-oranje{font-size:18px;gap:8px;white-space:nowrap}
 .belbalk .knop-lijn{color:var(--wit);box-shadow:none}
 
 @media (min-width:700px){

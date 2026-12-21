@@ -318,13 +318,13 @@ def kop(actief=''):
 <header class="kop {'kop-vlak' if actief else 'kop-foto'}"><div class="wrap">
 <a class="merk" href="index.html" aria-label="Ravenberg Loodgieters, naar de homepage"><img class="logo-w" src="media/logo-wit.webp" width="312" height="96" alt="Ravenberg Loodgieters"><img class="logo-k" src="media/logo.webp" width="312" height="96" alt="Ravenberg Loodgieters"></a>
 <nav aria-label="Hoofdmenu">{a('index.html','Home','home')}<div class="nav-item{' actief' if actief == 'diensten' else ''}"><button type="button" aria-expanded="false" aria-controls="uitklap">Diensten</button><div class="uitklap" id="uitklap"><ul>{dl}</ul></div></div>{a('werkgebied.html','Werkgebieden','werkgebied')}{a('kosten.html','Tarieven','kosten')}{a('over-ons.html','Over ons','over')}{a('vragen.html','Veelgestelde vragen','vragen')}{a('blog.html','Blog','blog')}{a('vacatures.html','Vacatures','vacatures')}{a('contact.html','Contact &amp; offerte','contact')}</nav>
-<a class="kop-bel" href="#bellen" aria-label="Bel Ravenberg Loodgieters">{TELSVG}<span>Bel direct</span></a>
+<a class="kop-bel" href="#bellen" aria-label="Bel Ravenberg Loodgieters">{TELSVG}<span>Bel <span class="nr leeg">{TEL}</span></span></a>
 <button class="menuknop" type="button" aria-expanded="false" aria-controls="mobmenu" aria-label="Menu openen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
 </div></header>
 <div class="mobmenu" id="mobmenu" role="dialog" aria-modal="true" aria-label="Menu">
 <div class="mob-top"><img src="media/logo-wit.webp" width="312" height="96" alt="Ravenberg Loodgieters"><button class="mob-dicht" type="button" aria-label="Menu sluiten">×</button></div>
 <ul><li><a href="index.html">Home</a></li><li class="mob-groep"><details><summary>Diensten</summary><ul>{mob_d}<li class="mob-sub"><a href="diensten.html">Alle diensten</a></li></ul></details></li><li><a href="werkgebied.html">Werkgebieden</a></li><li><a href="kosten.html">Tarieven</a></li><li><a href="over-ons.html">Over ons</a></li><li><a href="vragen.html">Veelgestelde vragen</a></li><li><a href="blog.html">Blog</a></li><li><a href="vacatures.html">Vacatures</a></li><li><a href="contact.html">Contact &amp; offerte</a></li></ul>
-<a class="knop knop-oranje" href="#bellen">{TELSVG}Bel direct</a>
+<a class="knop knop-oranje" href="#bellen">{TELSVG}Bel <span class="nr leeg">{TEL}</span></a>
 </div>
 '''
 
@@ -352,7 +352,7 @@ def voet():
 <div class="voet-prov"><h3>Loodgieter per provincie</h3><ul>{pl}</ul></div>
 <p class="voet-onder">© Ravenberg Loodgieters · <a href="privacy.html">Privacy</a> · <a href="voorwaarden.html">Algemene voorwaarden</a> · <a href="overzicht.html">Sitemap</a>{CONCEPTREGEL}</p>
 </div></footer>
-<div class="belbalk"><a class="knop knop-oranje" href="#bellen">{TELSVG}Bel direct</a><a class="knop knop-lijn" href="contact.html">Offerte</a></div>
+<div class="belbalk"><a class="knop knop-oranje" href="#bellen">{TELSVG}<span class="nr leeg">{TEL}</span></a><a class="knop knop-lijn" href="contact.html">Offerte</a></div>
 {PIL}
 </body></html>
 '''
