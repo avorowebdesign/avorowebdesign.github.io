@@ -26,6 +26,7 @@ IC = {
  'menu': svg('<path d="M3 6h18M3 12h18M3 18h18"/>'),
  'pin': svg('<path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/>'),
 }
+GOOGLE = f'<img class="glogo" src="{I.BRON}Google-logo.webp" width="512" height="512" alt="Google logo" loading="lazy">'
 STERREN = '<span class="sterren" role="img" aria-label="5 van 5 sterren">' + IC['ster'] * 5 + '</span>'
 
 def p(lijst):
@@ -48,7 +49,7 @@ def reviews_html():
     kaarten = ''.join(f'<figure class="review">{STERREN}<blockquote><p>{E(t)}</p></blockquote><figcaption>{E(n)}</figcaption></figure>' for t, n in I.REVIEWS)
     return f'''<section class="sectie reviews" id="reviews"><div class="wrap">
 <div class="reviews-kop"><div><h2>{E(I.REV_KOP)}</h2><p>{E(I.REV_SUB)}</p></div>
-<div class="cijfer"><b>{I.REV_CIJFER}</b><div>{STERREN}<small>{E(I.H1)} op Google</small></div></div></div>
+<div class="cijfer">{GOOGLE}<b>{I.REV_CIJFER}</b><div>{STERREN}<small>{E(I.H1)} op Google</small></div></div></div>
 <div class="reviews-rij">{kaarten}</div>
 </div></section>'''
 
@@ -116,7 +117,7 @@ def hero1():
 <p class="intro">{E(I.INTRO)}</p>
 </div>
 <div class="wrap"><div class="hero-foto"><img src="../media/team-mensen-1152.webp" srcset="../media/team-mensen-760.webp 760w, ../media/team-mensen-1152.webp 1152w" sizes="(min-width:1200px) 1156px, 94vw" width="1152" height="501" alt="{E(I.H1)}" fetchpriority="high">
-<div class="hero-score"><b>{I.REV_CIJFER}</b><div>{STERREN}<small>op Google</small></div></div></div>
+<div class="hero-score">{GOOGLE}<b>{I.REV_CIJFER}</b><div>{STERREN}<small>op Google</small></div></div></div>
 {usp_html()}</div></section>'''
 
 def hero2():
@@ -130,7 +131,7 @@ def hero3():
     return f'''<section class="hero" id="top"><div class="wrap hero-in">
 <div class="hero-tekst"><h1>{E(I.H1)}</h1><p class="leus">{E(I.LEUS)}</p>
 <div class="knoppen"><a class="knop knop-bel groot" href="{TELLINK}">{IC['bel']}<span>{I.TEL}</span></a><a class="knop knop-lijn groot" href="#contact">Offerte aanvragen</a></div>
-<div class="hero-score"><b>{I.REV_CIJFER}</b><div>{STERREN}<small>op Google</small></div></div></div>
+<div class="hero-score">{GOOGLE}<b>{I.REV_CIJFER}</b><div>{STERREN}<small>op Google</small></div></div></div>
 <div class="hero-foto"><img src="../media/team2-hoog-1152.webp" srcset="../media/team2-hoog-700.webp 700w, ../media/team2-hoog-1152.webp 1152w" sizes="(min-width:900px) 600px, 92vw" width="1152" height="743" alt="{E(I.H1)}" fetchpriority="high"></div>
 </div></section>
 <section class="onderhero"><div class="wrap">{usp_html()}<p class="intro">{E(I.INTRO)}</p></div></section>'''
