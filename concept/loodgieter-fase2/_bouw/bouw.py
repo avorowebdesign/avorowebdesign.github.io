@@ -75,7 +75,7 @@ def diensten_html():
 
 def sinds_html(foto):
     return f'''<section class="sectie sinds"><div class="wrap sinds-in">
-<img src="../media/team-mensen-760.webp" srcset="../media/team-mensen-760.webp 760w, ../media/team-mensen-1152.webp 1152w" sizes="(min-width:900px) 560px, 92vw" width="1152" height="501" alt="Het team van {E(I.H1)}" loading="lazy">
+<img src="../media/team3-760.webp" srcset="../media/team3-760.webp 760w, ../media/team3-1152.webp 1152w" sizes="(min-width:900px) 600px, 92vw" width="1152" height="648" alt="Het team van {E(I.H1)}" loading="lazy">
 <div><h2>{E(I.SINDS_KOP)}</h2>{p(I.SINDS)}</div>
 </div></section>'''
 
@@ -123,7 +123,7 @@ def hero2():
     return f'''<section class="hero" id="top">
 <div class="wrap hero-in"><div class="hero-titel"><h1>{E(I.H1)}</h1><p class="leus">{E(I.LEUS)}</p></div>
 <div class="knoppen"><a class="knop knop-bel groot" href="{TELLINK}">{IC['bel']}<span>{I.TEL}</span></a><a class="knop knop-lijn groot" href="#contact">Offerte aanvragen</a></div></div>
-<div class="hero-beeld"><img src="../media/team-mensen-1152.webp" srcset="../media/team-mensen-760.webp 760w, ../media/team-mensen-1152.webp 1152w" sizes="100vw" width="1152" height="501" alt="{E(I.H1)}" fetchpriority="high"></div>
+<div class="hero-beeld"><img src="../media/team2-breed-1152.webp" srcset="../media/team2-breed-760.webp 760w, ../media/team2-breed-1152.webp 1152w" sizes="100vw" width="1152" height="605" alt="{E(I.H1)}" fetchpriority="high"></div>
 <div class="wrap">{usp_html()}<p class="intro">{E(I.INTRO)}</p></div></section>'''
 
 def hero3():
@@ -131,7 +131,7 @@ def hero3():
 <div class="hero-tekst"><h1>{E(I.H1)}</h1><p class="leus">{E(I.LEUS)}</p>
 <div class="knoppen"><a class="knop knop-bel groot" href="{TELLINK}">{IC['bel']}<span>{I.TEL}</span></a><a class="knop knop-lijn groot" href="#contact">Offerte aanvragen</a></div>
 <div class="hero-score"><b>{I.REV_CIJFER}</b><div>{STERREN}<small>op Google</small></div></div></div>
-<div class="hero-foto"><img src="../media/team-boog-1152.webp" srcset="../media/team-boog-700.webp 700w, ../media/team-boog-1152.webp 1152w" sizes="(min-width:900px) 600px, 92vw" width="1152" height="657" alt="{E(I.H1)}" fetchpriority="high"></div>
+<div class="hero-foto"><img src="../media/team2-hoog-1152.webp" srcset="../media/team2-hoog-700.webp 700w, ../media/team2-hoog-1152.webp 1152w" sizes="(min-width:900px) 600px, 92vw" width="1152" height="743" alt="{E(I.H1)}" fetchpriority="high"></div>
 </div></section>
 <section class="onderhero"><div class="wrap">{usp_html()}<p class="intro">{E(I.INTRO)}</p></div></section>'''
 

@@ -51,7 +51,7 @@ nav a:hover{background:var(--grijs)}
 .hero-score small{display:block;font-size:14px;font-weight:600;color:var(--tekst)}
 .hero-foto{position:relative;margin:0 14px 14px 0}
 .hero-foto::before{content:"";position:absolute;inset:14px -14px -14px 14px;background:var(--fel);border-radius:22px}
-.hero-foto img{position:relative;width:100%;aspect-ratio:16/11;object-fit:cover;object-position:50% 100%;border-radius:22px}
+.hero-foto img{position:relative;width:100%;aspect-ratio:1152/743;object-fit:cover;border-radius:22px}
 
 .onderhero{background:var(--nacht);color:#cfdcec;padding:clamp(36px,5vw,64px) 0}
 .onderhero .wrap{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
@@ -92,7 +92,7 @@ nav a:hover{background:var(--grijs)}
 
 .sinds{background:var(--grijs)}
 .sinds-in{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
-.sinds img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:22px}
+.sinds img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:22px}
 .sinds h2{margin-bottom:18px}
 
 .kosten-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.6fr);gap:clamp(24px,5vw,72px);align-items:center}

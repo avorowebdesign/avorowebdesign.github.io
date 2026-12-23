@@ -52,7 +52,7 @@ nav a:hover{color:var(--wit)}
 .leus{font:600 clamp(24px,2.8vw,38px)/1.1 var(--kop);color:var(--blauw);margin-top:10px}
 .knoppen{display:flex;flex-wrap:wrap;gap:12px;color:var(--wit)}
 .hero-beeld{position:relative;border-top:4px solid var(--blauw)}
-.hero-beeld img{width:100%;height:clamp(210px,38vw,560px);object-fit:cover;object-position:50% 45%}
+.hero-beeld img{width:100%;height:clamp(210px,42vw,640px);object-fit:cover;object-position:50% 40%}
 .usp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--lijn-d)}
 .usp li{display:flex;align-items:center;gap:12px;padding:22px 20px 22px 0;font:600 24px/1.1 var(--kop);color:var(--wit)}
 .usp li+li{padding-left:22px;border-left:1px solid var(--lijn-d)}
@@ -98,7 +98,7 @@ nav a:hover{color:var(--wit)}
 
 .sinds{background:var(--nacht);color:#cfdcec}
 .sinds-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:center}
-.sinds img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:50% 50%}
+.sinds img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:50% 50%}
 .sinds h2{color:var(--wit);margin-bottom:20px}
 
 .kosten{background:var(--wit)}
