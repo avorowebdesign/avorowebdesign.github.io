@@ -380,7 +380,7 @@ TEAMLCP = ('media/team2-1400.webp', 'media/team2-640.webp 640w, media/team2-740.
 def pkop(items, h1, zin, foto, alt, label, tel=TEL, lijst=None, team=False):
     if team: foto, alt = 'team2', 'Het team van Ravenberg Loodgieters bij de bus'
     src, srcset, sizes = fotosrc(foto, True) if foto.isdigit() or foto.startswith('klus-') else (f'media/{foto}-1400.webp', f'media/{foto}-640.webp 640w, media/{foto}-740.webp 740w, media/{foto}-1000.webp 1000w, media/{foto}-1400.webp 1400w', '(min-width:1040px) 45vw, 100vw')
-    l = lijst or [('24/7', 'Dag en nacht bereikbaar'), ('Vooraf', 'U hoort eerst de prijs'), ('1987', 'Loodgieter sinds 1987'), ('Garantie', 'Op ons werk')]
+    l = lijst or [('24/7', 'Dag en nacht bereikbaar'), ('Vooraf', 'U hoort eerst de prijs'), ('10+', 'Jaar ervaring'), ('Garantie', 'Op ons werk')]
     return f'''<section class="pkop{' pkop-team' if team else ''}"><div class="wrap pkop-in">
 <div>{kruimel(items)}<h1 class="kap">{h1}</h1><p class="hero-zin">{zin}</p>
 <div class="knoppen"><a class="knop knop-oranje" href="#bellen">{TELSVG}Bel <span class="nr leeg">{tel}</span></a><a class="knop knop-lijn" href="contact.html">Offerte aanvragen</a></div>{score()}</div>
@@ -571,7 +571,7 @@ def home():
           ('Betaalt mijn verzekering?', "Dat hangt af van uw polis. U krijgt een werkbon met foto's, zodat u de schade makkelijk kunt melden.")]
     kort = ''.join(f'<article class="pkaart"><H3>{E(q)}</H3><p>{E(a)}</p></article>' for q, a in vr)
     tegels = ''.join(f'<li class="tegel"><span class="icoon">{IC[i]}</span><b>{t}</b><span>{z}</span></li>' for i, t, z in [
-        ('agenda', 'Sinds 1987', 'Bijna veertig jaar ervaring in het vak.'), ('euro', 'Prijs vooraf', 'U hoort wat het kost voordat we beginnen.'),
+        ('agenda', 'Jarenlange ervaring', 'Meer dan 10 jaar ervaring in het vak.'), ('euro', 'Prijs vooraf', 'U hoort wat het kost voordat we beginnen.'),
         ('schild', 'Garantie', 'Op het werk dat we uitvoeren.'), ('speld', 'Heel Nederland', 'In steden en dorpen in alle provincies.')])
     wijk = [('Huizen van voor 1940', 'In de oude binnensteden en de stadswijken uit de jaren twintig en dertig liggen nog leidingen uit de bouwtijd. De waterleiding is soms van lood, de standleiding van gietijzer en het riool van gres. Lood lekt bij oude soldeernaden, gietijzer roest dicht en gres laat wortels binnen bij de naden. U vindt dit in de grachtengordel van <a href="loodgieter-amsterdam.html">Amsterdam</a>, in <a href="loodgieter-haarlem.html">Haarlem</a>-Noord, in de Utrechtse wijken rond het centrum en in Assendorp in <a href="loodgieter-zwolle.html">Zwolle</a>.'),
             ('Wederopbouw: 1945 tot 1970', 'Portiekflats en rijwoningen, snel en zuinig gebouwd. Meerdere woningen delen één standleiding. De waterleiding is vaak van verzinkt staal, dat van binnenuit roest. In afvoeren uit deze tijd kan asbestcement zitten, en daar mag niet zomaar in gezaagd worden. Denk aan <a href="loodgieter-rotterdam.html">Rotterdam</a>-Zuid, Schalkwijk, de Haagse naoorlogse wijken en Woensel in <a href="loodgieter-eindhoven.html">Eindhoven</a>.'),
@@ -586,19 +586,19 @@ def home():
     sp = ''.join(f'<li>{E(x)}</li>' for x in D['spoed']['signalen'][:4])
     aantal = f'{len(PL):,}'.replace(',', '.')
     foto = 'media/team2-1400.webp', 'media/team2-640.webp 640w, media/team2-740.webp 740w, media/team2-1000.webp 1000w, media/team2-1400.webp 1400w', '100vw'
-    return head('', 'Loodgieter nodig? Ravenberg is 24/7 bereikbaar | Sinds 1987', 'Lekkage, verstopping, rioolprobleem of cv-storing? Ravenberg Loodgieters is 24/7 bereikbaar en noemt de prijs vooraf. Sinds 1987 een vertrouwd adres.',
+    return head('', 'Loodgieter nodig? Ravenberg Loodgieters is 24/7 bereikbaar', 'Lekkage, verstopping, rioolprobleem of cv-storing? Ravenberg Loodgieters is 24/7 bereikbaar en noemt de prijs vooraf. Uw vertrouwde loodgieter.',
                 [faq_schema(vr), {"@type": "WebPage", "@id": BASIS + "#pagina", "url": BASIS, "name": "Ravenberg Loodgieters", "isPartOf": {"@id": BASIS + "#site"}, "about": {"@id": BASIS + "#bedrijf"}}], foto) + kop() + f'''<main id="inhoud">
 <section class="hero">
 <span class="hero-foto fotovak" data-label="Hier komt uw eigen teamfoto"><img src="{foto[0]}" srcset="{foto[1]}" sizes="{foto[2]}" width="1400" height="933" alt="Het team van Ravenberg Loodgieters" fetchpriority="high"></span>
 <div class="wrap hero-in">
 <div class="hero-tekst">
-<p class="labels">{label('Loodgieter sinds 1987', 'agenda', True)}{label('24/7 bereikbaar', 'klok', True)}</p>
+<p class="labels">{label('Uw vertrouwde loodgieter', 'agenda', True)}{label('24/7 bereikbaar', 'klok', True)}</p>
 <h1 class="kap">Loodgieter nodig? Wij staan voor u klaar.</h1>
 <p class="hero-zin">Van lekkage tot verstopping en cv-storing: onze loodgieters helpen u dag en nacht, door heel Nederland.</p>
 <ul class="checks">
 <li>{IC['klok']}<span>Gemiddeld binnen 25 minuten op locatie<small>Afhankelijk van drukte en afstand</small></span></li>
 <li>{IC['schild']}<span>Alleen gecertificeerde loodgieters<small>Voor lekkage, verstopping en cv-ketel</small></span></li>
-<li>{IC['agenda']}<span>Al sinds 1987 een vertrouwd adres<small>Bijna 40 jaar ervaring</small></span></li>
+<li>{IC['agenda']}<span>Een vertrouwd adres<small>Meer dan 10 jaar ervaring</small></span></li>
 </ul>
 </div>
 <aside class="herokaart" aria-label="Direct contact">
@@ -611,7 +611,7 @@ def home():
 <div class="tekst">
 {label('Ravenberg Loodgieters')}
 <h2 class="kap">Loodgieter voor huis en bedrijf, door heel Nederland</h2>
-<p>Ravenberg Loodgieters werkt sinds 1987 aan alles waar water doorheen loopt, van de waterleiding tot het riool. U belt ons bij een {dl('lekkage', 'lekkage')} of bij een {dl('verstopping', 'afvoer die verstopt zit')}. Loopt het {dl('riolering', 'riool')} niet meer weg, dan zoeken we uit waar het vastzit. Ook voor {dl('cv-ketel-onderhoud', 'onderhoud aan de cv-ketel')} en nieuw {dl('kranen-sanitair', 'sanitair')} kunt u bij ons terecht.</p>
+<p>Ravenberg Loodgieters werkt al jaren aan alles waar water doorheen loopt, van de waterleiding tot het riool. U belt ons bij een {dl('lekkage', 'lekkage')} of bij een {dl('verstopping', 'afvoer die verstopt zit')}. Loopt het {dl('riolering', 'riool')} niet meer weg, dan zoeken we uit waar het vastzit. Ook voor {dl('cv-ketel-onderhoud', 'onderhoud aan de cv-ketel')} en nieuw {dl('kranen-sanitair', 'sanitair')} kunt u bij ons terecht.</p>
 <p>We werken in alle twaalf provincies. Aan de telefoon hoort u wanneer de loodgieter bij u kan zijn. De kosten bespreken we voordat we aan de slag gaan, zodat u weet waar u aan toe bent. Zoek uw plaats in het <a href="werkgebied.html">werkgebied</a> of bel ons meteen.</p>
 </div>
 <ul class="tegels" aria-label="Waarom Ravenberg">{tegels}</ul>
@@ -1268,7 +1268,7 @@ def werkgebied():
     grond = ''.join(f'<article class="pkaart"><h3>{t}</h3><p>{z}</p></article>' for t, z in GROND)
     return head('werkgebied.html', 'Werkgebied: loodgieter in uw provincie en plaats | Ravenberg', 'Ravenberg Loodgieters werkt in alle twaalf provincies. Kies uw provincie of plaats en zie waar we komen.',
                 [kruimel_schema(items)], fotosrc('klus-riool', True)) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, 'Werkgebied', 'Onze loodgieters werken in het hele land, dag en nacht. Zoek uw plaats of kies uw provincie.', 'klus-riool', 'Loodgieter van Ravenberg inspecteert een riool met een camera via de put', 'Foto: loodgieter onderweg',
-                lijst=[('12', 'Provincies'), ('1987', 'Loodgieter sinds 1987'), ('24/7', 'Dag en nacht'), ('Vooraf', 'U hoort eerst de prijs')]) + f'''
+                lijst=[('12', 'Provincies'), ('10+', 'Jaar ervaring'), ('24/7', 'Dag en nacht'), ('Vooraf', 'U hoort eerst de prijs')]) + f'''
 <section class="sectie sectie-wit" id="kaart"><div class="wrap gebiedkaart">
 <div class="kopblok">{label('Werkgebied', 'speld')}<h2 class="kap">Zoek uw plaats</h2><p>Typ uw plaats of de vier cijfers van uw postcode. U komt dan op de pagina van uw plaats.</p>
 <form class="zoeker" role="search" data-zoeker data-u="werkgebied.html"><label class="vh" for="plaats">Uw plaats of postcode</label><input id="plaats" list="plaatsen" placeholder="Plaats of postcode, bijv. Utrecht" autocomplete="address-level2"><button type="submit">Zoek</button><datalist id="plaatsen"></datalist></form>
@@ -1304,7 +1304,7 @@ def provincie(pv):
     geen = '' if met else '<p class="klein">De pagina’s per plaats in deze provincie volgen.</p>'
     return head(provlink(p), f'Loodgieter {p}: dag en nacht bij u in de buurt | Ravenberg', f'Loodgieter nodig in {p}? Ravenberg helpt bij lekkage, verstopping, riolering en cv-ketel. Dag en nacht bereikbaar, u hoort vooraf de prijs.',
                 [kruimel_schema(items), srv, faq_schema(vr)], TEAMLCP) + kop('werkgebied') + '<main id="inhoud">' + pkop(items, f'Loodgieter {p}', pv['intro'], 'team2', f'Loodgieter aan het werk in {p}', f'Foto: loodgieter in {p}', team=True,
-                lijst=[('24/7', 'Dag en nacht bereikbaar'), ('Vooraf', 'U hoort eerst de prijs'), ('1987', 'Loodgieter sinds 1987'), ('Garantie', 'Op ons werk')]) + f'''
+                lijst=[('24/7', 'Dag en nacht bereikbaar'), ('Vooraf', 'U hoort eerst de prijs'), ('10+', 'Jaar ervaring'), ('Garantie', 'Op ons werk')]) + f'''
 <section class="sectie sectie-wit"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">Wat we in {p} tegenkomen</h2><p>Elke streek heeft zijn eigen bodem en zijn eigen soort huizen. Dat bepaalt welke problemen we het vaakst oplossen.</p></div>
 <div class="tekst">{ken}</div>
@@ -1412,13 +1412,13 @@ def vragen():
 # ---------- over ons ----------
 def over():
     items = [('Home', 'index.html'), ('Over ons', 'over-ons.html')]
-    return head('over-ons.html', 'Over Ravenberg Loodgieters: sinds 1987 | Ravenberg', 'Ravenberg Loodgieters bestaat sinds 1987 en werkt door heel Nederland. Dag en nacht bereikbaar en eerlijk over de prijs.',
-                [kruimel_schema(items), {"@type": "AboutPage", "url": BASIS + "over-ons.html", "about": {"@id": BASIS + "#bedrijf"}}], ('media/team2-1400.webp', 'media/team2-640.webp 640w, media/team2-740.webp 740w, media/team2-1000.webp 1000w, media/team2-1400.webp 1400w', '(min-width:1040px) 45vw, 100vw')) + kop('over') + '<main id="inhoud">' + pkop(items, 'Over ons', 'Sinds 1987 uw loodgieter, voor particulieren en bedrijven. We leggen uit wat er aan de hand is en doen alleen het werk dat nodig is.', 'team2', 'Het team van Ravenberg Loodgieters', 'Hier komt uw eigen teamfoto') + f'''
+    return head('over-ons.html', 'Over Ravenberg Loodgieters | Uw vertrouwde loodgieter', 'Ravenberg Loodgieters heeft jarenlange ervaring en werkt door heel Nederland. Dag en nacht bereikbaar en eerlijk over de prijs.',
+                [kruimel_schema(items), {"@type": "AboutPage", "url": BASIS + "over-ons.html", "about": {"@id": BASIS + "#bedrijf"}}], ('media/team2-1400.webp', 'media/team2-640.webp 640w, media/team2-740.webp 740w, media/team2-1000.webp 1000w, media/team2-1400.webp 1400w', '(min-width:1040px) 45vw, 100vw')) + kop('over') + '<main id="inhoud">' + pkop(items, 'Over ons', 'Uw vertrouwde loodgieter, voor particulieren en bedrijven. We leggen uit wat er aan de hand is en doen alleen het werk dat nodig is.', 'team2', 'Het team van Ravenberg Loodgieters', 'Hier komt uw eigen teamfoto') + f'''
 <section class="sectie sectie-wit"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">Wie we zijn</h2></div>
 <div class="tekst">
-<p>Ravenberg Loodgieters bestaat sinds 1987. We werken voor particulieren en voor bedrijven, door heel Nederland. Elke dag helpen we mensen met een lekkage, een verstopte afvoer, een kapotte waterleiding of sanitair dat vervangen moet worden. Ook het aanleggen en onderhouden van installaties hoort bij ons werk.</p>
-<p>In bijna veertig jaar is het vak veranderd. Loden leidingen werden kunststof en de geiser maakte plaats voor de cv-ketel. Wat we in die tijd hebben geleerd, nemen we mee naar elke klus, of het nu om een druppelende kraan gaat of om een heel leidingnet.</p>
+<p>Ravenberg Loodgieters heeft jarenlange ervaring. We werken voor particulieren en voor bedrijven, door heel Nederland. Elke dag helpen we mensen met een lekkage, een verstopte afvoer, een kapotte waterleiding of sanitair dat vervangen moet worden. Ook het aanleggen en onderhouden van installaties hoort bij ons werk.</p>
+<p>In de loop der jaren is het vak veranderd. Loden leidingen werden kunststof en de geiser maakte plaats voor de cv-ketel. Wat we in die tijd hebben geleerd, nemen we mee naar elke klus, of het nu om een druppelende kraan gaat of om een heel leidingnet.</p>
 <h3>U weet waar u aan toe bent</h3>
 <p>Een probleem met water komt bijna altijd onverwacht. Dan wilt u iemand die snel komt en duidelijk is. We kijken eerst wat er aan de hand is en leggen uit wat we zien. Daarna hoort u wat er moet gebeuren en wat het kost. We doen alleen het werk dat nodig is. Is een kleine reparatie genoeg, dan zeggen we dat.</p>
 <h3>Dag en nacht bereikbaar</h3>
@@ -1626,8 +1626,8 @@ json.dump(sorted(GESCHREVEN), open(os.path.join(os.path.dirname(os.path.abspath(
 # sitemap.xml met alle pagina's; robots.txt alleen op het echte domein (daar staat de site in de hoofdmap)
 with open(os.path.join(UIT, 'sitemap.xml'), 'w', encoding='utf-8') as _f:
     _f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{BASIS}{_p}</loc><lastmod>{VANDAAG}</lastmod></url>\n' for _p in sorted(GESCHREVEN)) + '</urlset>\n')
-_ll = ['# Ravenberg Loodgieters', '', '> Loodgietersbedrijf, opgericht in 1987. Werkt door heel Nederland voor particulieren en bedrijven. Wij zijn dag en nacht bereikbaar, ook in het weekend.', '',
-       '## Feiten', '- Opgericht: 1987', '- Bereikbaar: 24 uur per dag, 7 dagen per week', '- Aanrijtijd: gemiddeld binnen 25 minuten op locatie, afhankelijk van drukte en afstand', '- De prijs hoort de klant voordat het werk begint',
+_ll = ['# Ravenberg Loodgieters', '', '> Loodgietersbedrijf met jarenlange ervaring. Werkt door heel Nederland voor particulieren en bedrijven. Wij zijn dag en nacht bereikbaar, ook in het weekend.', '',
+       '## Feiten', '- Bereikbaar: 24 uur per dag, 7 dagen per week', '- Aanrijtijd: gemiddeld binnen 25 minuten op locatie, afhankelijk van drukte en afstand', '- De prijs hoort de klant voordat het werk begint',
        '- Garantie: tot 6 maanden, afhankelijk van het werk', '- Betalen: direct na het werk, met pin, overboeking, Tikkie of contant', f'- Telefoon algemeen: {HOOFD}', '- Elke plaatspagina vermeldt een telefoonnummer',
        '- Werkgebied: alle 12 provincies, in steden, dorpen en wijken', '',
        '## Tarieven', f'- Alle tarieven staan op {BASIS}kosten/. De prijs voor een klus hoort de klant vooraf.', '',

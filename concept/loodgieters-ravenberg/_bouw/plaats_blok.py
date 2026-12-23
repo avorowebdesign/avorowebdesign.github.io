@@ -170,7 +170,7 @@ def titel(slug, n, t):
     x = TITELS[k(slug, 'titel', len(TITELS))].format(n=n, t=t)
     return x if len(x) <= 60 else TITELS[2].format(n=n, t=t)
 METAS = ["Loodgieter nodig in {n}? Ravenberg helpt bij lekkage, verstopping en cv-storingen. Dag en nacht bereikbaar, u hoort vooraf de prijs. Bel {t}.",
-         "Lekkage, verstopping of een cv-storing in {n}? Bel {t}. Loodgieter sinds 1987, dag en nacht bereikbaar, met de prijs vooraf.",
+         "Lekkage, verstopping of een cv-storing in {n}? Bel {t}. Uw vertrouwde loodgieter, dag en nacht bereikbaar, met de prijs vooraf.",
          "Loodgieter in {n} voor spoed en gepland werk. Bel {t}, dag en nacht bereikbaar. U hoort de prijs voordat we beginnen.",
          "Een loodgieter in {n} nodig? Van een verstopte afvoer tot een lekkende leiding. Bel {t}, ook 's avonds en in het weekend."]
 def meta(slug, n, t):

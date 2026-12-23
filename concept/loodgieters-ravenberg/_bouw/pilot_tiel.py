@@ -75,7 +75,7 @@ KOSTEN = [('Voorrijkosten', 45, ''), ('Starttarief', 149, 'vanaf'), ('Ontstoppen
 KOSTEN_SLOT = 'De prijs hangt af van wat we aantreffen: hoe diep een verstopping zit, of een leiding bereikbaar is en welk materiaal nodig is. Bij grotere klussen krijgt u een vaste prijs. Pas na uw akkoord gaan we aan het werk.'
 
 WAAROM_KOP = 'Waarom kiezen voor Ravenberg?'
-WAAROM = [('Sinds 1987', 'We doen dit werk al bijna veertig jaar.'),
+WAAROM = [('Jarenlange ervaring', 'We doen dit werk al meer dan tien jaar.'),
           ('Dag en nacht bereikbaar', 'Ook in het weekend en op feestdagen krijgt u iemand aan de lijn.'),
           ('De prijs vooraf', 'U hoort wat het kost voordat de loodgieter begint.'),
           ('Werkbon met foto\u2019s', 'Na afloop krijgt u een werkbon met foto\u2019s van de oorzaak en van het herstel.'),

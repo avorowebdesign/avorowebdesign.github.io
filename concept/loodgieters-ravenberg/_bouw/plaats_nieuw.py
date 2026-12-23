@@ -1,7 +1,7 @@
 # Vaste opbouw van de plaatspagina's (19 dec 2026), afgeleid van de proefpagina Tiel.
 # Per blok staan hier meerdere versies; bouw.py kiest er per plaats één, zodat twee plaatsen
 # niet dezelfde tekst krijgen. {n} = plaatsnaam, {g} = gemeente, {t} = lokaal nummer.
-# Alleen bevestigde feiten over Ravenberg: sinds 1987, dag en nacht bereikbaar, prijs vooraf,
+# Alleen bevestigde feiten over Ravenberg: jarenlange ervaring (geen oprichtingsjaar noemen), dag en nacht bereikbaar, prijs vooraf,
 # lokaal nummer, werkbon met foto's, garantie tot zes maanden afhankelijk van het werk.
 
 INTRO = [
@@ -9,7 +9,7 @@ INTRO = [
     'Ravenberg Loodgieters is uw loodgieter in {n} voor lekkages, verstopte afvoeren en storingen aan de cv-ketel. Wij werken voor particulieren en bedrijven, bij spoed en op afspraak. Voordat we beginnen, hoort u wat de reparatie kost.',
     'Heeft u in {n} een lekkage, een verstopping of een cv-ketel die uitvalt? De gecertificeerde loodgieters van Ravenberg helpen u dag en nacht. Ook voor onderhoud, nieuw sanitair en leidingwerk kunt u bij ons terecht. De kosten bespreken we vooraf.',
     'Zoekt u een vakkundige loodgieter in {n}? Ravenberg Loodgieters verhelpt lekkages, ontstopt afvoeren en riolen en repareert cv-ketels. Particulieren en bedrijven bellen ons voor spoed, onderhoud en installatie. U krijgt vooraf een duidelijke prijs.',
-    'In {n} staat Ravenberg Loodgieters voor u klaar, ook \u2019s nachts en in het weekend. Wij lossen lekkages, verstoppingen en cv-storingen op en plaatsen sanitair en leidingen. Sinds 1987 werken wij voor particulieren en bedrijven, met een prijs die u vooraf kent.',
+    'In {n} staat Ravenberg Loodgieters voor u klaar, ook \u2019s nachts en in het weekend. Wij lossen lekkages, verstoppingen en cv-storingen op en plaatsen sanitair en leidingen. Wij werken al jaren voor particulieren en bedrijven, met een prijs die u vooraf kent.',
 ]
 
 OMGEVING_KOP = ['Uw loodgieter in {n}', 'Loodgieter in {n} voor reparatie en onderhoud', 'Ravenberg, uw loodgieter in {n}', 'Een loodgieter in {n} voor elke klus', 'Loodgieterswerk in {n} door Ravenberg']
@@ -24,7 +24,7 @@ OMGEVING_TEKST = [
     ['Ravenberg Loodgieters werkt in {n} voor huiseigenaren, huurders, verenigingen van eigenaren en bedrijven. U schakelt ons in voor een spoedreparatie, voor onderhoud aan de cv-ketel en voor installatiewerk, zoals een nieuwe badkamer, een keukenaansluiting of het vervangen van oude leidingen.',
      '{wijkzin}',
      'U weet bij ons vooraf waar u aan toe bent. De loodgieter legt uit wat er aan de hand is, welke mogelijkheden er zijn en wat de kosten zijn. Na uw akkoord gaat hij aan het werk. Achteraf ontvangt u een werkbon met foto\u2019s en garantie op het werk.'],
-    ['Loodgieterswerk vraagt om iemand die eerst de oorzaak zoekt en daarna pas repareert. Zo werken de gecertificeerde loodgieters van Ravenberg al sinds 1987, ook in {n}. Wij verhelpen lekkages en verstoppingen, repareren cv-ketels en plaatsen kranen, toiletten en leidingen.',
+    ['Loodgieterswerk vraagt om iemand die eerst de oorzaak zoekt en daarna pas repareert. Zo werken de gecertificeerde loodgieters van Ravenberg al jaren, ook in {n}. Wij verhelpen lekkages en verstoppingen, repareren cv-ketels en plaatsen kranen, toiletten en leidingen.',
      '{wijkzin}',
      'Aan de telefoon hoort u wanneer de loodgieter bij u kan zijn. Ter plekke bespreekt hij de oorzaak, de oplossing en de prijs. Pas als u akkoord bent, begint hij. U ontvangt een werkbon met foto\u2019s, en op het uitgevoerde werk zit garantie.'],
 ]
@@ -142,7 +142,7 @@ KOSTEN_SLOT = ['De prijs hangt af van wat we aantreffen: hoe diep een verstoppin
 
 WAAROM_KOP = ['Waarom kiezen voor Ravenberg?']
 # twee formuleringen per reden; de zin over het lokale nummer krijgt het netnummer mee ({net})
-WAAROM = [(['Sinds 1987', 'Bijna veertig jaar ervaring'], ['We doen dit werk al bijna veertig jaar.', 'Ravenberg is in 1987 begonnen en doet sindsdien niets anders.']),
+WAAROM = [(['Jarenlange ervaring', 'Meer dan 10 jaar ervaring'], ['We doen dit werk al meer dan tien jaar.', 'Ravenberg doet al jaren niets anders dan loodgieterswerk.']),
           (['Dag en nacht bereikbaar', '24/7 aan de telefoon'], ['Ook in het weekend en op feestdagen krijgt u iemand aan de lijn.', 'Ook midden in de nacht en op zondag neemt er iemand op.']),
           (['De prijs vooraf', 'Eerst de prijs, dan het werk'], ['U hoort wat het kost voordat de loodgieter begint.', 'De loodgieter noemt de prijs en begint pas na uw akkoord.']),
           (['Werkbon met foto\u2019s', 'U ziet wat er gedaan is'], ['Na afloop krijgt u een werkbon met foto\u2019s van de oorzaak en van het herstel.', 'Na afloop krijgt u een werkbon met foto\u2019s van het werk.']),
