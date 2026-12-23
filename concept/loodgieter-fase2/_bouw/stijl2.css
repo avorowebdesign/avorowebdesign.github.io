@@ -183,9 +183,31 @@ form .knop{justify-self:start}
  .concept{margin-left:0}
 }
 @media (max-width:480px){
- .dienstlijst{columns:1}
  form{grid-template-columns:1fr}
  .cijfer b{font-size:72px}
  .knop.groot{font-size:25px;padding:0 18px}
+}
+@media (max-width:860px){
+ .sectie{padding:52px 0}
+ .dienstlijst{columns:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px;margin-top:28px}
+ .dienstlijst li{align-items:flex-start;gap:9px;padding:12px 0;font-size:19px;line-height:1.12}
+ .dienstlijst svg{margin-top:3px;width:15px;height:15px}
+ .dienstlijst li:nth-last-child(-n+2){border-bottom:0}
+ .fotoplek{aspect-ratio:16/9}
+ .blok{padding:40px 0}
+ .uitleg{padding-left:18px}
+ .reviews-kop{align-items:flex-start}
+ .cijfer{width:100%}
+ .hulp{padding:24px}
+ summary h3{font-size:24px}
+ .partnerlijst li{min-height:88px;padding:16px 12px}
+ .voet-kol{gap:32px}
+}
+@media (max-width:480px){
+ body{font-size:17px}
+ h2{font-size:36px}
+ .usp li,.usp li+li{font-size:19px;padding:14px 0}
+ .usp li:nth-child(even){padding-left:12px}
+ .intro{padding-top:28px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}summary svg{transition:none}}
