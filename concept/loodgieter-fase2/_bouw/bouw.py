@@ -15,6 +15,7 @@ def svg(d, extra=''):
     return f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"{extra}>{d}</svg>'
 IC = {
  'tel': svg('<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/>'),
+ 'bel': '<span class="i247" aria-hidden="true"></span>',
  'check': svg('<path d="M4 12.5l5 5L20 6.5"/>', ' stroke-width="2.6"'),
  'druppel': svg('<path d="M12 2.5s6.5 6.8 6.5 11.5a6.5 6.5 0 0 1-13 0C5.5 9.3 12 2.5 12 2.5z"/>'),
  'afvoer': svg('<path d="M4 4h16M7 4v5a5 5 0 0 0 10 0V4M12 14v3a3 3 0 0 0 3 3h5"/>'),
@@ -36,7 +37,7 @@ def kop_html(logo):
 <header class="kop"><div class="wrap kop-in">
 <a class="merk" href="#top" aria-label="{E(I.H1)}, naar boven"><img src="../media/{logo}" width="336" height="240" alt="{E(I.H1)} logo"><span><b>Loodgieter</b><i>{E(I.PLAATS)}</i></span></a>
 <nav id="menu" aria-label="Hoofdmenu"><ul>{menu}</ul></nav>
-<a class="kop-bel" href="{TELLINK}">{IC['tel']}<span>{I.TEL}</span></a>
+<a class="kop-bel" href="{TELLINK}">{IC['bel']}<span>{I.TEL}</span></a>
 <button class="menuknop" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu">{IC['menu']}</button>
 </div></header>'''
 
@@ -54,7 +55,7 @@ def reviews_html():
 def spoed_html():
     return f'''<section class="spoed" id="spoed"><div class="wrap"><div class="spoed-in">
 <div><h2>{E(I.SPOED_KOP)}</h2><p>{E(I.SPOED_TEKST)}</p></div>
-<a class="knop knop-bel groot" href="{TELLINK}">{IC['tel']}<span>{I.TEL}</span></a>
+<a class="knop knop-bel groot" href="{TELLINK}">{IC['bel']}<span>{I.TEL}</span></a>
 </div></div></section>'''
 
 def diensten_html():
@@ -62,7 +63,7 @@ def diensten_html():
     blokken = ''
     for b in I.BLOKKEN:
         blokken += f'''<article class="blok" id="{b['id']}">
-<div class="blok-kop"><span class="icoon">{IC[b['icoon']]}</span><h3>{E(b['kop'])}</h3><div class="fotoplek" aria-hidden="true">Foto volgt</div></div>
+<div class="blok-kop"><span class="icoon">{IC[b['icoon']]}</span><h3>{E(b['kop'])}</h3><div class="fotoplek" role="img" aria-label="{E(I.BLOKFOTO_ALT[b['id']])}">Foto volgt</div></div>
 <div class="blok-tekst">{p(b['tekst'])}
 <div class="uitleg"><h4>{E(b['vraag'])}</h4>{p(b['antwoord'])}</div></div>
 </article>'''
@@ -81,7 +82,7 @@ def sinds_html(foto):
 def kosten_html():
     return f'''<section class="sectie kosten"><div class="wrap kosten-in">
 <div><h2>{E(I.KOSTEN_KOP)}</h2>{p(I.KOSTEN)}</div>
-<aside class="hulp"><p>{E(I.KOSTEN_HULP)}</p><a class="knop knop-bel" href="{TELLINK}">{IC['tel']}<span>{I.TEL}</span></a><a class="knop knop-lijn" href="#contact">Offerte aanvragen</a></aside>
+<aside class="hulp"><p>{E(I.KOSTEN_HULP)}</p><a class="knop knop-bel" href="{TELLINK}">{IC['bel']}<span>{I.TEL}</span></a><a class="knop knop-lijn" href="#contact">Offerte aanvragen</a></aside>
 </div></section>'''
 
 def voordelen_html():
@@ -93,24 +94,25 @@ def vragen_html():
     return f'''<section class="sectie vragen" id="vragen"><div class="wrap vragen-in"><h2>{E(I.VRAAG_KOP)}</h2><div class="vraaglijst">{d}</div></div></section>'''
 
 def voet_html(logo):
-    partners = ''.join(f'<li>{E(x)}</li>' for x in I.PARTNERS)
+    partners = ''.join(f'<li><img src="{I.BRON}{f}" width="{w}" height="{h}" alt="{E(n)} Partner {E(I.H1)}" loading="lazy"></li>' for n, f, w, h in I.PARTNERS)
+    pin = f'<img class="pin" src="{I.BRON}{I.PINNEN[1]}" width="{I.PINNEN[2]}" height="{I.PINNEN[3]}" alt="{E(I.PINNEN[0])}" loading="lazy">'
     info = f'<li>{IC["pin"]}<span>{E(I.INFO[0])}</span></li><li>{IC["tel"]}<a href="{TELLINK}">{I.TEL}</a></li><li>{IC["klok"]}<span>{E(I.INFO[2])}</span></li>'
     return f'''<section class="sectie partners"><div class="wrap"><h2>{E(I.PARTNER_KOP)}</h2><p>{E(I.PARTNER_TEKST)}</p><ul class="partnerlijst">{partners}</ul></div></section>
 <footer class="voet" id="contact"><div class="wrap voet-in">
 <div class="formulier"><h2>{E(I.CONTACT_KOP)}</h2><p>{E(I.CONTACT_TEKST)}</p>
 <form onsubmit="return false"><label>Naam<input type="text" name="naam" autocomplete="name"></label><label>Telefoon<input type="tel" name="telefoon" autocomplete="tel"></label><label>E-mail<input type="email" name="email" autocomplete="email"></label><label class="breed">Bericht<textarea name="bericht" rows="4"></textarea></label><button class="knop knop-bel" type="submit">Verstuur bericht</button></form></div>
-<div class="voet-kol"><div><h2>{E(I.OVER_KOP)}</h2><p>{E(I.OVER)}</p></div>
+<div class="voet-kol"><div><h2>{E(I.OVER_KOP)}</h2><p>{E(I.OVER)}</p>{pin}</div>
 <div><h2>{E(I.INFO_KOP)}</h2><ul class="info">{info}</ul></div></div>
 </div>
 <div class="wrap voet-onder"><img src="../media/{logo}" width="336" height="240" alt="" loading="lazy"><span>Copyright {E(I.H1)} 2026</span><span class="concept">Ontwerpvoorstel door AVORO. Teksten en koppen zijn gelijk aan de huidige site.</span></div>
 </footer>
-<div class="belbalk"><a class="knop knop-bel" href="{TELLINK}">{IC['tel']}<span>{I.TEL}</span></a><a class="knop" href="#contact">Offerte</a></div>
+<div class="belbalk"><a class="knop knop-bel" href="{TELLINK}">{IC['bel']}<span>{I.TEL}</span></a><a class="knop" href="#contact">Offerte</a></div>
 <script>document.querySelector('.menuknop').addEventListener('click',function(){{var o=document.body.classList.toggle('menu-open');this.setAttribute('aria-expanded',o)}});document.querySelectorAll('#menu a').forEach(function(a){{a.addEventListener('click',function(){{document.body.classList.remove('menu-open')}})}});</script>'''
 
 def hero1():
     return f'''<section class="hero" id="top"><div class="wrap hero-in">
 <div class="hero-tekst"><h1>{E(I.H1)}</h1><p class="leus">{E(I.LEUS)}</p>
-<div class="knoppen"><a class="knop knop-bel groot" href="{TELLINK}">{IC['tel']}<span>{I.TEL}</span></a><a class="knop knop-lijn groot" href="#contact">Offerte aanvragen</a></div></div>
+<div class="knoppen"><a class="knop knop-bel groot" href="{TELLINK}">{IC['bel']}<span>{I.TEL}</span></a><a class="knop knop-lijn groot" href="#contact">Offerte aanvragen</a></div></div>
 <p class="intro">{E(I.INTRO)}</p>
 </div>
 <div class="wrap"><div class="hero-foto"><img src="../media/team-mensen-1152.webp" srcset="../media/team-mensen-760.webp 760w, ../media/team-mensen-1152.webp 1152w" sizes="(min-width:1200px) 1156px, 94vw" width="1152" height="501" alt="{E(I.H1)}" fetchpriority="high">
@@ -119,10 +121,19 @@ def hero1():
 
 def hero2():
     return f'''<section class="hero" id="top">
-<div class="hero-beeld"><img src="../media/team-breed-1600.webp" srcset="../media/team-breed-900.webp 900w, ../media/team-breed-1600.webp 1600w" sizes="100vw" width="1600" height="600" alt="{E(I.H1)}" fetchpriority="high"></div>
 <div class="wrap hero-in"><div class="hero-titel"><h1>{E(I.H1)}</h1><p class="leus">{E(I.LEUS)}</p></div>
-<div class="knoppen"><a class="knop knop-bel groot" href="{TELLINK}">{IC['tel']}<span>{I.TEL}</span></a><a class="knop knop-lijn groot" href="#contact">Offerte aanvragen</a></div></div>
-<div class="wrap hero-onder"><p class="intro">{E(I.INTRO)}</p>{usp_html()}</div></section>'''
+<div class="knoppen"><a class="knop knop-bel groot" href="{TELLINK}">{IC['bel']}<span>{I.TEL}</span></a><a class="knop knop-lijn groot" href="#contact">Offerte aanvragen</a></div></div>
+<div class="hero-beeld"><img src="../media/team-mensen-1152.webp" srcset="../media/team-mensen-760.webp 760w, ../media/team-mensen-1152.webp 1152w" sizes="100vw" width="1152" height="501" alt="{E(I.H1)}" fetchpriority="high"></div>
+<div class="wrap">{usp_html()}<p class="intro">{E(I.INTRO)}</p></div></section>'''
+
+def hero3():
+    return f'''<section class="hero" id="top"><div class="wrap hero-in">
+<div class="hero-tekst"><h1>{E(I.H1)}</h1><p class="leus">{E(I.LEUS)}</p>
+<div class="knoppen"><a class="knop knop-bel groot" href="{TELLINK}">{IC['bel']}<span>{I.TEL}</span></a><a class="knop knop-lijn groot" href="#contact">Offerte aanvragen</a></div>
+<div class="hero-score"><b>{I.REV_CIJFER}</b><div>{STERREN}<small>op Google</small></div></div></div>
+<div class="hero-foto"><img src="../media/team-boog-1152.webp" srcset="../media/team-boog-700.webp 700w, ../media/team-boog-1152.webp 1152w" sizes="(min-width:900px) 600px, 92vw" width="1152" height="657" alt="{E(I.H1)}" fetchpriority="high"></div>
+</div></section>
+<section class="onderhero"><div class="wrap">{usp_html()}<p class="intro">{E(I.INTRO)}</p></div></section>'''
 
 def pagina(nr, hero, logo, logo_voet, fonts):
     css = open(os.path.join(HIER, f'stijl{nr}.css'), encoding='utf-8').read()
@@ -154,8 +165,9 @@ def schrijf(pad, tekst):
 
 schrijf(os.path.join(UIT, 'ontwerp-1', 'index.html'), pagina(1, hero1(), 'logo.webp', 'logo-wit.webp', ['bricolage-grotesque-latin-wght-normal.woff2', 'figtree-latin-wght-normal.woff2']))
 schrijf(os.path.join(UIT, 'ontwerp-2', 'index.html'), pagina(2, hero2(), 'logo-wit.webp', 'logo-wit.webp', ['barlow-condensed-latin-700-normal.woff2', 'barlow-latin-400-normal.woff2']))
+schrijf(os.path.join(UIT, 'ontwerp-3', 'index.html'), pagina(3, hero3(), 'logo.webp', 'logo-wit.webp', ['red-hat-display-latin-wght-normal.woff2', 'red-hat-text-latin-wght-normal.woff2']))
 schrijf(os.path.join(UIT, 'index.html'), f'''<!DOCTYPE html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>Ontwerpvoorstellen loodgietersites</title>
-<style>body{{margin:0;font:17px/1.6 system-ui,sans-serif;background:#f3f7fb;color:#0b2545}}main{{max-width:900px;margin:0 auto;padding:48px 20px}}h1{{font-size:30px;margin:0 0 8px}}p{{margin:0 0 28px;max-width:60ch}}.rij{{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}}a{{display:block;padding:28px;background:#fff;border:1px solid #d5e1ee;border-radius:14px;color:inherit;text-decoration:none}}a:hover{{border-color:#1586dc}}a.donker{{background:#061a33;color:#fff;border-color:#061a33;border-radius:2px}}b{{display:block;font-size:22px;margin-bottom:6px}}</style></head><body><main>
+<style>body{{margin:0;font:17px/1.6 system-ui,sans-serif;background:#f3f7fb;color:#0b2545}}main{{max-width:900px;margin:0 auto;padding:48px 20px}}h1{{font-size:30px;margin:0 0 8px}}p{{margin:0 0 28px;max-width:60ch}}.rij{{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}}a{{display:block;padding:28px;background:#fff;border:1px solid #d5e1ee;border-radius:14px;color:inherit;text-decoration:none}}a:hover{{border-color:#1586dc}}a.donker{{background:#061a33;color:#fff;border-color:#061a33;border-radius:2px}}a.blauw{{background:#1380dc;color:#fff;border-color:#1380dc;border-radius:28px}}b{{display:block;font-size:22px;margin-bottom:6px}}</style></head><body><main>
 <h1>Twee ontwerpvoorstellen</h1><p>Beide voorstellen gebruiken de bestaande teksten van loodgieter-aalden.nl. Koppen, tekst en volgorde zijn gelijk aan de huidige site; alleen de vormgeving is nieuw.</p>
-<div class="rij"><a href="ontwerp-1/"><b>Ontwerp 1: licht</b>Licht en vriendelijk, met ronde vormen en een gele belknop.</a><a class="donker" href="ontwerp-2/"><b>Ontwerp 2: donker</b>Donkerblauw en strak, met grote smalle koppen en rechte lijnen.</a></div></main></body></html>''')
+<div class="rij"><a class="donker" href="ontwerp-2/"><b>Ontwerp A: donker</b>Donkerblauw en strak, met grote smalle koppen en rechte lijnen.</a><a class="blauw" href="ontwerp-3/"><b>Ontwerp B: helder blauw</b>Wit met het blauw van het logo, ronde bogen en stevige letters.</a></div></main></body></html>''')
 print('klaar')

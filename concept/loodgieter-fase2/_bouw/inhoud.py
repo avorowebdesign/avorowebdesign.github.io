@@ -72,7 +72,11 @@ VRAGEN = [
 ]
 PARTNER_KOP = 'Onze partners'
 PARTNER_TEKST = 'Wij garanderen enkel het gebruik van hoogwaardige materialen en producten tegen de meest betaalbare tarieven.'
-PARTNERS = ['Nefit', 'Uponor', 'Honeywell', 'Viega', 'Remeha', 'Geberit', 'Vaillant', 'Wavin', 'Grohe', 'Atag']
+# Bestaande afbeeldingen van de site zelf (zelfde bestanden en alt-teksten blijven staan)
+BRON = 'https://loodgieter-aalden.nl/wp-content/uploads/2024/10/'
+PARTNERS = [('Nefit', 'Nefit-Partner-Loodgieter-Aalden.webp', 114, 60), ('Uponor', 'Uponor-Partner-Loodgieter-Aalden.webp', 625, 156), ('Honeywell', 'Honeywell-Partner-Loodgieter-Aalden.webp', 207, 40), ('Viega125', 'Viega125-Partner-Loodgieter-Aalden.webp', 328, 281), ('Remeha', 'Remeha-Partner-Loodgieter-Aalden.webp', 138, 33), ('Geberit', 'Geberit-Partner-Loodgieter-Aalden.webp', 387, 53), ('Vaillant', 'Vaillant-Partner-Loodgieter-Aalden.webp', 272, 72), ('Wavin', 'Wavin-Partner-Loodgieter-Aalden-1024x402.webp', 800, 314), ('Grohe', 'Grohe-Partner-Loodgieter-Aalden.webp', 243, 183), ('Atag', 'Atag-Partner-Loodgieter-Aalden.webp', 600, 450)]
+PINNEN = ('Pinnen ja graag logo', 'Pinnen-ja-graag-logo.webp', 800, 304)
+BLOKFOTO_ALT = {'lekkage': 'Lekkage lekdetectie Aalden', 'ontstoppen': 'Ontstoppen Aalden', 'cv-ketel': 'CV-Ketel reparatie onderhoud Aalden', 'spoedservice': 'Spoed loodgieter Aalden'}
 CONTACT_KOP = 'Neem contact op met Loodgieter Aalden'
 CONTACT_TEKST = 'Via onderstaand formulier kunt u contact met ons opnemen. Wij zullen u zo spoedig mogelijk berichten.'
 OVER_KOP = 'Over ons'
