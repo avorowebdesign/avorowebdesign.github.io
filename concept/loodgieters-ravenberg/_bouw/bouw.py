@@ -391,7 +391,7 @@ def pkop(items, h1, zin, foto, alt, label, tel=TEL, lijst=None, team=False):
 '''
 
 def vragen_html(v):
-    return '<div class="vragen">' + ''.join(f'<details><summary>{E(q)}</summary><p>{E(a)}</p></details>' for q, a in v) + '</div>'
+    return '<div class="vragen">' + ''.join(f'<details><summary><H3>{E(q)}</H3></summary><p>{E(a)}</p></details>' for q, a in v) + '</div>'
 
 def dienstkaarten(uitsluiten=None, suffix=''):
     out = []
@@ -446,6 +446,11 @@ def _uvorm(q):
         q = q.replace(a, b)
     return q
 OFFERTE = {}
+def koppen3(uit):
+    """H3 alleen voor diensten en vragen (in de sjablonen geschreven als <H3>). Alle andere tussenkopjes worden een alinea met klasse k3."""
+    uit = re.sub(r'<h3( class="([^"]*)")?>', lambda m: f'<p class="k3{" " + m.group(2) if m.group(2) else ""}">', uit).replace('</h3>', '</p>')
+    return uit.replace('<H3', '<h3').replace('</H3>', '</h3>')
+
 def schrijf(naam, inhoud):
     # in de gemeente Amsterdam beheert Waternet het riool; meldingen gaan daarheen
     for _a, _b in (('meldt u dat bij de gemeente Amsterdam', 'meldt u dat bij Waternet, dat in Amsterdam het riool beheert'), ('Het riool onder de straat is van de gemeente Amsterdam', 'Het riool onder de straat wordt in Amsterdam beheerd door Waternet'), ('daarna de gemeente Amsterdam', 'daarna Waternet, dat in Amsterdam het riool beheert'), ('<dd>Gemeente Amsterdam</dd>', '<dd>Waternet</dd>'), ('Het hoofdriool onder de straat is van de gemeente Amsterdam.', 'Het hoofdriool onder de straat wordt in Amsterdam beheerd door Waternet.'), ('Daarna is het van de gemeente Amsterdam.', 'Daarna beheert Waternet het voor de gemeente Amsterdam.'), ('De gemeente Amsterdam beheert het riool onder de straat.', 'Waternet beheert in Amsterdam het riool onder de straat.'), ('Het hoofdriool onder de straat is van de gemeente Doetinchem.', 'Het hoofdriool onder de straat wordt in Doetinchem beheerd door Buha.'), ('Daarna is het van de gemeente Doetinchem.', 'Daarna beheert Buha het voor de gemeente Doetinchem.'), ('De gemeente Doetinchem beheert het riool onder de straat.', 'Buha beheert in Doetinchem het riool onder de straat.'), ('meldt u dat bij de gemeente Doetinchem', 'meldt u dat bij Buha, dat in Doetinchem het riool beheert'), ('daarna de gemeente Doetinchem', 'daarna Buha, dat in Doetinchem het riool beheert'), ('Het riool onder de straat is van de gemeente Doetinchem', 'Het riool onder de straat wordt in Doetinchem beheerd door Buha')): inhoud = inhoud.replace(_a, _b)
@@ -470,12 +475,12 @@ def schrijf(naam, inhoud):
         OFFERTE[_ok] = [_on, _nr]
         uit = uit.replace(f'href="{ROOT}contact/"', f'href="{ROOT}contact/?plaats={_ok}"')
     uit = uit.replace('aan Den Hoef', 'aan den Hoef')
-    uit = re.sub(r'(<summary>|"name":")([^<"]*\bjullie\b[^<"]*)', lambda m: m.group(1) + _uvorm(m.group(2)), uit)
+    uit = re.sub(r'(<summary><H3>|"name":")([^<"]*\bjullie\b[^<"]*)', lambda m: m.group(1) + _uvorm(m.group(2)), uit)
     if ROUTES[naam].startswith('vragen'): uit = re.sub(r'>([^<]*\bjullie\b[^<]*)<', lambda m: '>' + _uvorm(m.group(1)) + '<', uit)
     for _a, _b in CORRECTIES.get(ROUTES[naam], []):   # losse punten uit de leesrondes, per pagina
         uit = uit.replace(E(_a) + ' ', E(_b) + ' ' if _b else '').replace(E(_a), E(_b))
     uit = re.sub(r'<p>\s*</p>', '', uit); uit = re.sub(r'<h3>[^<]*</h3>(?=\s*(<h3>|</div>))', '', uit)
-    open(pad, 'w', encoding='utf-8').write(uit)
+    open(pad, 'w', encoding='utf-8').write(koppen3(uit))
     GESCHREVEN.append(ROUTES[naam])
 
 # ---------- home ----------
@@ -555,7 +560,7 @@ def werkwijze_html():
     return '<ol class="werkwijze">' + ''.join(f'<li><span class="ww-nr">{n}</span><div class="ww-in"><span class="icoon">{TELSVG if i == "tel" else IC[i]}</span><h3>{t}</h3><p>{z}</p><p class="ww-uit">{u}</p></div></li>' for n, (i, t, z, u) in enumerate(WERKWIJZE, 1)) + f'<li class="ww-klaar"><span class="ww-nr">5</span><div class="ww-in"><span class="icoon">{IC["vink"]}</span><div><h3>U kunt weer verder</h3><p>Het probleem is verholpen en u hoeft nergens meer achteraan te bellen. Is er later toch iets met ons werk, dan belt u ons en kijken we er opnieuw naar.</p></div><p class="ww-uit">U bent geholpen</p></div></li></ol>'
 
 def groepen_html():
-    return ''.join(f'<article class="groep{" groep-spoed" if sl == ["spoed"] else ""}"><span class="icoon">{IC[i]}</span><h3>{t}</h3><p>{z}</p><ul>' + ''.join(f'<li><a href="{D[s]["slug"]}.html">{D[s]["naam"]}{PIJL}</a></li>' for s in sl) + '</ul></article>' for i, t, z, sl in GROEPEN)
+    return ''.join(f'<article class="groep{" groep-spoed" if sl == ["spoed"] else ""}"><span class="icoon">{IC[i]}</span><H3>{t}</H3><p>{z}</p><ul>' + ''.join(f'<li><a href="{D[s]["slug"]}.html">{D[s]["naam"]}{PIJL}</a></li>' for s in sl) + '</ul></article>' for i, t, z, sl in GROEPEN)
 
 def home():
     def dl(slug, naam=None): return f'<a href="{D[slug]["slug"]}.html">{naam or D[slug]["naam"]}</a>'
@@ -564,7 +569,7 @@ def home():
           ('Wat doe ik bij een lekkage?', 'Draai de hoofdkraan dicht, meestal bij de watermeter. Komt er water bij stopcontacten of lampen, zet dan die groep in de meterkast uit. Bel ons daarna.'),
           ('Weet ik vooraf wat het kost?', 'Ja. De loodgieter noemt de prijs voordat hij begint. Bij grotere klussen krijgt u een vaste prijs.'),
           ('Betaalt mijn verzekering?', "Dat hangt af van uw polis. U krijgt een werkbon met foto's, zodat u de schade makkelijk kunt melden.")]
-    kort = ''.join(f'<article class="pkaart"><h3>{E(q)}</h3><p>{E(a)}</p></article>' for q, a in vr)
+    kort = ''.join(f'<article class="pkaart"><H3>{E(q)}</H3><p>{E(a)}</p></article>' for q, a in vr)
     tegels = ''.join(f'<li class="tegel"><span class="icoon">{IC[i]}</span><b>{t}</b><span>{z}</span></li>' for i, t, z in [
         ('agenda', 'Sinds 1987', 'Bijna veertig jaar ervaring in het vak.'), ('euro', 'Prijs vooraf', 'U hoort wat het kost voordat we beginnen.'),
         ('schild', 'Garantie', 'Op het werk dat we uitvoeren.'), ('speld', 'Heel Nederland', 'In steden en dorpen in alle provincies.')])
@@ -905,7 +910,7 @@ def stad(s):
         riool_kop, riool_intro = kv(N.RIOOL_KOP, 'rioolkop'), kv(N.RIOOL_INTRO, 'rioolintro')
         stappen_l, riool_slot = rioolblok(gem, gemn, kz)
         buurt_kop, vragen_kop, meta = kv(N.BUURT_KOP, 'buurtkop'), kv(N.VRAGEN_KOP, 'vraagkop'), kv(N.META, 'meta')
-    dblok = ''.join(f'<article class="pkaart"><h3>{E(h)}</h3><p>{E(t)}</p><p class="pk-links">' + ''.join(f'<a href="{_dl(ds)}">{E(lt)}{PIJL}</a>' for lt, ds in ls) + '</p></article>' for h, t, ls in diensten)
+    dblok = ''.join(f'<article class="pkaart"><H3>{E(h)}</H3><p>{E(t)}</p><p class="pk-links">' + ''.join(f'<a href="{_dl(ds)}">{E(lt)}{PIJL}</a>' for lt, ds in ls) + '</p></article>' for h, t, ls in diensten)
     kosten = ''.join(f'<tr><th scope="row">{E(o)}</th><td>{v + " " if v else ""}{eur(b)}<small class="incl">{inclbtw(b)} incl. btw</small></td></tr>' for o, b, v in N.KOSTEN)
     waaromhtml = ''.join(f'<article class="pkaart"><h3>{E(h)}</h3><p>{E(t)}</p></article>' for h, t in waarom)
     stappen = ''.join(f'<li><b>{E(h)}</b><span>{E(t)}</span></li>' for h, t in stappen_l)
@@ -1111,7 +1116,7 @@ def wijk(slug, w):
             _t = f(next(x for x in N.DIENSTEN[_i][2] if 'loden' not in x.lower() and 'lood' not in x.lower()))
         _d2.append((_k, _t, _l))
     diensten = _d2
-    dblok = ''.join(f'<article class="pkaart"><h3>{E(h)}</h3><p>{E(t)}</p><p class="pk-links">' + ''.join(f'<a href="{_dl(ds)}">{E(lt)}{PIJL}</a>' for lt, ds in ls) + '</p></article>' for h, t, ls in diensten)
+    dblok = ''.join(f'<article class="pkaart"><H3>{E(h)}</H3><p>{E(t)}</p><p class="pk-links">' + ''.join(f'<a href="{_dl(ds)}">{E(lt)}{PIJL}</a>' for lt, ds in ls) + '</p></article>' for h, t, ls in diensten)
     eur = lambda b: ('€ ' + f'{b:.2f}'.replace('.', ',')).replace(',00', '')
     kosten = ''.join(f'<tr><th scope="row">{E(o)}</th><td>{v + " " if v else ""}{eur(b)}<small class="incl">{inclbtw(b)} incl. btw</small></td></tr>' for o, b, v in N.KOSTEN)
     stappen_l, riool_slot = rioolblok(gem, gemn, kz)
@@ -1373,7 +1378,7 @@ def diensten_overzicht():
                 [kruimel_schema(items)], fotosrc('klus-wastafel', True)) + kop('diensten') + '<main id="inhoud">' + pkop(items, 'Diensten', 'Van een druppelende kraan tot een verstopt riool. Kies uw probleem. Op elke pagina leest u hoe u het herkent, wat u zelf alvast kunt doen en hoe wij het oplossen.', 'klus-wastafel', 'Loodgieter van Ravenberg sluit de afvoer van een wastafel aan', 'Foto: loodgieter aan het werk') + f'''
 <section class="sectie sectie-wit"><div class="wrap">
 <div class="kopblok"><h2 class="kap">Wat we oplossen</h2><p>Weet u niet zeker wat er aan de hand is? Bel ons, dan denken we mee.</p></div>
-{''.join(f'<div class="dgroep"><h3><span class="icoon">{IC[i]}</span>{t}</h3><p>{z}</p><div class="kaarten">' + ''.join(dienstkaart(D[x]) for x in sl) + '</div></div>' for i, t, z, sl in GROEPEN)}
+{''.join(f'<div class="dgroep"><H3><span class="icoon">{IC[i]}</span>{t}</H3><p>{z}</p><div class="kaarten">' + ''.join(dienstkaart(D[x]) for x in sl) + '</div></div>' for i, t, z, sl in GROEPEN)}
 </div></section>
 <section class="sectie"><div class="wrap twee">
 <div class="kopblok"><h2 class="kap">Goed om te weten</h2></div>
@@ -1389,7 +1394,7 @@ def diensten_overzicht():
 # ---------- vragen ----------
 def vragen():
     items = [('Home', 'index.html'), ('Vragen', 'vragen.html')]
-    per = ''.join(f'<div class="prov"><h3><a href="{d["slug"]}.html">{d["naam"]}</a></h3><ul class="vraaglijst">' + ''.join(f'<li><a href="{d["slug"]}.html#vragen">{E(q)}</a></li>' for q, _ in d['vragen'][:3]) + '</ul></div>' for d in DIENSTEN)
+    per = ''.join(f'<div class="prov"><H3><a href="{d["slug"]}.html">{d["naam"]}</a></H3><ul class="vraaglijst">' + ''.join(f'<li><a href="{d["slug"]}.html#vragen">{E(q)}</a></li>' for q, _ in d['vragen'][:3]) + '</ul></div>' for d in DIENSTEN)
     return head('vragen.html', 'Veelgestelde vragen over loodgieterswerk | Ravenberg', 'Veelgestelde vragen: waar zit de hoofdkraan, wie betaalt de loodgieter, wanneer belt u de gemeente en wat kunt u zelf doen bij een lekkage?',
                 [kruimel_schema(items), faq_schema(ALGEMENE_VRAGEN)], fotosrc('klus-sifon', True)) + kop('vragen') + '<main id="inhoud">' + pkop(items, 'Veelgestelde vragen', 'De vragen die we het vaakst aan de telefoon krijgen, met een duidelijk antwoord. Staat uw vraag er niet bij? Bel ons gerust.', 'klus-sifon', 'Loodgieter van Ravenberg maakt de sifon onder een gootsteen los', 'Foto: loodgieter aan het werk') + f'''
 <section class="sectie sectie-wit"><div class="wrap twee">
@@ -1398,7 +1403,7 @@ def vragen():
 </div></section>
 <section class="sectie"><div class="wrap">
 <div class="kopblok"><h2 class="kap">Vragen per onderwerp</h2><p>Kies een vraag. U komt dan bij het antwoord op de pagina van die dienst.</p></div>
-<div class="gebied">{per}<div class="prov"><h3><a href="kosten.html">Kosten</a></h3><ul class="vraaglijst"><li><a href="kosten.html#vragen">Waarom noemen jullie de prijs vooraf?</a></li><li><a href="kosten.html#vragen">Is een loodgieter in het weekend duurder?</a></li><li><a href="kosten.html#vragen">Krijg ik een vaste prijs?</a></li><li><a href="kosten.html">Wie betaalt de loodgieter?</a></li></ul></div></div>
+<div class="gebied">{per}<div class="prov"><H3><a href="kosten.html">Kosten</a></H3><ul class="vraaglijst"><li><a href="kosten.html#vragen">Waarom noemen jullie de prijs vooraf?</a></li><li><a href="kosten.html#vragen">Is een loodgieter in het weekend duurder?</a></li><li><a href="kosten.html#vragen">Krijg ik een vaste prijs?</a></li><li><a href="kosten.html">Wie betaalt de loodgieter?</a></li></ul></div></div>
 </div></section>
 {slot('Staat uw vraag er niet bij?')}
 </main>
@@ -1638,7 +1643,7 @@ _nv = head('index.html', 'Pagina niet gevonden | Ravenberg Loodgieters', 'Deze p
 ''' + voet()
 _nv = re.sub(r'<link rel="canonical"[^>]*>\n?', '', _nv); _nv = re.sub(r'<meta property="og:url"[^>]*>', '', _nv); _nv = re.sub(r'<meta name="robots"[^>]*>', '<meta name="robots" content="noindex">', _nv)
 _nv = re.sub(r'<span class="nr leeg">[^<]*</span>', f'<span class="nr">{HOOFD}</span>', _nv).replace('href="#bellen"', f'href="{tellink(HOOFD)}"')
-open(os.path.join(UIT, '404.html'), 'w', encoding='utf-8').write(routeer(_nv))
+open(os.path.join(UIT, '404.html'), 'w', encoding='utf-8').write(koppen3(routeer(_nv)))
 # app.js meeleveren; live zonder het conceptblok
 _js = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'app.js'), encoding='utf-8').read()
 _js = re.sub(r'// PIL-BEGIN.*?// PIL-EIND\n', '', _js, flags=re.S)
