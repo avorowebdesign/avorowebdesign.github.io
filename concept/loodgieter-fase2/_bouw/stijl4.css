@@ -18,6 +18,7 @@ b{font-weight:700}
 .skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;z-index:99;background:var(--wit);padding:10px 14px}
 .sectie{padding:clamp(56px,8vw,108px) 0}
 .glogo{width:44px;height:44px;flex:none;padding:7px;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(10,31,60,.18)}
+.hero-score .glogo{box-shadow:none;background:var(--ijs,#f1f4f8)}
 .sterren{display:inline-flex;gap:2px;color:#ffb81f}.sterren svg{width:18px;height:18px}
 
 .i247{width:1.9em;height:1.9em;margin:-.2em 0;flex:none;background:currentColor;-webkit-mask:url(../media/bel247.png) center/contain no-repeat;mask:url(../media/bel247.png) center/contain no-repeat}
@@ -47,12 +48,12 @@ nav a:hover{background:var(--grijs)}
 .hero-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
 .leus{font:700 clamp(21px,2.3vw,29px)/1.2 var(--kop);color:var(--nacht-2);letter-spacing:-.015em;margin-top:16px}
 .knoppen{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px;color:var(--nacht)}
-.hero-score{display:inline-flex;align-items:center;gap:12px;margin-top:26px;color:var(--nacht)}
+.hero-score{position:absolute;left:22px;bottom:-30px;display:flex;align-items:center;gap:12px;padding:12px 22px 12px 12px;background:#fff;border-radius:16px;color:var(--nacht);box-shadow:0 10px 26px rgba(8,30,60,.28)}
 .hero-score b{font:800 30px/1 var(--kop)}
-.hero-score small{display:block;font-size:14px;font-weight:600;color:var(--tekst)}
+.hero-score small{display:block;font-size:14px;font-weight:600;color:var(--nacht)}
 .hero-foto{position:relative;margin:0 14px 14px 0}
 .hero-foto::before{content:"";position:absolute;inset:14px -14px -14px 14px;background:var(--fel);border-radius:22px}
-.hero-foto img{position:relative;width:100%;aspect-ratio:1152/743;object-fit:cover;border-radius:22px}
+.hero-foto>img{position:relative;width:100%;aspect-ratio:1152/743;object-fit:cover;border-radius:22px}
 
 .onderhero{background:var(--nacht);color:#cfdcec;padding:clamp(36px,5vw,64px) 0}
 .onderhero .wrap{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}

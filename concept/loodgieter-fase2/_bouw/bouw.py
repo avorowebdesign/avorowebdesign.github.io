@@ -130,9 +130,9 @@ def hero2():
 def hero3():
     return f'''<section class="hero" id="top"><div class="wrap hero-in">
 <div class="hero-tekst"><h1>{E(I.H1)}</h1><p class="leus">{E(I.LEUS)}</p>
-<div class="knoppen"><a class="knop knop-bel groot" href="{TELLINK}">{IC['bel']}<span>{I.TEL}</span></a><a class="knop knop-lijn groot" href="#contact">Offerte aanvragen</a></div>
+<div class="knoppen"><a class="knop knop-bel groot" href="{TELLINK}">{IC['bel']}<span>{I.TEL}</span></a><a class="knop knop-lijn groot" href="#contact">Offerte aanvragen</a></div></div>
+<div class="hero-foto"><img src="../media/team2-hoog-1152.webp" srcset="../media/team2-hoog-700.webp 700w, ../media/team2-hoog-1152.webp 1152w" sizes="(min-width:900px) 600px, 92vw" width="1152" height="743" alt="{E(I.H1)}" fetchpriority="high">
 <div class="hero-score">{GOOGLE}<b>{I.REV_CIJFER}</b><div>{STERREN}<small>op Google</small></div></div></div>
-<div class="hero-foto"><img src="../media/team2-hoog-1152.webp" srcset="../media/team2-hoog-700.webp 700w, ../media/team2-hoog-1152.webp 1152w" sizes="(min-width:900px) 600px, 92vw" width="1152" height="743" alt="{E(I.H1)}" fetchpriority="high"></div>
 </div></section>
 <section class="onderhero"><div class="wrap">{usp_html()}<p class="intro">{E(I.INTRO)}</p></div></section>'''
 

@@ -19,6 +19,7 @@ b{font-weight:700}
 .skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;z-index:99;background:var(--wit);padding:10px 14px}
 .sectie{padding:clamp(56px,8vw,108px) 0}
 .glogo{width:44px;height:44px;flex:none;padding:7px;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(10,31,60,.18)}
+.hero-score .glogo{box-shadow:none;background:var(--ijs,#f1f4f8)}
 .sterren{display:inline-flex;gap:2px;color:#ffb81f}.sterren svg{width:18px;height:18px}
 
 .knop{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font:800 17px/1 var(--kop);text-decoration:none;white-space:nowrap;border:0;cursor:pointer}
@@ -52,10 +53,11 @@ nav a:hover{background:var(--ijs)}
 .knoppen{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px;color:var(--wit)}
 .hero .knop-bel{background:var(--wit);color:var(--nacht)}
 .hero .knop-bel:hover{background:var(--ijs)}
-.hero-score{display:inline-flex;align-items:center;gap:12px;margin-top:28px;padding:10px 20px 10px 14px;background:rgba(12,42,77,.28);border-radius:999px;color:var(--wit)}
-.hero-score b{font:900 28px/1 var(--kop)}
-.hero-score small{display:block;font-size:14px;font-weight:600}
-.hero-foto img{width:100%;aspect-ratio:1152/743;object-fit:cover;border-radius:200px 200px 32px 32px;border:6px solid var(--wit)}
+.hero-foto{position:relative}
+.hero-score{position:absolute;left:22px;bottom:-30px;display:flex;align-items:center;gap:12px;padding:12px 22px 12px 12px;background:#fff;border-radius:999px;color:var(--nacht);box-shadow:0 10px 26px rgba(8,30,60,.28)}
+.hero-score b{font:900 30px/1 var(--kop)}
+.hero-score small{display:block;font-size:14px;font-weight:600;color:var(--nacht)}
+.hero-foto>img{width:100%;aspect-ratio:1152/743;object-fit:cover;border-radius:200px 200px 32px 32px;border:6px solid var(--wit)}
 
 .onderhero{padding:clamp(40px,6vw,72px) 0 0}
 .onderhero .wrap{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
@@ -160,7 +162,7 @@ form .knop{justify-self:start;background:var(--blauw)}
 @media (max-width:880px){
  .hero-in,.onderhero .wrap,.diensten .wrap,.blokken .wrap,.sinds-in,.kosten-in,.vragen-in,.voet-in,.reviews-rij,.voordeel{grid-template-columns:minmax(0,1fr)}
  .hero{clip-path:ellipse(190% 100% at 50% 0);padding-bottom:56px}
- .hero-foto img{border-radius:120px 120px 24px 24px;border-width:4px}
+ .hero-foto>img{border-radius:120px 120px 24px 24px;border-width:4px}
  .knoppen .knop,.spoed-in .knop{flex:1 1 100%;width:100%}
  .sinds img{border-radius:110px 110px 24px 24px}
  .fotoplek{border-radius:100px 100px 20px 20px}
