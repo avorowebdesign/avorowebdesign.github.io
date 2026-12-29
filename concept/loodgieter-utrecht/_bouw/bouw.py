@@ -59,7 +59,7 @@ def schrijf(hier, titel, desc, inhoud, dienst=None, **kw):
     t = f'''<!DOCTYPE html>
 <html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{titel}</title><meta name="description" content="{E(desc)}"><meta name="robots" content="noindex, nofollow">
-<link rel="preload" href="{R}media/red-hat-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="icon" type="image/png" href="{R}media/favicon-512.png"><meta property="og:type" content="website"><meta property="og:title" content="{titel}"><meta property="og:description" content="{E(desc)}"><meta property="og:image" content="{DOMEIN}media/loodgieter-utrecht-preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="{R}stijl.css">
+<link rel="preload" href="{R}media/red-hat-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="icon" type="image/png" href="{R}media/favicon-512.png"><meta property="og:type" content="website"><meta property="og:title" content="{titel}"><meta property="og:description" content="{E(desc)}"><meta property="og:image" content="{DOMEIN}media/team-loodgieters-link.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="{R}stijl.css">
 {schema(hier, titel, desc, dienst)}</head><body>
 {kop(R, hier)}
 <main id="inhoud">
